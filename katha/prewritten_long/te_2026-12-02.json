@@ -1,0 +1,349 @@
+{
+ "lang": "te",
+ "date": "2026-12-02",
+ "collection": "mahabharata",
+ "by": "claude-routine",
+ "written": "2026-11-29T18:55Z",
+ "chapters": [
+  {
+   "key": "bhishma_vow",
+   "script": {
+    "title": "బాణాలతో గంగను ఆపిన దేవవ్రతుడు చేసిన ప్రతిజ్ఞ 🔥",
+    "hook_text": "బాణాలతో గంగను ఆపిన కొడుకు",
+    "kicker": "పురాణ కథ",
+    "sentences": [
+     "మహాభారతం ప్రకారం, ఒక యువకుడు బాణాలతో గంగానదినే ఆపేశాడు.",
+     "గంగ ఒడ్డున తిరుగుతున్న శంతన మహారాజుకు నదిలో నీళ్ళు తగ్గినట్టు కనిపించింది.",
+     "ముందుకెళ్ళి చూస్తే, ఒక కుర్రాడు బాణాలతో కట్టిన అడ్డుకట్టతో ప్రవాహాన్ని ఆపుతున్నాడు.",
+     "పోలికలు చూసి, వీడు నా కొడుకే అని రాజు గుర్తుపట్టాడు.",
+     "గంగాదేవి ప్రత్యక్షమై, ఆ దేవవ్రతుడిని తండ్రికి అప్పగించింది.",
+     "కొన్నాళ్ళకు శంతనుడు యమునలో పడవలు నడిపే సత్యవతిని ఇష్టపడ్డాడు.",
+     "ఆమె తండ్రి ఒకటే షరతు పెట్టాడు, సత్యవతి కొడుకే రాజు కావాలి.",
+     "రాజు ఒప్పుకోలేదు, బాధతో మంచం పట్టాడు.",
+     "మంత్రి ద్వారా విషయం తెలుసుకున్న దేవవ్రతుడు నేరుగా ఆ బెస్తల పెద్ద దగ్గరికి వెళ్ళాడు.",
+     "సింహాసనం నాకు వద్దు అన్నాడు.",
+     "రేపు నీ పిల్లలు గొడవకు వస్తే ఎలా, అని ఆ పెద్దాయన మళ్ళీ అడిగాడు.",
+     "అప్పుడు దేవవ్రతుడు జీవితాంతం బ్రహ్మచారిగానే ఉంటానని ప్రతిజ్ఞ చేశాడు.",
+     "దేవతలు ఆకాశం నుంచి పూలవాన కురిపించారు, అంత భీకరమైన ప్రతిజ్ఞ కాబట్టే అతనికి భీష్ముడు అనే పేరు వచ్చింది.",
+     "కొడుకు త్యాగం విన్న శంతనుడు, తన మరణ సమయాన్ని తానే ఎంచుకునే ఇచ్ఛామరణ వరం ఇచ్చాడు.",
+     "తండ్రి కోసం రాజ్యాన్ని వదులుకున్న ఆ కొడుకు దగ్గరికి, మృత్యువు కూడా అతను పిలిచినప్పుడే రావాల్సి వచ్చింది."
+    ],
+    "visuals": [
+     "Bhishma vow Mahabharata painting",
+     "Shantanu Ganga Devavrata painting",
+     "Shantanu Satyavati Raja Ravi Varma"
+    ],
+    "claims_en": [
+     "According to the Mahabharata, Shantanu, roaming the banks of the Ganga, observed that the water had become shallow.",
+     "He saw a young man blocking the water currents with a dam made of arrows.",
+     "Shantanu recognised his son because of the similarities.",
+     "Ganga appeared and handed Devavrata to Shantanu.",
+     "Shantanu fell in love with Satyavati, who operated boats crossing the Yamuna.",
+     "Her father agreed only if Shantanu promised to make Satyavati's son the heir.",
+     "Shantanu rejected the offer and spent his time in bed in grief.",
+     "Devavrata discovered the reason from a minister and went to the fisherman-chief.",
+     "Devavrata ceded his rights to the throne.",
+     "The father claimed disputes were likely between Satyavati's son and Devavrata's children.",
+     "Devavrata took the vow of lifelong Brahmacharya (celibacy).",
+     "The celestials showered flowers from heaven and he came to be known as Bhishma as he took a fierce vow.",
+     "Shantanu gave him the boon of Iccha Mrityu, control over the time of one's death."
+    ]
+   }
+  },
+  {
+   "key": "karna_kavacha",
+   "script": {
+    "title": "కవచకుండలాలతో పుట్టిన బిడ్డను నదిలో వదిలిన కుంతి 😱",
+    "hook_text": "కవచంతో పుట్టిన పసిబిడ్డ",
+    "kicker": "పురాణ కథ",
+    "sentences": [
+     "ఆ పసిబిడ్డ పుట్టుకతోనే ఒంటిపై కవచంతో పుట్టాడు.",
+     "మహాభారతం ప్రకారం, తండ్రి సూర్యుడిలాగే అతనికి కవచం, చెవులకు కుండలాలు ఉన్నాయి.",
+     "తల్లి కుంతి, అప్పటికి పెళ్ళి కాని యువరాణి.",
+     "దుర్వాస మహర్షి ఇచ్చిన మంత్రం నిజంగా పనిచేస్తుందా అని, ఒక ఉదయం ఆమె సూర్యుడిని పిలిచింది.",
+     "సూర్యుడు బంగారు కాంతితో వచ్చి, ఆమెకు మొదటి కొడుకును ఇచ్చాడు.",
+     "లోకం ఏమంటుందో అనే భయంతో, కుంతి బిడ్డను మెత్తటి బుట్టలో పెట్టి అశ్వనది అనే చిన్న నదిలో వదిలేసింది.",
+     "ఆ బుట్ట చర్మణ్వతి నదిలోకి, అక్కడి నుంచి యమునలోకి కొట్టుకుపోయింది.",
+     "తర్వాత గంగలో తేలుతూ అంగ రాజ్యానికి చేరింది.",
+     "అక్కడ ఒక సారథి భార్య రాధ దాన్ని చూసింది.",
+     "ఆమె, భర్త అధిరథుడు ఆ బిడ్డను సొంత కొడుకులా పెంచారు.",
+     "సంపదతో పుట్టాడని వసుసేనుడు అని పేరు పెట్టారు.",
+     "ఆ బంగారు కుండలాల వల్లే కర్ణుడు అనే పేరు వచ్చిందని ఒక పండితుడి మాట.",
+     "పెద్దయ్యాక, అదే కవచకుండలాలను కర్ణుడు దానంగా ఇచ్చేశాడు.",
+     "ఆ దానంతో మామూలు మనిషి అయ్యాడు, చివరికి అర్జునుడితో యుద్ధంలో నేలకొరిగాడు.",
+     "నాలుగు నదుల్లో తేలుతూ బతికిన ఆ బిడ్డ, తనను కాపాడిన కవచాన్ని తన చేతులతోనే ఇచ్చేశాడు."
+    ],
+    "visuals": [
+     "Karna Mahabharata painting",
+     "Kunti Surya Karna birth painting",
+     "Karna kavacha kundala sculpture"
+    ],
+    "claims_en": [
+     "According to the Mahabharata, Karna was born with earrings and an armoured breastplate, like his father Surya.",
+     "Kunti (Pritha) was unmarried when Karna was born.",
+     "The sage Durvasa gave Pritha a mantra; curious whether it would work, she invoked Surya as the sun rose one morning.",
+     "Surya came with a golden glow and gave her her first son.",
+     "Worried what everyone would think, she put the newborn in a padded basket and set it adrift in the small river Ashvanadi.",
+     "The basket floated to the river Charmanwati, which carried it to the Yamuna.",
+     "It floated on to the Ganges and into the kingdom of Anga.",
+     "It was found by a charioteer's wife Radha.",
+     "Radha and her husband Adhiratha adopted him and raised him like their own son.",
+     "They named him Vasusena, meaning born with wealth, as he was born with natural armour and earrings.",
+     "According to scholar David Slavitt, he became known as Karna because of the golden earrings he wore.",
+     "Karna later gave the earrings and breastplate away in charity, thereby became a mortal and later died in battle with Arjuna."
+    ]
+   }
+  },
+  {
+   "key": "ekalavya",
+   "script": {
+    "title": "కుక్క నోట్లో ఏడు బాణాలు, గురువు అడిగిన బొటనవేలు 😱",
+    "hook_text": "కుక్క నోట్లో ఏడు బాణాలు",
+    "kicker": "పురాణ కథ",
+    "sentences": [
+     "ఏకలవ్యుడు ఒక కుక్క నోట్లోకి ఏడు బాణాలు వేశాడు.",
+     "దానికి ఒక్క దెబ్బ కూడా తగల్లేదు, బాణాలు దాని నోరు తెరిచి ఉంచాయి అంతే.",
+     "మహాభారతం ప్రకారం, ఏకలవ్యుడు నిషాద రాజు హిరణ్యధనువు కొడుకు.",
+     "విలువిద్య నేర్చుకోవాలని కురు రాకుమారుల గురువు ద్రోణాచార్యుల దగ్గరికి వెళ్ళాడు.",
+     "ద్రోణుడు అతన్ని శిష్యుడిగా తీసుకోలేదు.",
+     "ఏకలవ్యుడు వెనక్కి తగ్గలేదు.",
+     "అడవిలో మట్టితో ద్రోణుడి బొమ్మ చేసి, దాని ముందే రోజూ సాధన చేశాడు.",
+     "ఒక రోజు వేటకు వచ్చిన పాండవుల కుక్క అతన్ని చూసి మొరిగింది, అప్పుడే ఆ ఏడు బాణాలు.",
+     "కుక్క తిరిగి వెళ్ళగానే అర్జునుడు నివ్వెరపోయాడు.",
+     "ఈ విలుకాడు తనను తాను ద్రోణుడి శిష్యుడిగా భావిస్తున్నాడని తెలిసి, అర్జునుడికి గుబులు పట్టుకుంది.",
+     "నువ్వే నా మేటి శిష్యుడివి అని గురువు ఇదివరకే చెప్పాడు మరి.",
+     "అర్జునుడి ఫిర్యాదుతో ద్రోణుడు ఏకలవ్యుడి దగ్గరికి వచ్చి, గురుదక్షిణగా అతని కుడిచేతి బొటనవేలు అడిగాడు.",
+     "ఏకలవ్యుడు గౌరవంతో ఆ వేలును కోసి ఇచ్చేశాడు.",
+     "ఆ రోజు నుంచి అర్జునుడే మేటి విలుకాడిగా నిలిచాడు.",
+     "తనకు ఒక్క పాఠం కూడా చెప్పని గురువుకు, ఆ శిష్యుడు తన విద్యనే దక్షిణగా ఇచ్చాడు."
+    ],
+    "visuals": [
+     "Ekalavya Drona clay statue painting",
+     "Ekalavya archery Mahabharata",
+     "Ekalavya temple Khandsa Gurugram"
+    ],
+    "claims_en": [
+     "Ekalavya shot seven arrows into a dog's mouth, keeping it open without harming it.",
+     "According to the Mahabharata, Ekalavya was the son of Hiranyadhanus, a king of the Nishadas.",
+     "He approached Dronacharya, the royal preceptor of the Kuru princes, to learn archery.",
+     "Dronacharya refused to accept him as a disciple.",
+     "Ekalavya went to the forest, made a clay replica of Dronacharya and practised before it.",
+     "During a hunting expedition, the Pandavas' hunting dog encountered Ekalavya and started barking.",
+     "The dog returned to Arjuna, who was astonished.",
+     "Arjuna felt threatened on learning Ekalavya considered himself Drona's disciple, as Drona had previously declared Arjuna his best student.",
+     "After Arjuna complained, Dronacharya demanded Ekalavya's right thumb as gurudakshina.",
+     "Out of respect, Ekalavya severed his thumb and gave it.",
+     "This ensured Arjuna's superiority in archery."
+    ]
+   }
+  },
+  {
+   "key": "draupadi_akshaya",
+   "script": {
+    "title": "ఒక్క మెతుకుతో దుర్వాసుడి ఆకలి తీర్చిన శ్రీకృష్ణుడు 🙏",
+    "hook_text": "ఒక్క మెతుకుతో అందరి ఆకలి",
+    "kicker": "పురాణ కథ",
+    "sentences": [
+     "శ్రీకృష్ణుడు గిన్నెకు అంటుకున్న ఒక్క మెతుకు తిని, ఒక మహర్షి బృందం ఆకలి తీర్చాడు.",
+     "వనవాసంలో ఉన్న పాండవులను చూడటానికి ఎంతోమంది అతిథులు వచ్చేవారు.",
+     "అడవిలో ఏమీ దొరకని ద్రౌపదికి వాళ్ళకు మర్యాద చేయడం కష్టమైంది.",
+     "ధర్మరాజు సూర్యుడిని ప్రార్థిస్తే, ఆయన అక్షయపాత్ర అనే రాగి పాత్ర ఇచ్చాడని కథ.",
+     "అందులో రోజూ తరగని అన్నం వచ్చేది, ద్రౌపది భోజనం చేసేదాకా మాత్రమే.",
+     "దుర్యోధనుడు ఒక పన్నాగం పన్నాడు.",
+     "తన మర్యాదలతో మెప్పించిన దుర్వాస మహర్షిని, ద్రౌపది భోజనం అయిపోయాక పాండవుల దగ్గరికి వెళ్ళమని అడిగాడు.",
+     "అన్నం పెట్టలేకపోతే మహర్షి కోపంతో శపిస్తాడని అతని ఆశ.",
+     "మహర్షి శిష్యులతో వచ్చేసరికి, ద్రౌపది భోజనం అయిపోయింది.",
+     "వాళ్ళు నదికి స్నానానికి వెళ్ళగానే, ద్రౌపది కృష్ణుడిని ప్రార్థించింది.",
+     "కృష్ణుడు వచ్చి, నాకు బాగా ఆకలిగా ఉంది, ఏమైనా పెట్టు అన్నాడు.",
+     "తిండి లేకే కదా నిన్ను పిలిచింది, అని ద్రౌపది విసుక్కుంది.",
+     "ఆ పాత్ర తెమ్మని, దానికి అంటుకున్న ఒక్క మెతుకు, ఒక కూర ముక్క తిని, కృష్ణుడు తృప్తిగా ఉందన్నాడు.",
+     "విశ్వమంతా నిండిన కృష్ణుడికి తృప్తి కలిగితే, అన్ని ప్రాణుల ఆకలి తీరుతుందని కథ.",
+     "నదిలో స్నానం చేస్తున్న మహర్షి, శిష్యుల కడుపులు నిండిపోయాయి, వాళ్ళు తిరిగి రాకుండానే మౌనంగా వెళ్ళిపోయారు."
+    ],
+    "visuals": [
+     "Akshaya Patra Draupadi Krishna painting",
+     "Durvasa disciples Pandavas forest painting",
+     "Draupadi Krishna Mahabharata painting"
+    ],
+    "claims_en": [
+     "Krishna ate a lone grain of rice stuck to the vessel and this satiated the hunger of Durvasa and his disciples.",
+     "During the exile in the forest, the Pandavas received visits from many guests.",
+     "Draupadi found it very difficult to extend hospitality as nothing was available in the forest.",
+     "Yudhishthira prayed to Surya, who gave him the Akshaya Patra, a copper vessel.",
+     "The vessel provided unlimited food every day, ceasing once Draupadi had finished eating for the day.",
+     "Duryodhana, who had gratified the sage Durvasa, asked him to visit the Pandavas after Draupadi had eaten, hoping Durvasa would curse them in anger.",
+     "When Durvasa and his disciples arrived, Draupadi had already eaten and there was no food.",
+     "While Durvasa and his disciples were bathing at the river, Draupadi prayed to Krishna.",
+     "Krishna appeared, said he was extremely hungry and asked for food.",
+     "Draupadi grew exasperated, saying she had prayed to him because she had no food.",
+     "Krishna asked for the vessel, ate the lone grain of rice and a piece of vegetable stuck to it, and said he was satisfied.",
+     "Krishna's satisfaction meant the satiation of the hunger of all living things.",
+     "Durvasa and his disciples left quietly after their bath without returning to the hermitage."
+    ]
+   }
+  },
+  {
+   "key": "yaksha_prashna",
+   "script": {
+    "title": "కొంగ అడిగిన ప్రశ్నలు, ధర్మరాజు కోరుకున్న ఒక్క తమ్ముడు 🤯",
+    "hook_text": "సరస్సు ఒడ్డున నలుగురు తమ్ముళ్ళు",
+    "kicker": "పురాణ కథ",
+    "sentences": [
+     "ధర్మరాజు వెళ్ళేసరికి, నలుగురు తమ్ముళ్ళూ సరస్సు ఒడ్డున ప్రాణం లేకుండా పడి ఉన్నారు.",
+     "మహాభారతం ప్రకారం, పన్నెండేళ్ళ వనవాసం ముగిసే సమయం అది.",
+     "ఒక బ్రాహ్మణుడి అరణి, అంటే నిప్పు రాజేసే చెక్క ముక్కలను, ఒక జింక కొమ్ములకు తగిలించుకుని పోయింది.",
+     "దాని వెంట పడిన పాండవులకు దాహం వేసింది.",
+     "నీళ్ళకు వెళ్ళిన నకులుడికి ఒక సరస్సు కనిపించింది, అక్కడ ఒక కొంగ తప్ప ఏ ప్రాణీ లేదు.",
+     "నా ప్రశ్నలకు జవాబు చెప్పకుండా తాగితే ఈ నీళ్ళు విషమవుతాయి, అంది ఆ కొంగ.",
+     "నకులుడు పట్టించుకోలేదు, తాగి కుప్పకూలాడు.",
+     "సహదేవుడు, అర్జునుడు, భీముడు, ఒకరి తర్వాత ఒకరు అదే దారి.",
+     "ధర్మరాజు మాత్రం ఆగి, ప్రశ్నలకు సిద్ధమన్నాడు.",
+     "కొంగ యక్షుడిగా మారి, దాదాపు 125 ప్రశ్నలు అడిగాడు.",
+     "అన్నిటికీ సరైన జవాబులు వచ్చాయి, కానీ ఒక్క తమ్ముడినే బతికిస్తానన్నాడు.",
+     "ధర్మరాజు భీముడినో అర్జునుడినో కోరలేదు, నకులుడిని కోరాడు.",
+     "నా తల్లి కుంతికి నేను ఉన్నాను, పిన్నమ్మ మాద్రికీ ఒక కొడుకు ఉండాలి కదా అన్నాడు.",
+     "అప్పుడు యక్షుడు అసలు రూపం చూపాడు, ఆయన ధర్మరాజు తండ్రి యమధర్మరాజే, ఆ జింక కూడా ఆయనే.",
+     "చిన్న విషయంలో కూడా ధర్మం తప్పని ఆ కొడుకును మెచ్చి, ఆయన నలుగురినీ బతికించాడు."
+    ],
+    "visuals": [
+     "Yaksha Prashna Yudhishthira painting",
+     "Yudhishthira Yaksha lake Pandavas",
+     "Yama Dharmaraja painting"
+    ],
+    "claims_en": [
+     "Yudhishthira found his four brothers lying dead at the lake.",
+     "According to the Mahabharata, this happened as the Pandavas ended their twelve years of exile.",
+     "A Brahmana's arani, wooden blocks used to start fire by friction, was taken by a deer on its antlers.",
+     "Following the deer, the Pandavas became thirsty.",
+     "Nakula found a lake devoid of any living creature except a crane.",
+     "The crane said the water would turn into poison if taken without answering its questions.",
+     "Nakula ignored the crane, drank and died.",
+     "Sahadeva, Arjuna and Bhima met the same fate one after the other.",
+     "Yudhishthira agreed to answer the questions.",
+     "The crane revealed itself as a Yaksha and asked approximately 125 questions.",
+     "Yudhishthira answered all satisfactorily, but the Yaksha allowed only one brother to be restored.",
+     "Yudhishthira chose Nakula, son of his stepmother Madri, reasoning that Kunti had a living son but Madri did not.",
+     "The Yaksha revealed himself as Yama-Dharma, Yudhishthira's father, and said he had been the deer.",
+     "Impressed by how Yudhishthira followed dharma in every little thing, he restored all the Pandavas to life."
+    ]
+   }
+  },
+  {
+   "key": "abhimanyu",
+   "script": {
+    "title": "పుట్టకముందే అభిమన్యుడికి రాసిన పదహారేళ్ళ గడువు 😱",
+    "hook_text": "పుట్టకముందే పదహారేళ్ళ గడువు",
+    "kicker": "పురాణ కథ",
+    "sentences": [
+     "అభిమన్యుడు పుట్టకముందే, అతని ఆయుష్షు పదహారేళ్ళని ఒక ఒప్పందం జరిగింది.",
+     "మహాభారతం ప్రకారం, చంద్రుడి కొడుకు వర్చసుడు భూమి మీద అభిమన్యుడిగా పుట్టాలని దేవతలు అనుకున్నారు.",
+     "కొడుకును వదులుకోలేని చంద్రుడు, పదహారేళ్ళు నిండగానే తిరిగి రావాలని షరతు పెట్టాడు.",
+     "అలా అర్జునుడికి, సుభద్రకు పుట్టిన అభిమన్యుడు ద్వారకలో పెరిగాడు.",
+     "తల్లి కడుపులో ఉండగానే పద్మవ్యూహంలోకి వెళ్ళే దారి విన్నాడని ఒక జానపద కథ.",
+     "బయటికి వచ్చే దారి మాత్రం వినలేదు.",
+     "పైనుంచి చూస్తే వికసించిన తామరపువ్వులా కనిపించే ఆ వ్యూహంలో, ఏడు వలయాలుగా సైనికులు నిలబడతారు.",
+     "కురుక్షేత్ర యుద్ధం పదమూడో రోజు ద్రోణుడు ఈ వ్యూహం పన్నాడు, అర్జునుడిని దూరంగా మళ్ళించారు.",
+     "లోపలికి వెళ్ళడం తెలిసినవాళ్ళలో అక్కడ ఉన్నది అభిమన్యుడు ఒక్కడే.",
+     "బయటికి రావడం నాకు తెలీదు అని ధర్మరాజుకు గుర్తుచేసి కూడా ముందుకు దూకాడు.",
+     "ఆరో వలయం దాటేసరికి, యుద్ధ నియమాలకు విరుద్ధంగా కౌరవ యోధులంతా ఒక్కసారిగా అతని మీద పడ్డారు.",
+     "ఆయుధాలు విరిగిపోయినా, రథం చక్రం పట్టుకుని పోరాడాడు.",
+     "చివరికి పదహారేళ్ళ వయసులో వీరుడిగా నేలకొరిగాడు.",
+     "పుట్టకముందే చంద్రుడు పెట్టిన గడువు సరిగ్గా అక్కడే పూర్తయింది.",
+     "అతను చనిపోయాక పుట్టిన కొడుకు పరీక్షిత్తే, తర్వాత కురు వంశాన్ని నిలబెట్టాడు."
+    ],
+    "visuals": [
+     "Abhimanyu Chakravyuha painting",
+     "Padmavyuha chakravyuha diagram",
+     "Abhimanyu chariot wheel Mahabharata"
+    ],
+    "claims_en": [
+     "According to the Adi Parva, the gods proposed that Varchas, son of the lunar god Soma, take earthly form as Abhimanyu.",
+     "Soma, unwilling to give up his son, agreed on condition that Varchas would come back to him once Abhimanyu became sixteen.",
+     "Abhimanyu was born to Arjuna and Subhadra and was raised in Dvaraka.",
+     "A later folklore says Abhimanyu learned how to enter the chakravyuha while in his mother's womb, but did not hear how to exit.",
+     "The Padmavyuha looks like a blooming lotus when viewed from above and has seven circles/tiers of soldiers.",
+     "On the thirteenth day of the Kurukshetra War, Drona arranged the chakravyuha; Arjuna was diverted away.",
+     "Of those who knew how to penetrate it, only Abhimanyu was present.",
+     "Abhimanyu reminded Yudhishthira that he did not know the escape from the formation.",
+     "After he penetrated the sixth tier, all the Kaurava commanders attacked him simultaneously, against the rules of war.",
+     "With his weapons broken, he fought using a chariot wheel.",
+     "He was killed at the age of sixteen and died as a hero.",
+     "His posthumous son Parikshit saved the Kuru lineage."
+    ]
+   }
+  },
+  {
+   "key": "ashwatthama",
+   "script": {
+    "title": "అశ్వత్థామ చనిపోయాడన్న ఒక్క అబద్ధం, ద్రోణుడి ఆయుధాలు ⚔️",
+    "hook_text": "ఒక్క అబద్ధం, ఆగిన గురువు",
+    "kicker": "పురాణ కథ",
+    "sentences": [
+     "అశ్వత్థామ చనిపోయాడు అనే ఒక్క అబద్ధం, ద్రోణాచార్యుల చేత ఆయుధాలు కింద పెట్టించింది.",
+     "ఈ కథ అశ్వత్థామ పుట్టిన క్షణం నుంచే మొదలవుతుంది.",
+     "మహాభారతం ప్రకారం, పుట్టగానే ఆ బిడ్డ ఏడుపు దేవతల గుర్రం ఉచ్చైశ్శ్రవం సకిలింతలా వినిపించింది.",
+     "వెంటనే ఆకాశవాణి అతనికి అశ్వత్థామ అని పేరు పెట్టింది.",
+     "నుదుటి మీద ఒక దివ్యమణి కూడా ఉండేదని చెబుతారు.",
+     "ఇల్లు మాత్రం పేదరికంలో ఉండేది.",
+     "ధనవంతుల పిల్లలు పాలు తాగడం చూసి ఒకసారి ఏడ్చాడు, అతనికి దొరికేది బియ్యప్పిండి కలిపిన నీళ్ళే.",
+     "ద్రోణుడికి కొడుకంటే ప్రాణం.",
+     "శిష్యులంతా నీళ్ళకు వెళ్ళినప్పుడు, కొడుకుకు మాత్రం ప్రత్యేకంగా విలువిద్య నేర్పేవాడని కొన్ని ప్రతుల్లో ఉంది.",
+     "అది కనిపెట్టిన అర్జునుడు తన పని త్వరగా ముగించుకుని ఆ పాఠాలకు చేరేవాడు.",
+     "కురుక్షేత్ర యుద్ధం పదిహేనో రోజు, అశ్వత్థామ మరణించాడనే అబద్ధపు పుకారు పుట్టింది.",
+     "అది నమ్మిన ద్రోణుడు ఆయుధాలు వదిలేశాడు, అదే రోజు నేలకొరిగాడు.",
+     "యుద్ధం ముగిశాక ఒక రాత్రి అశ్వత్థామ చేసిన పనికి, శ్రీకృష్ణుడు అతనికి శాపం ఇచ్చాడు.",
+     "మూడు వేల ఏళ్ళు ఒంటరిగా భూమి మీద తిరగాలని.",
+     "తండ్రి ప్రేమ అంతా తనకే దక్కిన ఆ కొడుకు, చివరికి ఒంటరిగా అడవుల్లోకి వెళ్ళిపోయాడు."
+    ],
+    "visuals": [
+     "Ashwatthama Mahabharata painting",
+     "Drona Ashwatthama Kurukshetra painting",
+     "Uchchaihshravas divine horse painting"
+    ],
+    "claims_en": [
+     "A false rumour of Ashvatthama's death led Drona to lay down his weapons.",
+     "According to the Adi Parva, at his birth Ashvatthama's cry resembled the neighing of the celestial horse Uchchaihshravas.",
+     "A divine voice from the heavens proclaimed that he should be named Ashvatthama.",
+     "He had a divine gem on his forehead.",
+     "He grew up in poverty.",
+     "He once wept after seeing wealthy children drink milk, while he was given water mixed with powdered rice as milk.",
+     "Drona had deep paternal affection for his son.",
+     "In certain versions, Drona gave Ashvatthama exclusive archery lessons while the other disciples were collecting water.",
+     "Arjuna, discerning this, expedited his own tasks to join those sessions.",
+     "On the fifteenth day of the war, a false rumour of Ashvatthama's death was spread.",
+     "Drona laid down his weapons and died that day.",
+     "After the war, following Ashvatthama's night raid, Krishna cursed him to wander the earth for three thousand years in isolation.",
+     "He retreated to the forests afterwards."
+    ]
+   }
+  }
+ ],
+ "frame": {
+  "title": "గంగను ఆపిన బాణాలు, కుక్క నోట్లో ఏడు బాణాలు | మహాభారతం 7 కథలు",
+  "intro": [
+   "బాణాలతో గంగానదినే ఆపేసిన ఆ కుర్రాడు, తర్వాత ఏ ప్రతిజ్ఞ చేశాడు?",
+   "కుక్క నోట్లో ఏడు బాణాలు వేసిన విలుకాడిని, గురువు ఏం అడిగాడు?",
+   "పుట్టకముందే అభిమన్యుడికి పదహారేళ్ళ గడువు అసలు ఎవరు, ఎందుకు రాశారు?",
+   "మహాభారతంలో అంతగా ఎవరూ చెప్పని ఏడు కథలు, ఒక్కొక్కటిగా ఇప్పుడు మనం విందాం."
+  ],
+  "outro": [
+   "ఈ ఏడు కథల్లో మిమ్మల్ని ఎక్కువగా ఆశ్చర్యపరిచింది ఏది, కామెంట్‌లో చెప్పండి.",
+   "ఇలాంటి మరిన్ని కథల కోసం ఛానెల్‌ను సబ్‌స్క్రైబ్ చేయండి."
+  ],
+  "thumb_text": "మహాభారతం దాచిన కథలు",
+  "kicker": "పురాణ కథలు",
+  "chapter_word": "అధ్యాయం",
+  "intro_label": "పరిచయం",
+  "outro_label": "ముగింపు",
+  "subscribe": "సబ్‌స్క్రైబ్ చేయండి",
+  "description": "భీష్ముడు, కర్ణుడు, ఏకలవ్యుడు, అక్షయపాత్ర, యక్ష ప్రశ్నలు, అభిమన్యుడు, అశ్వత్థామ.\nమహాభారతంలో అంతగా వినని ఏడు కథలు, ఒక్కో అధ్యాయంలో ఒక పాత్ర.\nఅన్ని కథలూ ఇంగ్లీష్ వికీపీడియాలోని సమాచారం ఆధారంగా, పురాణ కథలుగా.",
+  "hashtags": [
+   "మహాభారతం",
+   "తెలుగుకథలు",
+   "పురాణకథలు",
+   "Mahabharata",
+   "TeluguStories",
+   "AjabGajabFacts"
+  ]
+ }
+}
