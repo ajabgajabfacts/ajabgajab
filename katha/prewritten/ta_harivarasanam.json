@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "ஹரிவராசனம் பாட்டில் ஜானகி அம்மா தன் பெயரைப் போடல, ஏன் 🙏",
+  "hook_text": "அய்யப்பன் பாட்டுல ஜானகி அம்மா பெயரே போடல",
+  "kicker": "தெரியாத உண்மை",
+  "sentences": [
+   "சபரிமலை அய்யப்பனுக்குப் பாட்டு கொடுத்த ஜானகி அம்மா, பெயரே போடல.",
+   "தினமும் நடை சாத்தும்போது அய்யப்பனைத் தூங்க வைக்கிற ஹரிவராசனம் தாலாட்டு அதுதான்னு சொல்றாங்க.",
+   "1923-ல எழுதின பாட்டு.",
+   "அவங்க அப்பா அனந்தகிருஷ்ண ஐயர் அப்போ தலைமைப் பூசாரி.",
+   "அவங்க குடும்பத்துல பழைய கையெழுத்துப் பிரதியும் இருக்காம்.",
+   "ஆனா, கம்பங்குடி குளத்து ஐயர் எழுதினதா இன்னொரு தரப்பு சொல்லுது.",
+   "பதிவுகள்ல தொகுத்த ஸ்ரீனிவாச ஐயர் பெயர் மட்டும்தான் இருக்கு.",
+   "கோயில் காணிக்கையா கொடுக்குற பாட்டுல அப்பல்லாம் பெயர் போடுறதில்ல, அதான் குழப்பம்.",
+   "எழுதினவர் பெயர் இல்லாமயே, தினமும் அய்யப்பனுக்குத் தாலாட்டு ஒலிக்குது."
+  ],
+  "cta": "கீழே கமெண்ட் பண்ணுங்க",
+  "description": "சபரிமலை அய்யப்பனுக்குப் பாடும் ஹரிவராசனம் பாடலை எழுதியது யார் என்ற சர்ச்சை ஏன் வந்தது?\nஜானகி அம்மா, குளத்து ஐயர் என இரு தரப்பு கருத்துகளின் பின்னணி இந்த வீடியோவில்.",
+  "hashtags": [
+   "Harivarasanam",
+   "Sabarimala",
+   "அய்யப்பன்",
+   "ஹரிவராசனம்",
+   "TamilShorts"
+  ],
+  "visuals": [
+   "Sabarimala Sree Dharma Sastha Temple Kerala",
+   "Ayyappan idol Sabarimala",
+   "Sabarimala temple steps Kerala",
+   "Pamba river Sabarimala"
+  ],
+  "claims_en": [
+   "Konnakathu Janaki Amma is claimed to have composed Harivarasanam as an offering to Lord Ayyappan at Sabarimala without writing her name on it.",
+   "Harivarasanam is sung daily during the closing ceremony at Sabarimala to put Lord Ayyappan to sleep.",
+   "Harivarasanam was originally written in 1923.",
+   "Konnakathu Janaki Amma's father, Ananthakrishna Iyer, was the Sabarimala Melshanthi (Chief Priest) at that time.",
+   "Her family claims to possess the original handwritten notes of the author.",
+   "Another claim names Kambankudi Kulathu Iyer as the composer of Harivarasanam.",
+   "Old records mention Srinivasa Iyer as the sambadakan (compiler) of the work.",
+   "Back then, people would not write their name when submitting a creative work as an offering at the temple, leading to the confusion."
+  ],
+  "scenes": [
+   "Extreme close-up of a 1920s South Indian woman Konnakathu Janaki Amma's face, serene yet deeply humbled and devoted eyes looking downward in quiet reverence, warm oil lamp glow illuminating her face in a dim traditional Kerala wooden home, cinematic dramatic lighting.",
+   "Wide atmospheric shot of the ancient Sabarimala stone temple sanctum in the misty Western Ghats forest at night, warm brass oil lamps flickering softly around a dignified, fully draped traditional statue of Lord Ayyappan in yogic posture wearing a small bell around his neck, peaceful golden light.",
+   "Close-up over-the-shoulder shot of a traditional Kerala woman's hands resting a brass stylus and a rolled blank handmade paper scroll beside a glowing brass oil lamp on a dark wooden desk, 1920s period setting, soft warm shadows.",
+   "Medium shot of an elderly 1920s Sabarimala chief priest wearing a traditional white dhoti, sacred ash on his forehead, standing reverently by the temple's brass-lit stone doorway receiving the rolled offering from his daughter, calm respectful expressions, warm lamp light.",
+   "Medium close-up inside a quiet traditional Kerala ancestral house, warm afternoon sunlight filtering through wooden slatted windows onto an aged wooden chest where old yellowed tied paper bundles are carefully preserved, nostalgic mood.",
+   "Medium shot of an early 20th-century South Indian scholar-poet in traditional dhoti and angavastram seated on a veranda surrounded by palm-shaded courtyard light, deep in devotional thought while composing verses, calm dignified expression.",
+   "Medium shot of a temple archivist in traditional attire examining old bound temple registry ledgers by warm lantern light in an old stone hall, puzzled and contemplative expression, soft shadows.",
+   "Medium shot of a devotee in simple traditional Kerala attire bowing humbly and placing an unsigned rolled paper offering at the stone steps of a dimly lit temple altar, face filled with selfless devotion, warm golden oil-lamp glow.",
+   "Wide cinematic shot of the misty forested hills of Sabarimala at night with glowing oil lamps lighting the temple roof and devotees standing peacefully with folded hands in quiet prayer, serene blue night sky and warm amber temple glow."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-11-29T11:57+00:00",
+ "for_slot": "2026-11-29 slot 2"
+}

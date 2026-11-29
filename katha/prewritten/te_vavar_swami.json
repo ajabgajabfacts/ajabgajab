@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "అయ్యప్ప చేతిలో ఓడిన వావర్ కోసం మసీదు ఎందుకు కట్టారు 🙏",
+  "hook_text": "వావర్ అనే దొంగకు మొక్కాకే శబరిమల ఎక్కుతారు",
+  "kicker": "పురాణ గాథ",
+  "sentences": [
+   "వావర్ అనే సముద్రపు దొంగకు మొక్కాకే, భక్తులు శబరిమల కొండ ఎక్కుతారు.",
+   "కథల ప్రకారం, వావర్ ఒకప్పుడు సముద్రపు దోపిడీలు చేస్తూ బతికేవాడు.",
+   "అడవిలో యువకుడైన అయ్యప్పతో తలపడి, ఆ పోరాటంలో ఓడిపోయాడు.",
+   "ఆ తర్వాత వావర్ పగ పెంచుకోలేదు.",
+   "అయ్యప్ప పరాక్రమాన్ని చూసి, కొండల్లో దొంగలను ఏరివేయడంలో ఆయనకు అండగా నిలిచాడు.",
+   "ఆ స్నేహంతోనే, ఎరుమేలిలో వావర్ కోసం మసీదు కట్టించమని పాండ్య రాజుకు అయ్యప్ప చెప్పాడట.",
+   "శబరిమలలోని ఆయన సన్నిధిలో విగ్రహం ఉండదు, మిరియాలు పటికబెల్లం ప్రసాదంగా ఇస్తారు.",
+   "అలా ఒకప్పటి సముద్రపు దొంగ కాస్తా భక్తులకు వావర్ స్వామి అయ్యాడు."
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "అయ్యప్పతో తలపడి ఓడిన సముద్రపు దొంగ వావర్, ఆయనకు నమ్మకమైన భక్తుడిగా ఎలా మారాడో తెలుసుకోండి.\nఎరుమేలిలోని వావర్ మసీదు, శబరిమలలోని వావర్ సన్నిధి విశేషాలు ఈ వీడియోలో ఉన్నాయి.",
+  "hashtags": [
+   "VavarSwami",
+   "Sabarimala",
+   "Ayyappan",
+   "వావర్స్వామి",
+   "శబరిమల"
+  ],
+  "visuals": [
+   "Vavarnada shrine Sabarimala Kerala",
+   "Erumely Nainar Juma Masjid Vavar mosque",
+   "Sabarimala Ayyappan temple Pathanamthitta",
+   "Ayyappan riding tiger painting Kerala",
+   "Sabarimala pilgrims climbing eighteen steps"
+  ],
+  "claims_en": [
+   "Pilgrims pray to a pirate named Vavar before climbing the Sabarimala hill.",
+   "According to legends, Vavar once lived by committing sea robberies.",
+   "He fought the young Ayyappa in the forest and was defeated in that battle.",
+   "Afterward, Vavar did not hold a grudge.",
+   "Seeing Ayyappa's valour, he stood by him in driving out robbers in the hills.",
+   "According to legend, out of that friendship, Ayyappa told the Pandya king to build a mosque for Vavar at Erumely.",
+   "There is no idol in his shrine at Sabarimala, and black pepper and rock sugar are given as prasadam.",
+   "Thus, a former pirate became Vavarswami to devotees."
+  ],
+  "scenes": [
+   "Extreme close-up of Vavar's rugged, weathered face in historical Kerala attire with a traditional turban and beard, eyes fierce yet determined, warm torchlight reflecting off his skin against a dark misty forest and distant hill silhouettes, dramatic illustrated still.",
+   "Wide shot of Vavar in period sea raider garments standing at the bow of an old wooden sailing ship off a misty coast, scanning the horizon with a stern, calculating expression under stormy golden-hour clouds, detailed historical illustration.",
+   "Medium action shot in a dense Western Ghats forest clearing where the young warrior deity Ayyappan in dignified traditional silk dhoti and bell necklace stands firm with a calm, radiant expression holding a bow, while Vavar kneels in defeat, dappled sunlight filtering through tall trees.",
+   "Close-up of Vavar looking up from the forest floor, his fierce anger softening into deep awe and humility as warm golden light illuminates his face, lush green jungle background, atmospheric illustrated frame.",
+   "Medium-wide shot on a misty mountain trail where Vavar in period warrior attire walks loyally beside the dignified young Ayyappan as they guard the forest path together, resolute expressions, dramatic morning sunbeams cutting through the mountain fog.",
+   "Medium shot inside a traditional royal South Indian courtyard, young Ayyappan standing calmly with dignified posture gesturing to an attentive Pandya king in traditional silk robes and crown, warm oil-lamp lighting, classical historical illustration.",
+   "Medium shot of the open-sided stone shrine of Vavarnada in Sabarimala draped with a green silk cloth, an old ceremonial sword resting beside the carved stone slab, and small bowls of black pepper and rock sugar in warm brass lamp light, serene devotional atmosphere.",
+   "Wide atmospheric shot of timeless devotees in traditional black garments seen from behind carrying irumudi bundles on their heads, bowing with folded hands before the serene lamp-lit shrine amidst the misty forested hills at dawn, golden rays breaking through the mist."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-11-29T12:18+00:00",
+ "for_slot": "2026-11-30 slot 3"
+}

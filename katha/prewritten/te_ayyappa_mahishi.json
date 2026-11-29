@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "మహిషి రాక్షసి పెళ్లికి మణికంఠుడు కాదనగానే ఏం జరిగింది? 🙏",
+  "hook_text": "మహిషి పెళ్లిని కాదన్న మణికంఠుడు",
+  "kicker": "పురాణ గాథ",
+  "sentences": [
+   "మలయాళ కథల ప్రకారం, మణికంఠుడు మహిషిని పెళ్లి చేసుకోనని చెప్పగానే ఓ పాత శాపం తీరింది.",
+   "పందళం రాజు పెంచిన పన్నెండేళ్ల మణికంఠుడు పులి పాలు తేవడానికి అడవికి వెళ్ళాడు.",
+   "అక్కడ ఎదురైన మహిషి రాక్షసిని ఆయన యుద్ధంలో ఓడించాడు.",
+   "కానీ ఓడిన మహిషి తనను పెళ్లి చేసుకోమని మణికంఠుడిని కోరింది.",
+   "బ్రహ్మచారి అయిన మణికంఠుడు ఆ కోరికను కాదన్నాడు.",
+   "ఆ రాక్షసిని సంహరించాడు.",
+   "మరో కథ ప్రకారం, దత్తుడి శాపంతో మహిషిగా మారిన లీలకు ఆ సంహారంతోనే శాపవిముక్తి దొరికింది.",
+   "ఒకవేళ మణికంఠుడు ఆ పెళ్లికి ఒప్పుకుని ఉంటే లీలకు శాపం తీరేదా?"
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "పందళం రాజకుమారుడు మణికంఠుడు, మహిషి రాక్షసి మధ్య జరిగిన పురాణ గాథ.\nమణికంఠుడి నిరాకరణతో లీలకు శాపవిముక్తి ఎలా కలిగిందో ఈ వీడియోలో చూడండి.",
+  "hashtags": [
+   "అయ్యప్ప",
+   "మణికంఠుడు",
+   "Ayyappan",
+   "TeluguShorts",
+   "Mythology"
+  ],
+  "visuals": [
+   "Ayyappan Sabarimala statue Kerala",
+   "Ayyappan riding tiger painting",
+   "Pandalam Palace Kerala",
+   "Pamba river Sabarimala Kerala"
+  ],
+  "claims_en": [
+   "According to Malayalam folklore, Manikantha was a 12-year-old boy raised by the king of Pandalam.",
+   "Manikantha went into the forest to obtain tiger milk.",
+   "Manikantha confronted and defeated the demoness Mahishi in battle.",
+   "The defeated demoness Mahishi asked Manikantha to marry her.",
+   "Manikantha, being celibate, refused the marriage offer and killed the demoness.",
+   "According to another legend, Mahishi was a divine being named Leela who was cursed by Datta.",
+   "Being killed by Manikantha ended the curse and liberated Leela."
+  ],
+  "scenes": [
+   "Extreme close-up of twelve-year-old warrior prince Manikantha's face in traditional South Indian royal attire with a golden bell around his neck, calm yet resolute expression of celibate determination, warm sunlight filtering through dense Western Ghats forest trees, cinematic traditional Indian mythological illustration.",
+   "Wide shot of young warrior prince Manikantha dressed in traditional South Indian attire with a sacred bell necklace walking into a misty ancient Kerala forest near Pandalam carrying a bow and arrow, golden morning light, traditional Indian painting style.",
+   "Medium action shot in a dense forest clearing showing young Manikantha facing the towering fierce demoness Mahishi, Manikantha holding his bow steady while Mahishi steps back in defeat, dramatic forest lighting, dignified traditional mythological art.",
+   "Medium shot in the ancient forest where the defeated demoness Mahishi stands humbly before young Manikantha with folded hands asking for marriage, soft twilight filtering through giant trees, expressive faces, traditional Indian illustration.",
+   "Close-up medium shot of young celibate warrior Manikantha shaking his head firmly in calm refusal, dignified expression, traditional attire with a golden bell around his neck, dramatic rim lighting in the forest.",
+   "Dynamic wide shot from behind Manikantha releasing a glowing golden arrow from his bow toward the demoness Mahishi in the dark forest, bursts of divine light, no blood or gore, epic traditional Indian mythological art.",
+   "Ethereal medium shot showing a radiant celestial form of Leela rising peacefully in golden divine light as the dark shadow of Mahishi fades away in the forest, serene and liberated expression, traditional mythological painting.",
+   "Symbolic medium shot of Manikantha standing serenely in the sunlit Kerala forest holding his bow, looking thoughtful and dignified, ancient Western Ghats hills in the background, warm golden hour lighting."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-11-29T12:02+00:00",
+ "for_slot": "2026-11-29 slot 3"
+}

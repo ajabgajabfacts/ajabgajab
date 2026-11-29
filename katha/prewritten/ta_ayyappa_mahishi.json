@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "மகிஷியின் திருமண கோரிக்கையை மணிகண்டன் மறுத்தது ஏன்? ⚔️",
+  "hook_text": "மணிகண்டனிடம் திருமணம் கேட்ட எருமை அரக்கி",
+  "kicker": "புராண கதை",
+  "sentences": [
+   "போர்க்களத்தில் வீழ்ந்த மகிஷி, மணிகண்டனிடம் ஒரு கோரிக்கை வைத்தாள்.",
+   "புராணப்படி, லீலா என்ற பெண் சாபத்தால் எருமை அரக்கியாக மாறி பூமிக்குத் துன்பம் தந்தாள்.",
+   "பம்பை கரையில் வளர்ந்த மணிகண்டன், புலிப்பால் எடுக்க காட்டுக்குச் சென்றார்.",
+   "அங்கே கொடூரமான மகிஷியை மணிகண்டன் போரில் வீழ்த்தினார்.",
+   "உயிருக்குப் போராடிய மகிஷி, தன்னைத் திருமணம் செய்துகொள்ளும்படி மணிகண்டனிடம் கேட்டாள்.",
+   "பிரம்மச்சாரியான மணிகண்டன் அதை மறுத்து அரக்கியைக் கொன்றார்.",
+   "அந்த அழிவுதான் லீலாவின் பழைய சாபத்தை முடித்து சுதந்திரம் தந்தது.",
+   "ஒரு மறுப்புதான் சாப விமோசனத்தின் கதவைத் திறந்ததா?"
+  ],
+  "cta": "கீழே கமெண்ட் பண்ணுங்க",
+  "description": "மணிகண்டன் மற்றும் மகிஷியின் கதை. சாப விமோசனம் பற்றிய புராண தகவல்.",
+  "hashtags": [
+   "ayyappan",
+   "mahishi",
+   "sabarimala",
+   "tamilshorts",
+   "puranam"
+  ],
+  "visuals": [
+   "Sabarimala Ayyappan statue Kerala",
+   "Ayyappan with bow arrow riding tiger sculpture",
+   "Pamba river Western Ghats forest Kerala",
+   "Indian warrior prince holding bow and arrow painting"
+  ],
+  "claims_en": [
+   "According to legends, Leela became the water buffalo demoness Mahishi due to a curse.",
+   "Manikantha, who was raised near the Pamba river, went into the forest to get tiger milk.",
+   "Manikantha confronted and defeated the demoness Mahishi in the forest.",
+   "Mahishi wanted to marry Manikantha.",
+   "Being celibate, Manikantha refused her offer and killed the demoness.",
+   "Her death ended the curse and liberated Leela."
+  ],
+  "scenes": [
+   "Extreme close-up of demoness Mahishi with subtle horns looking up in defeat on a forest battlefield.",
+   "Ancient mythological scene of a woman named Leela being cursed, bathed in spiritual light.",
+   "Young 12-year-old warrior prince Manikantha carrying a bow, walking through a dense jungle near Pamba river.",
+   "Dynamic battle scene between young warrior Manikantha with a bow and the demoness Mahishi.",
+   "Defeated demoness Mahishi lying on the ground, pleading with folded hands towards Manikantha.",
+   "Close-up of young Manikantha with a serene yet firm facial expression, gesturing refusal.",
+   "Glowing divine spirit of Leela liberating and ascending peacefully into soft light from the fallen demoness.",
+   "Cinematic wide shot of young Ayyappan standing victorious in the lush Western Ghats forest at dusk."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-11-29T12:13+00:00",
+ "for_slot": "2026-11-30 slot 2"
+}
