@@ -1006,5 +1006,69 @@
   "angle": "New Zealand gave an 800-square-mile national park the legal rights and status of a living person.",
   "score": 8,
   "added": "2026-11-28"
+ },
+ {
+  "key": "2007_boston_mooninite_panic",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "2007 Boston Mooninite panic"
+  ],
+  "art": [
+   "2007 Boston Mooninite panic",
+   "Mooninite LED placard Boston",
+   "2007 Boston Mooninite panic"
+  ],
+  "angle": "In 2007, cartoon LED signs mistaken for bombs sparked a mass panic across Boston.",
+  "score": 9,
+  "added": "2026-11-28"
+ },
+ {
+  "key": "villa_las_estrellas",
+  "lang": "en",
+  "kind": "wonder",
+  "wiki": [
+   "Villa Las Estrellas"
+  ],
+  "art": [
+   "Villa Las Estrellas Antarctica",
+   "Villa Las Estrellas Chile",
+   "Villa Las Estrellas"
+  ],
+  "angle": "Villa Las Estrellas is a Chilean village located in Antarctica.",
+  "score": 8,
+  "added": "2026-11-28"
+ },
+ {
+  "key": "sentinelese",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Sentinelese"
+  ],
+  "art": [
+   "North Sentinel Island",
+   "Sentinelese",
+   "Sentinelese"
+  ],
+  "angle": "The Sentinelese are an indigenous people living on North Sentinel Island.",
+  "score": 8,
+  "added": "2026-11-28"
+ },
+ {
+  "key": "museum_of_bad_art",
+  "lang": "en",
+  "kind": "wonder",
+  "wiki": [
+   "Museum of Bad Art"
+  ],
+  "art": [
+   "Museum of Bad Art Boston",
+   "Museum of Bad Art Dedham",
+   "Museum of Bad Art"
+  ],
+  "angle": "Boston's Museum of Bad Art displays over 700 pieces considered too bad to be ignored.",
+  "score": 8,
+  "added": "2026-11-28"
  }
 ]
