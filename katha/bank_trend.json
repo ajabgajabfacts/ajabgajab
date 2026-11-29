@@ -864,5 +864,55 @@
    "score": 7
   },
   "added": "2026-11-29"
+ },
+ {
+  "key": "tr_crystal_palace_fire",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "The Crystal Palace",
+   "Joseph Paxton"
+  ],
+  "art": [
+   "Crystal Palace Sydenham",
+   "Crystal Palace fire 1936",
+   "Joseph Paxton portrait"
+  ],
+  "angle": "Joseph Paxton, a gardener, doodled the Crystal Palace on pink blotting paper in a railway board meeting, copying the ribs of a giant Amazon lily leaf he had tested by floating his daughter on it; 293,000 panes went up in months, and it burned in November 1936",
+  "trend": {
+   "why": "30 Nov 2026 is the 90th anniversary of the night the Crystal Palace burned; UK history outlets are marking the 90 years",
+   "signals": [
+    "90th anniversary of the fire, 30 Nov 1936 (realclearhistory '90 Years After Fire', National Archives, London Fire Brigade museum)",
+    "en.wikipedia: The Crystal Palace lead 'destruction by fire in November 1936'"
+   ],
+   "until": "2026-12-01",
+   "score": 7
+  },
+  "added": "2026-11-30"
+ },
+ {
+  "key": "tr_hathiram_dice",
+  "lang": "te",
+  "kind": "saint",
+  "wiki": [
+   "Hathiram Bhavaji"
+  ],
+  "art": [
+   "Tirumala temple",
+   "Hathiramji Mutt Tirupati",
+   "Venkateswara Tirumala painting"
+  ],
+  "angle": "in Tirumala legend Venkateswara played dice nightly with the saint Hathiram Bhavaji and left a necklace behind; jailed as a thief, he was ordered to eat a yard full of sugarcane by dawn, and an elephant ate it all, which is how he got the name Hathi-ram",
+  "trend": {
+   "why": "TTD is the top search in Andhra Pradesh as Vaikunta Dwara darshan tickets are released; Hathiram's mutt ran the Tirumala temple from 1843 to 1932, before TTD existed",
+   "signals": [
+    "Google Trends IN-AP: 'ttd' 1000+ (Vaikuntha Dwara darshan tickets and tokens release schedule)",
+    "Google Trends IN: 'vaikunta ekadasi 2026 ttd tickets release date' 200+, IN-TG 100+",
+    "Vaikunta Ekadasi 20 Dec; Hathiram played by Nagarjuna in Om Namo Venkatesaya (2017)"
+   ],
+   "until": "2026-12-02",
+   "score": 8
+  },
+  "added": "2026-11-29"
  }
 ]

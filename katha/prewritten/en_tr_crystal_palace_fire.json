@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "A gardener doodled in a board meeting. London built it 🤯",
+  "hook_text": "A gardener doodled a palace",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Joseph Paxton sat doodling on blotting paper in a railway meeting.",
+   "London needed a hall for the 1851 Great Exhibition, fast.",
+   "Of 245 designs, only two were remotely suitable.",
+   "Paxton was no architect, just the head gardener at Chatsworth.",
+   "He'd grown England's first flowering Amazon water lily.",
+   "Its leaves held his daughter afloat when he tested them.",
+   "Those ribbed leaves inspired his doodle, the Crystal Palace, with 293,000 panes of glass.",
+   "It went up in under a year, and one man fixed 108 panes in one day.",
+   "Ninety years ago this month, it burned down in Sydenham."
+  ],
+  "cta": "Comment below",
+  "description": "Joseph Paxton was a gardener, not an architect.\nA giant lily leaf gave him the Crystal Palace, which burned 90 years ago.",
+  "hashtags": [
+   "CrystalPalace",
+   "CrystalPalace90",
+   "JosephPaxton",
+   "GreatExhibition",
+   "history"
+  ],
+  "visuals": [
+   "Crystal Palace Hyde Park 1851",
+   "Joseph Paxton blotting paper sketch Crystal Palace",
+   "Victoria amazonica leaf Paxton daughter"
+  ],
+  "claims_en": [
+   "At a Midland Railway board meeting, Paxton made his concept drawing on a sheet of pink blotting paper.",
+   "The Great Exhibition of 1851 needed a building, with the opening less than a year away.",
+   "The design competition drew 245 entries, of which only two were remotely suitable.",
+   "Paxton was the head gardener at Chatsworth House, chiefly known as a gardener.",
+   "In 1849 he produced the first Victoria amazonica flowers grown in England.",
+   "He tested the leaf's strength by floating his daughter on it.",
+   "He cited the huge ribbed leaves as a key inspiration for the Crystal Palace.",
+   "The Crystal Palace used over 293,000 panes of glass and was designed and built in less than a year.",
+   "One man fixed 108 panes in a single day.",
+   "After the exhibition it was moved to Sydenham, where it was destroyed by fire in November 1936."
+  ],
+  "scenes": [
+   "Extreme close-up of Joseph Paxton, a Victorian man in his late 40s with side-whiskers and high collar, eyes lit with sudden inspiration, pencil to a sheet of pink blotting paper, dim wood-panelled boardroom, 1850, painterly illustration",
+   "Hyde Park, London in 1850, an empty green field with elm trees and a few top-hatted gentlemen frowning at the site, overcast light, wide shot",
+   "A Victorian committee room table piled with rolled architectural drawings, stern commissioners shaking their heads over the plans, gaslight, medium shot",
+   "Paxton in a gardener's coat among palms and ferns inside the huge Chatsworth glass conservatory, sleeves rolled, confident half-smile, sunlight through glass, medium shot",
+   "A giant Amazon water lily with a white flower opening in a heated pool inside a Victorian glasshouse, Paxton leaning over it in wonder, warm morning light, medium shot",
+   "A small Victorian girl in a white dress standing carefully on a huge round lily leaf floating on a pool, Paxton beside the pool watching with pride, glasshouse light, wide shot",
+   "The vast Crystal Palace glass hall in Hyde Park in 1851, glittering in sunlight, crowds in Victorian dress, elm trees inside its arched transept, wide establishing shot",
+   "A Victorian glazier on a wooden roof trolley fitting a pane of glass high on the Crystal Palace roof, focused expression, bright sky, medium shot",
+   "The Crystal Palace on Sydenham Hill at night in November 1936, an orange glow lighting the sky behind its silhouette, crowds watching from the street in 1930s coats, wide shot, no injuries"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-11-29T01:05Z",
+ "for_slot": "trend 2026-11-30"
+}
