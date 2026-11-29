@@ -106,5 +106,24 @@
   "minutes": 7.9,
   "by": "claude",
   "claude_chapters": 7
+ },
+ {
+  "date": "2026-11-29",
+  "lang": "ta",
+  "collection": "mysteries",
+  "keys": [
+   "kannagi",
+   "raja_raja_temple",
+   "tiruvannamalai_deepam",
+   "kongthong",
+   "root_bridges",
+   "tr_wheat_chessboard",
+   "iron_pillar"
+  ],
+  "video_id": "f05yB29JEEY",
+  "title": "இந்தியாவின் நம்ப முடியாத 7 மர்மங்கள்! - மிரள வைக்கும் உண்மைகள்",
+  "minutes": 7.2,
+  "by": "mixed",
+  "claude_chapters": 4
  }
 ]
