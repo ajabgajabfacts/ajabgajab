@@ -1070,5 +1070,37 @@
   "angle": "Boston's Museum of Bad Art displays over 700 pieces considered too bad to be ignored.",
   "score": 8,
   "added": "2026-11-28"
+ },
+ {
+  "key": "lucky_iron_fish",
+  "lang": "en",
+  "kind": "science",
+  "wiki": [
+   "Lucky iron fish"
+  ],
+  "art": [
+   "Lucky iron fish in pot",
+   "Lucky Iron Fish health project",
+   "Lucky iron fish"
+  ],
+  "angle": "A simple iron fish placed in cooking pots successfully provided essential nutrients to thousands of anemic villagers.",
+  "score": 8,
+  "added": "2026-11-30"
+ },
+ {
+  "key": "peter_iii_of_russia",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Peter III of Russia"
+  ],
+  "art": [
+   "Peter III of Russia portrait",
+   "Oranienbaum Palace interior",
+   "Peter III of Russia"
+  ],
+  "angle": "Russian Emperor Peter III once held a formal military court-martial and execution for a rat that ate his toy soldiers.",
+  "score": 8,
+  "added": "2026-11-30"
  }
 ]
