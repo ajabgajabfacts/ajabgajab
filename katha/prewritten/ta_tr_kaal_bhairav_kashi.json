@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "பிரம்மாவின் மண்டை ஓடு காலபைரவர் கையை ஏன் விடல? 🚩",
+  "hook_text": "பைரவர் கையில் பிரம்மா மண்டை ஓடு",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "காலபைரவர் கையில பிரம்மாவோட மண்டை ஓடு ஒட்டிக்கிச்சு.",
+   "புராணப்படி, யார் பெரியவர்னு பிரம்மா, விஷ்ணு சண்டையைத் தீர்க்க சிவன் ஒரு ஒளித் தூணா நின்னார்.",
+   "அந்தத் தூணோட உச்சியைப் பார்த்துட்டேன்னு பிரம்மா பொய் சொன்னார்.",
+   "அதுக்குத் தண்டனையா, சிவன் தன் புருவ நடுவுல இருந்து பைரவரை உருவாக்கினார்.",
+   "பைரவர் பிரம்மாவோட அஞ்சாவது தலையைக் கொய்தார், ஆனா அந்த மண்டை ஓடு கையை விடல.",
+   "அந்தப் பாவத்தோட மூணு உலகமும் சுத்தினார், வைகுண்டத்துல விஷ்ணுவும் லட்சுமியும் மரியாதை செஞ்சும் விடல.",
+   "காசிக்குள்ள நுழைஞ்சதும் பாவம் விலகிச்சு, மண்டை ஓடு கையை விட்டுப் போச்சு.",
+   "எட்டுத் திக்கையும் காக்கிற நம்ம ஊர் பைரவருக்குப் பின்னால இப்படி ஒரு கதை."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "காலபைரவர் கையில ஒட்டிக்கிட்ட பிரம்மாவோட மண்டை ஓடு.\nகாலபைரவாஷ்டமி அன்னிக்கு பைரவர் கதை.",
+  "hashtags": [
+   "காலபைரவாஷ்டமி",
+   "KalabhairavJayanti",
+   "பைரவர்",
+   "KalaBhairava",
+   "Shiva"
+  ],
+  "visuals": [
+   "Kala Bhairava painting",
+   "Bhairava sculpture",
+   "Kaal Bhairav temple Varanasi"
+  ],
+  "claims_en": [
+   "Legend: Shiva manifested as a pillar of light to settle the dispute of superiority between Brahma and Vishnu",
+   "Legend: Brahma dishonestly claimed he had discovered the higher end of the pillar of light",
+   "Legend: to punish Brahma for the falsehood, Shiva produced Bhairava from the region between his brows",
+   "Legend: Bhairava decapitated the fifth head of Brahma for uttering the falsehood",
+   "Legend: having committed brahmahatya, the skull of Brahma remained attached to Bhairava's hand",
+   "Legend: to expiate the sin Bhairava roamed the three worlds and visited Vaikuntha, where he was honoured by Vishnu and Lakshmi",
+   "Legend: when Bhairava visited Kashi, the sin (Brahmahatya) left him and Brahma's skull was released from his hand",
+   "In Tamil, Bhairava is known as Bhairavar or Vairavar, often a grama devata (village guardian) who safeguards the devotee in eight directions"
+  ],
+  "scenes": [
+   "Extreme close-up of Kala Bhairava, the fierce dark-skinned form of Shiva with a glowing third eye and serpent ornaments, eyes wide with shock as he stares at a skull bowl stuck fast to his palm, dim blue night light.",
+   "An endless pillar of fiery light rising into the cosmos while Brahma with five heads and blue-skinned Vishnu argue at its base, Shiva's presence glowing within the pillar, wide shot.",
+   "Brahma with five heads returning before the pillar of light with a proud, confident face, falsely claiming success, Vishnu watching him with doubt, celestial light, medium shot.",
+   "Shiva with a stern face and matted hair as the fierce dark figure of Bhairava emerges in a burst of light from between his brows, dramatic cosmic backdrop, medium close-up.",
+   "Bhairava standing solemn and dignified, holding Brahma's skull bowl in his left hand, a humbled Brahma with four heads kneeling before him with folded hands, no blood, soft cosmic light, medium shot.",
+   "Bhairava walking alone through the three worlds with a dog at his side, arriving at golden Vaikuntha where Vishnu and Lakshmi greet him respectfully, the skull bowl still in his hand, wide shot.",
+   "Bhairava stepping onto the stone ghats of ancient Kashi beside the Ganga at sunrise, the skull bowl slipping free from his open hand, relief on his face, warm golden light, wide shot.",
+   "A Bhairava shrine at the edge of a Tamil village at dusk, the stone image of Bhairavar with his dog, oil lamps glowing, paddy fields and palm trees behind, villagers bowing, medium wide shot."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-11-30T00:50Z",
+ "for_slot": "trend 2026-12-01"
+}

@@ -914,5 +914,55 @@
    "score": 8
   },
   "added": "2026-11-29"
+ },
+ {
+  "key": "tr_kaal_bhairav_kashi",
+  "lang": "te",
+  "kind": "myth",
+  "wiki": [
+   "Bhairava"
+  ],
+  "art": [
+   "Kaal Bhairav temple Varanasi",
+   "Bhairava sculpture",
+   "Kala Bhairava painting"
+  ],
+  "angle": "Bhairava cut off Brahma's fifth head for a lie; Brahma's skull stayed stuck to his hand through the three worlds until it fell away in Kashi",
+  "trend": {
+   "why": "Kalabhairava Ashtami falls on Dec 1 in India, and Nov 30 is a Karthika Somavaram, the Shiva Monday Telugu homes observe all month",
+   "signals": [
+    "Kalabhairav Jayanti 1 Dec 2026 India (Drik Panchang, hindutone, bhaktibharat)",
+    "Karthika Masam 10 Nov-8 Dec 2026, Somavaram 30 Nov (hindutone)",
+    "te.wikipedia top list full of Karthika vratas: Trinatha Vratakalpam #4, Kedareswara Vratakalpam"
+   ],
+   "until": "2026-12-01",
+   "score": 7
+  },
+  "added": "2026-11-30"
+ },
+ {
+  "key": "tr_kaal_bhairav_kashi",
+  "lang": "ta",
+  "kind": "myth",
+  "wiki": [
+   "Bhairava"
+  ],
+  "art": [
+   "Kaal Bhairav temple Varanasi",
+   "Bhairava sculpture",
+   "Kala Bhairava painting"
+  ],
+  "angle": "Bhairava cut off Brahma's fifth head for a lie; Brahma's skull stayed stuck to his hand through the three worlds until it fell away in Kashi",
+  "trend": {
+   "why": "Kalabhairava Ashtami (Theipirai Ashtami of Bhairavar) is Dec 1 in India; Bhairavar is the guardian deity in Tamil village and Shiva temples",
+   "signals": [
+    "Kalabhairav Jayanti 1 Dec 2026 India (Drik Panchang, hindutone, bhaktibharat)",
+    "ta.wikipedia top list dominated by Shiva/Murugan temple pages (Arupadai Veedu #4, Annamalaiyar Kovil)",
+    "not in festivals.py"
+   ],
+   "until": "2026-12-01",
+   "score": 8
+  },
+  "added": "2026-12-01"
  }
 ]
