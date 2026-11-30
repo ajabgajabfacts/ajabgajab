@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "Two philosophers wanted cats that warn of radiation. Why? 🤯",
+  "hook_text": "Cats that warn of radiation",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Bastide and Fabbri proposed cats that change color near radiation.",
+   "In 1984, a German journal printed ideas on how to talk to people 10,000 years ahead.",
+   "The worry was buried nuclear waste.",
+   "Over that long, words change, so they chose a name meant to explain itself, ray cats.",
+   "Folklore, proverbs and myths would then teach people to flee when a cat changes color.",
+   "Nobody ever built one.",
+   "In 2019, a Nuclear Energy Agency report said they reached their goal anyway, because the real aim was awareness of nuclear waste.",
+   "Maybe they never needed the cat."
+  ],
+  "cta": "Comment below",
+  "description": "In 1984 two philosophers proposed a cat that would warn the far future about nuclear waste.\nNo one built it, and it worked anyway.",
+  "hashtags": [
+   "raycat",
+   "nuclearwaste",
+   "strangebuttrue",
+   "history",
+   "science"
+  ],
+  "visuals": [
+   "Ray cat nuclear warning concept",
+   "Yucca Mountain nuclear waste repository",
+   "Nuclear semiotics ray cat"
+  ],
+  "claims_en": [
+   "Françoise Bastide and Paolo Fabbri proposed a species of cat, ray cats, as a living radiation detector",
+   "In 1984 the German journal Zeitschrift für Semiotik published responses from academics about how to communicate 10,000 years into the future",
+   "The context was keeping humans from encountering radioactive waste",
+   "The name ray cat was meant to convey the animals' purpose even as language evolved",
+   "They proposed folklore, proverbs and myths telling people to flee when a cat changes color",
+   "No radiation-detecting cats have ever been engineered",
+   "A 2019 Nuclear Energy Agency report concluded Bastide and Fabbri achieved their goal of raising awareness about radioactive waste",
+   "The report said the proposal was perhaps less about engineering the actual Ray Cat"
+  ],
+  "scenes": [
+   "Extreme close-up of a middle-aged European woman philosopher in 1980s clothing, eyes wide with a bold idea, warm desk lamp light, soft blurred bookshelf behind",
+   "A 1980s academic office with a German journal open on a cluttered desk, pages of handwritten notes, afternoon light through blinds, medium shot",
+   "A vast desert mountain at dusk with sealed steel barrels buried deep underground in cutaway view, cold blue light, wide shot",
+   "Two 1980s philosophers, a woman and a man, sketching a cat on paper at a café table, curious smiles, warm golden light",
+   "Villagers in an imagined far-future village gathered around an elder telling a story beside a fire, a cat nearby glowing faintly, firelight, wide shot",
+   "An empty laboratory bench with a single cat sitting beside unused glassware, quiet neutral light, medium shot",
+   "A modern report lying on a table beside a small ceramic cat figurine, morning light, close shot",
+   "A plain grey cat sitting calmly on a windowsill looking out at a sunset, soft warm light, gentle wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-11-30T19:47Z",
+ "for_slot": "2026-11-30 slot 5"
+}

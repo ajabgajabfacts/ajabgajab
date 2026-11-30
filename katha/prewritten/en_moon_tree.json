@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "Stuart Roosa flew tree seeds around the Moon. Then what? 🤯",
+  "hook_text": "Roosa took seeds around the Moon",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Stuart Roosa took about 500 tree seeds around the Moon.",
+   "It was Apollo 14 in 1971, and the Forest Service chief had talked him into it.",
+   "Most of the Moon trees were given away in 1975 and 1976, one to the White House.",
+   "Then, for decades, nobody knew where many of them were.",
+   "In 1996, a third-grade teacher and students found one with a plaque and emailed NASA.",
+   "The employee who answered had never heard of Moon trees.",
+   "He learned the story from old newspaper clippings.",
+   "NASA ended up asking the public to help find the trees."
+  ],
+  "cta": "Comment below",
+  "description": "Apollo 14 carried about 500 tree seeds around the Moon in 1971.\nThen the trees were forgotten for decades.",
+  "hashtags": [
+   "moontree",
+   "apollo14",
+   "strangebuttrue",
+   "nasa",
+   "history"
+  ],
+  "visuals": [
+   "Apollo 14 moon tree plaque",
+   "Stuart Roosa astronaut Apollo 14",
+   "Moon tree loblolly pine"
+  ],
+  "claims_en": [
+   "Stuart Roosa brought a canister of about 500 seeds aboard the Apollo 14 command module, which orbited the Moon",
+   "Apollo 14 flew in 1971",
+   "Edward P. Cliff, chief of the US Forest Service, convinced Roosa to do it",
+   "Most of the Moon trees were given away in 1975 and 1976",
+   "A loblolly pine Moon tree was planted at the White House",
+   "The locations of many of the trees were largely unknown for decades",
+   "In 1996 a third-grade teacher and students found a tree with a plaque identifying it as a Moon tree",
+   "The teacher emailed NASA",
+   "The NASA employee who answered, Dave Williams, was unaware of the trees' existence",
+   "Williams found old newspaper clippings describing what Roosa did",
+   "Williams posted a page on NASA's website asking for public help to find the trees"
+  ],
+  "scenes": [
+   "Extreme close-up of a 1970s American astronaut's face inside a spacecraft, eyes full of quiet wonder, the grey Moon reflected faintly, soft cabin light",
+   "Inside the Apollo command module in 1971, the astronaut holding a small metal canister, the Moon visible through the window, cool light, medium shot",
+   "A 1970s ceremony planting a young pine sapling on a green lawn, officials with shovels, bright daylight, wide shot",
+   "An overgrown 1980s park with a tall unnamed tree half hidden by others, fading afternoon light, wide shot",
+   "A third-grade class and their teacher in 1990s clothes pointing excitedly at a small plaque at the base of a tree, sunny day, medium shot",
+   "A NASA employee in a 1990s office reading an email on a bulky monitor, puzzled frown, fluorescent light, close shot",
+   "Hands spreading yellowed old newspaper clippings across a desk, desk lamp glow, overhead close shot",
+   "A tall pine tree with a small plaque at its base standing alone in a quiet park, golden evening light, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-11-30T19:47Z",
+ "for_slot": "2026-12-01 slot 4"
+}
