@@ -64,6 +64,18 @@ def redos(day=None):
 # Festival stories post only in the evening slots (2 = 18:05 IST, 3 = 20:35 IST): the Rajyotsava Short went up
 # by hand at 15:29 IST and got 6 views in a day. A run with no slot (-1, manual) may still use them.
 # Which slots a festival story may take now lives in festivals.EVENT_SLOTS / EVENING_SLOTS (2026-12-01).
+
+# Odd/even-date A/B of the "v2" edit (owner 2026-12-01, render.v2_pace): odd dates of EDIT_AB render v2, even dates
+# the current edit (v1). The ledger records which, so the analyst can compare like for like inside the seasons.
+EDIT_AB = (dt.date(2026, 12, 1), dt.date(2026, 12, 31))
+
+
+def edit_variant(day=None):
+    v = os.environ.get("EDIT_VARIANT", "")
+    if v in ("v1", "v2"):
+        return v
+    day = day or dt.date.today()
+    return "v2" if EDIT_AB[0] <= day <= EDIT_AB[1] and day.day % 2 else "v1"
 FEST_MIN_IMAGES = 6     # Rajyotsava had 4 usable images (25% of lines); the Mysore hits had plenty
 
 
@@ -532,7 +544,10 @@ def produce(a, L, e):
                cta=s.get("cta"), subscribe=L["sub"], shots=[c["img"] for c in shots], voice=voice,
                line_shots=media.line_plan(shots, len(s["sentences"])) if any(c.get("lines") for c in shots) else None,
                music=story_music(e, total, work), duration=total,
-               endcard="wtr" if a.lang == "en" else "ajab")     # like + subscribe sign-off (owner, 2026-10-28)
+               endcard="wtr" if a.lang == "en" else "ajab",     # like + subscribe sign-off (owner, 2026-10-28)
+               edit=edit_variant(), shot_scores=[c.get("score", 0) for c in shots],
+               shot_lines=[c.get("lines", []) for c in shots])
+    print(f"[render] edit {job['edit']}")
     t0 = time.time()
     mp4 = render.render(job, work / "short.mp4", work)
     print(f"[render] {mp4} in {time.time() - t0:.0f}s")
@@ -560,7 +575,7 @@ def produce(a, L, e):
     led = ledger()
     led.append(dict(key=e["key"], lang=a.lang, date=str(dt.date.today()), utc=dt.datetime.now(dt.timezone.utc).strftime("%H:%M"),
                     status="posted", video_id=vid, title=s["title"], seconds=round(total, 1),
-                    slot=a.slot if a.slot >= 0 else None))
+                    slot=a.slot if a.slot >= 0 else None, edit=job["edit"]))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

@@ -149,20 +149,94 @@ def grade(rgb):
 def cover(rgb, w, h, extra=1.0):
     ih, iw = rgb.shape[:2]
     s = max(w / iw, h / ih) * extra
-    return cv2.resize(rgb, (int(iw * s + 1), int(ih * s + 1)), interpolation=cv2.INTER_AREA)
+    return cv2.resize(rgb, (int(iw * s + 1), int(ih * s + 1)),
+                      interpolation=cv2.INTER_AREA if s <= 1 else cv2.INTER_LANCZOS4)
+
+
+# ── v2 edit (owner 2026-12-01, odd/even-date A/B: make.edit_variant) ───────────
+# Frame by frame our Shorts held one still picture for the first 3 s and changed picture every ~4 s with soft
+# crossfades; the te/ta hits that week moved in the first second (cuts every 1.4-4.6 s, or a moving camera).
+# v2 uses editing, not effects (the owner found the old embers and punch-zooms weird, 10-23):
+#   1. open on the most striking picture of the first line, and cut straight to a second picture at HOOK_CUT;
+#   2. any shot longer than DETAIL_MIN cuts straight to a close-up of the same picture every ~DETAIL_EVERY s;
+#   3. a landscape photo tall enough fills the screen and pans across instead of sitting between blurred bars.
+HOOK_CUT = 1.2
+DETAIL_EVERY = 2.6
+DETAIL_MIN = 3.4
+FILL_MIN_H = 760          # a landscape photo shorter than this would be enlarged too far to fill the screen
+PAN_PX = 360              # how far a filled landscape photo travels across one shot
+CROPS = {"detail": 0.66, "medium": 0.82}
+
+
+def focal(rgb):
+    """(x, y) as fractions: the most detailed area, a stand-in for faces (no face models in this OpenCV build).
+    Weighted to the upper middle, where painted faces and photo subjects usually sit."""
+    g = cv2.cvtColor(cv2.resize(rgb, (96, int(96 * rgb.shape[0] / rgb.shape[1]) or 1)), cv2.COLOR_RGB2GRAY).astype(np.float32)
+    m = np.abs(cv2.Sobel(g, cv2.CV_32F, 1, 0)) + np.abs(cv2.Sobel(g, cv2.CV_32F, 0, 1))
+    m = cv2.GaussianBlur(m, (0, 0), 6)
+    hh, ww = m.shape
+    yy, xx = np.mgrid[0:hh, 0:ww].astype(np.float32)
+    m *= np.exp(-(((xx / ww - 0.5) / 0.35) ** 2 + ((yy / hh - 0.4) / 0.4) ** 2))
+    y, x = np.unravel_index(int(np.argmax(m)), m.shape)
+    return float(x) / ww, float(y) / hh
+
+
+def crop_frame(rgb, kind):
+    """A screen-shaped (W:H) crop of `rgb` around its focal point; `kind` picks the tightness (CROPS)."""
+    frac = CROPS[kind]
+    ih, iw = rgb.shape[:2]
+    ch = frac * ih; cw = ch * W / H
+    if cw > iw * frac:
+        cw = iw * frac; ch = cw * H / W
+    cx, cy = focal(rgb)
+    x0 = int(min(max(cx * iw - cw / 2, 0), iw - cw)); y0 = int(min(max(cy * ih - ch / 2, 0), ih - ch))
+    return rgb[y0:y0 + int(ch), x0:x0 + int(cw)]
+
+
+def v2_pace(seg, specs, scores, lines, plan):
+    """seg: [(start, end)] per shot; specs: [(image index, crop kind or None, hard cut in)]. Returns both, re-cut."""
+    n_img = len(scores)
+    sc = lambda k: scores[k] if 0 <= k < n_img else 0
+    line0 = [k for k in (plan[0] if plan else []) if k < n_img]
+    loose = [k for k in range(n_img) if not lines[k]]
+    first = specs[0][0]
+    opener = max(line0 + loose or [first], key=sc)
+    if line0 and sc(opener) < sc(line0[0]) + 2:            # a filler only wins the open if it is clearly more striking
+        opener = max(line0, key=sc)
+    a0, b0 = seg[0]
+    out_seg, out = [], []
+    if b0 - a0 >= HOOK_CUT + 1.0:
+        second = next((k for k in sorted(line0, key=sc, reverse=True) if k != opener), None)
+        if second is None and first != opener:
+            second = first
+        out_seg += [(a0, a0 + HOOK_CUT), (a0 + HOOK_CUT, b0)]
+        out += [(opener, None, False), (second, None, True) if second is not None else (opener, "detail", True)]
+    else:
+        out_seg.append((a0, b0)); out.append((opener, None, False))
+    for (a, b), (k, c, h) in zip(seg[1:], specs[1:]):
+        n = max(2, round((b - a) / DETAIL_EVERY)) if b - a >= DETAIL_MIN else 1
+        for q in range(n):
+            out_seg.append((a + (b - a) * q / n, a + (b - a) * (q + 1) / n))
+            out.append((k, c, h) if q == 0 else (k, "detail" if q % 2 else "medium", True))
+    return out_seg, out
 
 
 class Shot:
     """One image prepared for motion. mode 'cover' fills the screen; 'card' frames landscape art."""
 
-    def __init__(self, pil_img, seed):
+    def __init__(self, pil_img, seed, crop=None, fill=False):
         rgb = grade(np.array(pil_img.convert("RGB")))
+        if crop:
+            rgb = crop_frame(rgb, crop)
         ih, iw = rgb.shape[:2]
         self.rng = random.Random(seed)
+        self.pan = False
         if LANDSCAPE:
             self.mode = "cover" if iw / ih >= 1.25 else "pillar"
         else:
             self.mode = "cover" if ih / iw >= 1.15 else "card"
+            if self.mode == "card" and fill and ih >= FILL_MIN_H:      # v2: fill the screen, pan across
+                self.mode, self.pan = "cover", True
         bg = cover(rgb, W, H, 1.1)
         y0, x0 = (bg.shape[0] - H) // 2, (bg.shape[1] - W) // 2
         bg = cv2.GaussianBlur(bg[y0:y0 + H, x0:x0 + W], (0, 0), 38)
@@ -190,6 +264,8 @@ class Shot:
             self.mask = np.repeat(ramp[:, None], cw, axis=1)[:, :, None]
         self.zin = self.rng.random() < 0.6
         self.dx, self.dy = self.rng.uniform(-1, 1), self.rng.uniform(-1, 1)
+        if self.pan:
+            self.dx, self.dy = (1.0 if self.rng.random() < 0.5 else -1.0), 0.0
 
     def _kb(self, src, ow, oh, p):
         # A slow, steady drift only. The punch-zoom at each cut and the floating embers were cut
@@ -198,7 +274,10 @@ class Shot:
         sh, sw = src.shape[:2]
         s = max(ow / sw, oh / sh) * z
         ex, ey = sw * s - ow, sh * s - oh
-        tx = -ex / 2 + self.dx * ex / 2 * (p - 0.5)
+        if self.pan:                                   # v2: a steady pan across a wide photo, not a jump
+            tx = -ex / 2 + self.dx * min(ex * 0.8, PAN_PX) * (p - 0.5)
+        else:
+            tx = -ex / 2 + self.dx * ex / 2 * (p - 0.5)
         ty = -ey / 2 + self.dy * ey / 2 * (p - 0.5)
         M = np.float32([[s, 0, tx], [0, s, ty]])
         return cv2.warpAffine(src, M, (ow, oh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
@@ -329,7 +408,7 @@ def render(job, out_mp4, work):
                 continue
             kc.append(c); kp.append(k)
         cuts = kc
-        shots = [Shot(imgs[k], seed=i) for i, k in enumerate(kp)]
+        idx = kp
     else:
         # Fewer images than shots repeated a picture (Roopkund showed its lake three times). Merge the
         # shortest neighbouring pair while it stays under 6.5s; only then fall back to repeating.
@@ -340,8 +419,15 @@ def render(job, out_mp4, work):
             if span > 6.5:
                 break
             del cuts[i + 1]
-        shots = [Shot(imgs[i % len(imgs)], seed=i) for i in range(len(cuts))]
+        idx = [i % len(imgs) for i in range(len(cuts))]
     seg = list(zip(cuts, cuts[1:] + [D]))
+    specs = [(k, None, False) for k in idx]
+    v2 = job.get("edit") == "v2" and not LANDSCAPE
+    if v2:
+        seg, specs = v2_pace(seg, specs, job.get("shot_scores") or [0] * len(imgs),
+                             job.get("shot_lines") or [[] for _ in imgs], plan)
+    shots = [Shot(imgs[k], seed=i, crop=c, fill=v2) for i, (k, c, _) in enumerate(specs)]
+    hard = [h for _, _, h in specs]
 
     cap_size, cap_chars = L.get("cap", (84, 30))
     f_brand = font(L, 40); f_kick = font(L, 40); f_hook = font(L, 100); f_cta = font(L, 48)
@@ -408,7 +494,7 @@ def render(job, out_mp4, work):
         si = max(i for i, (a, b) in enumerate(seg) if a <= t)
         a, b = seg[si]
         fr = shots[si].draw((t - a) / max(b - a, 0.1))
-        if si + 1 < len(seg) and t > b - XF:                              # crossfade into next shot
+        if si + 1 < len(seg) and t > b - XF and not hard[si + 1]:         # crossfade into next shot (v2 cuts are straight)
             nxt = shots[si + 1].draw(0.0)
             m = (t - (b - XF)) / XF
             fr = cv2.addWeighted(fr, 1 - m, nxt, m, 0)
