@@ -1102,5 +1102,69 @@
   "angle": "Russian Emperor Peter III once held a formal military court-martial and execution for a rat that ate his toy soldiers.",
   "score": 8,
   "added": "2026-11-30"
+ },
+ {
+  "key": "crash_at_crush",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Crash at Crush"
+  ],
+  "art": [
+   "Crash at Crush 1896",
+   "locomotive collision",
+   "Crash at Crush"
+  ],
+  "angle": "In 1896, forty thousand people gathered in Texas to watch two steam locomotives intentionally collide at full speed.",
+  "score": 10,
+  "added": "2026-12-01"
+ },
+ {
+  "key": "bliss_photograph",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Bliss (photograph)"
+  ],
+  "art": [
+   "Bliss Windows XP photograph",
+   "Charles O'Rear",
+   "Bliss (photograph)"
+  ],
+  "angle": "The iconic Windows XP wallpaper is an unedited photograph of a California hillside cleared of its vineyards.",
+  "score": 9,
+  "added": "2026-12-01"
+ },
+ {
+  "key": "louis_jolyon_west",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Louis Jolyon West"
+  ],
+  "art": [
+   "Louis Jolyon West",
+   "Tusko elephant",
+   "Louis Jolyon West"
+  ],
+  "angle": "In 1962, a psychiatrist injected an elephant with a massive dose of LSD to study its behavior.",
+  "score": 8,
+  "added": "2026-12-01"
+ },
+ {
+  "key": "fan_death",
+  "lang": "en",
+  "kind": "folk",
+  "wiki": [
+   "Fan death"
+  ],
+  "art": [
+   "Electric fan",
+   "South Korea apartment",
+   "Fan death"
+  ],
+  "angle": "A widespread urban legend in South Korea claims that running an electric fan in a closed room is fatal.",
+  "score": 8,
+  "added": "2026-12-01"
  }
 ]
