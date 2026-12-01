@@ -48,6 +48,23 @@ Paste these (values raw):
 - Create jobs that POST to the workflow_dispatch API (same as the other 3 channels), at
   the ≤4/day slots we'll set in the new workflow. GitHub schedule crons are the backup.
 
+**Current jobs (2026-12-01, katha):** GitHub ran the katha crons 4-11 h late in late November, so
+cron-job.org fires them on time. All four: method POST, timezone **UTC**, headers
+`Accept: application/vnd.github+json`, `Authorization: Bearer <token>`, `X-GitHub-Api-Version: 2022-11-28`.
+The token is a fine-grained PAT on ajabgajabfacts: only this repo, permission Actions = Read and write.
+A success is HTTP 204.
+
+| Job | URL (`https://api.github.com/repos/ajabgajabfacts/ajabgajab/actions/workflows/...`) | When (UTC) | Body |
+|---|---|---|---|
+| Ajab slots 0/1/2/6 | `katha.yml/dispatches` | daily 02:35, 06:35, 12:35, 13:35 | `{"ref":"main","inputs":{"slot":"auto"}}` |
+| Ajab slot 3 | `katha.yml/dispatches` | daily 15:05 | `{"ref":"main","inputs":{"slot":"auto"}}` |
+| WTR slot 4 | `katha_en.yml/dispatches` | daily 22:05 | `{"ref":"main","inputs":{"slot":"4"}}` |
+| WTR slot 5 | `katha_en.yml/dispatches` | Mon, Tue, Thu, Fri, Sat 15:05 | `{"ref":"main","inputs":{"slot":"5"}}` |
+
+`slot: auto` runs katha/due.py (the earliest slot due now), exactly like a scheduled run. WTR's GitHub
+crons stand down when they arrive after UTC midnight while these jobs are working (katha_en.yml).
+The old jobs that triggered facts.yml (retired 10-28) should be deleted or repointed here.
+
 ## What I do next session (no accounts needed from me)
 1. Add the config template + confirm `auth_setup.py` matches the new channel.
 2. Add `.github/workflows/` (copy quizora's `quiz.yml`, set the ≤4/day schedule + force_post input).
