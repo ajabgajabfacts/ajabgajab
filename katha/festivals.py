@@ -37,12 +37,25 @@ EVENTS = [
         "ta": ["tiruvannamalai_deepam"], "te": ["pancharama"]}),
     ("Guru Nanak Jayanti", D(2026, 11, 23), D(2026, 11, 24), {"pa": ["guru_nanak"]}),
     # Ayyappa season for the Telugu + Tamil channel (owner 2026-11-28, see bank.py): a long window on purpose, so the
-    # evening slots (ta 18:05, te 20:35 IST) tell one Ayyappa story a day until these five run out (~12-03). That
-    # concentrates the channel on the biggest live devotional moment in both states, the Mysore-hit pattern.
-    # Judge ~12-06: views of these ten Shorts vs the te/ta November medians (ta 398, te ~250).
-    ("Ayyappa Mandala season", D(2026, 11, 29), D(2026, 12, 24), {
-        "ta": ["ayyappa_tiger_milk", "harivarasanam", "ayyappa_mahishi", "vavar_swami", "ayyappa_found_baby"],
-        "te": ["ayyappa_tiger_milk", "harivarasanam", "ayyappa_mahishi", "vavar_swami", "ayyappa_found_baby"]}),
+    # evening slots (ta 18:05, te 20:35 IST) tell one Ayyappa story a day. That concentrates the channel on the
+    # biggest live devotional moment in both states, the Mysore-hit pattern.
+    # Judge ~12-06: views of these Shorts vs the te/ta November medians (ta 398, te ~250).
+    # 2026-12-01 (owner "yes"): ta harivarasanam hit 6.6k in 35 h, so the season now runs to the day before the
+    # Thiruvabharanam event with 18 more stories (bank.py "part 2"). Shorter events that overlap it (Vaikunta
+    # Ekadashi, Mandala Pooja) still go first: active() puts the shortest window first.
+    ("Ayyappa Mandala season", D(2026, 11, 29), D(2027, 1, 9), {
+        "ta": ["ayyappa_tiger_milk", "harivarasanam", "ayyappa_mahishi", "vavar_swami", "ayyappa_found_baby",
+               "malikappuram_wait", "karuppu_swami_steps", "pandalam_pandya", "ayyappa_arrow_steps",
+               "ayyappa_kadutha_legs", "achankovil_snakebite", "kallidamkunnu_pebble", "aryankavu_wedding",
+               "ayyappa_birth_boon", "ayyappa_forgave_minister", "aiyanar_horses", "sastha_four_ages",
+               "kulathupuzha_fish", "pathinettampadi_meaning", "irumudi_ghee", "bhasmasura_mohini",
+               "pettathullal_erumely"],
+        "te": ["ayyappa_tiger_milk", "harivarasanam", "ayyappa_mahishi", "vavar_swami", "ayyappa_found_baby",
+               "malikappuram_wait", "ayyappa_arrow_steps", "ayyappa_kadutha_legs", "karuppu_swami_steps",
+               "achankovil_snakebite", "sabari_peedam", "kallidamkunnu_pebble", "aryankavu_wedding",
+               "ayyappa_birth_boon", "ayyappa_forgave_minister", "pandalam_pandya", "sastha_four_ages",
+               "kulathupuzha_fish", "bhasmasura_mohini", "pathinettampadi_meaning", "irumudi_ghee",
+               "pettathullal_erumely"]}),
     ("Vaikunta Ekadashi", D(2026, 12, 19), D(2026, 12, 20), {
         "te": ["vaikunta_tirumala"], "ta": ["srirangam_vaikunta"]}),
     ("Mandala Pooja", D(2026, 12, 26), D(2026, 12, 27), {
@@ -59,7 +72,8 @@ EVENTS = [
 
 
 def active(day):
-    return [e for e in EVENTS if e[1] <= day <= e[2]]
+    """Events on `day`, shortest window first (stable), so a one- or two-day festival outranks a weeks-long season."""
+    return sorted((e for e in EVENTS if e[1] <= day <= e[2]), key=lambda e: (e[2] - e[1]).days)
 
 
 def keys_for(lang, day):

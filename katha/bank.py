@@ -518,6 +518,46 @@ add2("ayyappa_swami_vow", "all", "folk", ["Ayyappan"], ["Sabarimala pilgrims iru
      "for the weeks of the Sabarimala vow every pilgrim calls every other pilgrim 'swami', god, and every difference of rank is dropped")
 add2("thiruvabharanam_pandalam", "all", "myth", ["Pandalam", "Makaravilakku"], ["Thiruvabharanam procession", "Pandalam Palace", "Valiyakoikkal Temple"],
      "every year Ayyappa's sacred ornaments leave his foster father's palace at Pandalam for Sabarimala, three days before Makaravilakku")
+# Ayyappa season, part 2 (2026-12-01): ta harivarasanam thedrN_JATE hit 6.6k in 35 h, the best Ajab Short since
+# Dasara, while the first seven stories run out ~12-03. These 18 carry te/ta to the Thiruvabharanam/Makaravilakku
+# events (festivals.py). Each angle was checked against the FIRST 14,000 chars of its wiki list (write.py's cut),
+# so keep the article order. Same rules as above: no women-entry dispute, no Makaravilakku-flame claims, legend as legend.
+add2("malikappuram_wait", "all", "myth", ["Maalikapurathamma", "Sabarimala Temple"], ["Malikappuram temple Sabarimala", "Sabarimala temple", "Sabarimala pilgrims"],
+     "the freed Mahishi asked Ayyappa to marry her; he agreed only for a year when no first-time pilgrim (Kanni Ayyappan) comes, and every Makaravilakku her procession reaches Saramkuthi, sees their arrows, and turns back")
+add2("karuppu_swami_steps", "all", "folk", ["Karuppannaswamy", "Sabarimala Temple"], ["Karuppasamy statue", "Karuppannaswamy temple", "Sabarimala temple"],
+     "Karuppu Swami and Karuppai Amma, forest dwellers who helped Ayyappa defeat Udayan, have their shrine on the right side of Sabarimala's 18 steps; in Tamil villages Karuppasamy is the fierce guardian god")
+add2("pandalam_pandya", "all", "history", ["Pandalam dynasty"], ["Pandalam Palace", "Valiyakoikkal Temple", "Pandalam"],
+     "the king who found baby Manikanta by the Pamba came from a branch of the Pandya kings of Madurai who moved to Kerala, and an old verse calls Ayyappa the jewel of the Pandya line")
+add2("ayyappa_arrow_steps", "all", "myth", ["Sabarimala Temple"], ["Pathinettampadi Sabarimala", "Sabarimala temple", "Ayyappan painting"],
+     "Manikandan shot an arrow into the sky, it landed on the summit of Sabarimala, and he asked the king to build only 18 steps up to it; the king thought it impossible until Parashurama appeared to help")
+add2("ayyappa_kadutha_legs", "all", "folk", ["Sabarimala Temple"], ["Sabarimala temple", "Sabarimala forest", "Ayyappan painting"],
+     "Kochukadutha, a general in Ayyappa's army, kept fighting the Karimala battle after losing both legs, then chose to stay at Sabarimala and serve there")
+add2("achankovil_snakebite", "all", "wonder", ["Achankovil Sastha Temple"], ["Achankovil temple", "Achankovil Sastha Temple", "Achankovil river"],
+     "a Sastha temple that opens even at night for anyone bitten by a snake: they ring the temple bell, and the priests give sandalwood paste as prasadam and herbal medicine")
+add2("kallidamkunnu_pebble", "all", "folk", ["Sabarimala Trek"], ["Sabarimala forest trek", "Sabarimala pilgrims", "Pamba River Sabarimala"],
+     "on the forest trek to Sabarimala, pilgrims pick a pebble from the Azhutha river and drop it at Kallidamkunnu, where Mahishi's remains are believed to have been covered with stones")
+add2("aryankavu_wedding", "all", "folk", ["Aryankavu Sastha Temple"], ["Aryankavu temple", "Aryankavu Sastha Temple", "Aryankavu"],
+     "every December, during the Sabarimala pilgrimage, the Aryankavu temple holds a divine wedding of Sastha and Pushkala, with Kerala rites inside the temple and Tamil rites outside")
+add2("ayyappa_birth_boon", "all", "myth", ["Sabarimala Temple"], ["Ayyappan painting", "Mohini painting", "Sabarimala Ayyappan"],
+     "the demoness Mahishi won a boon that only a child born of Vishnu and Shiva could kill her, sure no such child could exist; then Vishnu took the form of Mohini, and Manikandan was born")
+add2("ayyappa_forgave_minister", "all", "myth", ["Sabarimala Temple"], ["Ayyappan riding tiger", "Ayyappan painting", "Pandalam Palace"],
+     "the prime minister plotted to send the boy Manikandan to his death for tiger's milk; when he came back with the gods as tigers and the king moved to punish the minister, Manikandan stopped him")
+add2("sastha_four_ages", "all", "wonder", ["Kulathupuzha Sastha Temple", "Aryankavu Sastha Temple", "Achankovil Sastha Temple", "Ayyappan"], ["Sabarimala temple", "Aryankavu temple", "Achankovil temple"],
+     "Kerala has five great Sastha temples, believed to be founded by Parashurama, and the same god is shown at a different stage of life in each: a child at Kulathupuzha, a teenager at Aryankavu, a married householder at Achankovil, a celibate yogi at Sabarimala")
+add2("kulathupuzha_fish", "all", "wonder", ["Kulathupuzha Sastha Temple"], ["Kulathupuzha temple", "Kulathupuzha Sastha Temple", "Kulathupuzha river"],
+     "at the temple of the child Sastha, a water nymph who desired him was allowed to live in the temple pond as a fish; its fish are called divine children, and no one may catch them")
+add2("pathinettampadi_meaning", "all", "folk", ["Pathinettampadi"], ["Pathinettampadi Sabarimala", "Sabarimala 18 steps", "Sabarimala temple"],
+     "each of Sabarimala's 18 steps stands for something to be crossed: the five senses, eight passions, three qualities, and knowledge and ignorance; a pilgrim who climbs them 18 times plants a coconut sapling and becomes a Guruswami")
+add2("irumudi_ghee", "all", "folk", ["Sabarimala Temple"], ["Sabarimala pilgrims irumudi", "Irumudi kettu", "Sabarimala pilgrims"],
+     "no pilgrim may climb Sabarimala's 18 steps without the two-part irumudi bundle on the head, and the ghee carried inside it is poured over Ayyappa's idol")
+add2("bhasmasura_mohini", "all", "myth", ["Bhasmasura", "Mohini"], ["Mohini Bhasmasura painting", "Bhasmasura", "Mohini painting"],
+     "Bhasmasura won the power to burn anyone to ashes by touching their head, and then went after Shiva himself; Vishnu became Mohini and led him into a dance in which he touched his own head")
+add2("pettathullal_erumely", "all", "folk", ["Pettathullal", "Sabarimala Trek"], ["Erumely Petta Thullal", "Erumely Sree Dharmasastha Temple", "Sabarimala pilgrims"],
+     "at Erumely, pilgrims smear their faces with colour and charcoal and dance with arrows and maces to celebrate Mahishi's death; first-timers must carry a wooden arrow, and devotees believe the eagle circling overhead is Vishnu come to watch")
+add2("aiyanar_horses", "ta", "folk", ["Shasta (deity)", "Aiyanar"], ["Ayyanar horse statue", "Aiyanar temple", "Ayyanar statue Tamil Nadu"],
+     "the giant horse and elephant statues outside Tamil villages belong to Aiyanar, the guardian of the village boundary, seen as the same god as Kerala's Ayyappan and named on hero stones from the 3rd century")
+add2("sabari_peedam", "te", "myth", ["Sabarimala Temple", "Shabari"], ["Shabari Rama painting", "Sabarimala hills", "Shabari"],
+     "Sabarimala means the hill of Shabari: the old devotee who tasted every berry so Rama would get only sweet ones, and the spot where Rama is believed to have given her moksha is called Sabari Peedam")
 add2("pongal", "ta", "food", ["Pongal (festival)"], ["Pongal festival Tamil Nadu", "Pongal pot boiling", "Mattu Pongal cattle"],
      "a harvest festival named after the moment the rice pot boils over")
 add2("sankranti", "all", "folk", ["Makar Sankranti"], ["Makar Sankranti kites", "Sankranti rangoli", "Gangireddu"],
