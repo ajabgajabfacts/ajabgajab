@@ -43,23 +43,27 @@ EVENTS = [
     # 2026-12-01 (owner "yes"): ta harivarasanam hit 6.6k in 35 h, so the season now runs to the day before the
     # Thiruvabharanam event with 18 more stories (bank.py "part 2"). Shorter events that overlap it (Vaikunta
     # Ekadashi, Mandala Pooja) still go first: active() puts the shortest window first.
+    # Order from the 12-01 competitor scan (katha/compete.py, Shorts from the last 72 h): te Vavar 469k (x25 its
+    # channel median), ta "how Ayyappa was born" 190k, ta "why devotees wear black" 163k, so those go first.
     ("Ayyappa Mandala season", D(2026, 11, 29), D(2027, 1, 9), {
         "ta": ["ayyappa_tiger_milk", "harivarasanam", "ayyappa_mahishi", "vavar_swami", "ayyappa_found_baby",
-               "malikappuram_wait", "karuppu_swami_steps", "pandalam_pandya", "ayyappa_arrow_steps",
-               "ayyappa_kadutha_legs", "achankovil_snakebite", "kallidamkunnu_pebble", "aryankavu_wedding",
-               "ayyappa_birth_boon", "ayyappa_forgave_minister", "aiyanar_horses", "sastha_four_ages",
-               "kulathupuzha_fish", "pathinettampadi_meaning", "irumudi_ghee", "bhasmasura_mohini",
+               "ayyappa_birth_boon", "ayyappa_swami_vow", "malikappuram_wait", "karuppu_swami_steps",
+               "pandalam_pandya", "ayyappa_arrow_steps", "ayyappa_kadutha_legs", "achankovil_snakebite",
+               "kallidamkunnu_pebble", "aryankavu_wedding", "ayyappa_forgave_minister", "aiyanar_horses",
+               "sastha_four_ages", "kulathupuzha_fish", "pathinettampadi_meaning", "bhasmasura_mohini",
                "pettathullal_erumely"],
-        "te": ["ayyappa_tiger_milk", "harivarasanam", "ayyappa_mahishi", "vavar_swami", "ayyappa_found_baby",
-               "malikappuram_wait", "ayyappa_arrow_steps", "ayyappa_kadutha_legs", "karuppu_swami_steps",
-               "achankovil_snakebite", "sabari_peedam", "kallidamkunnu_pebble", "aryankavu_wedding",
-               "ayyappa_birth_boon", "ayyappa_forgave_minister", "pandalam_pandya", "sastha_four_ages",
-               "kulathupuzha_fish", "bhasmasura_mohini", "pathinettampadi_meaning", "irumudi_ghee",
+        "te": ["ayyappa_tiger_milk", "harivarasanam", "vavar_swami", "ayyappa_birth_boon", "ayyappa_swami_vow",
+               "malikappuram_wait", "ayyappa_mahishi", "ayyappa_found_baby", "ayyappa_arrow_steps",
+               "ayyappa_kadutha_legs", "karuppu_swami_steps", "achankovil_snakebite", "sabari_peedam",
+               "kallidamkunnu_pebble", "aryankavu_wedding", "ayyappa_forgave_minister", "pandalam_pandya",
+               "sastha_four_ages", "kulathupuzha_fish", "bhasmasura_mohini", "pathinettampadi_meaning",
                "pettathullal_erumely"]}),
     ("Vaikunta Ekadashi", D(2026, 12, 19), D(2026, 12, 20), {
         "te": ["vaikunta_tirumala"], "ta": ["srirangam_vaikunta"]}),
+    # ayyappa_swami_vow moved into the season (competitor scan 12-01: ta "why Ayyappa devotees wear black" 163k in
+    # 48 h), so Mandala Pooja day tells the irumudi and the ghee poured on the idol instead.
     ("Mandala Pooja", D(2026, 12, 26), D(2026, 12, 27), {
-        "ml": ["ayyappan"], "ta": ["ayyappa_swami_vow"], "te": ["ayyappa_swami_vow"]}),
+        "ml": ["ayyappan"], "ta": ["irumudi_ghee"], "te": ["irumudi_ghee"]}),
     ("Lohri", D(2027, 1, 12), D(2027, 1, 13), {"pa": ["lohri_dulla_bhatti"]}),
     # before Sankranti: only two rotating slots, and Kerala's Makaravilakku outranks gu/mr Sankranti
     ("Thiruvabharanam procession", D(2027, 1, 10), D(2027, 1, 11), {
