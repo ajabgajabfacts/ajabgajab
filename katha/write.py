@@ -29,7 +29,10 @@ HARD RULES
      words. It SHOULD state the astonishing fact; what it withholds is the explanation (how / why / who), which
      is the reveal.
      No greeting, no "आज हम", no channel name, no "दोस्तों". Start mid-action.
-  2. CONTEXT (1-2 sentences): where/when/who, concrete names and numbers from the source.
+  2. CONTEXT (1 sentence; 2 only if the story is lost without it): where/when/who, concrete names and numbers
+     from the source, told as part of the action, never as a background lecture. (Our analytics, 2026-12-01: the
+     middle is where our Shorts lose people. The top quarter keeps 0.62 of viewers at the halfway point, the
+     bottom quarter 0.49.)
   3. ESCALATION (2-3 sentences): each adds a stranger detail or a wrong guess; never give away the answer.
   4. REVEAL (second-to-last sentence): the answer/twist, clearly stated - the moment the hook pays off.
   5. {ending_struct}
