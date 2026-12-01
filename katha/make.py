@@ -63,7 +63,7 @@ def redos(day=None):
 
 # Festival stories post only in the evening slots (2 = 18:05 IST, 3 = 20:35 IST): the Rajyotsava Short went up
 # by hand at 15:29 IST and got 6 views in a day. A run with no slot (-1, manual) may still use them.
-EVENING = (2, 3, -1, 6)   # 6 = festivals.EXTRA_SLOT, 19:05 IST on festival days
+# Which slots a festival story may take now lives in festivals.EVENT_SLOTS / EVENING_SLOTS (2026-12-01).
 FEST_MIN_IMAGES = 6     # Rajyotsava had 4 usable images (25% of lines); the Mysore hits had plenty
 
 
@@ -82,7 +82,7 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
             return s
     # A festival happening now goes first (festivals.py, 2026-11-01): the only breakouts we ever had were
     # festival-day stories (Mysore Palace 89k, Dasara elephant 28k on Jamboo Savari day).
-    for k in (festivals.keys_for(lang, day or dt.date.today()) if slot in EVENING else []):
+    for k in festivals.keys_for(lang, day or dt.date.today(), slot=slot):   # evening slots, or EVENT_SLOTS
         if (k, lang) not in done:
             s = next((s for s in bank.S if s["key"] == k), None)
             if s:

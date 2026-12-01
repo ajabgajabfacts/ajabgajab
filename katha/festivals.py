@@ -60,10 +60,26 @@ EVENTS = [
                "pettathullal_erumely"]}),
     ("Vaikunta Ekadashi", D(2026, 12, 19), D(2026, 12, 20), {
         "te": ["vaikunta_tirumala"], "ta": ["srirangam_vaikunta"]}),
+    # Margazhi / Dhanurmasam (owner 2026-12-01): Dhanu Sankranti 16 Dec to 14 Jan (hindutone, 2026-27). MORNING slots
+    # only (EVENT_SLOTS below): it is the dawn month, and the evenings belong to the Ayyappa season until 01-09.
+    ("Margazhi / Dhanurmasam", D(2026, 12, 16), D(2027, 1, 14), {
+        "ta": ["kolam_ants", "tirumala_tiruppavai", "tiruppavai_thailand", "andal_parrot", "srivilliputhur_tower",
+               "andal_ramanuja_pots", "manikkavacakar_horses", "chidambara_rahasyam", "margazhi_gita"],
+        "te": ["tirumala_tiruppavai", "kolam_ants", "andal_garland", "tiruppavai_thailand", "andal_parrot",
+               "andal_ramanuja_pots", "srivilliputhur_tower", "margazhi_gita"]}),
+    # Arudra Darshan: Margazhi Thiruvathirai, 24 Dec 2026 (Thiruvathirai star from 04:53 that day; Chidambaram).
+    ("Arudra Darshan", D(2026, 12, 23), D(2026, 12, 24), {
+        "ta": ["chidambaram_dance_contest", "chidambara_rahasyam"], "te": ["chidambaram_dance_contest"]}),
     # ayyappa_swami_vow moved into the season (competitor scan 12-01: ta "why Ayyappa devotees wear black" 163k in
     # 48 h), so Mandala Pooja day tells the irumudi and the ghee poured on the idol instead.
     ("Mandala Pooja", D(2026, 12, 26), D(2026, 12, 27), {
         "ml": ["ayyappan"], "ta": ["irumudi_ghee"], "te": ["irumudi_ghee"]}),
+    # Tamil Hanumath Jayanthi: Margazhi amavasya with Moolam star, 7 Jan 2027 (hindutone, bhaktibharat); Namakkal.
+    ("Tamil Hanuman Jayanthi", D(2027, 1, 6), D(2027, 1, 7), {"ta": ["namakkal_anjaneyar"]}),
+    # Bhogi 13 Jan, the last day of Margazhi, when Goda (Andal) Kalyanam is held. Listed before Makaravilakku so it
+    # wins the shared 01-13 evening; te tells the Bhogi custom the evening before.
+    ("Bhogi / Goda Kalyanam", D(2027, 1, 12), D(2027, 1, 13), {
+        "ta": ["andal_bride_srirangam"], "te": ["bhogi_pallu", "andal_bride_srirangam"]}),
     ("Lohri", D(2027, 1, 12), D(2027, 1, 13), {"pa": ["lohri_dulla_bhatti"]}),
     # before Sankranti: only two rotating slots, and Kerala's Makaravilakku outranks gu/mr Sankranti
     ("Thiruvabharanam procession", D(2027, 1, 10), D(2027, 1, 11), {
@@ -80,10 +96,20 @@ def active(day):
     return sorted((e for e in EVENTS if e[1] <= day <= e[2]), key=lambda e: (e[2] - e[1]).days)
 
 
-def keys_for(lang, day):
-    """Story keys active events want told in `lang` on `day`, in priority order."""
+# Which Shorts slots an event's stories may take. Default: the evening slots (2 = 18:05 IST, 3 = 20:35, 6 = extra,
+# -1 = a manual run); the Rajyotsava Short posted at 15:29 IST got 6 views. Margazhi is a dawn month and runs
+# alongside the Ayyappa season, so it takes the morning slots instead (0 = ta 08:05 IST, 1 = te 12:05 IST).
+EVENING_SLOTS = (2, 3, -1, 6)
+EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1)}
+
+
+def keys_for(lang, day, slot=None):
+    """Story keys active events want told in `lang` on `day`, in priority order. With `slot`, only events that
+    post in that slot (EVENT_SLOTS); without it, every active event (planning, image checks)."""
     out = []
-    for _, _, _, by_lang in active(day):
+    for name, _, _, by_lang in active(day):
+        if slot is not None and slot not in EVENT_SLOTS.get(name, EVENING_SLOTS):
+            continue
         out += [k for k in by_lang.get(lang, []) if k not in out]
     return out
 
@@ -122,7 +148,7 @@ def evening_langs(day, done):
     """Languages (not Telugu: slot 3 is its evening) that active events still have an untold story for,
     in event order. `done` = {(key, lang)} posted BEFORE `day`, so every slot that day sees the same list.
     Slot 2 takes the first; the extra slot the second."""
-    return [l for l in langs_for(day) if l not in ("te", "en") and any((k, l) not in done for k in keys_for(l, day))]
+    return [l for l in langs_for(day) if l not in ("te", "en") and any((k, l) not in done for k in keys_for(l, day, slot=2))]
 
 
 def extra_slot_on(day, done):

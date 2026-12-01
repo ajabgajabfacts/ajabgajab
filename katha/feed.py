@@ -142,7 +142,7 @@ def main():
     today = dt.date.today()
     rng = random.Random(str(today))
     feed, seen = _load(FEED, []), set(_load(SEEN, []))
-    have_titles = {t.lower() for s in bank.S for t in s["wiki"]}
+    have_titles = {t.partition("#")[0].strip().lower() for s in bank.S for t in s["wiki"]}
     have_keys = {s["key"] for s in bank.S}
 
     otd, top = featured(today - dt.timedelta(days=1))

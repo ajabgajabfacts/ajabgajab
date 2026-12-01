@@ -24,16 +24,40 @@ def _get_json(url, params, tries=5):
 
 
 # ── Source ──────────────────────────────────────────────────────────────────
+FOCUS_CHARS = 5000
+
+
+def split_title(t):
+    """A bank `wiki` entry is an article title, or "Title#phrase" (2026-12-01): write.py reads only the first
+    14,000 chars of the joined sources, so a fact deep in a long article (Tirumala's Dhanurmasam paragraph sits
+    at char 30,800) is cut off. "#phrase" keeps just the passage from the paragraph holding that phrase."""
+    title, _, focus = t.partition("#")
+    return title.strip(), focus.strip()
+
+
+def focus_text(txt, focus):
+    if not focus:
+        return txt
+    i = txt.find(focus)
+    if i < 0:
+        print(f"[source] focus {focus!r} not found; using the whole article")
+        return txt
+    start = txt.rfind("\n", 0, i) + 1
+    return txt[start:start + FOCUS_CHARS]
+
+
 def wiki(titles):
     out = []
     for t in titles:
+        title, focus = split_title(t)
         r = _get_json("https://en.wikipedia.org/w/api.php", dict(
-            action="query", format="json", prop="extracts", explaintext=1, redirects=1, titles=t))
+            action="query", format="json", prop="extracts", explaintext=1, redirects=1, titles=title))
         p = list(r["query"]["pages"].values())[0]
         txt = p.get("extract", "")
         if len(txt) > 400:
+            txt = re.sub(r"\n==+ (See also|References|External links|Notes|Further reading|Bibliography) ==+[\s\S]*", "", txt)
             out.append(dict(title=p["title"], url="https://en.wikipedia.org/wiki/" + p["title"].replace(" ", "_"),
-                            text=re.sub(r"\n==+ (See also|References|External links|Notes|Further reading|Bibliography) ==+[\s\S]*", "", txt)))
+                            text=focus_text(txt, focus)))
     return out
 
 
@@ -56,6 +80,7 @@ def article_images(titles, limit=30):
     (Thousand Pillar Temple te Short: 38% of lines matched; Khajuraho hi: 25%)."""
     out = []
     for t in titles:
+        t = split_title(t)[0]
         try:
             r = _get_json("https://en.wikipedia.org/w/api.php", dict(
                 action="query", format="json", titles=t, redirects=1, generator="images", gimlimit=limit,
@@ -109,7 +134,7 @@ Return JSON {{"results": [{{"i": 0, "where": "what and where", "match": bool, "u
 def _keywords(entry):
     ws = set(entry["key"].split("_"))
     for t in entry["wiki"]:
-        ws |= set(re.findall(r"[A-Za-z]+", t))
+        ws |= set(re.findall(r"[A-Za-z]+", split_title(t)[0]))
     stop = {"temple", "lake", "fort", "the", "and", "of", "india", "group", "monuments", "national", "park", "goddess",
             "village", "story", "caves", "mahabharata", "sikhism", "hill"}
     return {w.lower() for w in ws if len(w) >= 4 and w.lower() not in stop}
@@ -149,7 +174,7 @@ def _paint_queries(entry):
     # Gajendra Moksha (10 hits for "painting", 13 for "mural"). Both the article title and the bank key, since
     # one often misses ("Baital Pachisi" has no paintings under that name). Some stories have none at all
     # (Barbarika): their temple photos stay the fallback.
-    names = list(dict.fromkeys([entry["wiki"][0].split(" (")[0], entry["key"].replace("_", " ").title()]))
+    names = list(dict.fromkeys([split_title(entry["wiki"][0])[0].split(" (")[0], entry["key"].replace("_", " ").title()]))
     return [f"{nm} {v}" for nm in names for v in ("painting", "miniature", "mural", "art")]
 
 

@@ -558,6 +558,40 @@ add2("aiyanar_horses", "ta", "folk", ["Shasta (deity)", "Aiyanar"], ["Ayyanar ho
      "the giant horse and elephant statues outside Tamil villages belong to Aiyanar, the guardian of the village boundary, seen as the same god as Kerala's Ayyappan and named on hero stones from the 3rd century")
 add2("sabari_peedam", "te", "myth", ["Sabarimala Temple", "Shabari"], ["Shabari Rama painting", "Sabarimala hills", "Shabari"],
      "Sabarimala means the hill of Shabari: the old devotee who tasted every berry so Rama would get only sweet ones, and the spot where Rama is believed to have given her moksha is called Sabari Peedam")
+# Margazhi / Dhanurmasam season (owner 2026-12-01 "yes build the Margazhi season"): Dec 16 - Jan 14, the dawn
+# month of Andal's Tiruppavai in Tamil Nadu and Dhanurmasam in Andhra/Telangana (Tirumala swaps its Suprabhatam
+# for Tiruppavai). festivals.py serves these in the MORNING slots (ta 08:05, te 12:05) so the Ayyappa season keeps
+# the evenings. "Title#phrase" in wiki = only the passage from that phrase (media.split_title), for facts that sit
+# past write.py's 14,000-char cut. Every angle was checked against that cut. ta 'andal' (11-12) told the garland
+# story, so andal_garland is te only.
+add2("tirumala_tiruppavai", "all", "wonder", ["Venkateswara Temple, Tirumala#During Dhanurmasam", "Andal"], ["Tirumala Venkateswara temple", "Tirumala temple gopuram", "Andal painting"],
+     "for one month a year Tirumala stops reciting its morning Suprabhatam and wakes the Lord with Tiruppavai, the Tamil verses of Andal, the only woman among the Alvars, one verse for each day")
+add2("andal_garland", "te", "myth", ["Andal", "Srivilliputhur Andal Temple"], ["Andal painting", "Srivilliputhur Andal temple", "Andal Srivilliputhur"],
+     "young Andal secretly wore the garland meant for Vishnu before it was offered; her father scolded her, but Vishnu appeared in his dream and asked only for the garland she had worn")
+add2("andal_parrot", "all", "art", ["Andal"], ["Andal Srivilliputhur parrot", "Andal painting", "Srivilliputhur Andal temple"],
+     "the parrot in Andal's left hand at Srivilliputhur is made fresh every day from leaves and flowers: a pomegranate flower for the beak, bamboo sticks for legs, a banana for the body, oleander petals for feathers")
+add2("andal_ramanuja_pots", "all", "saint", ["Andal"], ["Andal painting", "Ramanuja", "Srivilliputhur Andal temple"],
+     "in her poems the eighth-century girl-saint Andal promised Vishnu 1,000 pots of akkaravadisal if he married her, and that promise was fulfilled by Ramanuja in the 12th century")
+add2("andal_bride_srirangam", "all", "myth", ["Andal", "Ranganathaswamy Temple, Srirangam"], ["Srirangam Ranganathaswamy temple", "Andal painting", "Srirangam gopuram"],
+     "found as a baby under a tulasi plant, Andal grew up resolved to marry no one but Vishnu, and her father took her to Srirangam, where tradition says she was united with Ranganatha as his bride")
+add2("srivilliputhur_tower", "all", "engineering", ["Srivilliputhur Andal Temple"], ["Srivilliputhur Andal temple gopuram", "Srivilliputhur temple tower", "Srivilliputhur"],
+     "the 192-foot gateway tower at Srivilliputhur is believed to have been built by Periyalvar, Andal's father, with the prize money he won in religious debates at the court of the Pandya king in Madurai")
+add2("tiruppavai_thailand", "all", "history", ["Tiruppavai", "Tiruvempavai"], ["Giant Swing Bangkok", "Sao Chingcha", "Andal painting"],
+     "Thailand's Giant Swing ceremony was named Triyampavai-Tripavai after two Tamil Margazhi hymns, Tamil verses were recited there and at the Thai king's coronation, and the swing ceremony ran in Thai cities until 1935")
+add2("kolam_ants", "all", "folk", ["Kolam"], ["Kolam rice flour", "Kolam Margazhi", "Muggulu"],
+     "kolams were drawn in coarse rice flour so that ants would not have to walk far for a meal, and in Margazhi young women once covered the whole width of the road with a single kolam")
+add2("margazhi_gita", "all", "myth", ["Dhanu (month)", "Margazhi"], ["Krishna Arjuna Gita painting", "Kolam Margazhi", "Vishnu temple"],
+     "Krishna says in the Gita 'among months I am Margashirsha', and this month is kept so wholly for God that weddings and property purchases are put off until it ends")
+add2("namakkal_anjaneyar", "ta", "myth", ["Namakkal Anjaneyar Temple"], ["Namakkal Anjaneyar", "Namakkal Anjaneyar temple", "Namakkal"],
+     "Hanuman handed Lakshmi a saligrama to hold until he came back, it grew into a hill before he returned, and at Namakkal an 18-foot Hanuman carved from one stone stands with no roof above him, facing Narasimha 130 metres away")
+add2("chidambaram_dance_contest", "all", "myth", ["Nataraja Temple, Chidambaram#once Shiva and his consort Parvati", "Thiruvathira"], ["Nataraja Chidambaram", "Nataraja bronze", "Chidambaram temple gopuram"],
+     "Shiva and Parvati held a dance contest; when the judges kept siding with Parvati, Shiva lifted his leg to his ear to pick up and wear his earring, a feat she could not perform, and Vishnu declared him the winner")
+add2("chidambara_rahasyam", "ta", "wonder", ["Nataraja Temple, Chidambaram#The main sanctum also encloses Chidambara Rahasya", "Thiruvathira"], ["Chidambaram temple", "Nataraja Chidambaram", "Chidambaram golden roof"],
+     "inside Chidambaram's sanctum a secret, the Chidambara Rahasya, a chakra adorned with golden bilva leaves, stays hidden and is shown only at the six daily pujas; it stands for the vastness and formlessness of space")
+add2("manikkavacakar_horses", "ta", "saint", ["Manikkavacakar"], ["Manikkavacakar", "Tirupperunthurai temple", "Manikkavasagar"],
+     "sent with the Pandya king's fortune to buy horses for his cavalry, the minister Manikkavacakar met an ascetic who was Shiva himself and spent it all building a temple at Tirupperunturai; his Tiruvempavai is sung every Margazhi")
+add2("bhogi_pallu", "te", "folk", ["Bhogi"], ["Bhogi bonfire", "Bhogi pallu", "Sankranti Andhra Pradesh"],
+     "at Bhogi dawn, Telugu homes burn old wooden furniture they no longer need in a bonfire, and in the evening regi pallu, flowers and coins are poured over the children")
 add2("pongal", "ta", "food", ["Pongal (festival)"], ["Pongal festival Tamil Nadu", "Pongal pot boiling", "Mattu Pongal cattle"],
      "a harvest festival named after the moment the rice pot boils over")
 add2("sankranti", "all", "folk", ["Makar Sankranti"], ["Makar Sankranti kites", "Sankranti rangoli", "Gangireddu"],

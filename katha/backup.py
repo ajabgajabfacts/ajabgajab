@@ -76,10 +76,13 @@ def _get_json(params, tries=5):
 def source(key):
     e = next(s for s in bank.S if s["key"] == key)
     for t in e["wiki"]:
-        r = _get_json(dict(action="query", format="json", prop="extracts", explaintext=1, redirects=1, titles=t))
+        title, _, focus = t.partition("#")          # "Title#phrase": the passage from that phrase (media.split_title)
+        r = _get_json(dict(action="query", format="json", prop="extracts", explaintext=1, redirects=1, titles=title.strip()))
         p = list(r["query"]["pages"].values())[0]
         txt = re.sub(r"\n==+ (See also|References|External links|Notes|Further reading|Bibliography) ==+[\s\S]*", "",
                      p.get("extract", ""))
+        if focus.strip() and focus.strip() in txt:
+            i = txt.find(focus.strip()); txt = txt[txt.rfind("\n", 0, i) + 1:][:5000]
         print(f"### {p['title']}\n{txt[:14000]}\n")
 
 
