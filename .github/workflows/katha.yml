@@ -9,6 +9,9 @@ name: "Ajab Gajab — Story Shorts (all Indian languages)"
 # GitHub delays and DROPS scheduled runs (the 06:35 slot never fired on day one), so every
 # scheduled trigger posts the earliest DUE slot (katha/due.py), and a 2-hourly backup cron
 # makes up anything dropped. due.py runs before setup, so an idle check costs seconds.
+# From 2026-12-01 cron-job.org is the on-time trigger (GitHub ran these crons 4-11 h late in late Nov):
+# it POSTs workflow_dispatch with slot "auto" at 02:35, 06:35, 12:35, 13:35 and 15:05 UTC, which takes the
+# same due.py path. The GitHub crons stay as the backup.
 on:
   schedule:
     - cron: "35 2 * * *"
@@ -20,7 +23,7 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: "Slot 0-3 (3 = Telugu, 2 = Hindi, 0/1 = rotating regional)"
+        description: "Slot 0-3, or auto = the earliest slot due now (what cron-job.org sends)"
         type: string
         default: "0"
       lang:
@@ -58,7 +61,7 @@ jobs:
       - name: Pick slot
         id: slot
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.slot }}" != "auto" ]; then
             echo "n=${{ inputs.slot || '0' }}" >> "$GITHUB_OUTPUT"
           else
             N=$(python3 katha/due.py); echo "n=$N" >> "$GITHUB_OUTPUT"; echo "due slot: $N"

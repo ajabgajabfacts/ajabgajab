@@ -8,6 +8,10 @@ name: "Wait, That's Real? — English story Shorts"
 #           3 pm UK, backup 16:35. Not on Sunday or Wednesday: the Ajab long-form runs at 15:35 on those
 #           days and needs the Gemini free quota (~50 calls).
 # Each slot's crons are on the same UTC date, so the ledger guard turns a backup into a no-op.
+# From 2026-12-01 cron-job.org is the on-time trigger (workflow_dispatch, slot 4 at 22:05, slot 5 at 15:05 on
+# the days listed below). GitHub delivered these crons 5-11 h late in late Nov; a run that slid past UTC midnight
+# posted the NEXT day's slot in the small hours and lost a slot. Such a run now stands down while cron-job.org
+# is working (any dispatch in the last 26 h) and still posts if cron-job.org has gone quiet.
 on:
   schedule:
     - cron: "5 22 * * *"
@@ -33,6 +37,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read     # the late-run check lists this workflow's recent dispatches
 
 # Shared with katha.yml: both commit katha/ledger.json.
 concurrency:
@@ -52,16 +57,33 @@ jobs:
         env:
           SCHED: ${{ github.event.schedule }}
           SLOT_IN: ${{ inputs.slot }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
-          import datetime, json, os
-          today = str(datetime.datetime.now(datetime.timezone.utc).date())
+          import datetime, json, os, sys, urllib.request
+          now = datetime.datetime.now(datetime.timezone.utc)
+          today = str(now.date())
           sched = os.environ.get("SCHED", "")
           slot = int(os.environ.get("SLOT_IN") or (5 if sched.startswith(("5 15", "35 16")) else 4))
           led = json.load(open("katha/ledger.json"))
           done = any(r.get("date") == today and r.get("slot") == slot and r.get("status") == "posted" for r in led)
+          late = False
+          if sched and not done:
+              m, h = (int(x) for x in sched.split()[:2])
+              if (now.hour, now.minute) < (h, m):          # yesterday's cron, delivered after UTC midnight
+                  since = (now - datetime.timedelta(hours=26)).strftime("%Y-%m-%dT%H:%M:%SZ")
+                  url = (f"https://api.github.com/repos/{os.environ['REPO']}/actions/workflows/katha_en.yml/runs"
+                         f"?event=workflow_dispatch&created=%3E%3D{since}&per_page=1")
+                  try:
+                      req = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                                                                 "Accept": "application/vnd.github+json"})
+                      late = json.load(urllib.request.urlopen(req, timeout=20)).get("total_count", 0) > 0
+                  except Exception as e:
+                      print(f"late-run check failed, posting anyway: {e}", file=sys.stderr)
+                  print(f"'{sched}' delivered at {now:%H:%M} UTC; cron-job.org active: {late}", file=sys.stderr)
           print(f"slot={slot}")
-          print("skip=" + ("true" if done else "false"))
+          print("skip=" + ("true" if done or late else "false"))
           EOF
       - uses: actions/setup-python@v7
         if: steps.due.outputs.skip != 'true' || inputs.force_post
