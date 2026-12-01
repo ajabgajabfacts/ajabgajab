@@ -1,0 +1,66 @@
+{
+ "script": {
+  "title": "11 ఏళ్లకే ఇల్లు వదిలిన లక్ష్మణ్, బాబాగా ఎలా మారారు 🙏",
+  "hook_text": "11 ఏళ్లకే ఇల్లు వదిలారు",
+  "kicker": "నిజమైన కథ",
+  "sentences": [
+   "పదకొండేళ్లకే పెళ్లయిన లక్ష్మణ్ నారాయణ్ శర్మ ఇల్లు వదిలి వెళ్లిపోయారు.",
+   "ఆయనే 'హనుమాన్ అంశ్' సినిమా చూపించిన నీమ్ కరోలి బాబా.",
+   "లక్ష్మణ్ దాస్ అనే పేరుతో సాధువుగా ఉత్తర భారతమంతా తిరిగారు.",
+   "తండ్రి పిలిస్తే ఇంటికొచ్చి, ఇద్దరు కొడుకులు, ఒక కూతురికి తండ్రయ్యారు.",
+   "హనుమంతుడి భక్తుడైన ఆయన పేరు మీద వందకు పైగా ఆలయాలు కట్టారు.",
+   "1974లో స్టీవ్ జాబ్స్ ఆయన్ని కలవాలని ఇండియా వచ్చారు.",
+   "బాబా అంతకు ముందు ఏడాదే కన్నుమూశారని జాబ్స్‌కు తెలియదు.",
+   "ఈ రోజు, డిసెంబర్ 1, బాబా జయంతి.",
+   "ఆయన చివరి మాటలు ఒక్కటే, 'జయ జగదీశ హరే'."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "పదకొండేళ్లకే పెళ్లి, ఇల్లు వదిలిన ఓ పిల్లాడు.\nనీమ్ కరోలి బాబా జయంతి రోజు ఆయన కథ.",
+  "hashtags": [
+   "నీమ్కరోలిబాబా",
+   "NeemKaroliBaba",
+   "HanumanAnsh",
+   "హనుమాన్",
+   "KainchiDham"
+  ],
+  "visuals": [
+   "Neem Karoli Baba",
+   "Kainchi Dham",
+   "Kainchi Dham Hanuman temple"
+  ],
+  "claims_en": [
+   "Neem Karoli Baba was born Lakshman Narayan Sharma",
+   "His parents married him at the age of 11, and he left home to become a wandering sadhu",
+   "The 2026 film Hanuman Ansh is based on real-life incidents associated with Neem Karoli Baba",
+   "Known as Baba Lakshman Das, he wandered through Northern India",
+   "He later returned home at his father's request to live a settled married life",
+   "He fathered two sons and a daughter",
+   "He was an ardent devotee of Hanuman",
+   "Over 100 temples were constructed in his name",
+   "Steve Jobs travelled to India in mid-1974 to visit him, not realizing he had died the previous year",
+   "He died on 11 September 1973",
+   "1 December is the anniversary of his birth",
+   "His last words, repeated several times, were 'Jaya Jagadish Hare'"
+  ],
+  "scenes": [
+   "Extreme close-up of an 11-year-old Indian village boy in early 1900s clothes, eyes wet and determined, looking back one last time at his home doorway at dawn, dramatic side light.",
+   "An elderly Indian saint wrapped in a plaid blanket, white stubble, gentle knowing smile, seated on a wooden cot in a simple ashram room, warm lamp light, medium close-up.",
+   "A young wandering sadhu in saffron with a staff and water pot walking alone along a dusty road through the plains of North India, early 1900s, golden afternoon light, wide shot.",
+   "The young man returning to a village house in Uttar Pradesh, his aged father embracing him at the gate, relief on both faces, soft evening light, medium shot.",
+   "The elderly saint in a plaid blanket bowing before a bright orange Hanuman idol in a small hill temple among pine trees, devotees behind him, morning mist, medium wide shot.",
+   "A 1970s scene of a young barefoot Western traveller with long hair and a cloth bag stepping off a bus in the Himalayan foothills, hopeful face, pine-covered hills, wide shot.",
+   "The same young traveller standing silent at a quiet ashram gate in the hills, face falling in disbelief as he realizes he came too late, overcast light, medium close-up.",
+   "Devotees lighting rows of oil lamps around a framed portrait of the elderly saint in a plaid blanket at a hill ashram, warm glowing light, medium wide shot.",
+   "The elderly saint lying peacefully with eyes half closed, lips moving in prayer, an oil lamp beside him, serene face, dim soft light, close-up, no hospital equipment."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-01T00:55Z",
+ "for_slot": "trend 2026-12-01"
+}

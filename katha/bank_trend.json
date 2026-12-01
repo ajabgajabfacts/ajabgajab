@@ -964,5 +964,56 @@
    "score": 8
   },
   "added": "2026-12-01"
+ },
+ {
+  "key": "tr_sabari_hill",
+  "lang": "ta",
+  "kind": "myth",
+  "wiki": [
+   "Sabarimala",
+   "Shabari"
+  ],
+  "art": [
+   "Shabari Rama painting",
+   "Sabarimala hills",
+   "Shabari offering berries to Rama"
+  ],
+  "angle": "Shabari tasted every berry before offering it to Rama, Rama ate them anyway, and the hill where she waited is believed to be why it is called Sabarimala",
+  "trend": {
+   "why": "follow-up to breakout thedrN_JATE",
+   "signals": [
+    "thedrN_JATE (ta harivarasanam) 6,511 views in 32 h",
+    "Ayyappa Mandala season, millions of Tamil pilgrims climbing Sabarimala now"
+   ],
+   "until": "2026-12-04",
+   "score": 10,
+   "followup_of": "thedrN_JATE"
+  },
+  "added": "2026-12-01"
+ },
+ {
+  "key": "tr_neem_karoli_jobs",
+  "lang": "te",
+  "kind": "saint",
+  "wiki": [
+   "Neem Karoli Baba"
+  ],
+  "art": [
+   "Neem Karoli Baba",
+   "Kainchi Dham",
+   "Kainchi Dham Hanuman temple"
+  ],
+  "angle": "married at 11, Lakshman Narayan Sharma left home to wander as a sadhu; over 100 temples rose in his name, and in 1974 Steve Jobs came to India to meet him, not knowing he had died the year before",
+  "trend": {
+   "why": "Neem Karoli Baba biopic Hanuman Ansh began streaming on SonyLIV on Nov 27, and Dec 1 is the Baba's birth anniversary",
+   "signals": [
+    "te.wikipedia #3 'నీమ్ కరోలి బాబా' (1,078 views), 'హనుమాన్ అంశ్' #12; ta.wikipedia also top 12",
+    "en.wikipedia 'Neem Karoli Baba' 77,300 views on Nov 29",
+    "Hanuman Ansh on SonyLIV from 27 Nov 2026 (newsbytesapp, filmibeat)"
+   ],
+   "until": "2026-12-03",
+   "score": 8
+  },
+  "added": "2026-12-01"
  }
 ]

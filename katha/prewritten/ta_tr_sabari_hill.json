@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "ராமருக்கான பழத்தை முதல்ல கடிச்ச சபரி, ராமர் என்ன செஞ்சார் 🙏",
+  "hook_text": "பழத்தைக் கடிச்ச சபரி",
+  "kicker": "ராமாயணக் கதை",
+  "sentences": [
+   "ராமருக்கான ஒவ்வொரு பழத்தையும் சபரி முதல்ல கடிச்சுப் பார்த்தாங்க.",
+   "ராமாயணத்துல வர்ற வயசான துறவிப் பெண் அவங்க.",
+   "ராமர் வருவார், காத்திருன்னு அவங்க குரு மதங்க முனிவர் சொன்னார்.",
+   "தினமும் கைத்தடியோட போய், இனிப்பான பழத்தை மட்டும் எடுத்து வச்சாங்க.",
+   "நூத்துக்கணக்கான யோகிகள் காத்திருந்தும், சீதையைத் தேடி வந்த ராமர் சபரி குடிசைக்கு மட்டும் வந்தார்.",
+   "எச்சில் பழம்னு லட்சுமணன் தடுத்தார்.",
+   "இதைவிட ருசியான உணவு இல்லைன்னு ராமர் சாப்பிட்டார்.",
+   "அந்தச் சந்திப்பால தான் அந்த மலைக்கு சபரிமலைன்னு பேர் வந்ததா நம்பிக்கை.",
+   "ஐயப்ப சாமிகள் இப்போ ஏறுறது சபரி காத்திருந்த மலையில தான்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "ராமருக்காக ஒவ்வொரு பழத்தையும் ருசி பார்த்த சபரி.\nசபரிமலைக்கு அந்தப் பேர் வந்த கதை.",
+  "hashtags": [
+   "சபரிமலை",
+   "Sabarimala",
+   "சுவாமியேசரணம்ஐயப்பா",
+   "Shabari",
+   "Ayyappa"
+  ],
+  "visuals": [
+   "Shabari Rama painting",
+   "Sabarimala hills",
+   "Shabari offering berries to Rama"
+  ],
+  "claims_en": [
+   "Shabari tasted each berry before keeping it for Rama, discarding the bitter ones",
+   "Shabari is an elderly woman ascetic in the Ramayana",
+   "Her guru Sage Matanga told her to await Rama's arrival",
+   "Every day she went out with a walking stick and plucked berries, keeping only the sweet ones",
+   "According to the scriptural account, hundreds of other yogis were waiting, but Rama went only to Shabari's ashram",
+   "Rama visited her abode while searching for Sita",
+   "Lakshmana objected that Shabari had already tasted the berries",
+   "Rama said nothing he had tasted could equal these berries, and ate them",
+   "Shabari is believed to have lived in this region, and the encounter led to the mountain being named Sabarimala, the hill of Sabari",
+   "Ayyappa pilgrims trek to the top of the Sabarimala hill"
+  ],
+  "scenes": [
+   "Extreme close-up of the elderly ascetic Shabari, wrinkled face glowing with hope and devotion, biting carefully into a small wild berry, eyes closed, soft morning forest light.",
+   "An elderly woman ascetic in a simple saffron sari sitting outside a humble thatched hut in a dense forest, calm and patient face, dappled light, medium wide shot.",
+   "Aged Sage Matanga seated in lotus posture under a tree, gently telling a younger Shabari to wait for Rama, her face full of trust, golden evening light, medium shot.",
+   "Old Shabari walking slowly with a wooden walking stick through a forest, a small leaf basket of berries on her arm, tasting a berry with a focused face, morning mist, wide shot.",
+   "Rama in traditional forest attire with bow, accompanied by Lakshmana, arriving at Shabari's small hut while she rushes out overjoyed with folded hands, forest clearing, warm light, wide shot.",
+   "Lakshmana raising his hand in concern, frowning at the half-tasted berries in leaf bowls, Shabari looking anxious, inside the hut doorway, soft light, medium shot.",
+   "Rama smiling tenderly as he eats a berry from Shabari's leaf bowl, Shabari weeping with joy, Lakshmana watching, warm golden light, medium close-up.",
+   "Misty green hills of the Western Ghats at dawn, a forested peak rising above the clouds, a tiny hut far below, serene wide landscape.",
+   "Ayyappa pilgrims in black dhotis with irumudi bundles on their heads climbing a forest path up the Sabarimala hill at dusk, oil lamps, devotion on their faces, wide shot."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-01T00:55Z",
+ "for_slot": "trend 2026-12-01"
+}
