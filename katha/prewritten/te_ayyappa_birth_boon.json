@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "బ్రహ్మ వరాన్ని నమ్మి విర్రవీగిన మహిషికి చివరికి ఏమైంది 🙏",
+  "hook_text": "మహిషిని చంపడానికి ఒకటే దారి",
+  "kicker": "పురాణ గాథ",
+  "sentences": [
+   "విష్ణువుకు, శివుడికి పుట్టిన బిడ్డ మాత్రమే మహిషిని చంపగలడు.",
+   "భూతనాథోపాఖ్యానం చెప్పే కథ ప్రకారం, దుర్గమ్మ మహిషాసురుడిని సంహరించాక, అతని సోదరి మహిషి పగ తీర్చుకోవడానికి వచ్చింది.",
+   "కఠోర తపస్సు చేసి, బ్రహ్మదేవుడి నుంచి ఈ వరం పొందింది.",
+   "విష్ణువు, శివుడు ఎప్పటికీ బిడ్డను కనరని ఆమెకు బాగా తెలుసు.",
+   "ఆ ధీమాతో భూమినీ, స్వర్గాన్నీ ఆక్రమించుకుంది.",
+   "భయపడిన దేవతలు విష్ణువు సాయం కోరారు.",
+   "విష్ణువు మోహినిగా మారారు, శివుడికి, మోహినికి మణికంఠుడు జన్మించారు.",
+   "పన్నెండేళ్ల వయసులో పులిపాల కోసం అడవికి వెళ్లిన అదే మణికంఠుడు, మహిషిని సంహరించారు."
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "ఎవరూ చంపలేని వరం పొందిన మహిషి.\nమణికంఠుడు ఎలా జన్మించారో చెప్పే పురాణ గాథ.",
+  "hashtags": [
+   "అయ్యప్ప",
+   "మణికంఠుడు",
+   "శబరిమల",
+   "Ayyappan",
+   "Sabarimala"
+  ],
+  "visuals": [
+   "Ayyappan painting Sabarimala",
+   "Mohini painting",
+   "Sabarimala Ayyappan"
+  ],
+  "claims_en": [
+   "According to the Bhutnathopakhyanam, a text for Ayyappan followers, after Goddess Durga killed the demon Mahishasura, his sister Mahishi came to take revenge on the gods.",
+   "Mahishi performed a severe tapasya and Brahma gave her a boon that only a human born of Vishnu and Shiva could kill her.",
+   "Mahishi knew that Vishnu and Shiva would never bring forth a child.",
+   "Mahishi became arrogant and seized the earth and heavens.",
+   "The frightened gods sought help from Vishnu.",
+   "Vishnu took the avatar of Mohini, and the union of Shiva and Mohini produced a son named Manikandan.",
+   "Twelve-year-old Manikandan went into the forest in search of tiger's milk and killed Mahishi."
+  ],
+  "scenes": [
+   "Extreme close-up of the demoness Mahishi's face, buffalo-horned crown, eyes narrowed in proud, mocking confidence, a faint cruel smile, firelight flickering across her face, traditional Indian mythological painting style.",
+   "The goddess Durga in traditional iconography on her lion in the background as a horned demoness Mahishi strides forward with a furious, vengeful expression, stormy sky, dignified mythological illustration, wide shot.",
+   "Mahishi seated in deep meditation amid flames and rocks, and Lord Brahma with four faces, in traditional iconography, appearing above her in golden light raising a hand in blessing, medium wide shot.",
+   "Close-up of Mahishi laughing with arrogant certainty, looking up at the sky where faint images of Lord Vishnu and Lord Shiva in traditional iconography sit far apart in calm meditation, dramatic light.",
+   "Mahishi towering over the earth and the heavens, clouds parting around her horned crown, small palaces below in shadow, epic wide shot, dignified, no violence.",
+   "A group of anxious devas in traditional celestial dress and crowns hurrying toward Lord Vishnu reclining in calm on the serpent Adishesha, ocean of milk, soft divine light, medium shot.",
+   "The enchanting goddess form Mohini, fully and modestly clothed in a traditional silk sari and jewellery, beside Lord Shiva in traditional iconography, and a radiant baby with a small bell on a thread around his neck glowing between them, golden divine light, reverent composition.",
+   "Twelve-year-old Manikandan with a bell around his neck and a bow in hand, calm and fearless, standing in a dense Kerala forest as the defeated shadow of Mahishi fades away in divine light, no blood, traditional mythological illustration."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-02T19:47+00:00",
+ "for_slot": "2026-12-02 slot 3"
+}
