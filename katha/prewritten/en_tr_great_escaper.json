@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "Why 89-Year-Old Bernard Jordan Walked Out of His Care Home 😱",
+  "hook_text": "Bernard, 89, walks out",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "At 89, Bernard Jordan left his care home without permission.",
+   "On 5 June 2014, he made it look like a routine trip into town.",
+   "Under his raincoat, he was wearing his war medals.",
+   "When he didn't come back, Sussex Police put out a public appeal.",
+   "He was on a ferry from Portsmouth to Caen.",
+   "The official veterans' trip for D-Day's 70th anniversary was fully booked, so he'd gone alone.",
+   "Seventy years earlier, he'd been at the D-Day landings as a Royal Navy electrician.",
+   "Michael Caine later played him, in his final film role."
+  ],
+  "cta": "Comment below",
+  "description": "At 89, a D-Day veteran left his care home without permission.\nThe official trip was full, so he went anyway.",
+  "hashtags": [
+   "DDay",
+   "Normandy",
+   "TrueStory",
+   "History",
+   "GreatEscaper"
+  ],
+  "visuals": [
+   "Sword Beach Normandy",
+   "D-Day 70th anniversary commemoration 2014",
+   "Royal Navy medals"
+  ],
+  "claims_en": [
+   "Bernard Jordan left his care home without permission at age 89",
+   "This happened on 5 June 2014",
+   "He left under the pretense of a routine trip into town",
+   "He wore his war medals under his raincoat",
+   "When he failed to return, he was reported missing and Sussex Police issued a public appeal",
+   "He travelled to Portsmouth to catch a ferry to Caen",
+   "He wanted to attend the 70th-anniversary D-Day commemorations",
+   "The official trip (Royal British Legion) was fully booked",
+   "He undertook the journey independently",
+   "He was present for the D-Day landings in June 1944",
+   "He served as a Royal Navy electrician",
+   "Michael Caine played him in The Great Escaper, Caine's final film role"
+  ],
+  "scenes": [
+   "Extreme close-up of an 89-year-old British man's weathered face, determined eyes glinting with quiet mischief, grey hair under a flat cap, soft morning light, 2014 England",
+   "Elderly man in a beige raincoat walking calmly out of the front door of a seaside care home in Hove, casual expression, bright June morning, wide shot",
+   "Close-up of an old man's hands opening his raincoat to reveal a row of Second World War naval medals pinned to his blazer, warm light, proud face partly visible",
+   "Worried care home staff in uniforms on the phone in an office, a police officer taking notes, afternoon light, medium shot",
+   "Elderly man in a raincoat standing at the rail of a cross-channel ferry, wind in his hair, calm smile, grey sea and sky, medium shot",
+   "Old man sitting alone on a ferry bench holding a folded paper, resolute face, other passengers around, soft indoor light",
+   "Young Royal Navy sailor in 1944 uniform on the deck of a destroyer, landing craft and smoke on the horizon, tense face, dawn light, period-accurate",
+   "Rows of veterans with medals at a seaside commemoration on Sword Beach Normandy, an elderly man in a raincoat among them, flags, bright sunlight, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-03T19:45",
+ "for_slot": "2026-12-03 slot 4"
+}

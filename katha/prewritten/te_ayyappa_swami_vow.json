@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "అయ్యప్ప భక్తులు ఒకరినొకరు 'స్వామి' అని ఎందుకు పిలుస్తారు 🙏",
+  "hook_text": "తోటి భక్తుడిని స్వామి అంటాడు",
+  "kicker": "సంప్రదాయం",
+  "sentences": [
+   "అయ్యప్ప మాల వేసిన భక్తుడు, తోటి భక్తులందరినీ \"స్వామి\" అనే పిలుస్తాడు.",
+   "శబరిమల యాత్రకు కొన్ని వారాల ముందే అతని వ్రతం మొదలవుతుంది.",
+   "మెడలో తులసి లేదా రుద్రాక్ష మాల, ఒంటిపై నలుపు లేదా నీలం బట్టలు.",
+   "బ్రహ్మచర్యం పాటిస్తాడు, శాకాహారమే తింటాడు.",
+   "పక్కన నడిచేవాడు ధనవంతుడా పేదవాడా అని అస్సలు చూడడు.",
+   "ఆ వారాల్లో భక్తులంతా ఒకరినొకరు సమానంగా చూసుకుంటూ అన్నదమ్ముల్లా ఉంటారు.",
+   "అందరికీ ఒకటే పేరు, స్వామి, అంటే దేవుడు.",
+   "చివరికి చెప్పులు లేకుండా, తలపై ఇరుముడితో, ఆ స్వాములంతా కొండ ఎక్కుతారు."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "అయ్యప్ప దీక్షలో ప్రతి భక్తుడూ తోటివాళ్ళని స్వామి అని పిలుస్తాడు.\nఆ వారాల్లో తేడాలన్నీ పోతాయి.",
+  "hashtags": [
+   "అయ్యప్ప",
+   "శబరిమల",
+   "స్వామియేశరణంఅయ్యప్ప",
+   "Sabarimala",
+   "Ayyappa"
+  ],
+  "visuals": [
+   "Sabarimala pilgrims irumudi",
+   "Sabarimala pilgrims",
+   "Ayyappan painting"
+  ],
+  "claims_en": [
+   "Pilgrims during the Sabarimala vow call each other 'swami'",
+   "Pilgrims begin preparations (vrutham) weeks in advance of visiting Sabarimala",
+   "The vrutham is signified by wearing a tulsi or rudraksha mala",
+   "Pilgrims wear black or blue dress",
+   "Pilgrims remain celibate and eat a vegetarian diet",
+   "Pilgrims refrain from social or economic discrimination",
+   "They form a fraternity treating each other as equals",
+   "Swami means 'god'",
+   "Pilgrims trek to the top of the hill barefoot carrying an irumudi on the head"
+  ],
+  "scenes": [
+   "Extreme close-up of a South Indian Ayyappa devotee's face with a tulsi mala at his neck and sandal paste on forehead, eyes shining with humble devotion, warm dawn light",
+   "Devotee in black dhoti receiving a tulsi mala at a small Ayyappa temple, priest beside him, oil lamps, calm morning, medium shot",
+   "Close-up of a rudraksha mala on a devotee's chest over a black cloth, soft natural light",
+   "Devotee eating a simple vegetarian meal on a banana leaf seated on the floor, serene face, modest home, warm light",
+   "Two devotees in black, one in simple clothes and one with a gold watch, walking side by side smiling on a village road, equal footing",
+   "Group of devotees in black and blue dhotis sitting together in a circle singing bhajans, faces joyful, temple courtyard at dusk",
+   "Two devotees touching folded hands in greeting, warm smiles, Ayyappa painting in the background, soft lamplight",
+   "Long line of barefoot devotees with irumudi bundles on their heads climbing a forest hill path toward Sabarimala, misty dawn, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-03T19:45",
+ "for_slot": "2026-12-04 slot 3"
+}

@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "ஐயப்பனை மணக்க கேட்ட மகிஷி, ஐயப்பன் போட்ட நிபந்தனை என்ன 🙏",
+  "hook_text": "ஐயப்பனை மணக்க கேட்ட மகிஷி",
+  "kicker": "ஐதீகம்",
+  "sentences": [
+   "மகிஷி, ஐயப்பனையே கல்யாணம் பண்ணிக்கணும்னு கேட்டாங்க.",
+   "ஒரு ஐதீகப்படி, ஐயப்பன் கையால வதம் ஆனதும் மகிஷி பாவத்திலிருந்து விடுபட்டாங்க.",
+   "ஆனா ஐயப்பன் நித்திய பிரம்மச்சாரி, அதனால மறுத்துட்டாரு.",
+   "மகிஷி விடாம கேட்டுக்கிட்டே இருந்தாங்க.",
+   "அப்போ ஐயப்பன் ஒரு நிபந்தனை சொன்னாரு.",
+   "சபரிமலைக்கு ஒரு கன்னி ஐயப்பன் கூட வராத வருஷம்தான் கல்யாணம்.",
+   "அவங்கதான் இன்னைக்கு நாம கும்பிடற மாளிகைப்புறத்தம்மா.",
+   "ஒவ்வொரு மகரவிளக்கு அப்பவும் அம்மாவோட ஊர்வலம் கடைசி நாள் சரங்குத்தி வரை போகும்.",
+   "அங்க கன்னி ஐயப்பன்மார் குத்தின அம்புகளைப் பார்த்துட்டு, அம்மா திரும்பிடுவாங்க."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "ஐயப்பனை மணக்க கேட்ட மகிஷியின் ஐதீகக் கதை.\nமாளிகைப்புறத்தம்மா ஏன் சரங்குத்தியிலிருந்து திரும்புகிறாங்க?",
+  "hashtags": [
+   "ஐயப்பன்",
+   "சபரிமலை",
+   "மாளிகைப்புறத்தம்மா",
+   "Sabarimala",
+   "Makaravilakku"
+  ],
+  "visuals": [
+   "Malikappuram temple Sabarimala",
+   "Sabarimala temple",
+   "Sabarimala pilgrims"
+  ],
+  "claims_en": [
+   "According to tradition, Mahishi requested Lord Ayyappa to marry her",
+   "In this story Mahishi became free from sin after being slain (by Ayyappa)",
+   "Ayyappa declined on the grounds of his vow of eternal celibacy",
+   "She insisted",
+   "Ayyappa stipulated that the marriage could occur only if no Kanni Ayyappans arrived at Sabarimala",
+   "She came to be worshipped as Malikapurathamma",
+   "Every year during Makaravilakku a procession of Malikappurathamma is conducted",
+   "On the concluding day it reaches Saramkuthi",
+   "At Saramkuthi Kanni Ayyappans stick arrows showing their entry into Sabarimala",
+   "After seeing the arrows, Malikapurathamma returns to her shrine"
+  ],
+  "scenes": [
+   "Extreme close-up of a radiant goddess's face in traditional Kerala temple iconography, gold ornaments, eyes full of longing and hope, soft oil-lamp glow, fully clothed",
+   "Divine forest scene in the Western Ghats, young Lord Ayyappa with bow standing calm and dignified, a freed divine woman bowing before him in gentle golden light",
+   "Young Lord Ayyappa in yogic posture with a bell around his neck, serene but firm face, gently raising his hand in refusal, misty hill forest at dawn",
+   "The goddess with folded hands pleading earnestly before Lord Ayyappa, emotional face, traditional silk and gold jewellery, warm forest light",
+   "Lord Ayyappa raising one finger as he speaks a condition, calm divine face, the goddess listening intently, sacred grove, soft light",
+   "Long line of barefoot pilgrims in black dress with irumudi bundles on their heads climbing a forest path toward Sabarimala hill, dawn light, wide shot",
+   "Goddess Malikappurathamma idol in a small gold-roofed shrine holding conch and discus, devotees with folded hands, oil lamps glowing",
+   "Night festival procession with caparisoned elephant, oil lamps and drums moving along a forest path on Sabarimala, devotees around, wide shot",
+   "Many arrows stuck in the ground beneath a large tree at Saramkuthi in lamplight, a dignified goddess figure turning back quietly, wistful face"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-03T19:45",
+ "for_slot": "2026-12-04 slot 2"
+}

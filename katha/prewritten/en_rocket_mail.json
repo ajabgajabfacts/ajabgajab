@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "When Arthur Summerfield Sent Letters by Cruise Missile... 🤯",
+  "hook_text": "Postmaster General mails a missile",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Arthur Summerfield's letters reached Florida inside a cruise missile.",
+   "He was the US Postmaster General, and on 8 June 1959 the submarine USS Barbero fired a Regulus missile at Mayport.",
+   "Its nuclear warhead had been swapped for two mail containers.",
+   "The Post Office had even made the submarine a branch post office.",
+   "Twenty-two minutes after launch, the missile landed safely.",
+   "Summerfield said, \"We stand on the threshold of rocket mail.\"",
+   "The Defense Department saw it more as a show of US missile power.",
+   "It was the only delivery of Missile Mail."
+  ],
+  "cta": "Comment below",
+  "description": "In 1959 a US submarine fired a cruise missile full of mail.\nIt landed 22 minutes later.",
+  "hashtags": [
+   "RocketMail",
+   "ColdWar",
+   "TrueStory",
+   "History",
+   "USPS"
+  ],
+  "visuals": [
+   "USS Barbero Regulus missile mail 1959",
+   "Regulus cruise missile launch",
+   "Rocket mail stamp"
+  ],
+  "claims_en": [
+   "Arthur E. Summerfield was US Postmaster General",
+   "On 8 June 1959 the submarine USS Barbero fired a Regulus cruise missile targeted at Naval Auxiliary Air Station Mayport, Florida",
+   "The missile carried mail (commemorative covers from Summerfield)",
+   "Its nuclear warhead had been replaced by two Post Office Department mail containers",
+   "The Post Office Department officially established a branch post office on Barbero",
+   "Twenty-two minutes after launch, the missile arrived at Mayport and landed safely",
+   "Summerfield said 'We stand on the threshold of rocket mail'",
+   "The Department of Defense saw it more as a demonstration of US missile capabilities",
+   "It was the only delivery of 'Missile Mail'"
+  ],
+  "scenes": [
+   "Extreme close-up of a 1950s American official's face, eyes wide with wonder, looking up at the sky, grey suit and tie, bright Florida sunlight",
+   "1950s US Navy submarine on the surface at sea launching a winged Regulus cruise missile with booster flames and smoke, sailors watching, wide shot, daylight",
+   "Navy technicians in 1950s overalls loading two metal mail containers into the nose of a cruise missile, focused faces, hangar light",
+   "Sailor sorting envelopes at a tiny post office counter inside a cramped submarine, postmark stamp in hand, warm interior light",
+   "Winged cruise missile descending and landing on a Florida naval airfield runway, crowd of officials watching, midday sun",
+   "1950s Postmaster General in a suit speaking proudly to reporters beside a landed missile, gesturing toward the sky, flashbulbs implied by bright light",
+   "Military officers in 1950s uniforms studying the landed missile with arms folded, skeptical expressions, airfield behind them",
+   "Single metal mail container from a missile sitting alone on a museum plinth, soft spotlight, quiet dry mood"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-03T19:45",
+ "for_slot": "2026-12-04 slot 5"
+}
