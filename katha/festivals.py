@@ -45,19 +45,28 @@ EVENTS = [
     # Ekadashi, Mandala Pooja) still go first: active() puts the shortest window first.
     # Order from the 12-01 competitor scan (katha/compete.py, Shorts from the last 72 h): te Vavar 469k (x25 its
     # channel median), ta "how Ayyappa was born" 190k, ta "why devotees wear black" 163k, so those go first.
+    # REORDERED 2026-12-04 (owner "yes", see bank.py "Season pivot"): the week's top te/ta Shorts were about what
+    # devotees do on the vow and why (833k, 350k) and about Ayyappa helping devotees (247k, 175k), not his own legend,
+    # whose retellings fell 1,248 -> 330 -> 24 on our channel. So the vow stories and the help-the-devotee wonders go
+    # first; legends after. Keys already posted stay in the list (pick() skips them; bank.FAMILIES blocks repeats).
     ("Ayyappa Mandala season", D(2026, 11, 29), D(2027, 1, 9), {
-        "ta": ["ayyappa_tiger_milk", "harivarasanam", "ayyappa_mahishi", "vavar_swami", "ayyappa_found_baby",
-               "ayyappa_birth_boon", "ayyappa_swami_vow", "malikappuram_wait", "karuppu_swami_steps",
-               "pandalam_pandya", "ayyappa_arrow_steps", "ayyappa_kadutha_legs", "achankovil_snakebite",
-               "kallidamkunnu_pebble", "aryankavu_wedding", "ayyappa_forgave_minister", "aiyanar_horses",
-               "sastha_four_ages", "kulathupuzha_fish", "pathinettampadi_meaning", "bhasmasura_mohini",
-               "pettathullal_erumely"],
-        "te": ["ayyappa_tiger_milk", "harivarasanam", "vavar_swami", "ayyappa_birth_boon", "ayyappa_swami_vow",
-               "malikappuram_wait", "ayyappa_mahishi", "ayyappa_found_baby", "ayyappa_arrow_steps",
-               "ayyappa_kadutha_legs", "karuppu_swami_steps", "achankovil_snakebite", "sabari_peedam",
-               "kallidamkunnu_pebble", "aryankavu_wedding", "ayyappa_forgave_minister", "pandalam_pandya",
-               "sastha_four_ages", "kulathupuzha_fish", "bhasmasura_mohini", "pathinettampadi_meaning",
-               "pettathullal_erumely"]}),
+        "ta": ["ayyappa_swami_vow", "ayyappa_vratham_41", "pathinettampadi_meaning", "achankovil_snakebite",
+               "sabarimala_forest_path", "pettathullal_erumely", "kallidamkunnu_pebble", "ayyappa_kadutha_legs",
+               "karuppu_swami_steps", "kulathupuzha_fish", "aryankavu_wedding", "sastha_four_ages", "aiyanar_horses",
+               "ayyappa_arrow_steps", "bhasmasura_mohini",
+               "ayyappa_tiger_milk", "harivarasanam", "ayyappa_mahishi", "vavar_swami", "ayyappa_found_baby",
+               "ayyappa_birth_boon", "malikappuram_wait", "pandalam_pandya", "ayyappa_forgave_minister"],
+        "te": ["ayyappa_swami_vow", "ayyappa_vratham_41", "vavar_swami", "pathinettampadi_meaning",
+               "achankovil_snakebite", "sabarimala_forest_path", "ayyappa_birth_boon", "pettathullal_erumely",
+               "kallidamkunnu_pebble", "ayyappa_kadutha_legs", "karuppu_swami_steps", "kulathupuzha_fish",
+               "aryankavu_wedding", "sastha_four_ages", "ayyappa_arrow_steps", "sabari_peedam", "bhasmasura_mohini",
+               "ayyappa_tiger_milk", "harivarasanam", "malikappuram_wait", "ayyappa_mahishi", "ayyappa_found_baby",
+               "pandalam_pandya", "ayyappa_forgave_minister"]}),
+    # God helps an ordinary devotee (owner "yes" 2026-12-04; competitor hits 247k, 194k, 175k): the MORNING slots
+    # (EVENT_SLOTS) until Margazhi takes them on 12-16. Sources and angles checked in bank.py.
+    ("Devotee miracles", D(2026, 12, 4), D(2026, 12, 15), {
+        "ta": ["pusalar_mind_temple", "nandanar_nandi", "sundarar_bond", "sambandar_milk"],
+        "te": ["vengamamba", "pusalar_mind_temple", "sambandar_milk", "sundarar_bond"]}),
     ("Vaikunta Ekadashi", D(2026, 12, 19), D(2026, 12, 20), {
         "te": ["vaikunta_tirumala"], "ta": ["srirangam_vaikunta"]}),
     # Margazhi / Dhanurmasam (owner 2026-12-01): Dhanu Sankranti 16 Dec to 14 Jan (hindutone, 2026-27). MORNING slots
@@ -72,8 +81,10 @@ EVENTS = [
         "ta": ["chidambaram_dance_contest", "chidambara_rahasyam"], "te": ["chidambaram_dance_contest"]}),
     # ayyappa_swami_vow moved into the season (competitor scan 12-01: ta "why Ayyappa devotees wear black" 163k in
     # 48 h), so Mandala Pooja day tells the irumudi and the ghee poured on the idol instead.
+    # PEAK DAY (2026-12-04): every slot plus the extra one (EVENT_SLOTS, PEAK_DAYS). The season's doors close
+    # after Mandala Pooja, so the open-days story leads.
     ("Mandala Pooja", D(2026, 12, 26), D(2026, 12, 27), {
-        "ml": ["ayyappan"], "ta": ["irumudi_ghee"], "te": ["irumudi_ghee"]}),
+        "ml": ["ayyappan"], "ta": ["sabarimala_open_days", "irumudi_ghee"], "te": ["sabarimala_open_days", "irumudi_ghee"]}),
     # Tamil Hanumath Jayanthi: Margazhi amavasya with Moolam star, 7 Jan 2027 (hindutone, bhaktibharat); Namakkal.
     ("Tamil Hanuman Jayanthi", D(2027, 1, 6), D(2027, 1, 7), {"ta": ["namakkal_anjaneyar"]}),
     # Bhogi 13 Jan, the last day of Margazhi, when Goda (Andal) Kalyanam is held. Listed before Makaravilakku so it
@@ -100,7 +111,12 @@ def active(day):
 # -1 = a manual run); the Rajyotsava Short posted at 15:29 IST got 6 views. Margazhi is a dawn month and runs
 # alongside the Ayyappa season, so it takes the morning slots instead (0 = ta 08:05 IST, 1 = te 12:05 IST).
 EVENING_SLOTS = (2, 3, -1, 6)
-EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1)}
+ALL_SLOTS = (0, 1, 2, 3, -1, 6)
+EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1), "Devotee miracles": (0, 1, -1),
+               # the season's two peak days take every slot (2026-12-04)
+               "Mandala Pooja": ALL_SLOTS, "Makaravilakku": ALL_SLOTS}
+# The two biggest days of the Ayyappa season, our Mysore-Dasara: the extra evening slot (6) opens on them too.
+PEAK_DAYS = {dt.date(2026, 12, 26), dt.date(2026, 12, 27), dt.date(2027, 1, 13), dt.date(2027, 1, 14)}
 
 
 def keys_for(lang, day, slot=None):
@@ -152,6 +168,7 @@ def evening_langs(day, done):
 
 
 def extra_slot_on(day, done):
-    """The extra festival Short runs when a second language is waiting and it is not a long-form day
-    (Sun/Wed: Ajab's quota carries the long-form then). Captions are skipped on these days (make.captions_fit)."""
-    return day.weekday() not in (2, 6) and len(evening_langs(day, done)) >= 2
+    """The extra festival Short runs on the season's peak days, or when a second language is waiting.
+    Captions are skipped on these days (make.captions_fit). The Sun/Wed exclusion went with the long-forms
+    (stopped 2026-12-04)."""
+    return day in PEAK_DAYS or len(evening_langs(day, done)) >= 2

@@ -99,12 +99,17 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
     for k in trends.keys_for(lang, day or dt.date.today()):
         pre = PREWRITTEN / f"{lang}_{k}.json"
         s = next((s for s in bank.S if s["key"] == k), None)
-        if s and (k, lang) not in done and (not pre.exists() or ALLOW_UNVERIFIED or _verified(pre)):
+        if s and (k, lang) not in done and (not pre.exists() or ALLOW_UNVERIFIED or _verified(pre)) \
+                and not (ALLOW_UNVERIFIED and not pre.exists()):     # Gemini down: only a story with a script
             print(f"[trend] {lang}: {k}")
             return s
     # A festival happening now goes first (festivals.py, 2026-11-01): the only breakouts we ever had were
     # festival-day stories (Mysore Palace 89k, Dasara elephant 28k on Jamboo Savari day).
     for k in festivals.keys_for(lang, day or dt.date.today(), slot=slot):   # evening slots, or EVENT_SLOTS
+        # Gemini down (main() sets ALLOW_UNVERIFIED): a festival story with no script would fail all 3 retries,
+        # because pick() keeps returning it. Skip to stories that have one (2026-12-04).
+        if ALLOW_UNVERIFIED and not (PREWRITTEN / f"{lang}_{k}.json").exists():
+            continue
         if (k, lang) not in done:
             s = next((s for s in bank.S if s["key"] == k), None)
             if s:
@@ -260,6 +265,9 @@ def upload(mp4, meta, cfg_json, thumb=None):
     return vid
 
 
+LONGFORM_ON = False     # Ajab long-forms stopped 2026-12-04 (owner): katha_long.yml has no schedule
+
+
 def captions_fit(meta):
     """Exact-script caption track (ytcaptions.py, 2026-11-01): 400 quota units on top of a 1600 upload.
     WTR (en) has its own Cloud project with room to spare. Ajab's project carries 4 Shorts a day, and on
@@ -275,7 +283,7 @@ def captions_fit(meta):
     from zoneinfo import ZoneInfo
     import longplan
     day = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date()
-    if longplan.LONG_DAYS.get(day.weekday()) or str(day) in dict(longplan.EXTRA):
+    if LONGFORM_ON and (longplan.LONG_DAYS.get(day.weekday()) or str(day) in dict(longplan.EXTRA)):
         print("[captions] skipped: long-form day on the Ajab quota")
         return False
     return True

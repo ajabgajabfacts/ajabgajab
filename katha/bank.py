@@ -338,7 +338,10 @@ add2("simhachalam_chandanam", "te", "wonder", ["Varaha Lakshmi Narasimha temple,
 add2("pothana", "te", "saint", ["Pothana"], ["Bammera Pothana", "Pothana statue"], "the poet who refused to dedicate his Bhagavatam to the king and gave it to Rama")
 add2("molla", "te", "saint", ["Atukuri Molla"], ["Atukuri Molla statue", "Molla Ramayanam"], "a potter's daughter who wrote a Telugu Ramayana and would not dedicate it to any king")
 add2("tyagaraja_nidhi", "te", "saint", ["Tyagaraja"], ["Tyagaraja", "Thiruvaiyaru Tyagaraja"], "he turned down a king's wealth with a song asking 'does wealth bring happiness?'")
-add2("vengamamba", "te", "saint", ["Tarigonda Vengamamba"], ["Tarigonda Vengamamba", "Tirumala Vengamamba annaprasadam"], "the poet-devotee whose name is on Tirumala's free food hall")
+add2("vengamamba", "te", "saint", ["Tarigonda Vengamamba"], ["Tarigonda Vengamamba", "Tirumala Vengamamba annaprasadam"],
+     "Venkateswara is told to have let Vengamamba into the Tirumala temple after closing hours to hear her songs; "
+     "priests kept finding pearls in the sanctum, traced them to her nightly harati and exiled her to a cave 15 miles "
+     "away, and the legend says the Lord made a secret passage from the cave to the temple so she could go on")
 
 # ── Devotees and temples (2026-10-21) ────────────────────────────────────────
 # The two breakout Shorts were a devotee story (Kannappa, Telugu, 1,370) and a temple
@@ -596,6 +599,53 @@ add2("pongal", "ta", "food", ["Pongal (festival)"], ["Pongal festival Tamil Nadu
      "a harvest festival named after the moment the rice pot boils over")
 add2("sankranti", "all", "folk", ["Makar Sankranti"], ["Makar Sankranti kites", "Sankranti rangoli", "Gangireddu"],
      "the one Hindu festival fixed to the sun, not the moon, which is why its date barely moves")
+
+
+# ── Season pivot, 2026-12-04 (owner "yes") ────────────────────────────────────────────────────────────────────────
+# The week's biggest te/ta Shorts (compete.py, 12-02) were NOT retellings of Ayyappa's own legend, which is what we
+# posted (tiger's milk 1,248 -> 330 -> 24). They were (1) what devotees do on the 41-day vow and why: "3 mistakes you
+# must not make at Sabarimala" 833k, "the names a devotee gets each year" 350k (x128), and (2) a god helping an
+# ordinary devotee: "Ayyappan saves a boy lost in the forest" 247k (x77), "Ayyappan harvests paddy for a poor
+# devotee" 175k, "Shiva in a handful of rice" 194k. Every angle below was checked against the source text the writer
+# gets (first 14,000 chars, or 5,000 from the "#phrase").
+# (1) The vow, for the Ayyappa season's evening slots (festivals.py):
+add2("ayyappa_vratham_41", "all", "folk", ["Sabarimala Temple#The duration of the pilgrimage"],
+     ["Sabarimala pilgrims black dress", "Ayyappa devotees", "Sabarimala pilgrims"],
+     "for the 41 days before the climb every Ayyappa devotee lives by a vow: only plain black or blue clothes, hair "
+     "and nails left to grow untrimmed, vegetarian food, no alcohol, no swearing, no anger, a bath twice a day, and "
+     "the rule to see everything and everyone around them as Ayyappa")
+add2("sabarimala_open_days", "all", "wonder", ["Sabarimala Temple"],
+     ["Sabarimala temple", "Sabarimala pilgrims crowd", "Sabarimala sannidhanam"],
+     "one of the largest pilgrimages in the world, 10 to 15 million devotees a year, goes to a temple that opens only "
+     "for the Mandala Pooja season (about 15 November to 26 December), Makaravilakku on 14 January, 14 April and the "
+     "first five days of each Malayalam month")
+add2("sabarimala_forest_path", "all", "folk", ["Sabarimala Temple#Millions of devotees still take"],
+     ["Sabarimala forest trek", "Erumely", "Pamba river Sabarimala"],
+     "millions of pilgrims still walk the old forest path of about 61 km from Erumely, over the Karimala and down to "
+     "the Pamba river, the path Ayyappa himself is believed to have taken, and many also visit the Erumely mosque of "
+     "Vavar, the Muslim saint who by tradition was Ayyappa's devotee")
+# (2) God helps a devotee, for the morning slots until Margazhi takes them on 12-16:
+add2("pusalar_mind_temple", "all", "saint", ["Pusalar"],
+     ["Hridayaleeswarar Temple Thiruninravur", "Kailasanathar Temple Kanchipuram", "Pusalar Nayanar"],
+     "Pusalar, a poor temple priest, had no money for a temple, so he built one for Shiva in his mind, stone by stone; "
+     "the Pallava king picked the same day to consecrate his grand temple in Kanchipuram, and Shiva told the king in a "
+     "dream to postpone, because He was going to Pusalar's consecration; the king came and found no temple at all")
+add2("nandanar_nandi", "ta", "saint", ["Nandanar"],
+     ["Sivalokanathar Temple Tirupunkur", "Tirupunkur Nandi", "Nandanar"],
+     "Nandanar, born poor, a leather maker who crafted drums and a devotee of Shiva, could only stand outside temples "
+     "and sing; at Tirupunkur he stood outside and the huge stone Nandi blocked his view of Shiva, so Shiva ordered Nandi "
+     "to move a little aside, and the bull still appears in the moved position. Tell only the Tirupunkur story; leave "
+     "out Chidambaram and the fire")
+add2("sundarar_bond", "all", "saint", ["Sundarar"],
+     ["Sundarar", "Tiruvennainallur temple", "Tevaram palm leaf"],
+     "as Sundarar's wedding party reached the Shiva temple, an old man stopped it with a palm-leaf document saying "
+     "Sundarar was bonded to serve him; a court of elders found it genuine, the old man vanished into the Shiva shrine, "
+     "and Sundarar cancelled his wedding to serve Shiva")
+add2("sambandar_milk", "all", "saint", ["Sambandar"],
+     ["Sambandar", "Sirkazhi temple", "Tevaram"],
+     "when Sambandar was three his parents took him to the Shiva temple, where Shiva and Parvati appeared before the "
+     "child; his father saw drops of milk on the boy's mouth and asked who had fed him, and the boy pointed to the sky "
+     "and answered with a song, the first verse of the Tevaram")
 
 
 # Same-plot families (2026-12-04). Tamil got the tiger's-milk plot 3 times in 5 days under three keys
