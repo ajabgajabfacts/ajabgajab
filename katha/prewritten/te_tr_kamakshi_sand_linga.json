@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "వరదలో ఇసుక లింగాన్ని కౌగిలించుకున్న కామాక్షి అమ్మవారు 🙏",
+  "hook_text": "ఇసుక లింగాన్ని హత్తుకున్న కామాక్షి",
+  "kicker": "పురాణ కథ",
+  "sentences": [
+   "పొంగుతున్న నదిలో, కామాక్షి అమ్మవారు ఇసుక లింగాన్ని గుండెకు హత్తుకున్నారు.",
+   "పురాణం ప్రకారం, కాంచీపురంలో వేగవతి నది దగ్గర మామిడి చెట్టు కింద పార్వతి తపస్సు చేశారు.",
+   "ఆమె భక్తిని పరీక్షించడానికి శివుడు ఆమెపైకి అగ్నిని పంపారు.",
+   "విష్ణువు చంద్రుణ్ణి తెచ్చారు, ఆ వెన్నెలకు చెట్టూ అమ్మవారూ చల్లబడ్డారు.",
+   "తర్వాత ఆమె ఇసుకతో శివలింగం చేసి పూజిస్తుంటే, వేగవతి నది పొంగింది.",
+   "లింగం నీటిలో మునిగిపోయేలా ఉంది, అమ్మవారు దాన్ని గట్టిగా కౌగిలించుకున్నారు.",
+   "ఆ కౌగిలికి కరిగిన శివుడు స్వయంగా ప్రత్యక్షమై ఆమెను పెళ్లాడారు.",
+   "అందుకే తమిళంలో ఆయనకు ఓ పేరు, తళువ కుళైందార్, అంటే కౌగిలిలో కరిగినవాడు."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "వరదలో ఇసుక లింగాన్ని కాపాడిన కామాక్షి అమ్మవారి కథ.\nకాంచీపురం ఏకాంబరేశ్వరుని పురాణం.",
+  "hashtags": [
+   "కామాక్షిఅమ్మవారు",
+   "Kamakshi",
+   "ఏకాంబరేశ్వర",
+   "Kanchipuram",
+   "TeluguDevotional"
+  ],
+  "visuals": [
+   "Ekambareswarar Temple Kanchipuram",
+   "Kamakshi Amman Temple Kanchipuram",
+   "Ekambareswarar mango tree"
+  ],
+  "claims_en": [
+   "Legend: Parvati as Kamakshi embraced the sand lingam when the Vegavati river overflowed",
+   "Legend: Parvati did penance under a mango tree near the Vegavati river (Kanchipuram)",
+   "To test her devotion Shiva sent fire on her",
+   "Vishnu brought the Moon, whose rays cooled down the tree and Parvati",
+   "Parvati worshipped a Shiva linga made of sand",
+   "The Vegavati river overflowed, threatening to engulf the lingam, and Parvati as Kamakshi embraced it",
+   "Shiva, touched by the gesture, materialized in person and married her",
+   "In Tamil he is called Tazhuva kuzhainthaar, 'He who melted in Her embrace'"
+  ],
+  "scenes": [
+   "Extreme close-up of goddess Kamakshi's face in traditional iconography, crowned and adorned, eyes shut in fierce devotion as rising river water swirls around her, clutching a sand lingam to her chest, stormy grey light.",
+   "Goddess Parvati in a simple ascetic's sari meditating under a large mango tree beside a flowing river, ancient Kanchipuram landscape, calm morning light, wide shot.",
+   "Shiva in traditional iconography on a hilltop raising his hand as a wall of flame rushes toward the meditating Parvati under the mango tree, orange glow, dramatic wide shot.",
+   "Vishnu with blue skin and four arms bringing a glowing full Moon down over the mango tree, silver moonlight cooling the flames, Parvati serene below, night scene, wide shot.",
+   "Parvati shaping a small Shiva lingam out of riverbank sand with devoted hands, while the Vegavati river behind her begins to rise and churn, overcast light, medium shot.",
+   "Parvati as Kamakshi kneeling in rushing floodwater, both arms wrapped tightly around the sand lingam, determined face, rain and dark clouds, medium close-up.",
+   "Shiva appearing in radiant light before Kamakshi, touched and tender, the floodwaters calming, both in traditional divine attire, golden glow, medium wide shot.",
+   "Shiva and Kamakshi as a divine wedded couple in traditional iconography under the mango tree, garlands, gentle smiles, warm temple lamp light, medium shot."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-03T01:05Z",
+ "for_slot": "trend 2026-12-03"
+}

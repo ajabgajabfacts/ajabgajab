@@ -1015,5 +1015,81 @@
    "score": 8
   },
   "added": "2026-12-01"
+ },
+ {
+  "key": "tr_kannappa_eye",
+  "lang": "ta",
+  "kind": "saint",
+  "wiki": [
+   "Kannappa Nayanar",
+   "Srikalahasti Temple"
+  ],
+  "art": [
+   "Kannappa Nayanar bronze",
+   "Kannappa Nayanar sculpture",
+   "Srikalahasti temple"
+  ],
+  "angle": "the hunter Thinnan saw the lingam bleed from one eye and gave it his own; when the other eye bled he marked the spot with his foot to give his second eye, and Shiva stopped him and restored both",
+  "trend": {
+   "why": "a stolen 12th-century Chola bronze of Kannappa Nayanar from Thirupugalur came home to Tamil Nadu and was shown in Chennai on Dec 2",
+   "signals": [
+    "Google Trends IN-TN: 'tamil nadu stolen bronze recovery', 'சிலை'",
+    "ETV Bharat / NewsBytes 2026-12-02: four Panchaloha idols worth Rs 20 crore returned from US and Netherlands, incl. Kannappa Nayanar from Agneeswara Swamy Temple, Thirupugalur",
+    "our te kannappa (Oct 19) was the channel's first breakout-level Short (1,370 in 18 h)"
+   ],
+   "until": "2026-12-05",
+   "score": 8
+  },
+  "added": "2026-12-03"
+ },
+ {
+  "key": "tr_kamakshi_sand_linga",
+  "lang": "te",
+  "kind": "myth",
+  "wiki": [
+   "Ekambareswarar Temple (Kanchipuram)",
+   "Kamakshi Amman Temple"
+  ],
+  "art": [
+   "Ekambareswarar Temple Kanchipuram",
+   "Kamakshi Amman Temple Kanchipuram",
+   "Ekambareswarar temple mango tree"
+  ],
+  "angle": "when the Vegavati flooded, Parvati as Kamakshi held her sand lingam in her arms; Shiva melted in her embrace, appeared and married her, so Tamils call him 'He who melted in Her embrace'",
+  "trend": {
+   "why": "Telugu Shorts feed is pushing Kamakshi Amman devotional stories this week",
+   "signals": [
+    "competitor: shrii ramm.. 233,590 in 55 h, x35.8 (శ్రీ కామాక్షి అమ్మవారి దివ్య మహిమలు)",
+    "competitor te devotional story format: HarivilluPix Kalabhairava story 220,542 in 52 h, x59.8"
+   ],
+   "until": "2026-12-05",
+   "score": 8
+  },
+  "added": "2026-12-03"
+ },
+ {
+  "key": "tr_great_escaper",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Bernard Jordan",
+   "The Great Escaper"
+  ],
+  "art": [
+   "Sword Beach Normandy",
+   "D-Day 70th anniversary commemoration 2014",
+   "Royal Navy medals"
+  ],
+  "angle": "at 89 Bernard Jordan sneaked out of his care home with his medals under his raincoat to reach the D-Day 70th anniversary while police issued a missing-person appeal; Michael Caine played him in his final film",
+  "trend": {
+   "why": "Michael Caine died on Dec 1; his final film, The Great Escaper, tells this true story",
+   "signals": [
+    "en.wikipedia 'Michael Caine' 2,148,566 views Dec 1 (#1, new); 'The Great Escaper' 84,948 (#15, new)",
+    "TMZ / RTE / Taipei Times 2026-12-01..03: Michael Caine dies aged 93; final lead role The Great Escaper"
+   ],
+   "until": "2026-12-06",
+   "score": 8
+  },
+  "added": "2026-12-03"
  }
 ]
