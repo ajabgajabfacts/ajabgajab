@@ -596,3 +596,16 @@ add2("pongal", "ta", "food", ["Pongal (festival)"], ["Pongal festival Tamil Nadu
      "a harvest festival named after the moment the rice pot boils over")
 add2("sankranti", "all", "folk", ["Makar Sankranti"], ["Makar Sankranti kites", "Sankranti rangoli", "Gangireddu"],
      "the one Hindu festival fixed to the sun, not the moon, which is why its date barely moves")
+
+
+# Same-plot families (2026-12-04). Tamil got the tiger's-milk plot 3 times in 5 days under three keys
+# (ayyappa_tiger_milk 11-28: 1,248 views, ayyappan 11-29: 330, ayyappa_found_baby 12-02: 24), and Mahishi twice
+# (11-30, 12-03): these angles sit on the same episode of the same article and the writer drifts to it.
+# make.pick skips a story while another member of its family posted in the same language in the last FAMILY_DAYS.
+FAMILIES = {
+    "manikandan_tiger_milk": ["ayyappan", "ayyappa_tiger_milk", "ayyappa_found_baby", "ayyappa_forgave_minister",
+                              "pandalam_pandya"],
+    "mahishi": ["ayyappa_mahishi", "ayyappa_birth_boon", "malikappuram_wait"],
+    "shabari_berries": ["tr_sabari_hill", "sabari_peedam"],
+}
+FAMILY_DAYS = 14

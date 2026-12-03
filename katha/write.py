@@ -142,7 +142,8 @@ def write(entry, lang, L, source, max_rounds=4, chapter=False):
                                    f"words unless they are everyday in spoken {L['name']}.")
         s = ai.json_call(WRITE.format(audience=L["audience"], lang_name=L["name"], source=source[:14000], voice=voice,
                                       topic_hint=hint, w0=w0, w1=w1, feedback=feedback, **mode,
-                                      angle_line=f"ANGLE (build on this): {entry['angle']}" if entry.get("angle") else "",
+                                      angle_line=(f"ANGLE (this IS the spine; tell this moment, not the source's better-known episodes): "
+                                                  f"{entry['angle']}") if entry.get("angle") else "",
                                       proven_line=("\nTITLES THAT GOT THE MOST VIEWS ON THIS CHANNEL (match their style and "
                                                    "curiosity gap, never copy their topic): " + " | ".join(entry["proven"]))
                                       if entry.get("proven") else ""))

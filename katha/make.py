@@ -79,11 +79,21 @@ def edit_variant(day=None):
 FEST_MIN_IMAGES = 6     # Rajyotsava had 4 usable images (25% of lines); the Mysore hits had plenty
 
 
+def family_blocked(lang, day=None):
+    """Keys whose plot-family (bank.FAMILIES) posted in this language within bank.FAMILY_DAYS."""
+    day = day or dt.date.today()
+    since = str(day - dt.timedelta(days=bank.FAMILY_DAYS))
+    recent = {r["key"] for r in ledger() if r.get("lang") == lang and r.get("status") == "posted"
+              and r.get("date", "") >= since}
+    return {k for fam in bank.FAMILIES.values() if recent & set(fam) for k in fam}
+
+
 def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
     if force_key:
         return next(s for s in bank.S if s["key"] == force_key)
     done = {(r["key"], r["lang"]) for r in ledger() if r.get("status") in ("posted", "failed_check")}
     done |= {(k, lang) for k in exclude}
+    done |= {(k, lang) for k in family_blocked(lang, day)}     # same plot as a recent Short (bank.FAMILIES)
     # What the audience is talking about today goes first (trends.py, 2026-11-14: the daily Claude trend scout).
     # A script the scout wrote must pass Gemini's check before it posts; with no script, Gemini writes one now.
     for k in trends.keys_for(lang, day or dt.date.today()):

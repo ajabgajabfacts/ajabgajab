@@ -87,8 +87,14 @@ def main():
     a = ap.parse_args()
     L = LANGS[a.lang]
     # Claude-written long-form for today (experiment from 2026-10-29, see longplan.py): its collection wins.
-    pre_p = HERE / "prewritten_long" / f"{a.lang}_{dt.datetime.now(dt.timezone.utc).date()}.json"
-    pre = json.loads(pre_p.read_text(encoding="utf-8")) if pre_p.exists() and not a.collection else None
+    # GitHub fires the long-form cron up to 26 h late (Wed 12-02 08:10 ran Thu 12-03 10:07): that run missed
+    # te_2026-12-02.json, wrote every chapter live and died on Gemini's daily quota. So a late run takes the newest
+    # script of the last 2 days that no long-form has used yet.
+    today = dt.datetime.now(dt.timezone.utc).date()
+    last = max((r["date"] for r in ledger() if r["lang"] == a.lang), default="")
+    pre_p = next((p for p in (HERE / "prewritten_long" / f"{a.lang}_{today - dt.timedelta(days=d)}.json" for d in (0, 1, 2))
+                  if p.exists() and p.stem[len(a.lang) + 1:] > last), None)
+    pre = json.loads(pre_p.read_text(encoding="utf-8")) if pre_p and not a.collection else None
     if pre:
         print(f"[long] using Claude-written {pre_p.name}: {len(pre['chapters'])} chapters, {pre['collection']}")
     cid = pre["collection"] if pre else pick_collection(a.lang, a.collection)
