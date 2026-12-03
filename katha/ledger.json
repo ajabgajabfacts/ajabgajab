@@ -2401,5 +2401,17 @@
   "seconds": 33.5,
   "slot": 3,
   "edit": "v2"
+ },
+ {
+  "key": "philae_spacecraft",
+  "lang": "en",
+  "date": "2026-12-03",
+  "utc": "21:33",
+  "status": "posted",
+  "video_id": "r3igJ37vkxY",
+  "title": "When Philae touched down on a comet, its harpoons failed 😱",
+  "seconds": 31.9,
+  "slot": 4,
+  "edit": "v2"
  }
 ]
