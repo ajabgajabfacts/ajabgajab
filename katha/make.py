@@ -161,28 +161,76 @@ def credits(sources, shots):
 PLAYLISTS = HERE / "playlists.json"
 
 
-def add_to_playlist(yt, vid, lang):
-    """One playlist per language, so a viewer who likes one Tamil story can binge the rest.
-    IDs are cached in playlists.json (tracked) so CI never mints duplicates."""
+# ── Mandala vow series (owner 2026-12-04, "anything else lacking ... which you can fix") ──────────────────────────
+# Three of the 12-02 scan's top Tamil Shorts were a day-numbered vow series ("Ayyappan viratham food - Day 16/17/18":
+# 361k, 601k, 147k; another channel's "Day 10" 330k). Devotees on the 41-day vow follow it a day at a time, which is
+# a reason to come back and to subscribe. So every Ayyappa-season Short is labelled with the Mandala day: in the
+# title, on the on-screen tag, and in the auto comment, which asks devotees to write the chant. After Mandala Pooja it
+# counts down to Makaravilakku. Day 1 = 1 Vrischikam = 17 Nov 2026; Mandala Pooja 27 Dec = day 41 (Sabarimala opened
+# on the evening of 16 Nov; Makaravilakku 14 Jan 2027).
+MANDALA_DAY1, MANDALA_POOJA, MAKARAVILAKKU = dt.date(2026, 11, 17), dt.date(2026, 12, 27), dt.date(2027, 1, 14)
+SEASON_EVENTS = ("Ayyappa Mandala season", "Mandala Pooja", "Thiruvabharanam procession", "Makaravilakku")
+SERIES = {
+    "ta": dict(day="மண்டல விரதம் நாள் {n}", kick="நாள் {n}/41", left="மகரவிளக்கு: இன்னும் {n} நாள்",
+               kick_left="இன்னும் {n} நாள்", today="இன்று மகரவிளக்கு",
+               chant="'சுவாமியே சரணம் ஐயப்பா' என்று கமெண்டில் எழுதுங்கள்",
+               playlist="ஐயப்பன் கதைகள் | மண்டல விரதம் 41 நாள்"),
+    "te": dict(day="మండల దీక్ష {n}వ రోజు", kick="{n}/41 రోజు", left="మకరవిళక్కుకు ఇంకా {n} రోజులు",
+               kick_left="ఇంకా {n} రోజులు", today="ఈరోజు మకరవిళక్కు",
+               chant="'స్వామియే శరణం అయ్యప్ప' అని కామెంట్‌లో రాయండి",
+               playlist="అయ్యప్ప కథలు | మండల దీక్ష 41 రోజులు"),
+}
+
+
+def season_label(key, lang, day=None):
+    """{'label', 'kicker'} for an Ayyappa-season story in a language with a series, else None."""
+    day = day or dt.date.today()
+    S = SERIES.get(lang)
+    if not S or not any(name in SEASON_EVENTS and key in by.get(lang, []) for name, _, _, by in festivals.EVENTS):
+        return None
+    if MANDALA_DAY1 <= day <= MANDALA_POOJA:
+        n = (day - MANDALA_DAY1).days + 1
+        return dict(label=S["day"].format(n=n), kicker=S["kick"].format(n=n))
+    if MANDALA_POOJA < day < MAKARAVILAKKU:
+        n = (MAKARAVILAKKU - day).days
+        return dict(label=S["left"].format(n=n), kicker=S["kick_left"].format(n=n))
+    if day == MAKARAVILAKKU:
+        return dict(label=S["today"], kicker=S["today"])
+    return None
+
+
+def _playlist(yt, cache, cache_key, title, description, lang):
+    pid = cache.get(cache_key)
+    if not pid:
+        pl = yt.playlists().insert(part="snippet,status", body={
+            "snippet": {"title": title, "description": description, "defaultLanguage": lang},
+            "status": {"privacyStatus": "public"}}).execute()
+        pid = cache[cache_key] = pl["id"]
+        PLAYLISTS.write_text(json.dumps(cache, indent=1), encoding="utf-8")
+        print(f"[playlist] created {title} ({pid})")
+    return pid
+
+
+def add_to_playlist(yt, vid, lang, season=False):
+    """One playlist per language, so a viewer who likes one Tamil story can binge the rest; Ayyappa-season Shorts
+    also go into that language's season playlist (2026-12-04). IDs are cached in playlists.json (tracked) so CI
+    never mints duplicates."""
     from langs import LANGS
     cache = json.loads(PLAYLISTS.read_text(encoding="utf-8")) if PLAYLISTS.exists() else {}
     L = LANGS[lang]
-    pid = cache.get(lang)
-    try:
-        if not pid:
-            title = f"{L['name']} Stories | {L['brand']}"
-            pl = yt.playlists().insert(part="snippet,status", body={
-                "snippet": {"title": title, "description": f"{L.get('channel', ('Ajab Gajab',))[0]} stories in {L['name']}: myths, legends, "
-                            "real places, science and more. Fact-checked against Wikipedia.",
-                            "defaultLanguage": lang},
-                "status": {"privacyStatus": "public"}}).execute()
-            pid = cache[lang] = pl["id"]
-            PLAYLISTS.write_text(json.dumps(cache, indent=1), encoding="utf-8")
-            print(f"[playlist] created {title} ({pid})")
-        yt.playlistItems().insert(part="snippet", body={"snippet": {
-            "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
-    except Exception as e:
-        print("[playlist] failed:", str(e)[:150])
+    want = [(lang, f"{L['name']} Stories | {L['brand']}",
+             f"{L.get('channel', ('Ajab Gajab',))[0]} stories in {L['name']}: myths, legends, real places, science and "
+             "more. Fact-checked against Wikipedia.")]
+    if season and lang in SERIES:
+        want.insert(0, (f"{lang}_ayyappa", SERIES[lang]["playlist"],
+                        f"Ayyappa stories for the 41-day Mandala vow, one a day, in {L['name']}. Fact-checked against Wikipedia."))
+    for cache_key, title, description in want:
+        try:
+            pid = _playlist(yt, cache, cache_key, title, description, lang)
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+        except Exception as e:
+            print("[playlist] failed:", str(e)[:150])
 
 
 def upscale_4k(src):
@@ -252,7 +300,7 @@ def upload(mp4, meta, cfg_json, thumb=None):
             yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
         except Exception as e:
             print("[upload] thumbnail failed:", str(e)[:150])
-    add_to_playlist(yt, vid, meta["lang"])
+    add_to_playlist(yt, vid, meta["lang"], season=bool(meta.get("season")))
     if meta.get("comment"):
         try:
             yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
@@ -558,6 +606,10 @@ def produce(a, L, e):
     # Pause-anchored sentences first; Whisper word times drifted ~15 s on long hi/te narration.
     wt = media.sentence_word_times(s["sentences"], voice, D) or media.word_times(words, asr, D)
     total = D + 0.8
+    season = season_label(e["key"], a.lang)
+    if season:                                       # Mandala vow series: same label everywhere, ledger included
+        s = dict(s, kicker=season["kicker"], title=f"{s['title']} | {season['label']}"[:100])
+        print(f"[season] {season['label']}")
     job = dict(L=L, sentences=s["sentences"], word_times=wt, hook_text=s["hook_text"], kicker=s["kicker"],
                cta=s.get("cta"), subscribe=L["sub"], shots=[c["img"] for c in shots], voice=voice,
                line_shots=media.line_plan(shots, len(s["sentences"])) if any(c.get("lines") for c in shots) else None,
@@ -573,7 +625,9 @@ def produce(a, L, e):
     tags = [h.lstrip("#").strip() for h in s.get("hashtags", [])]
     desc = s["description"] + "\n\n🔔 " + L["sub"] + "\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:5]) + "\n\n" + credits(sources, shots)
     meta = dict(title=s["title"], description=desc, tags=tags + ["shorts", L.get("channel", ("ajab gajab",))[0].lower(), L["name"]], lang=a.lang,
-                comment=s["sentences"][-1] + "\n\n🔔 " + L["sub"],
+                comment=(f"{season['label']} 🙏\n{SERIES[a.lang]['chant']}\n\n" if season else "")
+                        + s["sentences"][-1] + "\n\n🔔 " + L["sub"],
+                season=bool(season),
                 synthetic=any(c.get("ai") for c in shots))      # YouTube's altered/synthetic disclosure for AI art
     import ytcaptions
     meta["captions"] = ytcaptions.sentence_cues(s["sentences"], wt)
