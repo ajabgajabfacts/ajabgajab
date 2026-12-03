@@ -1214,5 +1214,69 @@
   "angle": "The United States military issued playing cards depicting most-wanted Iraqi officials.",
   "score": 8,
   "added": "2026-12-02"
+ },
+ {
+  "key": "eddie_gaedel",
+  "lang": "en",
+  "kind": "sport",
+  "wiki": [
+   "Eddie Gaedel"
+  ],
+  "art": [
+   "Eddie Gaedel",
+   "Eddie Gaedel St. Louis Browns",
+   "Eddie Gaedel"
+  ],
+  "angle": "Standing at 3 feet 7 inches, Eddie Gaedel became the shortest player in Major League Baseball history in 1951.",
+  "score": 9,
+  "added": "2026-12-03"
+ },
+ {
+  "key": "republic_xf_84h_thunderscreech",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "Republic XF-84H Thunderscreech"
+  ],
+  "art": [
+   "Republic XF-84H Thunderscreech",
+   "XF-84H",
+   "Republic XF-84H Thunderscreech"
+  ],
+  "angle": "The experimental XF-84H aircraft was so loud its propeller produced continuous sonic booms that nauseated ground crews.",
+  "score": 9,
+  "added": "2026-12-03"
+ },
+ {
+  "key": "ig_nobel_prize",
+  "lang": "en",
+  "kind": "science",
+  "wiki": [
+   "Ig Nobel Prize"
+  ],
+  "art": [
+   "Ig Nobel Prize",
+   "Ig Nobel Prize ceremony",
+   "Ig Nobel Prize"
+  ],
+  "angle": "The Ig Nobel Prize honors unusual scientific achievements that make people laugh, then think.",
+  "score": 8,
+  "added": "2026-12-03"
+ },
+ {
+  "key": "military_chocolate_united_states",
+  "lang": "en",
+  "kind": "food",
+  "wiki": [
+   "Military chocolate (United States)"
+  ],
+  "art": [
+   "Ration D chocolate bar",
+   "US military chocolate ration",
+   "Military chocolate (United States)"
+  ],
+  "angle": "The US military formulated emergency ration chocolate to withstand heat and intentionally taste bad to prevent snacking.",
+  "score": 8,
+  "added": "2026-12-03"
  }
 ]
