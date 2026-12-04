@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "காசே இல்லாத பூசலார் கட்டிய கோயிலுக்கு சிவனே போனாராம் 🙏",
+  "hook_text": "காசில்லாமல் கோயில் கட்டிய பூசலார்",
+  "kicker": "பெரிய புராணம்",
+  "sentences": [
+   "பூசலார் கையில காசே இல்லாம சிவனுக்கு கோயில் கட்டினாரு.",
+   "பெரிய புராணப்படி, அவர் திருநின்றவூர்ல ஒரு ஏழை அர்ச்சகர்.",
+   "நல்ல நாள்ல முதல் கல்லு வெச்சு, மனசுக்குள்ளயே கோயிலைக் கட்டி முடிச்சாரு.",
+   "கும்பாபிஷேகத்துக்கும் நாள் குறிச்சாரு.",
+   "அதே நாள்ல, பல்லவ ராஜா காடவர்கோன் காஞ்சிபுரத்துல கட்டின பெரிய சிவன் கோயிலுக்கும் கும்பாபிஷேகம்.",
+   "ராஜா கனவுல சிவன் வந்து, நான் பூசலார் கோயிலுக்குப் போறேன், உன் விழாவைத் தள்ளி வைன்னாரு.",
+   "ராஜா திருநின்றவூர் வந்து பார்த்தா, அங்க கல் கோயிலே இல்ல.",
+   "பூசலார் சொன்னாரு, அந்தக் கோயில் என் இதயத்துக்குள்ள இருக்கு.",
+   "பின்னாடி பல்லவர்கள் அங்க அவருக்காகக் கட்டின கோயில் பேரே இருதயாலீஸ்வரர்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "மனசுக்குள்ளயே சிவனுக்கு கோயில் கட்டிய பூசலார் நாயனாரின் கதை.\nபல்லவ ராஜா வந்து பார்த்தப்போ என்ன கண்டார்?",
+  "hashtags": [
+   "பூசலார்",
+   "நாயன்மார்",
+   "திருநின்றவூர்",
+   "Shiva",
+   "PeriyaPuranam"
+  ],
+  "visuals": [
+   "Hridayaleeswarar Temple Thiruninravur",
+   "Kailasanathar Temple Kanchipuram",
+   "Pusalar Nayanar"
+  ],
+  "claims_en": [
+   "According to the Periya Puranam, Pusalar was a poor temple priest in Thiruninravur",
+   "He wanted to build a temple for Shiva but had no money",
+   "He laid the first stone on an auspicious day and completed a temple in his mind",
+   "He selected a day for the Kumbhabhishekam (consecration)",
+   "The Pallava king Kadavarkon had built a grand Shiva temple in Kanchipuram and chose the same day for its consecration",
+   "Shiva appeared in the king's dream and told him to postpone because He would go to Pusalar's temple consecration",
+   "The king came to Thiruninravur and could not find any stone temple",
+   "Pusalar revealed that the temple existed in his heart",
+   "The Hridayaleeswarar Temple was built in Thiruninravur by the Pallavas in honour of Pusalar"
+  ],
+  "scenes": [
+   "Extreme close-up of a poor eighth-century Tamil temple priest with shaven head, eyes closed in deep devotion, faint tears of joy, warm oil-lamp light on his face",
+   "Humble thatched house in an eighth-century Tamil village, the shaven-headed priest in a simple white dhoti carrying flowers to a small shrine, soft morning light",
+   "The priest seated cross-legged with folded hands and eyes closed, a translucent golden vision of a temple rising stone by stone above him, dreamy light",
+   "The priest looking at a palm-leaf almanac by lamplight, calm hopeful face, choosing an auspicious day, night interior",
+   "Grand Pallava-era sandstone Shiva temple in Kanchipuram decorated for consecration, a royal Pallava king in silk and gold watching proudly, bright daylight, wide shot",
+   "Pallava king asleep on a carved bed, a dignified luminous vision of Lord Shiva in traditional iconography with crescent moon and matted hair speaking to him, blue night light",
+   "The Pallava king with attendants standing in a dusty village street, looking around puzzled and astonished, no temple in sight, afternoon light",
+   "The poor priest standing at his simple doorway with a gentle smile, hand on his heart, the king listening in awe, warm golden light",
+   "Old stone Shiva temple in Thiruninravur with a small gopuram, devotees with folded hands, soft evening light, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-04T19:40",
+ "for_slot": "2026-12-05 slot 0"
+}

@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "18 படியை 18 தடவை ஏறிய பக்தர் தென்னங்கன்று நடுவது ஏன் 🙏",
+  "hook_text": "18 தடவை ஏறிய ஐயப்ப பக்தர்",
+  "kicker": "நம்பிக்கை",
+  "sentences": [
+   "பதினெட்டாம் படியை 18 தடவை ஏறின பக்தர் ஒரு தென்னங்கன்று நடணும்.",
+   "இந்தப் படி ஏற, இருமுடிக்கட்டோட 41 நாள் விரதம் இருக்கணும்.",
+   "ஒவ்வொரு படிக்கும் ஒரு அர்த்தம் உண்டு.",
+   "முதல் அஞ்சு படி கண், காது, மூக்கு, தோல், வாய்னு அஞ்சு புலன்கள்.",
+   "அடுத்த எட்டு படி காமம், கோபம், பொறாமை மாதிரி எட்டு உணர்ச்சிகள்.",
+   "அப்புறம் மூணு படி சத்வம், ரஜஸ், தமஸ், கடைசி ரெண்டு படி அறிவும் அறியாமையும்.",
+   "இதெல்லாம் தாண்டினவருக்குத்தான் ஐயப்ப தரிசனத்துக்கு தகுதின்னு நம்பிக்கை.",
+   "அப்படி 18 தடவை தாண்டி, தென்னங்கன்று நட்டவர் குருசாமி ஆகிடுறார்.",
+   "நீங்க இதுவரை எத்தனை தடவை அந்தப் படி ஏறியிருக்கீங்க?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "சபரிமலை பதினெட்டாம் படியின் ஒவ்வொரு படிக்கும் ஒரு அர்த்தம்.\n18 தடவை ஏறினவர் ஏன் குருசாமி ஆகிறார்?",
+  "hashtags": [
+   "பதினெட்டாம்படி",
+   "சபரிமலை",
+   "ஐயப்பன்",
+   "Sabarimala",
+   "Ayyappa"
+  ],
+  "visuals": [
+   "Pathinettampadi Sabarimala",
+   "Sabarimala 18 steps",
+   "Sabarimala temple"
+  ],
+  "claims_en": [
+   "A pilgrim who has climbed the Pathinettampadi 18 times needs to plant a young coconut tree at Sannidhanam",
+   "To climb these steps a pilgrim must carry an irumudikettu and undergo a 41-day vratam",
+   "Each step has a symbolic meaning",
+   "The first five steps represent the five senses: eye, ear, nose, skin and mouth",
+   "The next eight steps represent the Ashtaragas, including Kama (desire), Krodha (anger) and Asuya (jealousy)",
+   "The next three steps represent the three qualities Sathva, Rajas and Thamas; the final two steps represent Vidya (knowledge) and Avidya (ignorance)",
+   "It is believed that one who crosses all these steps becomes eligible for the darshan of Lord Ayyappa",
+   "One who has climbed 18 times and planted the coconut tree becomes a Guruswami"
+  ],
+  "scenes": [
+   "Extreme close-up of a grey-bearded Ayyappa pilgrim in black dress with an irumudi bundle on his head, eyes wet with devotion, golden temple lamplight on his face",
+   "Pilgrim in black dhoti with irumudi on his head, sandal paste on forehead, walking barefoot on a forest path toward Sabarimala hill, misty dawn",
+   "Wide view of the eighteen golden metal steps leading up to the Sabarimala temple, decorated with flowers and lamps, pilgrims at the bottom, night light",
+   "The pilgrim's bare feet stepping onto the first golden step, five small lamps glowing on the step edges, close low-angle shot",
+   "The pilgrim mid-way up the steps, determined calm face, crowd of black-clad devotees behind him chanting, warm lamplight",
+   "The pilgrim near the top of the eighteen steps, head bowed, three and then two lamps glowing above him, temple gold roof visible, soft light",
+   "The pilgrim with folded hands before the Sabarimala sanctum, serene image of Lord Ayyappa in traditional seated yogic posture, oil lamps",
+   "The elderly pilgrim kneeling and planting a young coconut sapling in the earth near the Sabarimala temple, other pilgrims watching respectfully, morning light",
+   "The pilgrim turning back to look down the eighteen golden steps with a gentle smile, crowd of devotees below, evening lamplight, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-04T19:40",
+ "for_slot": "2026-12-05 slot 2"
+}
