@@ -2425,5 +2425,31 @@
   "seconds": 36.5,
   "slot": 0,
   "edit": "v1"
+ },
+ {
+  "key": "vengamamba",
+  "lang": "te",
+  "date": "2026-12-04",
+  "status": "failed_check",
+  "why": "only 1 usable images"
+ },
+ {
+  "key": "pusalar_mind_temple",
+  "lang": "te",
+  "date": "2026-12-04",
+  "status": "failed_check",
+  "why": "festival story with only 3 usable images (need 6)"
+ },
+ {
+  "key": "sambandar_milk",
+  "lang": "te",
+  "date": "2026-12-04",
+  "utc": "07:07",
+  "status": "posted",
+  "video_id": "h5H5rOPA5Ug",
+  "title": "సంబంధర్ మూతిపై పాలు చూసి తండ్రి కోపడ్డాడు. తర్వాత ఏమైంది? 🙏",
+  "seconds": 27.6,
+  "slot": 1,
+  "edit": "v1"
  }
 ]
