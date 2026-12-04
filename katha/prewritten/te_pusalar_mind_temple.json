@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "పూసలార్ కట్టిన గుడి కోసం పల్లవ రాజునే ఆపిన శివుడు 🙏",
+  "hook_text": "పూసలార్ కోసం ఆగిన పల్లవ రాజు",
+  "kicker": "భక్తి గాథ",
+  "sentences": [
+   "పూసలార్ కట్టిన గుడి కోసం శివుడు పల్లవ రాజునే ఆగమన్నాడు.",
+   "తిరునిన్రవూరులో పూసలార్ అనే నిరుపేద శివభక్తుడు ఉండేవాడు.",
+   "శివుడికి గుడి కట్టాలని ఉన్నా, ఆయన దగ్గర చిల్లిగవ్వ లేదు.",
+   "దాంతో ప్రతి రాయిని ఊహిస్తూ, తన మనసులోనే గుడి కట్టేశాడు.",
+   "అటు కాంచీపురంలో పల్లవ రాజు కూడా ఒక గొప్ప గుడిని సిద్ధం చేశాడు.",
+   "కానీ శివుడు రాజు కలలో వచ్చి, తాను పూసలార్ గుడికే వెళ్తున్నానని చెప్పాడు.",
+   "తీరా రాజు అక్కడికి వెళ్లి చూస్తే, అసలు రాతి గుడే కనిపించలేదు.",
+   "మనసులోని భక్తి ముందు రాతి గుడులైనా చిన్నబోతాయా?"
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "మనసులోనే గుడి కట్టిన పూసలార్ కథ. శివుడు పల్లవ రాజుకు ఎందుకు ఎదురుచెప్పాడో తెలుసుకోండి.",
+  "hashtags": [
+   "Pusalar",
+   "LordShiva",
+   "TeluguBhakthi",
+   "Kailasanathar",
+   "TeluguShorts"
+  ],
+  "visuals": [
+   "Kailasanathar Temple Kanchipuram vimana",
+   "Pusalar Nayanar bronze sculpture Tamil Nadu",
+   "Hridayaleeswarar Temple Thiruninravur",
+   "Rajasimha Pallava inscription Kailasanathar"
+  ],
+  "claims_en": [
+   "Pusalar was a poor devotee and priest from Thiruninravur who wanted to build a temple for Shiva.",
+   "Having no money, Pusalar built a temple entirely in his mind, ritually laying stones in imagination.",
+   "The Pallava king Kadavarkon (Rajasimha) built a grand stone temple in Kanchipuram and fixed its consecration day.",
+   "Shiva appeared in the king's dream instructing him to postpone, as He was going to attend Pusalar's consecration in Thiruninravur.",
+   "The king traveled to Thiruninravur and discovered there was no physical stone temple."
+  ],
+  "scenes": [
+   "Extreme close-up of an ancient 8th-century Tamil Brahmin devotee's weathered face, eyes closed in deep ecstatic meditation, shaved head with sacred ash vibhuti on forehead, a tear of devotion rolling down cheek, warm temple lamplight illuminating his serene expression.",
+   "Medium shot of poor priest Pusalar in a simple white dhoti walking through the dusty ancient village of Thiruninravur, modest thatched huts in the background, palms pressed together reverently.",
+   "Pusalar sitting under a banyan tree, looking down at his empty calloused hands with deep longing, yearning to build a grand stone temple for Shiva.",
+   "Cinematic shot of Pusalar sitting cross-legged in deep dhyana meditation, with a glowing visionary stone temple forming spiritually above him in soft translucent golden light.",
+   "Wide shot of the opulent Pallava king Rajasimha in royal silk robes standing proudly before the massive newly-carved stone Kailasanathar temple in Kanchipuram.",
+   "Inside a royal bedchamber at night, the Pallava king asleep on a royal couch, receiving a glowing divine dream vision of Lord Shiva holding a trident.",
+   "The Pallava king arriving with royal guards on horseback in Thiruninravur, looking utterly bewildered at an empty rural landscape with no stone temple in sight.",
+   "The Pallava king bowing down respectfully with folded hands before the humble ascetic Pusalar sitting outside his modest dwelling, soft divine dusk sunlight falling across the scene."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-04T04:11+00:00",
+ "for_slot": "2026-12-04 slot 1"
+}

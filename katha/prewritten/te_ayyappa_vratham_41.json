@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "అయ్యప్ప భక్తులు అందరినీ దేవుడిగా ఎందుకు చూస్తారు? 🙏",
+  "hook_text": "ప్రతి మనిషిలో దేవుడిని చూడటం",
+  "kicker": "భక్తి మార్గం",
+  "sentences": [
+   "అయ్యప్ప భక్తుడు తన కళ్ళముందు ఉన్న ప్రతి మనిషిని దేవుడిలాగే చూస్తాడు.",
+   "శబరిమల యాత్రకు ముందు భక్తులు 41 రోజుల పాటు కఠినమైన మండల దీక్ష చేస్తారు.",
+   "మాల వేసినప్పటి నుండి నలుపు లేదా నీలం రంగు బట్టలే కట్టుకోవాలి.",
+   "జుట్టు, గోర్లు కత్తిరించుకోకుండా, కేవలం శాఖాహారమే తింటూ బ్రహ్మచర్యం పాటించాలి.",
+   "అసభ్య పదాలు వాడకూడదు, కోపాన్ని అదుపులో ఉంచుకుని రోజుకు రెండుసార్లు స్నానం చేయాలి.",
+   "చుట్టూ ఉన్న ప్రతి ప్రాణిలోనూ ఆ అయ్యప్పనే చూడటం ఈ వ్రతం ముఖ్య ఉద్దేశం.",
+   "మాల తీసే వరకు తనని తాను కూడా దేవుడిలా భావించే ఈ నిబద్ధత సాధ్యమేనా?"
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "అయ్యప్ప స్వామి మండల దీక్ష వెనుక ఉన్న కఠిన నియమాలు మరియు భక్తి విశేషాలు.",
+  "hashtags": [
+   "Sabarimala",
+   "AyyappaSwamy",
+   "MandalaDeeksha",
+   "TeluguDevotional",
+   "AyyappaSaranam"
+  ],
+  "visuals": [
+   "Extreme close-up of a Sabarimala pilgrim's face wearing a Rudraksha mala and sandalwood tilak on forehead",
+   "A group of pilgrims in traditional black and blue attire walking through a temple courtyard",
+   "Close-up of a devotee's hand holding Tulasi beads for prayer",
+   "An Ayyappa devotee sitting peacefully in a temple avoiding anger and focus on devotion",
+   "Pilgrims bathing at the Pamba River before the steep climb to Sabarimala",
+   "A devotee looking at another pilgrim and bowing with folded hands, seeing the divine in them",
+   "A low angle shot of a devotee looking at their own reflection in a temple pond with a serene expression"
+  ],
+  "claims_en": [
+   "Devotees see everything and everyone as Ayyappa during the pilgrimage.",
+   "The Sabarimala pilgrimage involves a 41-day austerity period known as Mandala.",
+   "Pilgrims wear only plain black or blue coloured traditional attire during the vow.",
+   "Devotees must allow hair and nails to grow without trimming and follow a lacto-vegetarian diet and celibacy.",
+   "The vow includes teetotalism, no profanity, controlling anger, and bathing twice a day.",
+   "The spiritual practice requires seeing everything around them as Ayyappa.",
+   "The 41-day vratham is a period of intense pious devotion and self-discipline."
+  ],
+  "scenes": [
+   "Extreme close-up of a middle-aged Telugu man's face, calm eyes, black sandalwood tilak on forehead, intense devotion, soft morning light.",
+   "A wide shot of several men in black and blue dhotis gathering in a village temple in Andhra Pradesh, holding traditional bundles on their heads.",
+   "Detail shot of black cotton cloth texture and a Rudraksha mala hanging around a devotee's neck.",
+   "An Ayyappa devotee with an untrimmed beard and long hair, sitting on a simple mat, eating a simple vegetarian meal from a leaf.",
+   "A devotee in a traditional temple setting, washing his face at a stone water tank, looking composed and disciplined.",
+   "The main character bowing to a stranger on a street, both wearing black clothes, depicting the rule of seeing Ayyappa in everyone.",
+   "The devotee standing before a temple mirror, looking at himself with a look of realization and spiritual peace, warm sunset lighting."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-04T04:18+00:00",
+ "for_slot": "2026-12-04 slot 3"
+}
