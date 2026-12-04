@@ -1,0 +1,65 @@
+{
+ "script": {
+  "title": "யானையோட சண்டை போட்ட சிலந்தி, சோழ ராஜாவா பொறந்து செய்தது 🚩",
+  "hook_text": "யானையோட மோதிய சிலந்தி",
+  "kicker": "ஐதீகம்",
+  "sentences": [
+   "திருவானைக்காவல்ல, சிவலிங்கத்துக்காக ஒரு சிலந்தி யானையோட மோதுச்சு.",
+   "ஐதீகப்படி, சண்டைக்கார ரெண்டு சிவகணங்கள் ஒருத்தரை ஒருத்தர் சபிச்சு யானையும் சிலந்தியுமா பொறந்தாங்க.",
+   "யானை தினமும் காவிரி தண்ணியால லிங்கத்துக்கு அபிஷேகம் பண்ணுச்சு.",
+   "சிலந்தி, காய்ந்த இலையும் வெயிலும் விழாம லிங்கத்து மேல வலை பின்னுச்சு.",
+   "யானை அதைத் தூசின்னு நினைச்சு, தினமும் கிழிச்சுது.",
+   "ஒருநாள் கோபத்துல சிலந்தி தும்பிக்கைக்குள்ள புகுந்து கடிக்க, ரெண்டுமே இறந்துச்சு.",
+   "ரெண்டோட பக்தியையும் பார்த்து சிவன் சாபத்தை நீக்கினார்.",
+   "யானையைக் கொன்ன பாவத்தால, சிலந்தி மறுபிறவியில கோச்செங்கட் சோழனா பொறந்து 70 கோயில் கட்டினார்.",
+   "பழைய பகையை மறக்காம, குட்டி யானைகூட நுழையாதபடி கருவறை வாசலை நாலடி உயரத்துல வச்சார்."
+  ],
+  "cta": "கீழே கமெண்ட் பண்ணுங்க",
+  "description": "திருவானைக்காவல் பேருக்குப் பின்னாடி ஒரு யானை, ஒரு சிலந்தி.\nஜம்புகேஸ்வரர் கருவறை வாசல் ஏன் நாலடி உயரம்?",
+  "hashtags": [
+   "திருவானைக்காவல்",
+   "ஜம்புகேஸ்வரர்",
+   "கோயில்யானை",
+   "Thiruvanaikaval",
+   "Jambukeswarar"
+  ],
+  "visuals": [
+   "Jambukeswarar Temple Thiruvanaikaval",
+   "Thiruvanaikaval temple elephant",
+   "Thiruvanaikaval gopuram"
+  ],
+  "claims_en": [
+   "According to legend, the elephant and the spider of the story were two Shivaganas, Malyavan and Pushpadanta, who always quarrelled.",
+   "They cursed each other, one to become an elephant and the other a spider on earth.",
+   "The legend is set at Thiruvanaikaval.",
+   "The elephant daily brought water from the river Cauvery and performed ablution to the lingam.",
+   "The spider built its web over the lingam to stop dry leaves and sunlight falling on it.",
+   "The elephant thought the web was dust and tore it, daily.",
+   "One day the angry spider crawled into the elephant's trunk and bit it; the elephant died and the spider died too.",
+   "Shiva, moved by the devotion of the two, relieved them from the curse.",
+   "For the sin of killing the elephant, the spider was born in its next birth as King Kochengot Chola.",
+   "Kochengot Chola built 70 temples.",
+   "Remembering his enmity with the elephant, he built the sanctum so that not even a small elephant can enter; the entrance is 1.2 metres (4 ft) high."
+  ],
+  "scenes": [
+   "Extreme close-up of a tiny spider on its silver web over a Shiva lingam, facing the huge dark eye and trunk of an elephant looming in, tense defiant mood, dappled forest light under a Jambu tree, illustrated style.",
+   "Two celestial attendants of Shiva in traditional South Indian divine attire quarrelling angrily on a misty Kailasa, each pointing a cursing hand at the other, glowing light around them, medium shot.",
+   "A devoted elephant carrying water in its trunk from the Cauvery river and pouring it gently over a small Shiva lingam beneath a Jambu tree, calm reverent face, morning light, medium wide shot.",
+   "A small spider patiently spinning a fine web like a canopy over a Shiva lingam, dry leaves caught on the web, sunlight blocked, soft green forest light, macro close-up.",
+   "The elephant frowning slightly and sweeping away the spider web with its trunk, thinking it is dust, spider watching from a branch, warm daylight, medium shot.",
+   "The furious tiny spider crawling toward the elephant's trunk tip, the elephant startled, dramatic dusk light under the Jambu tree, close-up, no injury shown.",
+   "Lord Shiva in traditional iconography with crescent moon and matted hair appearing in soft divine light beneath the Jambu tree, blessing with a raised hand, serene compassionate face, wide shot.",
+   "A young Chola king with sharp red-tinged eyes and a gold crown standing before rows of newly built stone temples, proud determined face, golden hour light, period-accurate attire, wide shot.",
+   "The same Chola king pointing at a very low, narrow sanctum doorway in a granite temple while a small elephant stands outside unable to enter, knowing half-smile, lamp light, medium shot."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-04T00:24+00:00",
+ "for_slot": "trend 2026-12-04"
+}

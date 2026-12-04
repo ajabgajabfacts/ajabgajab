@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "Princess Caraboo had a town fooled, until her portrait ran 😱",
+  "hook_text": "A princess nobody could understand",
+  "kicker": "True story",
+  "sentences": [
+   "Princess Caraboo spoke a language nobody in England understood.",
+   "In April 1817 she appeared in Almondsbury in exotic clothes, baffling the local magistrate.",
+   "Then a Portuguese sailor said he spoke her language.",
+   "A princess from the island of Javasu, he said, captured by pirates.",
+   "For ten weeks she was the local dignitaries' favourite.",
+   "A doctor declared that marks on her head were the work of oriental surgeons.",
+   "Then a boarding-house keeper recognised her newspaper portrait.",
+   "She was Mary Willcocks, a cobbler's daughter from Devon, and she had invented the language.",
+   "The magistrate's wife she fooled arranged her trip to Philadelphia."
+  ],
+  "cta": "Comment below",
+  "description": "In 1817 a mysterious princess from Javasu charmed an English town.\nThen someone recognised her face in the newspaper.",
+  "hashtags": [
+   "PrincessCaraboo",
+   "TrueStory",
+   "History",
+   "Hoax",
+   "Bristol"
+  ],
+  "visuals": [
+   "Princess Caraboo portrait",
+   "Almondsbury Gloucestershire",
+   "Knole Park Almondsbury"
+  ],
+  "claims_en": [
+   "Princess Caraboo spoke a language nobody could understand.",
+   "On 3 April 1817 she was met in Almondsbury, wearing exotic clothes and speaking an incomprehensible language.",
+   "The local county magistrate, Samuel Worrall, could not understand her.",
+   "A Portuguese sailor, Manuel Eynesso, said he spoke her language and translated her story.",
+   "According to him she was Princess Caraboo from the island of Javasu, captured by pirates, who jumped overboard and swam ashore.",
+   "For ten weeks she was a favourite of the local dignitaries.",
+   "A Dr Wilkinson stated that marks on the back of her head were the work of oriental surgeons.",
+   "A boarding-house keeper, Mrs Neale, recognised her from the picture in the Bristol Journal.",
+   "She was Mary Willcocks, a cobbler's daughter from Witheridge, Devon, who invented her language.",
+   "Mrs Worrall, the magistrate's wife, took pity on her and arranged for her to travel to Philadelphia."
+  ],
+  "scenes": [
+   "Extreme close-up of a young English woman in 1817 wearing an exotic turban and shawl, eyes wide and unreadable, a faint secretive confidence, soft overcast light, illustrated style.",
+   "The young woman in exotic Regency-era costume standing in a village lane in Gloucestershire in 1817 while a puzzled magistrate in a dark coat and cravat frowns at her, cottages behind, grey spring light, medium shot.",
+   "A weathered Portuguese sailor in a 19th-century pea coat leaning in to speak to the young woman, villagers watching in surprise, inn interior with candle light, medium shot.",
+   "The Portuguese sailor gesturing as he tells the story, the young woman beside him in exotic dress, a candlelit inn room, imagined pirate ship painted on a wall map behind them, medium shot.",
+   "The young woman in exotic dress seated as the guest of honour at a Georgian country-house dinner, elegant Regency ladies and gentlemen admiring her, warm candle light, wide shot.",
+   "A Regency-era doctor with spectacles examining the back of the young woman's head with great seriousness, books of alphabets open on a table, candle light, close-up.",
+   "A sharp-eyed boarding-house keeper in a bonnet holding up an 1817 newspaper with an engraved portrait, gasping in recognition, kitchen window light, medium close-up.",
+   "The young woman without her turban, in a plain servant's dress, looking down as the gentry stare at her in shock, drawing-room setting, cold daylight, medium shot.",
+   "Mrs Worrall, a kindly Regency lady, handing travel papers to the young woman on a Bristol dock beside a tall sailing ship bound for America, morning mist, wide shot."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-04T00:24+00:00",
+ "for_slot": "trend 2026-12-04"
+}

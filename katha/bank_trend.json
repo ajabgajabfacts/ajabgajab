@@ -1091,5 +1091,42 @@
    "score": 8
   },
   "added": "2026-12-03"
+ },
+ {
+  "key": "tr_thiruvanaikaval_spider",
+  "lang": "ta",
+  "kind": "myth",
+  "wiki": [
+   "Jambukeswarar Temple, Thiruvanaikaval"
+  ],
+  "art": [
+   "Jambukeswarar Temple Thiruvanaikaval",
+   "Thiruvanaikaval temple elephant",
+   "Thiruvanaikaval gopuram"
+  ],
+  "angle": "a spider and an elephant fought over worshipping the same Shiva lingam at Thiruvanaikaval; the spider, reborn as King Kochengat Chola, built the sanctum door only 4 ft high so no elephant could ever enter",
+  "trend": {
+   "why": "Tamil feed is pushing temple-elephant Shorts this week; this is the legend of why Thiruvanaikaval is 'the holy elephant forest'",
+   "signals": [
+    "competitor: Dinamalar District News 337,730 in 59 h, x303.7 (temple elephant Akila welcoming devotees)",
+    "ta.wikipedia top-30 has Thiruvidaimarudur temple (223): Shiva-temple legends drawing reads"
+   ],
+   "until": "2026-12-07",
+   "score": 8
+  },
+  "added": "2026-12-04"
+ },
+ {
+  "key": "princess_caraboo",
+  "lang": "en",
+  "trend": {
+   "why": "impostor-princess story is an outlier in the English true-story Shorts feed right now",
+   "signals": [
+    "competitor: corrector 'The Fake Princess Who Fooled England' 28,089 in 43 h, x14.9"
+   ],
+   "until": "2026-12-07",
+   "score": 7
+  },
+  "added": "2026-12-04"
  }
 ]
