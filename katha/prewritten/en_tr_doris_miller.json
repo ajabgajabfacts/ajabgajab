@@ -1,0 +1,65 @@
+{
+ "script": {
+  "title": "Doris Miller fired a gun he'd never used at Pearl Harbor 🔥",
+  "hook_text": "A mess attendant grabs a gun",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Doris Miller went from serving breakfast to firing a machine gun.",
+   "On December 7, 1941, at Pearl Harbor, he was a mess attendant on USS West Virginia.",
+   "Torpedoes hit, and his battle station was already destroyed.",
+   "So he carried wounded men, even the captain.",
+   "Then an officer ordered him to help load two unmanned machine guns.",
+   "Miller had never been trained to use one.",
+   "When another officer glanced back, Miller was already firing.",
+   "He kept shooting until the ammunition ran out.",
+   "Admiral Chester Nimitz later gave him the Navy Cross, the first ever for a Black sailor."
+  ],
+  "cta": "Comment below",
+  "description": "85 years ago at Pearl Harbor, a mess attendant took over a machine gun.\nHe had never been trained to fire it.",
+  "hashtags": [
+   "PearlHarbor",
+   "DorisMiller",
+   "PearlHarbor85",
+   "TrueStory",
+   "History"
+  ],
+  "visuals": [
+   "Doris Miller",
+   "USS West Virginia Pearl Harbor",
+   "Doris Miller Navy Cross Nimitz"
+  ],
+  "claims_en": [
+   "Doris Miller served breakfast mess on December 7, 1941, before the attack",
+   "Miller operated an anti-aircraft machine gun during the attack on Pearl Harbor",
+   "He was a mess attendant aboard the battleship USS West Virginia",
+   "A torpedo had destroyed his battle station, an anti-aircraft battery magazine",
+   "He was assigned to help carry wounded sailors and helped carry the ship's captain, Mervyn Bennion",
+   "Lieutenant Frederic H. White ordered Miller to help load the unmanned number 1 and number 2 Browning .50 caliber anti-aircraft machine guns",
+   "Miller was not familiar with the weapon and had no prior training in gunnery",
+   "Ensign Victor Delano's attention was diverted, and when he looked again Miller was firing one of the machine guns",
+   "Miller fired the machine gun until he ran out of ammunition",
+   "Miller received the Navy Cross from Admiral Chester Nimitz",
+   "Miller was the first Black recipient of the Navy Cross"
+  ],
+  "scenes": [
+   "Extreme close-up of a young Black US Navy sailor's face in 1941 white mess attendant uniform, eyes wide with shock and resolve, black smoke and orange fire glow behind him, dawn light",
+   "1941 battleship USS West Virginia moored at Pearl Harbor, Hawaii, early Sunday morning, palm trees and green hills, Japanese planes appearing in the sky, wide shot",
+   "Tall young Black sailor running along a battleship deck toward a wrecked steel compartment, smoke and water spray, alarmed face, harsh morning light",
+   "Two sailors carrying an injured officer on a cot across a smoky battleship deck, determined faces, no visible injuries, grey smoke, side view",
+   "Navy lieutenant in 1941 khaki uniform shouting an order and pointing at two unmanned anti-aircraft machine guns on a battleship, sailor turning toward him, smoky sky",
+   "Young Black sailor staring at an unfamiliar heavy .50 caliber machine gun on a ship's deck, hesitant, hands hovering over it, medium close-up",
+   "Ensign turning his head in surprise to see a sailor gripping and firing a deck machine gun at planes overhead, smoke and fire behind, dynamic angle",
+   "Sailor firing an anti-aircraft machine gun upward through oily smoke, empty ammunition boxes at his feet, gritted teeth, low angle",
+   "1942 ceremony on the deck of a ship, Admiral Nimitz in white uniform pinning a medal on a tall Black sailor in dress whites, proud solemn faces, bright sunlight"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-05T00:55Z",
+ "for_slot": "trend 2026-12-06"
+}

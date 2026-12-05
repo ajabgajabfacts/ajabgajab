@@ -1128,5 +1128,53 @@
    "score": 7
   },
   "added": "2026-12-04"
+ },
+ {
+  "key": "tr_doris_miller",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Doris Miller"
+  ],
+  "art": [
+   "Doris Miller",
+   "USS West Virginia Pearl Harbor",
+   "Doris Miller Navy Cross Nimitz"
+  ],
+  "angle": "a ship's cook with no gunnery training manned an anti-aircraft machine gun during the Pearl Harbor attack and became the first Black American awarded the Navy Cross",
+  "trend": {
+   "why": "85th anniversary of Pearl Harbor on Dec 7; US commemorations run Dec 6-8",
+   "signals": [
+    "NPS: 85th Anniversary Commemoration, Pearl Harbor National Memorial, Dec 7 2026",
+    "Star-Advertiser: USS Utah sunset ceremony Dec 6",
+    "National WWII Museum 85th anniversary events Dec 5-7"
+   ],
+   "until": "2026-12-07",
+   "score": 8
+  },
+  "added": "2026-12-06"
+ },
+ {
+  "key": "tr_prairie_madness",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Prairie madness"
+  ],
+  "art": [
+   "Great Plains sod house 19th century",
+   "homesteaders Nebraska sod house",
+   "prairie wind grass Great Plains"
+  ],
+  "angle": "19th-century settlers on the Great Plains were driven to depression, violence and even suicide by isolation and the endless wind, a condition called prairie madness",
+  "trend": {
+   "why": "en.wikipedia most-read #3 yesterday, new in the top 100",
+   "signals": [
+    "en.wikipedia #3 Prairie madness 352,365 views (new)"
+   ],
+   "until": "2026-12-07",
+   "score": 7
+  },
+  "added": "2026-12-05"
  }
 ]
