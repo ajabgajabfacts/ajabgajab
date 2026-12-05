@@ -1278,5 +1278,69 @@
   "angle": "The US military formulated emergency ration chocolate to withstand heat and intentionally taste bad to prevent snacking.",
   "score": 8,
   "added": "2026-12-03"
+ },
+ {
+  "key": "toilet_god",
+  "lang": "en",
+  "kind": "folk",
+  "wiki": [
+   "Toilet god"
+  ],
+  "art": [
+   "Cloacina statue Rome",
+   "Japanese toilet god shrine",
+   "Toilet god"
+  ],
+  "angle": "Ancient cultures worshipped dedicated deities of latrines to guard users against demons and promote bodily health.",
+  "score": 8,
+  "added": "2026-12-05"
+ },
+ {
+  "key": "rat_king",
+  "lang": "en",
+  "kind": "animal",
+  "wiki": [
+   "Rat king"
+  ],
+  "art": [
+   "Rat king specimen Mauritianum",
+   "Rat king museum specimen",
+   "Rat king"
+  ],
+  "angle": "Dozens of living rats can become permanently tangled by their tails into a single conjoined mass.",
+  "score": 8,
+  "added": "2026-12-05"
+ },
+ {
+  "key": "webcam",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "Webcam"
+  ],
+  "art": [
+   "Trojan Room coffee pot",
+   "First webcam Cambridge",
+   "Webcam"
+  ],
+  "angle": "Computer scientists invented the world's first webcam purely to monitor whether a laboratory coffee pot was empty.",
+  "score": 8,
+  "added": "2026-12-05"
+ },
+ {
+  "key": "hachik",
+  "lang": "en",
+  "kind": "animal",
+  "wiki": [
+   "Hachikō"
+  ],
+  "art": [
+   "Hachiko Shibuya station 1935",
+   "Hachiko dog photo",
+   "Hachikō"
+  ],
+  "angle": "An Akita dog waited daily at a Tokyo railway station for nine years after his owner died.",
+  "score": 8,
+  "added": "2026-12-05"
  }
 ]
