@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "శబరిమల పదునెట్టాంబడిపై భక్తుడు కొబ్బరి మొక్క ఎందుకు నాటాలి? 🙏",
+  "hook_text": "పదునెట్టాంబడి ఎక్కడం ఎందుకు అంత కష్టం?",
+  "kicker": "ఆధ్యాత్మిక రహస్యం",
+  "sentences": [
+   "ఇరుముడి మోసే భక్తుడు శబరిమల పదునెట్టాంబడి ఎక్కడం అంత సులువు కాదు.",
+   "నలభై ఒక్క రోజుల దీక్షతో, పంచలోహాల ఈ పద్దెనిమిది మెట్లను అధిగమించాలి.",
+   "మొదటి ఐదు మెట్లు పంచేంద్రియాలను అదుపు చేయమని చెబుతాయి.",
+   "తర్వాతి ఎనిమిది మెట్లు కామక్రోధాల వంటి అష్టరాగాలను వదిలించుకోమంటాయి.",
+   "ఆపై మూడు మెట్లు సత్వ, రజో, తమో గుణాలను దాటమంటాయి.",
+   "చివరి రెండు మెట్లు విద్య, అవిద్యలను దాటిస్తేనే అయ్యప్ప దర్శనం లభిస్తుంది.",
+   "ఈ మెట్లను పద్దెనిమిది సార్లు ఎక్కిన భక్తుడు కొబ్బరి మొక్క నాటి గురుస్వామి అవుతాడు."
+  ],
+  "cta": "మీ అభిప్రాయం చెప్పండి",
+  "description": "శబరిమల పదునెట్టాంబడిలోని పద్దెనిమిది మెట్ల అంతరార్థం ఏమిటి? భక్తుడు గురుస్వామిగా ఎలా మారతాడో తెలుసుకోండి.",
+  "hashtags": [
+   "sabarimala",
+   "ayyappa",
+   "pathinettampadi",
+   "telugushorts",
+   "devotional"
+  ],
+  "visuals": [
+   "Pathinettampadi Sabarimala",
+   "Sabarimala temple 18 steps",
+   "Sabarimala Sannidhanam",
+   "Irumudikettu pilgrim Sabarimala"
+  ],
+  "claims_en": [
+   "Pilgrims must undergo a 41-day vratam and carry an irumudikettu to climb Pathinettampadi.",
+   "The 18 steps of Sabarimala were covered in Panchaloha in 1985.",
+   "The first five steps symbolize the five human senses (Panchendriyas).",
+   "The next eight steps represent the eight passions (Ashtaragas).",
+   "The next three steps represent the three qualities (Thrigunas).",
+   "The final two steps represent Vidya and Avidya, crossing which purifies the pilgrim for Ayyappa darshan.",
+   "A pilgrim who climbs the 18 steps 18 times plants a coconut sapling and becomes a Guruswami."
+  ],
+  "scenes": [
+   "Extreme close-up of a determined young male Ayyappa devotee with sandalwood paste on his forehead, glistening with sweat under golden temple light, eyes focused intently forward, wearing black devotional attire.",
+   "Medium shot of the devotee carrying an irumudikettu on his head, standing reverently at the base of the gleaming panchaloha-covered 18 steps of Sabarimala temple, soft morning mist.",
+   "Low-angle shot focusing on the devotee bare feet stepping on the first five golden-bronze metal steps, symbolic ethereal mist swirling, representing control over the senses.",
+   "Dynamic mid-shot of the devotee ascending the next tier of steps, looking upward with devotion and disciplined focus, traditional temple lamps glowing warmly along the balustrade.",
+   "Side-profile of the devotee continuing the climb up the middle steps, sacred atmosphere of Sabarimala Sannidhanam in the backdrop, flickering oil lamps illuminating the brass steps.",
+   "Wide shot of the devotee reaching the top two steps before the sanctum sanctorum of Lord Ayyappa, surrounded by divine golden temple light and incense smoke.",
+   "Medium shot of a seasoned Guruswami pilgrim in traditional black attire gently planting a tender young green coconut sapling into the soil at Sannidhanam, gentle smile and deep reverence on his weathered face."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-05T11:52+00:00",
+ "for_slot": "2026-12-05 slot 3"
+}

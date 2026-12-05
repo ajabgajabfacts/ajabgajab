@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "நந்தனார் வெளியே நின்றார், திருப்புன்கூர் நந்தி நகர்ந்தது ஏன் 🙏",
+  "hook_text": "விலகி நின்ற திருப்புன்கூர் கல் நந்தி",
+  "kicker": "புராண வரலாறு",
+  "sentences": [
+   "ஒரு ஏழை பக்தனுக்காகத் திருப்புன்கூர் கோவிலில் இருந்த பெரிய கல் நந்தி நகர்ந்தது.",
+   "தோல் கருவிகள் செய்யும் நந்தனார், சிவபெருமானின் தீவிர பக்தராக இருந்தார்.",
+   "அக்கால வழக்கப்படி, நந்தனாரால் கோவிலுக்குள் நுழைய முடியாமல் வாசலிலேயே நிற்க வேண்டியிருந்தது.",
+   "திருப்புன்கூர் சிவலோகநாதர் கோவிலில் நின்று பார்க்க முயன்றபோது, எதிரே இருந்த பெரிய நந்தி மறைத்தது.",
+   "கருவறையில் இருக்கும் சிவனைப் பார்க்க முடியாமல் வெளியே நின்றே சிவபெருமானைப் போற்றிப் பாடினார்.",
+   "புராணப்படி, நந்தனாருக்குக் காட்சி தர சிவன் ஆணையிட, அந்த நந்தி சற்று விலகி அமர்ந்தது.",
+   "இன்றும் திருப்புன்கூர் கோவிலில் நந்தி விலகிய நிலையிலேயே இருப்பதை நீங்கள் பார்த்திருக்கிறீர்களா?"
+  ],
+  "cta": "கருத்தைப் பகிருங்கள்",
+  "description": "திருப்புன்கூர் சிவலோகநாதர் கோவிலில் நந்தனாருக்காக நந்தி விலகிய வரலாறு.\nஇன்றும் அக்கோவிலில் நந்தி விலகிய நிலையிலேயே காட்சியளிக்கிறது.",
+  "hashtags": [
+   "Nandanar",
+   "Tirupunkur",
+   "Nandi",
+   "TamilHistory",
+   "Nayanars"
+  ],
+  "visuals": [
+   "Tirupunkur Sivalokanathar Temple stone Nandi off centre",
+   "Nandanar shrine Sivalokanathar Temple Tirupunkur",
+   "Tirupunkur temple tank Nandanar tirtha",
+   "Periya Puranam Nayanars sculptures Tamil Nadu"
+  ],
+  "claims_en": [
+   "At Tirupunkur temple, a giant stone Nandi moved for a poor devotee.",
+   "Nandanar was a leather maker crafting drums and a devout devotee of Shiva.",
+   "Dalits were barred from temple entry during his time, forcing him to stand outside.",
+   "At Tirupunkur Sivalokanathar Temple, a huge stone Nandi blocked his view of Shiva.",
+   "Unable to see Shiva in the sanctum, Nandanar stood outside and sang praises of Shiva.",
+   "According to legend, Shiva ordered Nandi to move aside so Nandanar could view him.",
+   "To this day at Tirupunkur temple, the stone Nandi remains in that moved position."
+  ],
+  "scenes": [
+   "Extreme close-up of the Tamil devotee Nandanar's face at the peak of longing and reverence, rustic simple attire, warm divine glow reflecting on ancient stone temple walls in the background.",
+   "Nandanar working diligently in his humble village settlement, crafting traditional leather drums with quiet focus and spiritual devotion.",
+   "Wide shot of Nandanar standing outside the exterior stone gateway of an ancient Tamil Shiva temple, looking respectfully inward with folded hands.",
+   "Eye-level shot looking past Nandanar standing outside Tirupunkur Sivalokanathar Temple, where a massive ancient stone bull Nandi directly blocks the view toward the inner sanctum.",
+   "Medium shot of Nandanar standing outside the temple perimeter, singing hymns of praise with hands raised in adoration and profound devotion.",
+   "Dramatic interior view of the temple hall where the colossal stone sculpture of Nandi shifts slightly aside to reveal an unobstructed view of the sacred Shiva shrine.",
+   "Historical view of the ancient stone Nandi at Tirupunkur temple clearly resting off-centre, opening a direct view to the sanctum."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-05T11:53+00:00",
+ "for_slot": "2026-12-06 slot 0"
+}

@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "சபரிமலையில் 18 முறை ஏறிய பக்தர் நட்ட மரம் எது தெரியுமா 🙏",
+  "hook_text": "18 முறை ஏறிய பக்தர் நட்ட மரம்",
+  "kicker": "சபரிமலை உண்மை",
+  "sentences": [
+   "பதினெட்டு முறை சபரிமலை ஏறிய ஒரு பக்தர் சன்னிதானத்தில் தென்னங்கன்று நடுகிறார்.",
+   "நாற்பத்தொரு நாள் விரதம் இருந்து இருமுடிகட்டி வரும் பக்தரே இந்த படியை மிதிக்கிறார்.",
+   "அவர் தாண்டும் முதல் ஐந்து படிகள் மனிதனின் ஐந்து இந்திரியங்கள்.",
+   "அடுத்த எட்டு படிகள் காமம், குரோதம் போன்ற எட்டு ஆசைகளைக் குறிக்கின்றன.",
+   "அதற்கு அடுத்த மூன்று படிகள் சத்துவ, ரஜஸ், தமஸ் என்ற முக்குணங்கள்.",
+   "கடைசி இரண்டு படிகள் வித்தையும் அவித்தையும் ஆகும்.",
+   "இப்படி ஏறி மரம் நட்டவரே இறுதியில் குருசுவாமி ஆகிறார்.",
+   "இந்த பதினெட்டு படிகளையும் கடக்கும் பக்தரே ஐயப்பனைத் தரிசிக்கும் தகுதியைப் பெறுகிறார்."
+  ],
+  "cta": "கருத்தைப் பகிருங்கள்",
+  "description": "சபரிமலை பதினெட்டாம் படியின் தத்துவார்த்த அர்த்தங்கள்.\nபதினெட்டு படிகளைக் கடந்து ஐயப்பனை தரிசிப்பதன் பெருமை.",
+  "hashtags": [
+   "Sabarimala",
+   "Pathinettampadi",
+   "Ayyappa",
+   "TamilDevotional",
+   "SpiritualTamil"
+  ],
+  "visuals": [
+   "Sabarimala Pathinettampadi steps Kerala",
+   "Sabarimala Sannidhanam temple aerial view",
+   "Ayyappa devotee carrying Irumudikettu Sabarimala"
+  ],
+  "claims_en": [
+   "A pilgrim who has climbed the Sabarimala Pathinettampadi 18 times plants a young coconut tree at Sannidhanam.",
+   "Only a pilgrim observing a 41-day vratam and carrying an irumudikettu can step on these stairs.",
+   "The first five steps represent the Panchendriyas, the five human senses.",
+   "The next eight steps represent the Ashtaragas or human passions.",
+   "The next three steps symbolize the Thrigunas: Sathva, Rajas, and Thamas.",
+   "The final two steps indicate Vidya (knowledge) and Avidya (ignorance).",
+   "A pilgrim who completes climbing the steps 18 times and plants the tree becomes a Guruswami.",
+   "Crossing all eighteen steps purifies the devotee and grants eligibility for Lord Ayyappa's darshan."
+  ],
+  "scenes": [
+   "Extreme close-up of a devout elderly pilgrim's face, eyes filled with reverence and deep emotion, holding a green coconut sapling against his chest at Sabarimala Sannidhanam under golden morning sunlight.",
+   "Medium shot of a barefoot devotee dressed in traditional black attire carrying an irumudikettu bundle on his head, stepping carefully onto the golden panchaloha steps of Pathinettampadi.",
+   "Close-up of the devotee's bare feet gently stepping over the first five metal-clad steps, warm temple oil lamps illuminating the edges.",
+   "Low angle perspective looking up the staircase, devotee ascending through the middle eight steps representing passions, glowing ceremonial lamps beside each step.",
+   "Medium close-up of the devotee crossing the next three steps, solemn determined expression, traditional architecture in the soft background.",
+   "Close-up of the pilgrim's feet reaching the final two upper steps leading directly toward the Thirumuttam sanctuary entrance.",
+   "Wide shot of the pilgrim respectfully planting a young coconut sapling in the sacred soil near Sannidhanam, revered as a Guruswami.",
+   "Warm atmospheric shot of the illuminated sanctum of Lord Ayyappa, glowing oil lamps reflecting across the divine courtyard as purified pilgrims arrive for darshan."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-05T11:51+00:00",
+ "for_slot": "2026-12-05 slot 2"
+}

@@ -1,0 +1,56 @@
+{
+ "script": {
+  "title": "పాము కాటు వేసిన వ్యక్తి అర్ధరాత్రి గుడి గంట కొట్టాడు 🙏",
+  "hook_text": "పాము కాటు బాధితుడి కోసం తెరిచే గుడి",
+  "kicker": "నిజమైన ఆచారం",
+  "sentences": [
+   "అర్ధరాత్రి పాము కాటు వేసిన బాధితుడు అచ్చన్‌కోవిల్ గుడి గంట మోగించాడు.",
+   "కేరళలోని ఈ శాస్తా ఆలయం రాత్రి పూజ ముగిసినా బాధితుల కోసం సిద్ధంగా ఉంటుంది.",
+   "గంట మోగగానే పూజారులు వెంటనే తలుపులు తెరిచి బాధితుడికి సాయం అందిస్తారు.",
+   "ఇక్కడి శాస్తాను భక్తులు మహా వైద్యుడిగా భావిస్తారు.",
+   "విగ్రహం కుడిచేతిలో ఉండే గంధం, తీర్థాన్ని ఔషధ ప్రసాదంగా ఇస్తారు.",
+   "అడవి మూలికల మందు ఇచ్చి, విష తీవ్రతను బట్టి కొన్నాళ్లు అక్కడే ఉంచుతారు.",
+   "గుడి తలుపులు అర్ధరాత్రి కూడా ఒక ప్రాణం కోసమే తెరుచుకుంటాయి."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "కేరళలోని అచ్చన్‌కోవిల్ శాస్తా ఆలయం పాము కాటు బాధితుల కోసం అర్ధరాత్రి కూడా తెరుస్తారు. స్వామి కుడిచేతి గంధం, మూలికలతో చికిత్స చేస్తారు.",
+  "hashtags": [
+   "Achankovil",
+   "SasthaTemple",
+   "KeralaTemples",
+   "తెలుగుభక్తి",
+   "SpiritualTelugu"
+  ],
+  "visuals": [
+   "Achankovil Sastha Temple sanctum",
+   "Achankovil temple bell",
+   "Kerala temple wooden entrance night"
+  ],
+  "claims_en": [
+   "Achankovil Sastha Temple in Kerala opens even at night after evening puja for snakebite victims.",
+   "A person bitten by a snake can ring the temple bell at night for help.",
+   "Priests open the doors and assist snakebite victims.",
+   "The deity Shasta is revered by devotees as Maha Vaidya (great physician).",
+   "Sandalwood paste and holy water from Shasta's right palm are given as prasadam.",
+   "Herbal medicines from the forest are administered, and victims stay for a few days depending on poison severity."
+  ],
+  "scenes": [
+   "Extreme close-up of a terrified Indian villager's sweat-drenched face at night, eyes wide in distress, reaching out to pull a heavy brass temple bell rope.",
+   "Wide cinematic shot of the traditional wooden Kerala architecture of Achankovil Sastha Temple at midnight, surrounded by dense trees with oil lamps flickering.",
+   "Temple priests in traditional mundu opening the heavy carved temple doors at night to welcome the injured person, warm lamp glow spilling outward.",
+   "Medium shot of the stone idol of Lord Shasta inside the sanctum, adorned with sacred ornaments and surrounded by brass lamps in traditional Kerala style.",
+   "Close-up of the sculpted right hand of deity Shasta holding fragrant sandalwood paste and sacred water.",
+   "A temple priest offering herbal remedies and applying sandalwood paste to the resting villager inside a traditional pillared courtyard.",
+   "Atmospheric wide shot of the temple's open wooden gates glowing warmly against the pitch-black night forest."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-05T11:54+00:00",
+ "for_slot": "2026-12-06 slot 3"
+}
