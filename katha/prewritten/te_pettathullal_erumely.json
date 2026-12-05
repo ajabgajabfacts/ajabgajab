@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "మాలికాపురత్తమ్మకు అయ్యప్ప పెట్టిన ఆ ఒక్క షరతు ఏమిటి 🙏",
+  "hook_text": "కన్నె స్వామి చేతిలో చెక్క బాణం",
+  "kicker": "ఐతిహ్యం",
+  "sentences": [
+   "ఎరుమేలిలో మొదటిసారి వచ్చిన కన్నె స్వామి, చెక్క బాణం పట్టుకుని నాట్యం చేస్తాడు.",
+   "అది పేట్టతుళ్ళల్, మహిషిని అయ్యప్ప సంహరించిన ఆనందాన్ని చూపే ఆట.",
+   "భక్తులు ముఖానికి రంగులు, బొగ్గు పూసుకుని, బాణాలు, చెక్క గదలతో ఆడతారు.",
+   "అప్పుడు ఆకాశంలో ఒక గద్ద తిరుగుతుంది, గరుడుడి మీద విష్ణువే చూడటానికి వచ్చాడని నమ్మకం.",
+   "కన్నె స్వామి ఆ బాణాన్ని సన్నిధానానికి ముందు శరంకుత్తి దగ్గర వదిలేస్తాడు.",
+   "ఎందుకు?",
+   "ఐతిహ్యం ప్రకారం, ఒక్క కన్నె స్వామి కూడా రాని రోజే మాలికాపురత్తమ్మను పెళ్లాడతానని అయ్యప్ప మాట ఇచ్చాడు.",
+   "అక్కడ కుప్పలుగా పడిన బాణాలు, ఆమె తీరని ఎదురుచూపుకు గుర్తు."
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "ఎరుమేలి పేట్టతుళ్ళల్‌లో కన్నె స్వాములు పట్టుకునే చెక్క బాణం కథ.\nశరంకుత్తిలో ఆ బాణాలు ఎందుకు వదులుతారో చూడండి.",
+  "hashtags": [
+   "అయ్యప్ప",
+   "శబరిమల",
+   "Pettathullal",
+   "Erumely",
+   "Sabarimala"
+  ],
+  "visuals": [
+   "Erumely Petta Thullal",
+   "Erumely Sree Dharmasastha Temple",
+   "Sabarimala pilgrims"
+  ],
+  "claims_en": [
+   "At Erumely, first-timers to Sabarimala (Kanni Ayyappas) must take part in the thullal holding a wooden arrow.",
+   "Pettathullal depicts the joy of people over the slaying of Mahishi by Ayyappa.",
+   "Pilgrims smear their bodies and faces with colours and charcoal and carry arrows and wooden maces.",
+   "A sacred eagle flies around in the sky before the Ambalappuzha thullal; it is believed Vishnu himself arrives on Garuda to witness it.",
+   "First-time pilgrims from Erumeli symbolically abandon their ritual arrows at Saramkuthi before proceeding to Sannidhanam.",
+   "According to a belief, Ayyappa promised to marry Malikapurathamma only when no first-time pilgrim undertakes the Sabarimala pilgrimage.",
+   "The multitude of arrows left at Saramkuthi symbolizes her eternal wait."
+  ],
+  "scenes": [
+   "Extreme close-up of a young first-time pilgrim's face smeared with bright colours and charcoal, eyes shining with fervour, gripping a small wooden arrow, festival crowd blurred behind, warm afternoon sun.",
+   "Lord Ayyappan in traditional iconography, dignified and fully clothed, standing victorious with a bow in a forest clearing, crowds of joyful devotees dancing in the foreground, golden light.",
+   "Medium shot of pilgrims in black dhotis with painted faces dancing with arrows and wooden maces to drums in a Kerala temple street, motion and joy, bright daylight.",
+   "Low-angle shot of a lone brahminy kite circling in a clear blue sky above the dancing crowd, faces turned upward in wonder, faint divine glow of Garuda in the clouds.",
+   "A first-time pilgrim placing his wooden arrow on a huge heap of arrows beside a forest path near Sabarimala, respectful expression, soft misty light.",
+   "Close-up of the pilgrim pausing, looking back at the heap of arrows with a puzzled, thoughtful face, forest shade.",
+   "Goddess Malikapurathamma in traditional iconography, dignified and fully clothed, standing with hopeful eyes before young Ayyappan in a serene forest shrine, oil lamp glow.",
+   "Wide shot of thousands of small wooden arrows piled under tall trees at dusk, a gentle warm light falling on them, quiet and wistful mood."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-05T19:45+00:00",
+ "for_slot": "2026-12-06 slot 3"
+}

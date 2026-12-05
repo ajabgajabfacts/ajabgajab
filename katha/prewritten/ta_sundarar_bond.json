@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "கல்யாண நாள்ல சுந்தரரை அடிமைன்னு சொன்ன அந்தக் கிழவர் யார் 🙏",
+  "hook_text": "சுந்தரர் கல்யாணத்தில் ஒரு ஓலை",
+  "kicker": "மரபுக் கதை",
+  "sentences": [
+   "கல்யாண ஊர்வலத்துக்கு நடுவுல, ஒரு கிழவர் சுந்தரர் தன்னோட அடிமைன்னு ஓலை நீட்டினார்.",
+   "மரபுக் கதைப்படி, எட்டாம் நூற்றாண்டு சைவக் கவிஞர் சுந்தரருக்கு அவரோட வளர்ப்புக் குடும்பம் கல்யாணம் ஏற்பாடு பண்ணிச்சு.",
+   "ஊர்வலம் சிவன் கோயிலை நெருங்கும்போதுதான் அந்தக் கிழவர் வந்தார்.",
+   "சுந்தரர் தனக்கு சேவை செய்யக் கட்டுப்பட்டவர்னு அந்த ஓலையில எழுதியிருந்துச்சு.",
+   "பெரியவங்க சபை, அது உண்மையான பத்திரம்தான்னு சொல்லிடுச்சு.",
+   "அப்புறம் அந்தக் கிழவர் சிவன் சன்னதிக்குள்ள போய் மறைஞ்சிட்டார்.",
+   "சுந்தரர் அதை சிவனோட கட்டளையா எடுத்துக்கிட்டு, கல்யாணத்தை நிறுத்திட்டு திருவாரூர் கோயில்ல சேவை செய்யப் போனார்.",
+   "மரபுப்படி, பித்தன் வேஷத்துல வந்தது சிவனே.",
+   "அதான், சுந்தரரோட முதல் பாட்டே பித்தா பிறைசூடின்னு ஆரம்பிக்குது."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "கல்யாண ஊர்வலத்தை ஒரு ஓலையோட தடுத்த கிழவர்.\nசுந்தரர் கல்யாணத்தை ஏன் நிறுத்தினார்னு பாருங்க.",
+  "hashtags": [
+   "சுந்தரர்",
+   "தேவாரம்",
+   "சிவன்",
+   "Sundarar",
+   "Nayanmars"
+  ],
+  "visuals": [
+   "Sundarar",
+   "Tiruvennainallur temple",
+   "Tevaram palm leaf"
+  ],
+  "claims_en": [
+   "According to the traditional legend, as Sundarar's wedding party approached, an old man produced a palm leaf document saying Sundarar was bonded to serve him.",
+   "Sundarar was an eighth-century Shaiva poet-saint.",
+   "His adopted family arranged his marriage.",
+   "The old man appeared as the wedding party approached the local Shiva temple.",
+   "The document stated that Sundarar was bonded to serve the old man.",
+   "A court of elders reviewed the document and found it authentic.",
+   "The old man then mysteriously vanished in the Shiva shrine.",
+   "Sundarar viewed this as a command to cancel the wedding and serve Shiva in the Tiruvarur temple.",
+   "The marriage was cancelled through the intervention of Shiva in the form of a mad petitioner.",
+   "Sundarar began his first poem by addressing Shiva as 'Pittaa pirai chudi', meaning 'O mad man'."
+  ],
+  "scenes": [
+   "Extreme close-up of young Sundarar's stunned face in eighth-century Tamil wedding finery, flower garland, eyes wide in shock, a wrinkled hand holding a palm-leaf manuscript in the blurred foreground, warm festive torchlight.",
+   "Wide shot of a joyful eighth-century Tamil wedding procession with drums, nadaswaram players and a decorated groom, family elders smiling, golden morning light, illustrated.",
+   "Medium shot of the procession nearing a stone Shiva temple gateway, a frail old man with matted hair and a walking staff stepping into its path, curious faces turning, soft daylight.",
+   "Close-up of the old man's weathered hands unrolling a palm-leaf document, Sundarar leaning in with disbelief, no readable letters, warm light.",
+   "Medium shot of a council of white-haired village elders seated on a stone platform examining the palm leaf with grave expressions, crowd watching, dappled shade.",
+   "Medium-wide shot of the old man walking calmly into the dim inner shrine of a Shiva temple and fading into the lamplight, Sundarar staring after him in awe.",
+   "Sundarar removing his wedding garland with a calm, resolved face, turning toward the temple tower of Tiruvarur, relatives watching in surprise, golden evening light.",
+   "Lord Shiva in traditional iconography with crescent moon in matted hair, dignified and fully clothed, smiling gently, emerging in soft divine light where the old man vanished.",
+   "Sundarar sitting before a Shiva shrine singing with folded hands, tears of devotion on his face, oil lamps glowing, peaceful illustrated still."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-05T19:45+00:00",
+ "for_slot": "2026-12-06 slot 0"
+}

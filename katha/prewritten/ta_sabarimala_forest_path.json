@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "61 கி.மீ. நடக்குற ஐயப்ப பக்தர்கள் மசூதிக்கு ஏன் போறாங்க 🙏",
+  "hook_text": "ஐயப்பன் நடந்த காட்டு வழி",
+  "kicker": "நம்பிக்கை",
+  "sentences": [
+   "ஐயப்பன் நடந்ததா நம்பப்படுற காட்டு வழியில, இன்னிக்கும் பத்து லட்சத்துக்கும் மேல பேர் நடக்குறாங்க.",
+   "அந்த வழி எருமேலியில ஆரம்பிச்சு, கிட்டத்தட்ட 61 கிலோமீட்டர் போகுது.",
+   "அழுதா ஆறு, அழுதா மலை, புனிதமான கரிமலை எல்லாம் தாண்டினா கடைசியில பம்பை ஆறு.",
+   "இப்போ வண்டிங்க வேற வழியா பம்பை வரைக்கும் போயிடுது.",
+   "ஆனாலும் பக்தர்கள் இந்தக் காட்டு வழியிலேயே நடக்குறாங்க.",
+   "இந்த இந்து யாத்ரீகர்கள்ல நிறைய பேர், எருமேலியில இருக்குற வாவர் மசூதிக்கும் போறாங்க.",
+   "மரபுப்படி, அந்த முஸ்லிம் மகான் வாவர் ஐயப்பனோட பக்தர்.",
+   "மசூதி தரிசனமும் சேர்ந்த இப்படி ஒரு யாத்திரை வேற எங்கயாவது தெரியுமா?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "ஐயப்பன் நடந்ததா நம்பப்படுற 61 கிலோமீட்டர் காட்டு வழி.\nஅந்த வழியில பக்தர்கள் வாவர் மசூதிக்கும் ஏன் போறாங்கன்னு பாருங்க.",
+  "hashtags": [
+   "சபரிமலை",
+   "ஐயப்பன்",
+   "Sabarimala",
+   "Erumely",
+   "Ayyappan"
+  ],
+  "visuals": [
+   "Sabarimala forest trek",
+   "Erumely Vavar mosque",
+   "Pamba river Sabarimala"
+  ],
+  "claims_en": [
+   "Millions of devotees still take the forest path believed to have been taken by Ayyappa himself.",
+   "The path starts from Erumely and is approximately 61 km long.",
+   "It crosses the Aludha river, the Aludha mountain and the sacred Karimala, and finally reaches the Pamba River.",
+   "These days vehicles reach the Pamba River by an alternate route.",
+   "Devotees still take this forest path.",
+   "Many of these Hindu pilgrims also visit the mosque in Erumely dedicated to Vavar.",
+   "According to tradition, Vavar, a Muslim saint, was a devotee of Ayyappa."
+  ],
+  "scenes": [
+   "Extreme close-up of a young Ayyappan's serene, determined face in traditional iconography, dignified gold ornaments, eyes fixed on a misty forest trail ahead, shafts of dawn light through dense Kerala jungle, illustrated still.",
+   "Wide shot of the start of a forest footpath at Erumely, pilgrims in black dhotis with cloth bundles on their heads stepping onto the trail, early morning haze, warm light, illustrated.",
+   "Pilgrims wading across a shallow forest river and climbing a steep dark hill covered in thick trees, faces tired but resolute, green-gold afternoon light, wide illustrated landscape.",
+   "Medium shot of old buses parked on a riverside road near the Pamba river, a few pilgrims stepping down, overcast soft light, period-neutral illustration without any text.",
+   "Close-up of a barefoot elderly pilgrim in black clothes walking on a rough forest path, sweat on his calm face, walking stick in hand, dappled jungle light.",
+   "Medium-wide shot of pilgrims in black dhotis walking respectfully toward a simple whitewashed Kerala-style mosque in Erumely, soft evening light, peaceful mood, no text.",
+   "Dignified portrait of the saint Vavar as an elderly bearded man in simple traditional clothes and turban, hands folded in devotion, gentle warm lamplight, illustrated still.",
+   "Wide shot at dusk of a long line of pilgrims with lamps winding up a forested hill, mosque dome and temple roof faintly visible in the distance, golden mist."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-05T19:45+00:00",
+ "for_slot": "2026-12-06 slot 2"
+}
