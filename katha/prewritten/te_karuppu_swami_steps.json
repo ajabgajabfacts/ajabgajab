@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "ఉదయన్‌ను ఓడించడంలో అయ్యప్పకు తోడైన అడవి వాసి ఎవరు 🙏",
+  "hook_text": "అయ్యప్పకు తోడైన అడవి వాసి",
+  "kicker": "ఐతిహ్యం",
+  "sentences": [
+   "అడవిలో ఉండే కరుప్పు స్వామి, ఉదయన్‌ను ఓడించడంలో అయ్యప్పకు తోడయ్యారు.",
+   "ఐతిహ్యం ప్రకారం, ఆయనతో పాటు కరుప్పాయి అమ్మ కూడా ఉన్నారు.",
+   "వాళ్ళ సొంత అతీత శక్తుల కోసం భక్తులు వాళ్ళను కొలుస్తారు.",
+   "శబరిమల గుడికి ప్రధాన దారి పదునెట్టాంపడి, అంటే 18 పవిత్ర మెట్లు.",
+   "ఇరుముడికట్టు లేకుండా ఆ మెట్లు ఎవరూ ఎక్కరు.",
+   "ఆ మెట్లకు ఎడమ వైపు వలియ కడుత్త స్వామి గుడి ఉంది.",
+   "కుడి వైపు ఉన్న గుడి కరుప్పు స్వామి, కరుప్పాయి అమ్మలదే.",
+   "తమిళనాడు పల్లెల్లో కరుప్పస్వామిని ఊరి బయట ఉగ్రమైన కాపలా దేవుడిగా కొలుస్తారు.",
+   "పదునెట్టాంపడి ఎక్కినప్పుడు, కుడి వైపు ఆ గుడిని మీరు గమనించారా?"
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "అయ్యప్పకు తోడైన కరుప్పు స్వామి, కరుప్పాయి అమ్మల కథ.\nశబరిమల 18 మెట్ల కుడి వైపు వాళ్ళ గుడి ఉంది.",
+  "hashtags": [
+   "శబరిమల",
+   "అయ్యప్ప",
+   "కరుప్పుస్వామి",
+   "Sabarimala",
+   "Karuppasamy"
+  ],
+  "visuals": [
+   "Karuppasamy statue",
+   "Sabarimala temple 18 steps",
+   "Karuppannaswamy temple"
+  ],
+  "claims_en": [
+   "According to legend, Karuppu Swami was a forest dweller who assisted Lord Ayyappa in defeating Udayan",
+   "Karuppai Amma was with him",
+   "They are revered for their own supernatural powers",
+   "The Pathinettaampadi, the 18 sacred steps, is the main stairway to the Sabarimala temple",
+   "As per custom, no pilgrim without Irumudikkettu can ascend the 18 steps",
+   "The Valiyakadutta Swami shrine is on the left of the Pathinettaampadi",
+   "The shrine of Karuppu Swami and Karuppai Amma is on the right side of the Pathinettaampadi",
+   "In rural Tamil Nadu Karuppuswamy is worshipped as a fierce guardian deity, with temples outside settlements"
+  ],
+  "scenes": [
+   "Extreme close-up of Karuppu Swami's face in traditional folk iconography, dark skin, large intense eyes, thick moustache, fierce protective expression, firelight in a dark forest",
+   "Karuppu Swami and Karuppai Amma, forest dwellers in traditional dress, standing together among tall trees, calm strong faces, dappled green light",
+   "Devotees with folded hands before images of Karuppu Swami and Karuppai Amma, faces full of awe, oil lamps glowing, medium shot",
+   "The 18 golden sacred steps leading up to the Sabarimala hill temple, pilgrims in black, evening lamps, low-angle wide shot",
+   "A pilgrim in black dhoti carrying an Irumudi bundle on his head, climbing the sacred steps with folded hands, devoted face, warm light",
+   "A small traditional shrine on the left side of the sacred steps with an oil lamp, pilgrims passing, soft evening light",
+   "A small shrine on the right side of the sacred steps, devotees bowing before it, flickering lamps, medium close-up",
+   "A large village guardian statue of Karuppasamy with big eyes holding a sickle, standing outside a Tamil village among palm trees, villagers praying, bright noon light",
+   "A pilgrim at the top of the sacred steps turning to look at the right-side shrine with wonder, lamps glowing, dusk"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-06T19:44",
+ "for_slot": "2026-12-07 slot 3"
+}

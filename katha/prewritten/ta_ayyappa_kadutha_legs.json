@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "கால்களை இழந்தும் போரிட்ட கொச்சு கடுத்தர், அடுத்து ⚔️",
+  "hook_text": "கால் இல்லாமல் போரிட்ட தளபதி",
+  "kicker": "ஐதீகம்",
+  "sentences": [
+   "ரெண்டு காலும் போன பிறகும் கொச்சு கடுத்தர் போரை நிறுத்தல.",
+   "ஐதீகப்படி, அவர் ஐயப்பனோட படையில இருந்த ஒரு தளபதி.",
+   "இஞ்சிப்பாறை களரியைச் சேர்ந்த திறமையான வீரர், வலிய கடுத்தரோட உதவியாளர்.",
+   "ரெண்டு பேரும் சேர்ந்து கரிமலைப் போர்ல உதயனோட இஞ்சிப்பாறை கோட்டையை அழிச்சாங்க.",
+   "அந்தப் போர்ல தான் கொச்சு கடுத்தர் ரெண்டு காலையும் இழந்தார்.",
+   "ஐயப்பன் சபரிமலையில தன் சமாதிக்குத் திரும்பினப்போ, கொச்சு கடுத்தர் ஒரு முடிவு எடுத்தார்.",
+   "அங்கேயே தங்கி சேவை செய்யணும்னு.",
+   "அவரோட சன்னதி மாளிகைப்புறத்தம்மா சன்னதி பக்கத்துலயே இருக்கு.",
+   "சபரிமலைக்குப் போனப்போ, கால் இல்லாம போரிட்ட இந்தத் தளபதியோட சன்னதியைப் பார்த்திருக்கீங்களா?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "ஐயப்பன் படையின் தளபதி கொச்சு கடுத்தரின் கதை.\nரெண்டு காலும் போன பிறகும் போரிட்டவர் சபரிமலையில் தங்கினார்.",
+  "hashtags": [
+   "சபரிமலை",
+   "ஐயப்பன்",
+   "கொச்சுகடுத்தர்",
+   "Sabarimala",
+   "Ayyappa"
+  ],
+  "visuals": [
+   "Sabarimala temple",
+   "Sabarimala forest",
+   "Ayyappan painting"
+  ],
+  "claims_en": [
+   "According to legend, Kochukadutha was a general in Lord Ayyappa's army",
+   "He was a skilled warrior from Injiparai Kalari",
+   "He was the aide of Valiyakadutha, who led the Pandalam army",
+   "Together they destroyed Udaya's Injiparai fort in the Karimala battle",
+   "Kochukadutha fought on despite losing both legs in that battle",
+   "When Ayyappa returned to his Samadhi at Sabarimala, Kochukadutha chose to stay and serve there",
+   "His shrine is located near the Malikapurathamma shrine"
+  ],
+  "scenes": [
+   "Extreme close-up of a fierce, determined Kerala warrior general's face, jaw set, eyes blazing with resolve amid battle dust, traditional Kalari warrior headgear, golden dusk light",
+   "A dignified Kerala warrior general in traditional Kalari attire standing in Lord Ayyappa's army ranks in a dense forest, torches, calm proud expression, wide shot",
+   "A young Kalari warrior training with a staff in an old Kerala kalari pit beside an older commanding general who watches approvingly, warm lamp light, medium shot",
+   "Two Kerala generals leading warriors toward a hilltop wooden fort on a forested mountain, smoke in the sky, dramatic low angle, evening light",
+   "The younger general seated on the ground, legs covered by a cloth, still raising his weapon with a fierce unbroken face as warriors rush past, no injuries shown, misty forest light",
+   "Lord Ayyappa in traditional iconography, serene, walking up the Sabarimala hill, the kneeling general watching him with reverence, soft golden light",
+   "The general seated humbly at the foot of the hill temple, hands folded, peaceful content face, oil lamps glowing, medium close-up",
+   "A small traditional Kerala shrine with oil lamps near a larger shrine on Sabarimala hill, pilgrims in black dhotis, morning mist, wide shot",
+   "A pilgrim in black dhoti pausing before the small lamp-lit shrine of the general on Sabarimala hill, curious reverent face, night, medium shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-06T19:44",
+ "for_slot": "2026-12-07 slot 2"
+}
