@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "రెండు కాళ్ళు కోల్పోయినా పోరాడిన కొచ్చుకడుత్త ఏమయ్యారు 🙏",
+  "hook_text": "రెండు కాళ్ళు పోయినా ఆగని కొచ్చుకడుత్త",
+  "kicker": "పురాణ గాథ",
+  "sentences": [
+   "రెండు కాళ్ళు కోల్పోయినా కొచ్చుకడుత్త యుద్ధంలో పోరాడుతూనే ఉన్నారట.",
+   "శబరిమల స్థలపురాణం ప్రకారం, ఆయన అయ్యప్ప స్వామి సైన్యంలోని ఒక సేనాని.",
+   "ఇంజిపరై కళరి యోధుడైన కొచ్చుకడుత్త, పందళం సైన్యాధిపతి వలియకడుత్తకు సహాయకుడిగా ఉండేవారు.",
+   "వీరిద్దరూ కలిసి కరిమల యుద్ధంలో ఎంతో ధైర్యంగా పోరాడారు.",
+   "ఉదయన్ ఇంజిపరై కోటను కూల్చేశారు.",
+   "తర్వాత అయ్యప్ప స్వామి శబరిమలలో తన సమాధికి తిరిగి వెళ్ళారు.",
+   "కానీ కొచ్చుకడుత్త మాత్రం అక్కడే ఉండి సేవ చేయాలని నిర్ణయించుకున్నారు.",
+   "మాలికాపురత్తమ్మ గుడి దగ్గర ఉన్నది ఆయన సన్నిధే."
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "అయ్యప్ప స్వామి సైన్యాధిపతి కొచ్చుకడుత్త స్వామి వీరగాథ.\nశబరిమల మాలికాపురత్తమ్మ గుడి దగ్గర ఉన్న ఆయన సన్నిధి విశేషాలు.",
+  "hashtags": [
+   "శబరిమల",
+   "కొచ్చుకడుత్త",
+   "అయ్యప్ప",
+   "Sabarimala",
+   "TeluguShorts"
+  ],
+  "visuals": [
+   "Kochukadutta shrine Sabarimala temple",
+   "Malikapurathamma temple Sabarimala",
+   "Sabarimala temple Kerala",
+   "Kalari martial art Kerala",
+   "Karimala hills Sabarimala"
+  ],
+  "claims_en": [
+   "According to legend, Kochukadutta kept fighting in the war even after losing both legs.",
+   "According to Sabarimala legend, Kochukadutta was a general in Lord Ayyappa's army.",
+   "Kochukadutta was a warrior from Injiparai Kalari and served as the aide to Pandalam army commander Valiyakadutta.",
+   "Together, Kochukadutta and Valiyakadutta fought bravely in the Karimala battle.",
+   "They destroyed Udayan's Injiparai fort.",
+   "Later, Lord Ayyappa returned to his Samadhi at Sabarimala.",
+   "Kochukadutta chose to stay at Sabarimala and serve there.",
+   "Kochukadutta's shrine is located near the Malikapurathamma temple at Sabarimala."
+  ],
+  "scenes": [
+   "Extreme close-up of a fierce ancient South Indian warrior, Kochukadutta, his face streaked with dust and sweat, eyes blazing with unwavering determination and courage, wearing a traditional Kerala headband, warm fiery torchlight in a misty forest battlefield background, dramatic cinematic framing, no blood or wounds.",
+   "Wide heroic portrait of Lord Ayyappa dressed in regal traditional silk dhoti, sacred ornaments, and holding a bow, standing dignified on a forested mountain ridge with a loyal army of ancient Kerala warriors behind him, golden dawn light breaking through mist, traditional Indian epic art style.",
+   "Medium shot of the elder commander Valiyakadutta in royal Pandalam military attire standing beside his younger aide Kochukadutta inside a traditional wooden Injiparai Kalari training hall, both looking resolute and focused as they prepare for battle, warm oil lamp light filtering through carved wooden pillars.",
+   "Dynamic wide shot of Valiyakadutta and Kochukadutta advancing shoulder to shoulder through the rugged forested slopes of the Karimala hills with ancient shields and swords raised, dramatic storm clouds and shafts of sunlight piercing the forest canopy, clean cinematic framing with no blood or gore.",
+   "Dramatic wide angle view of an ancient stone hill fortress, Injiparai fort, crumbling into clouds of dust and smoke during a siege at dusk, silhouettes of victorious Pandalam soldiers standing on the ridge in warm sunset light, no graphic violence.",
+   "Serene wide shot of Lord Ayyappa, dignified and fully clothed in traditional attire, walking calmly along a stone path toward a sacred hilltop sanctum amidst the lush green Sabarimala hills, bathed in peaceful golden-hour rays and soft mist.",
+   "Medium shot of Kochukadutta seated humbly on a stone terrace at Sabarimala, hands folded in deep reverence and calm devotion, gazing peacefully toward the hilltop sanctum, dressed in simple traditional white mundu with sacred ash on his forehead, soft morning light.",
+   "Peaceful architectural wide shot of the traditional Kerala-style shrine of Kochukadutta Swami nestled beside the golden-roofed Malikapurathamma temple at Sabarimala, glowing oil lamps lining the stone courtyard under tall forest trees at twilight, no text or people."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-06T12:15+00:00",
+ "for_slot": "2026-12-07 slot 3"
+}

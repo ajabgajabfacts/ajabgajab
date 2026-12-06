@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "அழுதா நதிக் கல்லை மலையில் போடும் ஐயப்ப பக்தர், ஏன் 🙏",
+  "hook_text": "மலை உச்சியில் கூழாங்கல் போடும் ஐயப்ப பக்தர்",
+  "kicker": "சபரிமலை ஐதீகம்",
+  "sentences": [
+   "மலை உச்சியில ஒரு கூழாங்கல்லைப் போட்டுட்டுத்தான் ஐயப்ப பக்தர் மேலே போவார்.",
+   "சபரிமலை போற நாற்பத்தாறு கிலோமீட்டர் காட்டுப் பாதையில, அழுதா நதியில குளிச்சுட்டு இந்தக் கல்லை எடுப்பார்.",
+   "அப்புறம் செங்குத்தான அழுதா மேடு ஏறி, கல்லிடும்குன்று உச்சியை அடைவார்.",
+   "அங்க கல்லைப் போட்டு, கற்பூரமும் ஏத்தி வணங்குவார்.",
+   "வழி அடையாளத்துக்கு இல்ல.",
+   "பழைய பாவங்களைக் கல்லா நினைச்சு இங்கேயே விட்டுட்டுப் போறதா ஒரு நம்பிக்கை.",
+   "ஆனா ஐயப்பன் வதம் செய்த மகிஷியின் உடல் இங்கதான் கற்களால் மூடப்பட்டதா ஐதீகம்.",
+   "அந்த ஒரு சின்னக் கல், பழைய பாவத்தை இறக்கி வைக்குதா இல்ல மகிஷியை மூடுதா?"
+  ],
+  "cta": "கீழே கருத்து சொல்லுங்க",
+  "description": "சபரிமலை காட்டுப் பாதையில் அழுதா நதியிலிருந்து எடுக்கும் கூழாங்கல்லுக்குப் பின்னால் இருக்கும் புராணக் கதை.\nகல்லிடும்குன்று உச்சியில் பக்தர்கள் கற்கள் போடும் வழக்கத்தின் காரணம் என்ன தெரியுமா?",
+  "hashtags": [
+   "Sabarimala",
+   "Ayyappan",
+   "சபரிமலை",
+   "ஐயப்பன்",
+   "TamilShorts"
+  ],
+  "visuals": [
+   "Kallidamkunnu hill Sabarimala trek",
+   "Azhutha river Sabarimala forest",
+   "Sabarimala pilgrims forest trek Erumeli",
+   "Lord Ayyappan traditional painting idol",
+   "Ayyappan and Mahishi sculpture temple"
+  ],
+  "claims_en": [
+   "Ayyappan devotees drop a pebble picked from the river at the hilltop before proceeding further on the Sabarimala trek.",
+   "The Sabarimala forest trek covers a distance of about 46 kilometres.",
+   "Pilgrims take a dip in the Azhutha river and pick up a pebble.",
+   "Pilgrims climb the steep slope of Azhutha medu to reach the summit Kallidamkunnu.",
+   "Devotees drop the pebble and burn camphor at Kallidamkunnu before continuing their journey.",
+   "It is interpreted that the pebbles represent the pilgrims' past sins left behind at Kallidamkunnu.",
+   "According to legend, after Lord Ayyappan slew Mahishi, her mortal remains were covered with stones at Kallidamkunnu."
+  ],
+  "scenes": [
+   "Extreme close-up of a weathered, devout Indian Sabarimala pilgrim's face at peak emotional intensity, eyes glistening with reverence and focus, sweat on his brow, wearing traditional black veshti and sacred beads around his neck, softly blurred misty forest hilltop behind him in warm morning sunlight.",
+   "Wide shot of a Sabarimala pilgrim kneeling knee-deep in the clear, rocky Azhutha forest stream surrounded by dense green mountains, picking up a smooth wet river pebble with a solemn expression under dappled forest canopy light.",
+   "Medium tracking shot from below of the barefoot pilgrim climbing the steep, rocky dirt incline of Azhutha medu amidst thick forest trees, face strained with effort and determination, gripping the small pebble in one hand as morning mist rises.",
+   "Medium close-up at Kallidamkunnu hilltop showing the pilgrim gently placing his pebble onto a large pile of river stones while lighting white camphor on a small stone slab, warm orange flame illuminating his peaceful, prayerful face.",
+   "Low-angle close-up of the accumulated mound of thousands of river pebbles resting on the rugged forest summit of Kallidamkunnu, atmospheric mist drifting across the rocky ground in soft golden light.",
+   "Medium shot of the pilgrim standing with eyes closed and hands folded in quiet relief at the hilltop, morning sunbeams breaking through the dense forest behind him, expression calm and unburdened.",
+   "Classical South Indian illustrated scene of Lord Ayyappan in traditional royal attire, dignified and fully clothed with a radiant face, standing victorious in the ancient forest after defeating the demoness Mahishi, while stones form a solemn mound on the hilltop under a dramatic golden sky.",
+   "Dramatic macro close-up of a single smooth wet river pebble resting atop the ancient stone mound at Kallidamkunnu, with the lone pilgrim walking onward along the misty forest trail softly out of focus in the background."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-06T12:08+00:00",
+ "for_slot": "2026-12-07 slot 2"
+}

@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "3 வயசு சம்பந்தர் வாயில் பால், வானத்தைக் காட்டி பாடியது ஏன் 🙏",
+  "hook_text": "மூணு வயசு சம்பந்தர் வாயில பால்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "கோயில்ல மூணு வயசு சம்பந்தர் வாயில பால் துளியைப் பார்த்து அப்பா திகைச்சாரு.",
+   "சீர்காழியில சிவபாத இருதயரும் பகவதியாரும் அவரை சிவன் கோயிலுக்கு கூட்டிட்டு போனதா தமிழ் நூல்கள் சொல்லுது.",
+   "குழந்தைக்கு யாரு பால் ஊட்டினான்னு அப்பா கேட்டாரு.",
+   "ஆனா சம்பந்தர் சாதாரணமா பதில் சொல்லல.",
+   "வலது ஆள்காட்டி விரலால மேல வானத்தைக் காட்டினாரு.",
+   "தேவாரத்தோட முதல் பாட்டான தோடுடைய செவியனைப் பாடினாரு.",
+   "சிவனும் பார்வதியும் காட்சி கொடுத்து பார்வதி தேவி பால் கொடுத்ததா மரபு சொல்லுது.",
+   "தமிழ்நாட்டு சிவன் கோயில்கள்ல விரலை மேல காட்டுற சம்பந்தர் சிலை இந்த நொடியைத்தான் காட்டுது."
+  ],
+  "cta": "கமெண்ட்டில் சொல்லுங்க",
+  "description": "சீர்காழி கோயிலில் மூணு வயசு திருஞானசம்பந்தர் தேவாரம் பாடிய கதை.\nதமிழ்நாட்டு சிவன் கோயில்களில் சம்பந்தர் சிலை மேலே கை காட்டுவதன் பின்னணி.",
+  "hashtags": [
+   "திருஞானசம்பந்தர்",
+   "தேவாரம்",
+   "சீர்காழி",
+   "TamilShorts",
+   "Shaivism"
+  ],
+  "visuals": [
+   "Sambandar bronze statue Velankanni Government Museum Chennai",
+   "Sambandar dancing bronze Tiruindalur Government Museum Chennai",
+   "Shiva temple Sirkazhi Tamil Nadu",
+   "Shiva Parvati Chola bronze Tamil Nadu"
+  ],
+  "claims_en": [
+   "According to Tamil texts, Sambandar's parents Sivapada Hrudiyar and Bhagavathiar took him to a Shiva temple in Sirkazhi when he was three years old.",
+   "Sambandar's father saw drops of milk on the boy's mouth and asked who had fed him.",
+   "The three-year-old Sambandar did not reply normally; he pointed his right forefinger up at the sky.",
+   "Sambandar responded by singing Todudaya Seviyan, the first verse of the Tevaram.",
+   "According to Tamil Shaiva tradition, Shiva and Parvati appeared before the child and Parvati gave him divine milk.",
+   "Sambandar's statues in Shiva temples across Tamil Nadu depict him pointing his right forefinger upwards, reflecting this legend."
+  ],
+  "scenes": [
+   "Extreme close-up of a three-year-old South Indian boy's innocent face in a 7th-century stone Shiva temple courtyard, tiny white drops of milk on his lips, wide-eyed calm expression, warm golden oil-lamp light reflecting on his face, shallow depth of field, cinematic illustrated still.",
+   "Wide establishing shot of a 7th-century Tamil Shaivite Brahmin father in traditional white dhoti and mother in a silk sari walking with their three-year-old son Sambandar into an ancient stone Shiva temple in Sirkazhi, morning sunlight streaming through carved stone pillars, warm earthy tones, illustrated still.",
+   "Medium close-up of the Tamil father kneeling down to eye level with his three-year-old son inside the temple corridor, puzzled and earnest expression on the father's face as he gestures toward the milk drops on the boy's mouth, soft temple lamp glow, illustrated still.",
+   "Close-up of little Sambandar standing quietly with a serene expression in traditional child attire and sacred ash on his forehead, looking gently back at his father without speaking, warm stone temple backdrop, soft morning light, illustrated still.",
+   "Medium shot from a low angle showing the three-year-old Sambandar raising his right arm and pointing his right forefinger straight upward toward the open temple sky, joyful devoted expression, sunlight illuminating his raised hand, ancient stone temple wall behind, illustrated still.",
+   "Medium close-up of young Sambandar singing with parted lips and radiant devotion, right forefinger still raised skyward, his astonished parents watching in the softly blurred foreground, golden rays of sunlight filling the temple courtyard, illustrated still.",
+   "Reverent ethereal vision in the temple sky showing Lord Shiva seated on his bull with a white crescent moon in his hair and Goddess Parvati beside him, both in dignified traditional Tamil iconography and fully clothed in royal silks and jewels, radiating soft golden light toward the child below, illustrated still.",
+   "Dramatic medium shot of a classic Chola bronze statue of young Sambandar inside a Tamil Nadu Shiva temple shrine, depicted with his right forefinger pointing upward, illuminated by flickering brass oil lamps and fresh flower garlands, peaceful sacred atmosphere, illustrated still."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-06T12:04+00:00",
+ "for_slot": "2026-12-07 slot 0"
+}

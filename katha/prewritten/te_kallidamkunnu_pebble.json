@@ -1,0 +1,56 @@
+{
+ "script": {
+  "title": "అయ్యప్ప భక్తుడు నది రాయిని కొండపై ఎందుకు పడేస్తాడు? 🙏",
+  "hook_text": "నది రాయిని కొండపై పడేసే భక్తుడు",
+  "kicker": "పురాతన ఆచారం",
+  "sentences": [
+   "అయ్యప్ప భక్తుడు అళుదా నదిలో మునిగి ఒక చిన్న రాయిని చేతిలోకి తీసుకుంటాడు.",
+   "శబరిమల అడవి బాటలో ఆ రాయిని పట్టుకుని కల్లిడమ్‌కున్ను శిఖరానికి నడవాలి.",
+   "ఏటవాలైన అళుదా కొండ ఎక్కుతూ ఆ రాయిని మోయడం భక్తుడికి పెద్ద సవాలు.",
+   "శిఖరం చేరాక, ఆ రాయిని అక్కడున్న రాళ్ల గుట్టపై వేసి కర్పూరం వెలిగిస్తారు.",
+   "తాము చేసిన పాపాలనే ఆ రాయి రూపంలో వదిలేస్తున్నామని భక్తులు నమ్ముతారు.",
+   "అసలైతే, అయ్యప్ప వధించిన మహిషి శరీరాన్ని రాళ్లతో కప్పేందుకే ఈ ఆచారం పుట్టిందట.",
+   "ఆ ఒక్క రాయిని విడిచిపెట్టాకే భక్తుడి కఠినమైన ప్రయాణం ముందుకు సాగుతుంది."
+  ],
+  "cta": "మీ అభిప్రాయం చెప్పండి",
+  "description": "శబరిమల యాత్రలో అళుదా నది రాయిని కల్లిడమ్‌కున్ను వద్ద ఎందుకు వేస్తారు?\nమహిషి శరీరానికి, భక్తుల పాపాలకు ఉన్న సంబంధం ఏమిటో తెలుసుకోండి.",
+  "hashtags": [
+   "Sabarimala",
+   "AyyappaSwamy",
+   "శబరిమల",
+   "కల్లిడమ్‌కున్ను",
+   "TeluguShorts"
+  ],
+  "visuals": [
+   "Azhutha river Sabarimala",
+   "Kallidamkunnu Sabarimala trek",
+   "Pilgrims trekking Sabarimala traditional path",
+   "Ayyappan temple Sabarimala forest"
+  ],
+  "claims_en": [
+   "Sabarimala pilgrims take a dip in Azhutha river and pick up a pebble.",
+   "Pilgrims carry the pebble up the steep Azhutha medu to the summit of Kallidamkunnu.",
+   "Devotees drop the pebble at Kallidamkunnu and burn camphor.",
+   "One belief interprets the pebble as representing pilgrims' past sins left behind.",
+   "According to tradition, dropping pebbles covers the mortal remains of Mahishi, who was killed by Lord Ayyappa."
+  ],
+  "scenes": [
+   "Extreme close-up of a devout young Ayyappa pilgrim's face glistening with river water, eyes focused in intense devotion, holding a small smooth river pebble at Azhutha stream.",
+   "Medium shot of the pilgrim in traditional black dhoti walking through dense misty forest trail toward the steep Kallidamkunnu hill, gripping the small pebble carefully.",
+   "Wide angle low shot of the pilgrim ascending the arduous steep rocky incline of Azhutha medu amidst thick forest trees under dappled sunlight.",
+   "Eye-level shot of the pilgrim reaching the summit of Kallidamkunnu, dropping the small pebble onto a large mound of stones where camphor flames flicker softly.",
+   "Close-up of the pilgrim's hands joining in prayer over the stone mound, relief on his face as if releasing a heavy spiritual burden.",
+   "Dramatic atmospheric depiction of ancient lore, Lord Ayyappa in divine warrior attire standing victorious after defeating demoness Mahishi in the forest clearing, stones gathered to cover her remains.",
+   "Wide cinematic shot of pilgrims continuing their trek along the high forest ridge under morning mist, marching forward along the Sabarimala path."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-06T11:59+00:00",
+ "for_slot": "2026-12-06 slot 3"
+}

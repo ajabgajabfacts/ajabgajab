@@ -1,0 +1,57 @@
+{
+ "script": {
+  "title": "கரி பூசி கன்னி ஐயப்பன் ஆட, வானில் வட்டமிட்டது யார் 🙏",
+  "hook_text": "கரி பூசி ஆடும் கன்னி ஐயப்பன்",
+  "kicker": "பக்தி மரபு",
+  "sentences": [
+   "முகத்தில் கரியும் வண்ணமும் பூசி, மர அம்போடு கன்னி ஐயப்பன் ஆடுறார்.",
+   "எருமேலியில் மகரவிளக்கு காலத்தில் நடக்கிற பேட்டைத் துள்ளல் இது.",
+   "முதல்முறை மலைக்குப் போறவங்க தோளில் காய்கறி மூட்டையும், கையில் மர அம்பும் கட்டாயம் வெச்சிருக்கணும்.",
+   "பழங்குடியினர் போல வேடமிட்டு, செண்டை மேளத்தோடு மரக் கதைகளை ஏந்தி திந்தக்கத்தோம்னு கோஷமிட்டு ஆடுவாங்க.",
+   "அம்பலப்புழா குழு ஆடுறதுக்கு முன்னாடி, ஒரு கிருஷ்ணப் பருந்து வானத்தில் வட்டமிடும்.",
+   "மகிஷியை ஐயப்பன் அழித்ததைக் கொண்டாடும் இந்தத் துள்ளலை, விஷ்ணுவே கருடனில் வந்து பார்ப்பதாகப் பக்தர்கள் நம்புறாங்க.",
+   "உங்க வீட்டில் யாராவது கன்னி ஐயப்பனா மர அம்போடு எருமேலியில் ஆடியிருக்காங்களா?"
+  ],
+  "cta": "கீழே கமெண்ட் பண்ணுங்க",
+  "description": "எருமேலியில் நடக்கும் பேட்டைத் துள்ளலின் சிறப்பு தெரியுமா?\nமுழு விவரத்தையும் இந்த வீடியோவில் பாருங்கள்.",
+  "hashtags": [
+   "Pettathullal",
+   "Erumely",
+   "Sabarimala",
+   "பேட்டைத்துள்ளல்",
+   "ஐயப்பன்"
+  ],
+  "visuals": [
+   "Erumely Pettathullal devotees",
+   "Erumely Sree Dharmasastha temple",
+   "Brahminy kite Kerala",
+   "Chenda melam Kerala festival"
+  ],
+  "claims_en": [
+   "A Kanni Ayyappa (first-time pilgrim) smears his face with charcoal and colours and dances holding a wooden arrow.",
+   "This is Pettathullal, held at Erumely during the Makaravilakku period.",
+   "First-time pilgrims to Sabarimala must carry a bundle filled with vegetables on their shoulders and a wooden arrow in their hand.",
+   "Pilgrims dress like tribes, carry wooden maces, and dance to Chenda melam while chanting 'thinthakathom'.",
+   "Before the Ambalappuzha group performs the thullal, a Krishna parunth (sacred eagle) circles in the sky.",
+   "Devotees believe that Lord Vishnu arrives on Garuda to watch this thullal celebrating Ayyappa's slaying of Mahishi."
+  ],
+  "scenes": [
+   "Extreme close-up of a traditional Kanni Ayyappa pilgrim's face smeared with vibrant ritual colours and black charcoal, intense joyful devotion in his eyes, holding a carved wooden arrow near his face, warm morning sunlight in Erumely, shallow depth of field.",
+   "Wide dynamic shot of colour-smeared devotees gathered in the streets of Erumely during the Makaravilakku festival, traditional Kerala temple architecture in the background, warm golden daylight.",
+   "Medium shot of a first-time Kanni Ayyappa pilgrim walking along a crowded festival path carrying a cloth bundle of vegetables tied to a wooden stick on his shoulder and holding a wooden arrow in his hand, natural daylight.",
+   "Energetic medium-wide shot of pilgrims dressed in traditional tribal attire smeared with charcoal and colours, carrying wooden maces and chanting joyfully as percussionists play Chenda melam drums beside them, warm festival sunlight.",
+   "Low-angle shot looking up at a sacred Krishna parunth (Brahminy kite) eagle circling high in a bright sky above temple roofs and coconut palms in Erumely before the dance.",
+   "Reverent illustration in traditional Kerala mural style showing Lord Vishnu in traditional iconography and full royal attire riding Garuda in the clouds above, looking down serenely at the festive Pettathullal dance below celebrating Mahishi's defeat.",
+   "Warm evocative medium shot of a smiling Kanni Ayyappa devotee standing on the Erumely street holding his wooden arrow, ritual powders on his face, golden hour sunlight, eye-level camera framing."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-06T11:57+00:00",
+ "for_slot": "2026-12-06 slot 2"
+}
