@@ -1176,5 +1176,103 @@
    "score": 7
   },
   "added": "2026-12-05"
+ },
+ {
+  "key": "tr_yudhishthira_dog",
+  "lang": "te",
+  "kind": "myth",
+  "wiki": [
+   "Mahaprasthanika Parva",
+   "Yudhishthira"
+  ],
+  "art": [
+   "Yudhishthira and the dog",
+   "Yudhishthira dog Indra chariot painting",
+   "Pandavas Himalayas painting"
+  ],
+  "angle": "on the climb to heaven Indra told Yudhishthira the stray dog that followed him could not ride his chariot; Yudhishthira refused heaven rather than abandon it, and the dog revealed itself as the god Dharma",
+  "trend": {
+   "why": "a dog's devotion is the hottest Telugu devotional topic this week (dog drinking Ayyappa theertham clips); this is the epic's own dog-and-god story",
+   "signals": [
+    "competitor: Tara Media Telugu 134,741 in 16 h, x93.8 (dog drinks Ayyappa theertham)",
+    "competitor: OM CVR 68,930 in 23 h, x462.6 (Ayyappa theertham for a dog)",
+    "competitor: Telugu Bhakti Bhavan 177,145 in 64 h, x19.5 (god saves devotee)"
+   ],
+   "until": "2026-12-09",
+   "score": 8
+  },
+  "added": "2026-12-06"
+ },
+ {
+  "key": "tr_mandagapattu_cave",
+  "lang": "ta",
+  "kind": "history",
+  "wiki": [
+   "Mandagapattu Temple",
+   "Mahendravarman I"
+  ],
+  "art": [
+   "Mandagapattu cave temple",
+   "Mandagapattu inscription",
+   "Pallava rock-cut cave temple"
+  ],
+  "angle": "Mahendravarman I's inscription at Mandagapattu boasts the temple was made without brick, timber, metal or mortar; it is the oldest dated stone shrine in Tamil Nadu",
+  "trend": {
+   "why": "Pallava rock-cut 'temple carved from a hill' Shorts are breaking out in Tamil this week",
+   "signals": [
+    "competitor: AnbudanGautami 205,718 in 39 h, x28.3 (Pallava-era temple carved out of a hill)"
+   ],
+   "until": "2026-12-09",
+   "score": 8
+  },
+  "added": "2026-12-06"
+ },
+ {
+  "key": "tr_muyalakan_nataraja",
+  "lang": "ta",
+  "kind": "myth",
+  "wiki": [
+   "Apasmara",
+   "Nataraja"
+  ],
+  "art": [
+   "Nataraja bronze Apasmara",
+   "Chola bronze Nataraja",
+   "Apasmara Nataraja foot"
+  ],
+  "angle": "Muyalakan (Apasmara), the dwarf under Nataraja's foot, is never killed: in Shaiva tradition destroying ignorance outright would break the cosmic balance, so Shiva keeps him pinned in an endless dance",
+  "trend": {
+   "why": "'who is Muyalakan under Nataraja's foot' is an outlier Tamil topic this week; Arudra Darshan follows on 12-24",
+   "signals": [
+    "competitor: Temple Trails 360 161,117 in 40 h, x19.4 (who is Muyalakan under Nataraja's foot)"
+   ],
+   "until": "2026-12-10",
+   "score": 7
+  },
+  "added": "2026-12-07"
+ },
+ {
+  "key": "tr_opana_radar",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Opana Radar Site"
+  ],
+  "art": [
+   "Opana Radar Site",
+   "SCR-270 radar",
+   "Opana Point Oahu"
+  ],
+  "angle": "two privates at Opana saw the incoming Pearl Harbor planes on radar at 7:02 am, and a lieutenant told them not to worry",
+  "trend": {
+   "why": "85th anniversary of Pearl Harbor on Dec 7; NPS commemorations run Dec 6-8",
+   "signals": [
+    "NPS: 85th Anniversary Commemoration, Pearl Harbor National Memorial, Dec 6-8 2026",
+    "competitor: OldWorld Chronicles 21,983 in 33 h, x7.7 (WWII soldier story)"
+   ],
+   "until": "2026-12-08",
+   "score": 8
+  },
+  "added": "2026-12-07"
  }
 ]
