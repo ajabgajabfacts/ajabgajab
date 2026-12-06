@@ -1342,5 +1342,69 @@
   "angle": "An Akita dog waited daily at a Tokyo railway station for nine years after his owner died.",
   "score": 8,
   "added": "2026-12-05"
+ },
+ {
+  "key": "coober_pedy",
+  "lang": "en",
+  "kind": "wonder",
+  "wiki": [
+   "Coober Pedy"
+  ],
+  "art": [
+   "Coober Pedy dugout interior",
+   "Coober Pedy underground house",
+   "Coober Pedy"
+  ],
+  "angle": "To escape blistering Australian desert heat, thousands of opal miners live entirely inside subterranean dugout homes.",
+  "score": 9,
+  "added": "2026-12-06"
+ },
+ {
+  "key": "titanic_1943_film",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Titanic (1943 film)"
+  ],
+  "art": [
+   "Titanic 1943 film poster",
+   "Titanic 1943 film still",
+   "Titanic (1943 film)"
+  ],
+  "angle": "Nazi Germany produced a big-budget propaganda film about the Titanic disaster featuring a heroic fictional German officer.",
+  "score": 8,
+  "added": "2026-12-06"
+ },
+ {
+  "key": "shit_museum",
+  "lang": "en",
+  "kind": "wonder",
+  "wiki": [
+   "Shit Museum"
+  ],
+  "art": [
+   "Museo della Merda Castelbosco",
+   "The Shit Museum Italy",
+   "Shit Museum"
+  ],
+  "angle": "An Italian museum turns tons of daily cattle manure into eco-friendly bricks, fertilizer, and contemporary art.",
+  "score": 8,
+  "added": "2026-12-06"
+ },
+ {
+  "key": "devils_hole_pupfish",
+  "lang": "en",
+  "kind": "animal",
+  "wiki": [
+   "Devils Hole pupfish"
+  ],
+  "art": [
+   "Devils Hole pupfish underwater",
+   "Devils Hole Nevada entrance",
+   "Devils Hole pupfish"
+  ],
+  "angle": "An entire critically endangered fish species lives exclusively on a single shallow shelf inside a Nevada desert cavern.",
+  "score": 8,
+  "added": "2026-12-06"
  }
 ]
