@@ -1,0 +1,65 @@
+{
+ "script": {
+  "title": "Robert Barker's Bible told readers to commit adultery 😱",
+  "hook_text": "Bible told readers: commit adultery",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Royal printer Robert Barker's 1631 Bible told readers to commit adultery.",
+   "He and Martin Lucas were reprinting the King James Bible.",
+   "In the Ten Commandments, the typesetters dropped one word, \"not.\"",
+   "Deuteronomy had another slip, where God showed his glory and his \"great-asse.\"",
+   "Back then, asse only meant donkey.",
+   "At least three copies have an inkblot where the \"n\" belonged.",
+   "About a year later, both were fined £300 and lost their licence.",
+   "Two historians have suggested sabotage, possibly by a rival printer, which Barker and Lucas never claimed.",
+   "Twenty-five copies are known; one sold in 2018 for $56,250."
+  ],
+  "cta": "Comment below",
+  "description": "In 1631 a reprint of the King James Bible left out one word.\nThe printers paid for it.",
+  "hashtags": [
+   "WickedBible",
+   "History",
+   "KingJamesBible",
+   "TrueStory",
+   "Shorts"
+  ],
+  "visuals": [
+   "Wicked Bible 1631 text",
+   "Wicked Bible Exodus 20",
+   "King James Bible 1631"
+  ],
+  "claims_en": [
+   "The Wicked Bible was published in 1631 by London royal printers Robert Barker and Martin Lucas.",
+   "It omitted 'not' from 'Thou shalt not commit adultery', so it read 'Thou shalt commit adultery'.",
+   "It was meant to be a reprint of the King James Bible.",
+   "The error was made by the compositors in the Ten Commandments (Exodus 20:14).",
+   "Deuteronomy 5:24 had 'greatness' printed as 'great-asse': 'the LORD our God hath shewed us his glory and his great-asse'.",
+   "At the time 'asse' only had the sense of 'donkey'.",
+   "In at least three surviving copies there is an inkblot where the missing 'n' would be.",
+   "About a year after publication Barker and Lucas were fined £300 and deprived of their printing licence.",
+   "Diana Severance and Gordon Campbell suggested someone, possibly a rival printer, sabotaged the printing; Barker and Lucas did not suggest sabotage in their defence.",
+   "There are currently twenty-five known copies.",
+   "A copy was sold by Sotheby's in 2018 for $56,250."
+  ],
+  "scenes": [
+   "Extreme close-up of a 17th-century English printer's face, Robert Barker, pale with horror as he stares at a freshly printed Bible page, candlelight, linen collar and dark doublet, illustrated style.",
+   "Two printers in 1630s London clothing working at a wooden hand press in a cramped workshop, stacks of large Bible pages drying on lines, warm window light.",
+   "Close-up of a compositor's ink-stained fingers placing metal type letters into a composing stick, focused expression, dim workshop lamp.",
+   "A printer holding up a printed page and squinting at it in confusion, a carved wooden donkey figurine on the shelf behind him, comic but dignified mood, soft daylight.",
+   "A small brown donkey standing in a 17th-century English cobbled lane outside a print shop, curious expression, morning light.",
+   "Macro view of an antique Bible page with a dark round inkblot smudged over a line, old paper texture, warm library lamp light, no readable text.",
+   "Two worried printers in 1630s clothing standing before stern judges in a grand dark-panelled hall, dramatic shafts of light from high windows.",
+   "A shadowy figure in a 1630s cloak watching a print shop from across a foggy London street at night, suspicious mood, lantern glow.",
+   "A rare antique leather-bound Bible displayed under glass in a hushed auction room, bidders' paddles raised in soft spotlight."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-07T19:45+00:00",
+ "for_slot": "2026-12-08 slot 5"
+}

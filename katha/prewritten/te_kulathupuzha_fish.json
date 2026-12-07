@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "జలకన్య బాల శాస్తాను కోరుకుంది, ఆయన ఏం చేశాడు? 🙏",
+  "hook_text": "శాస్తాను కోరిన జలకన్య",
+  "kicker": "ఐతిహ్యం",
+  "sentences": [
+   "బాల శాస్తాపై మనసుపడిన ఓ జలకన్య, ఆయన గుడి కోనేటిలోనే ఉండిపోయిందట.",
+   "ఆ గుడి కేరళలోని కుళత్తూపుళ నది ఒడ్డున ఉంది, అక్కడ శాస్తా పసిబాలుడి రూపంలో ఉంటాడు.",
+   "ఐతిహ్యం ప్రకారం, ఆమెను చేప రూపంలో ఆ కోనేటిలో ఉండనిచ్చింది శాస్తానే.",
+   "ఆ కోనేటిలో బోలెడన్ని చేపలు ఉన్నాయి, అవి శాస్తాకు ఇష్టమైనవని భక్తుల నమ్మకం.",
+   "భక్తులు మొక్కుగా వాటికి ఆహారం పెడతారు, దాన్ని మీనూట్టు అంటారు.",
+   "కానీ అక్కడ చేపలు పట్టడం మాత్రం కఠినంగా నిషేధం.",
+   "ఆ చేపలను తిరుమక్కళ్ అంటారు, అంటే దైవ సంతానం.",
+   "వాటిలో చాలావరకు అంతరించిపోయే ముప్పున్న జాతులే.",
+   "ఆ గుంపులో జలకన్య ఏ చేప అయి ఉంటుందంటారు?"
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "కేరళలోని కుళత్తూపుళ బాల శాస్తా గుడి కోనేటి చేపల ఐతిహ్యం.\nఅక్కడి చేపలను దైవ సంతానం అంటారు, వాటిని పట్టడం నిషేధం.",
+  "hashtags": [
+   "Kulathupuzha",
+   "SasthaTemple",
+   "KeralaTemples",
+   "తెలుగుభక్తి",
+   "శాస్తా"
+  ],
+  "visuals": [
+   "Kulathupuzha Sastha Temple",
+   "Kulathupuzha temple pond fish",
+   "Kulathupuzha river"
+  ],
+  "claims_en": [
+   "Legend: Sastha allowed a Jala Kanyaka (mermaid/water nymph) who desired him to live in the temple pond in the form of a fish.",
+   "Kulathupuzha Sastha Temple is in Kerala, on the banks of the Kulathupuzha River.",
+   "The deity Shasta there is in child form (Balasastha).",
+   "The temple pond preserves a number of fish, considered favorites of Shasta.",
+   "Devotees offer Meenoottu (fish feeding) as an offering.",
+   "Fishing is strictly prohibited there.",
+   "The fish are known as Thirumakkal (divine children).",
+   "Most of the fish belong to species at risk of extinction."
+  ],
+  "scenes": [
+   "Extreme close-up of a graceful water nymph's face rising from still temple pond water, eyes full of longing and wonder, droplets on her skin, soft dawn light, traditional Kerala jewellery, dignified and fully clothed, illustrated style.",
+   "Wide shot of a traditional Kerala temple with sloping tiled roofs on the green bank of a forest river, morning mist, a small child form of Lord Sastha shown as a serene idol inside the lit sanctum.",
+   "The child deity Sastha in traditional iconography, calm and gentle, raising a hand in blessing toward the water nymph as she turns into a shining fish in the temple pond, golden lamp light.",
+   "Close view of a temple pond crowded with large silver-green mahseer fish circling near stone steps, sunlight glinting on the water, temple roof reflected above.",
+   "A devotee in a white mundu kneeling on the stone steps of the temple pond, scattering food to eager fish, peaceful devoted expression, warm morning light.",
+   "Calm temple pond with stone steps and no nets or people fishing, an old temple guard in a mundu watching the water protectively, soft afternoon light.",
+   "Gentle close shot of a single large fish surfacing near a devotee's folded hands at the pond edge, reverent mood, temple lamps glowing in the background.",
+   "Underwater-style illustration of rare large mahseer fish swimming slowly through clear green water near ancient temple steps, quiet and precious mood.",
+   "Twilight view over the temple pond full of fish, one fish shimmering slightly brighter than the rest, temple oil lamps reflected in the ripples."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-07T19:45+00:00",
+ "for_slot": "2026-12-07 slot 3"
+}
