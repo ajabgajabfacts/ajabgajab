@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "ஆவி துரத்திய சோழ இளவரசன் கோயிலுக்குள் ஓடினான், பிறகு 😱",
+  "hook_text": "ஆவி துரத்திய சோழ இளவரசன்",
+  "kicker": "கோயில் மரபு",
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "திருவிடைமருதூர் கோயிலில் பக்தர்கள் ஏன் இரண்டாவது வாசல் வழியே வெளியேறுகிறார்கள்?\nசோழ இளவரசனும் பிரம்மராட்சசனும் பற்றிய மரபுக் கதை.",
+  "hashtags": [
+   "திருவிடைமருதூர்",
+   "மகாலிங்கேஸ்வரர்",
+   "Thiruvidaimarudur",
+   "Shiva",
+   "TamilTemple"
+  ],
+  "visuals": [
+   "Mahalingeswarar Temple Thiruvidaimarudur",
+   "Thiruvidaimarudur gopuram",
+   "Thiruvidaimarudur temple"
+  ],
+  "claims_en": [
+   "A legend tells of a Chola prince who killed a Brahmin and was pursued by his spirit",
+   "The spirit was a Brahmarakshas",
+   "The prince entered the Mahalingeswarar Temple at Thiruvidaimarudur",
+   "He prayed to Shiva for relief from the spirit",
+   "Some sources associate the legend with Pandya king Varaguna Pandian",
+   "He made his way out through another entrance",
+   "He thereby saved himself from the spirit",
+   "To this day people take the second entrance to exit the temple after worship",
+   "There is a sculpture of the Chola brahmarakshas on the eastern side in one of the inner gopurams"
+  ],
+  "scenes": [
+   "Extreme close-up of a young Chola prince's face, eyes wide with terror, sweat on his brow, glancing back over his shoulder, a ghostly shadow behind him in dim night light, period South Indian royal jewellery, illustrated",
+   "A pale translucent spirit with a stern face drifting after a running Chola prince through a moonlit village street, eerie blue light, wide shot",
+   "The prince running through the towering gopuram gateway of a great Tamil Shiva temple at dusk, oil lamps flickering, low angle",
+   "The prince kneeling with folded hands before a Shiva lingam in a lamp-lit sanctum, face desperate and pleading, warm golden light, medium close-up",
+   "A dignified Pandya king in period royal dress standing in a stone temple corridor, thoughtful expression, soft lamplight, medium shot",
+   "The prince rising after prayer, deliberately turning away from the entrance he came in by, quiet determination on his face, long pillared corridor, medium shot",
+   "The prince slipping out through a different temple gateway into the dawn light, relief on his face, the spirit's shadow left behind, wide shot",
+   "Devotees in traditional Tamil dress finishing worship and walking out through a second temple gateway, calm faces, morning light on granite, wide shot",
+   "A carved stone figure of a spirit on an inner gopuram of the temple, devotees glancing up at it, late afternoon light, close shot"
+  ],
+  "sentences": [
+   "ஒரு சோழ இளவரசனை, அவன் கொன்றவரின் ஆவியே துரத்தி வந்தது.",
+   "மரபுக் கதைப்படி, கொல்லப்பட்டவர் ஒரு அந்தணர், அவர் ஆவி பிரம்மராட்சசனாக அவனை விடாமல் பின்தொடர்ந்தது.",
+   "தப்பிக்க அவன் ஓடி நுழைந்தது திருவிடைமருதூர் மகாலிங்கேஸ்வரர் கோயிலுக்குள்.",
+   "சிவனிடம் அவன் வேண்டியது ஒன்றுதான், இந்த ஆவியிடமிருந்து விடுதலை.",
+   "சில நூல்கள் அந்த மன்னன் வரகுண பாண்டியன் என்கின்றன.",
+   "வழிபாடு முடிந்ததும் அவன் வந்த வாசல் பக்கம் திரும்பவே இல்லை.",
+   "வேறொரு வாசல் வழியாக வெளியேறி, ஆவியிடமிருந்து தப்பினான்.",
+   "இன்றும் அங்கே பக்தர்கள் தரிசனம் முடிந்ததும் இரண்டாவது வாசல் வழியாகத்தான் வெளியே போகிறார்கள்.",
+   "கிழக்குப் பக்க உள் கோபுரத்தில் அந்த பிரம்மராட்சசனின் சிற்பம் இருக்கிறது."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-07T01:10Z",
+ "for_slot": "trend 2026-12-08"
+}

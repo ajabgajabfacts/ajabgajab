@@ -1274,5 +1274,75 @@
    "score": 8
   },
   "added": "2026-12-07"
+ },
+ {
+  "key": "tr_pippalada_vendetta",
+  "lang": "te",
+  "kind": "myth",
+  "wiki": [
+   "Pippalada",
+   "Dadhichi"
+  ],
+  "art": [
+   "Pippalada sage",
+   "Dadhichi sage painting",
+   "Shiva third eye painting"
+  ],
+  "angle": "sage Pippalada, son of Dadhichi, did penance to Shiva to destroy the devas; the mare-like asura born from Shiva's third eye turned on Pippalada first, saying he too was a deva",
+  "trend": {
+   "why": "Telugu feed is pushing the Pippalada legend this week; this is the other half of his story that viewers have not heard",
+   "signals": [
+    "competitor: Bhairava Nadam 637,677 in 61 h, x23.8 (Pippalada maharshi - Shani deva katha)"
+   ],
+   "until": "2026-12-10",
+   "score": 8
+  },
+  "added": "2026-12-07"
+ },
+ {
+  "key": "tr_thiruvidaimarudur_exit",
+  "lang": "ta",
+  "kind": "myth",
+  "wiki": [
+   "Mahalingeswarar Temple, Thiruvidaimarudur"
+  ],
+  "art": [
+   "Mahalingeswarar Temple Thiruvidaimarudur",
+   "Thiruvidaimarudur gopuram",
+   "Thiruvidaimarudur temple"
+  ],
+  "angle": "a Chola prince chased by the brahmarakshas spirit of the Brahmin he killed escaped by leaving Thiruvidaimarudur temple through another entrance; devotees still exit by the second entrance",
+  "trend": {
+   "why": "Thiruvidaimarudur temple has sat in Tamil Wikipedia's most-read list all week; this is the legend behind its famous exit rule",
+   "signals": [
+    "ta.wikipedia most-read (radar 12-06): #15 திருவிடைமருதூர் மகாலிங்கேஸ்வரர் கோயில், in the top 30 since at least 12-04"
+   ],
+   "until": "2026-12-10",
+   "score": 7
+  },
+  "added": "2026-12-08"
+ },
+ {
+  "key": "tr_titanic_orphans",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Michel Marcel Navratil"
+  ],
+  "art": [
+   "Michel Navratil Titanic orphans",
+   "Titanic Collapsible D",
+   "RMS Titanic 1912"
+  ],
+  "angle": "a father sailing under a false name put his two small sons in the Titanic's last lifeboat; the 'Titanic Orphans' spoke no English and were found by their mother through newspaper stories",
+  "trend": {
+   "why": "a Titanic father's-last-words Short is an outlier in the English true-story feed this week",
+   "signals": [
+    "competitor: Ken Merrell 'Titanic: A Father's Last Words His Son Never Forgot' 62,812 in 68 h, x34.2"
+   ],
+   "until": "2026-12-10",
+   "score": 8
+  },
+  "added": "2026-12-08"
  }
 ]
