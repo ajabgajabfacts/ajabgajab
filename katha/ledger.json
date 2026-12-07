@@ -2655,5 +2655,13 @@
   "seconds": 38.6,
   "slot": 1,
   "edit": "v2"
+ },
+ {
+  "key": "karuppu_swami_steps",
+  "lang": "te",
+  "date": "2026-12-07",
+  "status": "failed_check",
+  "why": "no script passed the check for karuppu_swami_steps/te",
+  "by": "prewrite"
  }
 ]

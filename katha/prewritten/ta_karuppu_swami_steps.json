@@ -1,0 +1,56 @@
+{
+ "script": {
+  "title": "அய்யப்பனுக்கு போரில் உதவிய கருப்பசாமி சன்னதி எங்கே இருக்கு தெரியுமா 🙏",
+  "hook_text": "அய்யப்பனுக்கு உதவிய காட்டுவாசிகள் யார்?",
+  "kicker": "புராண வரலாறு",
+  "sentences": [
+   "அய்யப்பனுடன் சேர்ந்து உதயனை எதிர்த்துப் போரிட்ட காட்டுவாசிகள் யார்?",
+   "புராணங்களின் படி, கருப்பசாமியும் கருப்பாயி அம்மனும் அய்யப்பனுக்கு உதவிக் கரம் கொடுத்தார்கள்.",
+   "இந்த காட்டுத் தம்பதிக்கு அபார அமானுஷ்ய சக்திகள் இருந்ததாகக் கூறப்படுகிறது.",
+   "உதயனை வீழ்த்திய பின், அய்யப்பனுக்குத் துணையாகவே இவர்கள் நின்றார்கள்.",
+   "தமிழ்நாடு கிராமங்களில் கையில் அருவாளுடன் நிற்கும் பயங்கரக் காவல் தெய்வம் இவர்.",
+   "சபரிமலையின் புனித பதினெட்டாம் படிக்கு வலது பக்கத்தில் இவர்களது சன்னதி உள்ளது.",
+   "போரில் அய்யப்பனுக்குத் தோள் கொடுத்தவர்கள், இன்றும் அந்தப் படிகளின் அருகில் காவல் காக்கிறார்கள்."
+  ],
+  "cta": "கீழே கமெண்ட் பண்ணுங்க",
+  "description": "சபரிமலை 18 படிகளுக்கு அருகில் இருக்கும் கருப்பசாமி சன்னதியின் வரலாறு.\nகாட்டுவாசிகளாக அய்யப்பனுக்கு உதவிய கருப்பசாமி கதை.",
+  "hashtags": [
+   "Sabarimala",
+   "Karuppaswamy",
+   "Ayyappan",
+   "TamilNadu",
+   "Spiritual"
+  ],
+  "visuals": [
+   "Sabarimala Temple Pathinettam Padi 18 holy steps Pathanamthitta",
+   "Lord Ayyappan artwork fighting warrior Udayan",
+   "Karuppu Swami Karuppai Amma traditional painting",
+   "Karuppasamy village deity statue holding sickle Tamil Nadu",
+   "Sabarimala shrine near 18 holy steps right side"
+  ],
+  "claims_en": [
+   "According to legend, forest-dwellers Karuppu Swami and Karuppai Amma assisted Lord Ayyappa in defeating Udayan.",
+   "They were revered for their supernatural powers.",
+   "In Tamil Nadu, Karuppasamy is worshipped as a fierce guardian god holding an aruval (sickle).",
+   "A shrine dedicated to Karuppu Swami and Karuppai Amma is located on the right side of Sabarimala's Pathinettaampadi (18 steps)."
+  ],
+  "scenes": [
+   "Extreme close-up of a fierce ancient warrior's eyes glowing with determination in a dense forest setting.",
+   "A legendary young warrior prince Ayyappan fighting alongside brave forest dwellers carrying traditional weapons.",
+   "A powerful tribal couple standing side by side in a mystic moonlit jungle, surrounded by divine energy.",
+   "The defeated enemy fortress falling in the background as the divine warrior Ayyappan stands victorious with his tribal allies.",
+   "A large, intimidating statue of village guardian deity Karuppasamy holding a raised sickle in a rural Tamil Nadu shrine under sunlight.",
+   "Close-up of the sacred 18 gold-covered steps of Sabarimala temple with a specific shrine visible on the right side.",
+   "A serene dusk shot of the Sabarimala 18 steps with oil lamps glowing bright near the guardian deity shrine."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-07T13:21+00:00",
+ "for_slot": "2026-12-07 slot 2"
+}
