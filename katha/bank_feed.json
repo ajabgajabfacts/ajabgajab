@@ -1470,5 +1470,69 @@
   "angle": "Ziona was an Indian religious sect leader known for his unusually large family.",
   "score": 8,
   "added": "2026-12-07"
+ },
+ {
+  "key": "mehran_karimi_nasseri",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Mehran Karimi Nasseri"
+  ],
+  "art": [
+   "Mehran Karimi Nasseri Charles de Gaulle Airport",
+   "Mehran Karimi Nasseri bench terminal",
+   "Mehran Karimi Nasseri"
+  ],
+  "angle": "Iranian refugee Mehran Karimi Nasseri lived inside the departure terminal of a Paris airport for eighteen years.",
+  "score": 9,
+  "added": "2026-12-08"
+ },
+ {
+  "key": "yasuke",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Yasuke"
+  ],
+  "art": [
+   "Yasuke African samurai artwork",
+   "Oda Nobunaga Japanese portrait",
+   "Yasuke"
+  ],
+  "angle": "An African man named Yasuke arrived in 16th-century Japan and became a real samurai under Oda Nobunaga.",
+  "score": 9,
+  "added": "2026-12-08"
+ },
+ {
+  "key": "brighton_and_rottingdean_seashore_electr",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "Brighton and Rottingdean Seashore Electric Railway"
+  ],
+  "art": [
+   "Brighton and Rottingdean Seashore Electric Railway",
+   "Daddy Long Legs railway Brighton",
+   "Brighton and Rottingdean Seashore Electric Railway"
+  ],
+  "angle": "The Brighton and Rottingdean railway operated electric train cars elevated on tall stilts directly through ocean waters.",
+  "score": 9,
+  "added": "2026-12-08"
+ },
+ {
+  "key": "cuyahoga_river",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Cuyahoga River"
+  ],
+  "art": [
+   "Cuyahoga River fire 1969",
+   "Cuyahoga River pollution Cleveland",
+   "Cuyahoga River"
+  ],
+  "angle": "Heavy industrial pollution caused Ohio's Cuyahoga River to catch fire at least fourteen separate times.",
+  "score": 8,
+  "added": "2026-12-08"
  }
 ]
