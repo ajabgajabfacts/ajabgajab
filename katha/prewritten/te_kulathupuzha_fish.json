@@ -55,8 +55,13 @@
   "problems": [],
   "by": "claude self-check"
  },
- "verified": false,
+ "verified": true,
  "by": "claude-routine",
  "written": "2026-12-07T19:45+00:00",
- "for_slot": "2026-12-07 slot 3"
+ "for_slot": "2026-12-07 slot 3",
+ "gemini_check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ }
 }
