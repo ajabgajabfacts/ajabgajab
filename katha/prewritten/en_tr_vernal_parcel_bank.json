@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "A Utah businessman mailed 80,000 bricks to build a bank 🤯",
+  "hook_text": "He mailed 80,000 bank bricks",
+  "kicker": "By mail",
+  "sentences": [
+   "William Coltharp needed 80,000 bricks, so he mailed them.",
+   "He was a Vernal, Utah businessman, building a bank in 1916.",
+   "The bricks were in Salt Lake City, 180 miles away.",
+   "Parcel Post rates were cheap, so he shipped them in fifty-pound packages.",
+   "They rode two railways, then wagons up steep roads.",
+   "The full trip was over 420 miles.",
+   "Afterward, the Post Office hastily set a limit of 200 pounds per sender a day.",
+   "The Postmaster General wrote that buildings were not meant to go through the mail.",
+   "The building still stands, now a branch of Zions Bank."
+  ],
+  "cta": "Comment below",
+  "description": "In 1916 a Utah businessman shipped 80,000 bricks by Parcel Post.\nThe Post Office changed its rules right after.",
+  "hashtags": [
+   "history",
+   "truestory",
+   "Utah",
+   "parcelpost",
+   "shorts"
+  ],
+  "visuals": [
+   "Bank of Vernal Utah",
+   "Vernal Utah Main Street",
+   "Parcel post 1916"
+  ],
+  "claims_en": [
+   "William H. Coltharp shipped some 80,000 masonry bricks via the U.S. Post Office.",
+   "Coltharp was a Vernal businessman and entrepreneur; the Bank of Vernal was constructed in 1916-1917.",
+   "The bricks went 180 miles from Salt Lake City to Vernal.",
+   "He took advantage of inexpensive Parcel Post rates, shipping the bricks in fifty-pound packages.",
+   "The shipments went by Denver & Rio Grande Railroad to Mack, Colorado, by the narrow gauge Uintah Railway to Watson, and by wagon freight over steep roads to Vernal.",
+   "The full trip was over 420 miles long.",
+   "After the bricks were delivered, the U.S. Post Office hastily changed its regulations to a limit of 200 pounds per day per sender.",
+   "Postmaster General Albert Sidney Burleson wrote that it is not the intent of the Postal Service that buildings be shipped through the mail.",
+   "Today the building is used as a branch office of Zions Bank."
+  ],
+  "scenes": [
+   "Extreme close-up of a 1916 American businessman's face, mustache, bowler hat, a sly grin of sudden inspiration, warm office lamplight, illustrated still.",
+   "The businessman standing on a dusty small-town main street in 1916 Utah, pointing at an empty lot, wooden storefronts, bright high-desert sun.",
+   "Stacks of red bricks in a Salt Lake City brickyard, 1916, workers loading them, morning light.",
+   "Post office clerk in 1916 weighing a small brick parcel on a brass scale, the businessman watching with a smile, wooden counter, warm light.",
+   "Steam train crossing desert hills, then a horse-drawn wagon piled with small parcels climbing a steep mountain road, wide illustrated landscape.",
+   "Vintage-style illustrated map view of a long winding route across mountains, no text or letters, sepia tones.",
+   "Frustrated 1916 postmaster at a desk surrounded by towering piles of brick parcels, hand on forehead, dim office light.",
+   "Stern early 20th century official in a dark suit signing a letter at a large wooden desk, Washington office, window light.",
+   "A finished two-storey red-brick bank building on a small-town main street at golden hour, people in 1917 clothes walking past."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-08T00:55",
+ "for_slot": "trend 2026-12-08"
+}

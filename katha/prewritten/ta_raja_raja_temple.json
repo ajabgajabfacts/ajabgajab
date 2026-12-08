@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "ராஜராஜ சோழர் கோயில் உச்சியில் 80 டன் ஒரே கல், எப்படி 🤯",
+  "hook_text": "ராஜராஜ சோழரின் 80 டன் கல்",
+  "kicker": "சோழர் அதிசயம்",
+  "sentences": [
+   "ராஜராஜ சோழர் கட்டின விமான உச்சியில, 80 டன் ஒரே கருங்கல் இருக்கு.",
+   "அந்தக் கோயிலுக்கு அவர் வச்ச பேரு ராஜராஜேஸ்வரம்.",
+   "கி.பி. 1003-ல இருந்து 1010 வரை தஞ்சாவூர்ல அது எழுந்தது.",
+   "கனமான கல்லை வச்சு இவ்வளவு பெருசா கட்ட, சோழ கலைஞர்கள் புது நுட்பம் கண்டுபிடிச்சாங்க.",
+   "கருவறைக்கு மேல விமானம் 16 அடுக்கு, உயரம் 63.4 மீட்டர்.",
+   "13 அடுக்குக்கு மேல, 7.77 மீட்டர் பக்கமுள்ள அந்த 80 டன் சதுரக் கல்.",
+   "அதுக்கு மேல 25 டன் சிகரம், நாலு மூலையிலும் ஜோடி நந்தி.",
+   "ஆயிரம் வருஷம் முன்னாடி, அந்தக் கல்லை அவ்வளவு உயரத்துக்கு எப்படி ஏத்தியிருப்பாங்க?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "தஞ்சை பெரிய கோயில் விமான உச்சியில 80 டன் ஒரே கருங்கல்.\nராஜராஜ சோழர் கட்டின அதிசயம்.",
+  "hashtags": [
+   "தஞ்சைபெரியகோயில்",
+   "ராஜராஜசோழன்",
+   "Thanjavur",
+   "BrihadeeswararTemple",
+   "Chola"
+  ],
+  "visuals": [
+   "Brihadeeswarar Temple Thanjavur",
+   "Brihadeeswarar vimana",
+   "Rajaraja Chola"
+  ],
+  "claims_en": [
+   "Above the thirteen storeys of the vimana of the temple built by Rajaraja Chola is a single square block of granite weighing 80 tons.",
+   "Rajaraja called the temple Rajarajesvaram.",
+   "The temple in Thanjavur was built between 1003 and 1010 CE.",
+   "Chola era architects and artisans innovated the expertise to scale up and build with heavy stone.",
+   "The vimana above the sanctum is a 16-storey tower, 63.4 metres high.",
+   "The granite block above the thirteen storeys is 7.77 metres on a side.",
+   "The cupola-shaped sikhara on top weighs 25 tons, and Nandi pairs sit at the corners of the block.",
+   "The temple is about a thousand years old."
+  ],
+  "scenes": [
+   "Extreme close-up of the Chola emperor Rajaraja I's face, crowned, gazing up in awe and pride, golden morning light, 11th-century South Indian royal attire, illustrated still.",
+   "Rajaraja Chola standing before a towering granite temple at dawn, hands joined, royal attendants behind, Thanjavur, warm light, wide shot.",
+   "11th-century workers and artisans building a huge granite temple tower with scaffolding of timber, oxen and ropes, dust in golden afternoon light.",
+   "Chola master sculptors studying a huge granite block with measuring rods and palm-leaf plans, focused faces, lamplight.",
+   "Low-angle view of the 16-storey granite vimana of Thanjavur temple rising into a blue sky, intricate carved tiers, sunlight.",
+   "Close view of a massive square granite block at the top of the tower, carved tiers below, dramatic sunset light.",
+   "Pairs of stone Nandi bulls at the corners of the top block under a dome-shaped crown, golden hour, birds circling.",
+   "Wide twilight shot of the Thanjavur temple tower lit by oil lamps, a lone figure of the king looking up at its summit, mystery mood."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-08T00:55",
+ "for_slot": "trend 2026-12-08"
+}

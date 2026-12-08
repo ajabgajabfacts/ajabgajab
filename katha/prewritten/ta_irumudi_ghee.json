@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "இருமுடி இல்லாம 18 படி ஏற முடியாது, அதுக்குள்ள என்ன இருக்கு 🙏",
+  "hook_text": "இருமுடி இல்லாம 18 படி இல்ல",
+  "kicker": "இருமுடி",
+  "sentences": [
+   "இருமுடி இல்லாத பக்தர், சபரிமலை 18 படியில ஏறவே முடியாது.",
+   "1985-ல பஞ்சலோகம் போர்த்தப்பட்ட அந்தப் படிகள்ல, இதுதான் பின்பற்றப்படுற வழக்கம்.",
+   "இருமுடின்னா, கையால நெய்த பருத்தித் துணியில ரெண்டு அறை இருக்குற ஒரு பை.",
+   "சபரிமலைக்கான காணிக்கைகளை அதுல வச்சு, பக்தர்கள் தலையில சுமந்து வர்றாங்க.",
+   "அந்தக் காணிக்கைகள்ல ஒண்ணு, புனித நெய்.",
+   "அந்த நெய்யை ஐயப்பன் சிலை மேல ஊத்துறது தான் நெய்யபிஷேகம்.",
+   "ஜீவாத்மா பரமாத்மாவோட கலக்குறதை அது குறிக்குது.",
+   "உடைச்ச தேங்காயோட ஒரு பகுதியை, பக்தர்கள் ஆழி நெருப்புல போடுறாங்க.",
+   "இருமுடி இல்லாம வந்தவங்களுக்கு, 18 படி இல்ல, வடக்கு வாசல் தான்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "இருமுடி இல்லாம சபரிமலை 18 படியில ஏற முடியாது.\nஅந்த ரெண்டு அறை பையில என்ன, ஏன்னு பாருங்க.",
+  "hashtags": [
+   "இருமுடி",
+   "சபரிமலை",
+   "ஐயப்பன்",
+   "Sabarimala",
+   "Irumudi"
+  ],
+  "visuals": [
+   "Sabarimala pilgrims irumudi",
+   "Irumudi kettu",
+   "Pathinettampadi Sabarimala"
+  ],
+  "claims_en": [
+   "As per the custom followed, no pilgrim without Irumudikkettu can ascend the 18 sacred steps of Sabarimala.",
+   "In 1985, the 18 steps were covered by Panchaloha.",
+   "The Irumudi is a two-compartment bag made of handwoven cotton.",
+   "It holds the offerings for Sabarimala Temple and is carried on pilgrims' heads.",
+   "Pilgrims bring sacred ghee in their Irumudi.",
+   "Neyyabhishekam is the ritual of pouring that ghee on the idol of Ayyappan.",
+   "It symbolically means the merging of Jeevatma with the Paramatma.",
+   "Devotees offer part of the broken coconut to the fireplace (Azhi).",
+   "The northern gate is open for those who do not carry an Irumudikkettu."
+  ],
+  "scenes": [
+   "Extreme close-up of an Ayyappa devotee's face in black clothes, eyes closed in deep devotion, a cloth bundle balanced on his head, golden lamplight, illustrated still.",
+   "Low-angle view of a steep flight of eighteen metal-clad temple steps glowing gold in lamplight, devotees in black at the foot looking up, night, Kerala hill temple.",
+   "Close-up of hands holding a two-part handwoven cotton bundle tied in the middle, warm soft light, simple wooden floor, illustrated.",
+   "Line of barefoot pilgrims in black dhotis carrying cloth bundles on their heads up a forest path, dawn mist, determined faces, wide shot.",
+   "Close-up of a small vessel of golden ghee held carefully in a devotee's hands, warm glow, reverent mood.",
+   "Temple priest pouring golden ghee over a dignified traditional idol of Ayyappa seated in yogic posture, fully adorned, oil lamps glowing, devotional atmosphere, no text.",
+   "Symbolic illustration of a small flame of light rising and merging into a vast golden light above a Kerala temple roof at night, serene.",
+   "Devotees tossing halves of broken coconuts into a large sacred fire pit beside a temple, sparks rising, orange firelight on calm faces.",
+   "Wide shot of a quiet side gate on the north of a hill temple at night, a few pilgrims in black walking through it, soft lamplight."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-08T00:55",
+ "for_slot": "trend 2026-12-08"
+}

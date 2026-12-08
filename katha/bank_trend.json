@@ -1344,5 +1344,101 @@
    "score": 8
   },
   "added": "2026-12-08"
+ },
+ {
+  "key": "irumudi_ghee",
+  "lang": "ta",
+  "trend": {
+   "why": "follow-up to breakout mSncBzlX164 (ta pathinettampadi_meaning, 14,716 views in 23 h): the bundle without which no pilgrim may climb those 18 steps",
+   "signals": [
+    "breakout mSncBzlX164: 14,716 views in 23 h",
+    "competitor: Remarkable Ramesh 'சபரிமலை ஐயப்பன் இருமுடியில் வைக்க வேண்டிய 18 வகையான பொருட்கள்' 439,574 in 41 h, x150.5"
+   ],
+   "until": "2026-12-11",
+   "score": 10,
+   "followup_of": "mSncBzlX164"
+  },
+  "added": "2026-12-08"
+ },
+ {
+  "key": "sabarimala_forest_path",
+  "lang": "ta",
+  "trend": {
+   "why": "follow-up to breakout mSncBzlX164 (ta pathinettampadi_meaning, 14,716 views in 23 h): the forest walk the 18-step pilgrims take to reach them",
+   "signals": [
+    "breakout mSncBzlX164: 14,716 views in 23 h",
+    "competitor: Ganesh Raghav 'கால்கள் வலித்தாலும்… மனம் தளரவில்லை! ஐயப்ப தரிசனம்' 262,942 in 65 h, x8.9"
+   ],
+   "until": "2026-12-11",
+   "score": 10,
+   "followup_of": "mSncBzlX164"
+  },
+  "added": "2026-12-08"
+ },
+ {
+  "key": "pathinettampadi_meaning",
+  "lang": "te",
+  "trend": {
+   "why": "the 18-step story just broke out in Tamil, and the Telugu feed is pushing the same topic",
+   "signals": [
+    "our ta breakout mSncBzlX164 pathinettampadi_meaning: 14,716 views in 23 h",
+    "competitor: Vizianagaram Speaks 'అయ్యప్ప స్వామి 18 మెట్ల వెనుక ఉన్న రహస్యం ఏంటో తెలుసా?' 100,256 in 39 h, x17.7",
+    "competitor: Nari Telugu Entertainment padi pooja aarti 153,556 in 39 h, x16.2"
+   ],
+   "until": "2026-12-10",
+   "score": 9
+  },
+  "added": "2026-12-08"
+ },
+ {
+  "key": "irumudi_ghee",
+  "lang": "te",
+  "trend": {
+   "why": "the irumudi is the Ayyappa vow topic the Telugu and Tamil feeds are pushing hardest this week",
+   "signals": [
+    "competitor: ANJANA AI DEVOTIONAL 'అయ్యప్ప స్వామి ఇరుముడి తయారీ విధానం!' 107,150 in 39 h, x61.5",
+    "competitor (ta): Remarkable Ramesh irumudi 18 items 439,574 in 41 h, x150.5"
+   ],
+   "until": "2026-12-11",
+   "score": 9
+  },
+  "added": "2026-12-08"
+ },
+ {
+  "key": "raja_raja_temple",
+  "lang": "ta",
+  "trend": {
+   "why": "a Chola engineering Short about the Thanjavur temple is a huge Tamil outlier and the temple is on Tamil Wikipedia's most-read list",
+   "signals": [
+    "competitor: AI மாயாஜாலம் '1000 வருட சோழர் இன்ஜினியரிங் அதிசயம்! #thanjavur' 367,467 in 39 h, x396.4",
+    "ta.wikipedia most-read (radar 12-07): தஞ்சைப் பெருவுடையார் கோயில் in the top 30"
+   ],
+   "until": "2026-12-11",
+   "score": 8
+  },
+  "added": "2026-12-08"
+ },
+ {
+  "key": "tr_vernal_parcel_bank",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Vernal, Utah"
+  ],
+  "art": [
+   "Bank of Vernal Utah",
+   "Parcel Post Bank Vernal",
+   "US parcel post 1916"
+  ],
+  "angle": "a Vernal businessman used cheap Parcel Post rates to mail 80,000 bricks for his new bank in fifty-pound packages, and the Post Office hastily changed its rules",
+  "trend": {
+   "why": "the mailed-bank story is an outlier in the English true-story feed this week",
+   "signals": [
+    "competitor: Humanity Was Weird 'They Changed the Law Because of This Bank' 32,043 in 54 h, x24.3"
+   ],
+   "until": "2026-12-11",
+   "score": 8
+  },
+  "added": "2026-12-08"
  }
 ]
