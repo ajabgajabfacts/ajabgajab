@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "రాముడికి పెట్టే పండ్లను శబరి ముందే రుచి చూస్తే ఏమైంది 🙏",
+  "hook_text": "రాముడి పండ్లను శబరి రుచి చూసింది",
+  "kicker": "పురాణ కథ",
+  "sentences": [
+   "రాముడికి పెట్టే పండ్లను శబరి రోజూ తానే రుచి చూసేది.",
+   "రామాయణ కథనం ప్రకారం, శబరి ఒక గిరిజన భక్తురాలు, ఋష్యమూక పర్వతం దగ్గర మతంగ మహర్షికి సేవ చేసేది.",
+   "రాముడు వస్తాడని, వేచి ఉండమని చనిపోతూ ఆ గురువు చెప్పారు.",
+   "అప్పటినుంచి రోజూ పండ్లు ఏరడానికి ఆమె ఆశ్రమం దాటి వెళ్ళేది.",
+   "చేదువి పారేసి, రాముడి కోసం తీయటి పండ్లు మాత్రమే బుట్టలో దాచేది.",
+   "సీతను వెతుకుతూ ఆశ్రమానికి వచ్చిన రాముడికి ఆ పండ్లనే పెట్టింది.",
+   "అక్కడే రాముడు ఆమెకు మోక్షం ఇచ్చాడని నమ్మే చోటే శబరిమలలోని శబరి పీఠం.",
+   "నిజానికి శబరిమల అంటేనే శబరి కొండ అని అర్థం."
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "శబరిమల కొండకు ఆ పేరు ఎలా వచ్చిందో ఈ కథలో చూడండి.\nశబరి పీఠం వెనుక ఉన్న రామాయణ కథనం ఇది.",
+  "hashtags": [
+   "శబరిమల",
+   "శబరిపీఠం",
+   "Sabarimala",
+   "SabariPeedam",
+   "తెలుగుకథలు"
+  ],
+  "visuals": [
+   "Sabarimala Sabari Peedam Kerala",
+   "Shabari offering berries to Rama painting",
+   "Sabarimala hill Periyar forest Kerala",
+   "Matanga Rishi Rishyamukha hill"
+  ],
+  "claims_en": [
+   "According to Ramayana legend, Shabari was a tribal devotee who served Sage Matanga near Mount Rishyamukha.",
+   "Sage Matanga told Shabari on his deathbed that Rama would come and asked her to wait for him.",
+   "Shabari left her ashram daily to gather berries for Rama.",
+   "She tasted each berry, discarding the bitter ones and keeping only the sweet ones in her basket for Rama.",
+   "While searching for Sita, Rama visited Shabari's ashram and ate the berries she fed him.",
+   "The spot in Sabarimala where Rama is believed to have given Shabari moksha is called Sabari Peedam.",
+   "The name Sabarimala literally translates to the hill of Sabari."
+  ],
+  "scenes": [
+   "Extreme close-up of Shabari's serene face in warm morning forest light, eyes focused with quiet devotion as she tastes a small wild berry held near her lips, wearing a simple modest traditional tribal sari, soft green foliage behind.",
+   "Wide shot of a humble forest ashram near rocky Mount Rishyamukha, Shabari in simple modest traditional attire tending the courtyard while elderly Sage Matanga in saffron robes meditates under a tree in soft afternoon light.",
+   "Medium shot inside a quiet thatched hut lit by a warm oil lamp, Sage Matanga resting on a reed mat raising a blessing hand as he speaks to Shabari kneeling beside him with hopeful, attentive eyes.",
+   "Medium wide shot of Shabari stepping out of her small forest ashram at dawn with a woven bamboo basket on her hip, walking along a sunlit woodland path dappled with golden morning light.",
+   "Close-up over-the-shoulder shot of Shabari's hands carefully sorting wild berries, placing sweet ripe berries into a woven bamboo basket and setting bitter ones aside, warm sunlight filtering through forest leaves.",
+   "Medium shot at the ashram entrance in warm golden light; Lord Rama in traditional forest-exile attire with his bow across his shoulder, dignified and calm, gently eating the berries Shabari offers in her cupped hands.",
+   "Wide luminous shot of a sacred clearing on the forested Sabarimala hillside, Lord Rama raising his hand in serene blessing as Shabari bows in peaceful bliss, bathed in warm golden light.",
+   "Sweeping aerial illustrated view of the misty green Sabarimala hill rising among forested peaks under soft sunrise light, with the peaceful Sabari Peedam shrine nestled on the slope."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-09T17:00+00:00",
+ "for_slot": "2026-12-10 slot 3"
+}

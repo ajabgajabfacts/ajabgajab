@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "பிரம்மச்சாரி ஐயப்பன் இங்க ரெண்டு மனைவியோட இருக்காரு, ஏன் 🙏",
+  "hook_text": "பிரம்மச்சாரி ஐயப்பன் ரெண்டு மனைவியோட",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "சபரிமலையில பிரம்மச்சாரியா இருக்கிற ஐயப்பன், இன்னொரு கோவில்ல ரெண்டு மனைவியோட உட்கார்ந்திருக்காரு.",
+   "கேரளாவோட அச்சன்கோவில்ல பூர்ணா, புஷ்கலாவோட குடும்பஸ்தனா சாஸ்தா காட்சி தர்றாரு.",
+   "ஆரியங்காவுல இளைஞரா யானை மேல உட்கார்ந்து, புஷ்கலாதேவியை கல்யாணம் செஞ்சுகிட்டதா ஐதீகம்.",
+   "குளத்துப்புழாவுல சின்னக் குழந்தையா நிக்கிறாரு.",
+   "எல்லாம் ஒரே சாமிதானா, இல்ல வேற வேறயா?",
+   "பரசுராமர் நிறுவினதா நம்பப்படுற கேரளாவோட அஞ்சு சாஸ்தா கோவில்கள்ல, இந்த நாலும் ஒரே ஐயப்பனோட வாழ்க்கை கட்டங்களைக் காட்டுது.",
+   "குழந்தையா குளத்துப்புழாவுல ஆரம்பிச்சு, பக்தர்கள் இருமுடி கட்டி போற சபரிமலையில துறவியா முடியுது."
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "கேரளாவின் அஞ்சு சாஸ்தா கோவில்களில் ஐயப்பன் காட்சி தரும் வெவ்வேறு வாழ்க்கை கட்டங்கள்.\nகுளத்துப்புழா முதல் சபரிமலை வரை உள்ள ஆன்மீக ஐதீகத் தகவல்.",
+  "hashtags": [
+   "ஐயப்பன்",
+   "சபரிமலை",
+   "Ayyappan",
+   "Sabarimala",
+   "TamilShorts"
+  ],
+  "visuals": [
+   "Sabarimala Ayyappan temple Kerala",
+   "Achankovil Sastha temple Kerala",
+   "Aryankavu Sastha temple Kerala",
+   "Kulathupuzha Sastha temple Kerala",
+   "Ayyappan deity statue Kerala"
+  ],
+  "claims_en": [
+   "In Sabarimala, Ayyappan is revered as a celibate ascetic yogi.",
+   "In Achankovil Sastha Temple in Kerala, Shasta is depicted as a householder along with his two consorts, Purna and Pushkala.",
+   "In Aryankavu Sastha Temple, Shasta is depicted as a teenager seated on an elephant, and according to legends, he married Pushkaladevi.",
+   "In Kulathupuzha Sastha Temple, Shasta is depicted in the form of a child.",
+   "Kerala has five major Sastha temples believed to be founded by Parashurama, including Kulathupuzha, Aryankavu, Achankovil, and Sabarimala.",
+   "Devotees trek to Sabarimala carrying an irumudi."
+  ],
+  "scenes": [
+   "Extreme close-up of Lord Ayyappan's serene and focused face with a sacred tilak on his forehead, calm dignified eyes in deep meditation, wearing a traditional gold crown and rudraksha beads, warm golden oil-lamp light inside a forested mountain sanctum, richly detailed traditional Indian painting style.",
+   "Medium shot inside a traditional Kerala stone temple sanctum lit by brass oil lamps, Lord Dharmasastha seated royally in traditional silk dhoti and gold ornaments as a dignified householder, flanked gracefully on either side by his two consorts Purna and Pushkala in traditional silk sarees, warm glowing atmosphere, traditional Indian devotional illustration.",
+   "Medium wide shot of Lord Sastha as a youthful teenager in traditional royal silk attire and gold crown seated majestically on a decorated Indian elephant, with Goddess Pushkaladevi beside him in ceremonial wedding attire, inside a traditional South Indian temple mandapa lit by warm lamps and flower garlands, vibrant traditional painting style.",
+   "Medium close-up inside an ancient Kerala stone shrine beside a sacred temple pond, Lord Balasastha depicted as a radiant young child deity wearing traditional silk garments, flower garlands, and gold ornaments, gentle peaceful expression, soft morning sunlight and flickering oil lamps, traditional Indian illustration style.",
+   "Wide atmospheric shot of a misty forested Kerala mountain shrine path at dusk, ancient stone temple gopuram silhouettes glowing softly through the mist, a single lit traditional brass oil lamp in the foreground, contemplative mood, rich Indian storybook painting style.",
+   "Wide dramatic shot of sage Parashurama in traditional ascetic robes standing reverently on a lush Kerala riverbank at sunrise as golden light illuminates ancient stone Sastha shrines nestled among sacred groves, serene dignified expression, traditional Indian art style.",
+   "Wide atmospheric shot of distant pilgrims in traditional dark dhotis carrying cloth irumudi bundles barefoot up the misty forested hill trail toward Sabarimala at twilight, while Lord Ayyappan sits peacefully in yogic posture wearing a bell around his neck in warm golden light above, traditional Indian art style."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-09T16:56+00:00",
+ "for_slot": "2026-12-10 slot 2"
+}

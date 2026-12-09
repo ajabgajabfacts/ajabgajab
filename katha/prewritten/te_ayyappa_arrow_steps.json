@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "మణికంఠుడు కొండకు 18 మెట్లే కట్టమంటే రాజు ఏం చేశాడు? 🙏",
+  "hook_text": "కొండపైకి పద్దెనిమిది మెట్లే కట్టమన్నాడు మణికంఠుడు",
+  "kicker": "పురాణ కథ",
+  "sentences": [
+   "పురాణ కథ ప్రకారం, శబరిమల కొండకు పద్దెనిమిది మెట్లే కట్టమని మణికంఠుడు రాజును అడిగాడు.",
+   "పందళం రాజు రాజశేఖరుడిని తనతో రమ్మని చెప్పి, ఆకాశంలోకి ఒక బాణం వదిలాడు.",
+   "అది కొండ శిఖరం మీద పడింది.",
+   "అక్కడే గుడి కట్టమని చెప్పి మణికంఠుడు స్వర్గానికి వెళ్ళిపోయాడు.",
+   "అంత పెద్ద కొండకు పద్దెనిమిది మెట్లు కట్టడం అసాధ్యమని రాజశేఖరుడికి అనిపించింది.",
+   "అప్పుడు పరశురాముడు ప్రత్యక్షమై గుడి కట్టడానికి సాయం చేసి, అయ్యప్ప శిలా విగ్రహాన్ని ప్రతిష్ఠించాడు.",
+   "ఆ బాణం పడిన చోటే శబరిమలలోని మణిమండపం అని చెబుతారు."
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "శబరిమల పద్దెనిమిది మెట్ల వెనుక ఉన్న పురాణ కథ ఇదే.\nమణికంఠుడి బాణం పడిన చోటు, పరశురాముడి సాయం గురించి తెలుసుకోండి.",
+  "hashtags": [
+   "శబరిమల",
+   "అయ్యప్ప",
+   "Sabarimala",
+   "Ayyappa",
+   "TeluguShorts"
+  ],
+  "visuals": [
+   "Sabarimala Pathinettampadi 18 sacred steps",
+   "Sabarimala temple Kerala hill",
+   "Ayyappan statue Sabarimala Kerala",
+   "Sabarimala Manimandapam Kerala"
+  ],
+  "claims_en": [
+   "According to legend, Manikandan asked the king to build only 18 steps up to the Sabarimala hill.",
+   "Manikandan asked King Rajashekhara of Pandalam to accompany him and shot an arrow into the sky.",
+   "The arrow landed on the summit of the Sabarimala hill.",
+   "Asking the king to build a temple there, Manikandan ascended to heaven.",
+   "King Rajashekhara thought building 18 steps to such a tall hill was impossible.",
+   "Parashurama appeared, helped build the temple, and installed the stone idol of Ayyappa.",
+   "The Manimandapam in Sabarimala is believed to be the spot where Manikandan's arrow landed."
+  ],
+  "scenes": [
+   "Extreme close-up of young Manikandan's face in traditional South Indian princely attire with a small golden bell around his neck, eyes calm and determined, warm golden sunlight illuminating his face against a misty Kerala forest hill backdrop, cinematic illustration.",
+   "Medium wide shot of young Manikandan drawing a wooden bow and shooting an arrow high into the sky, beside King Rajashekhara in royal Kerala dhoti and gold ornaments looking up in awe, lush green hills under morning light, traditional Indian art style.",
+   "Wide aerial shot of a glowing arrow descending through clouds and landing on the rocky summit of Sabarimala hill surrounded by dense emerald forests in Kerala, dramatic sunbeams breaking through, painterly illustration.",
+   "Low-angle shot of Manikandan gesturing toward the distant Sabarimala peak as soft golden light surrounds him ascending skyward, King Rajashekhara watching from the forest ground with folded hands, warm twilight glow.",
+   "Close-up medium shot of King Rajashekhara gazing up at the towering steep Sabarimala mountain peak, brow furrowed in deep worry and disbelief, traditional royal attire and crown, soft overcast forest light.",
+   "Medium shot of sage Parashurama in traditional draped dhoti and sacred thread guiding King Rajashekhara as a stone temple and eighteen stone steps take shape on the hill, with a dignified seated stone idol of Lord Ayyappa in yogic posture inside the sanctum, warm oil lamp light.",
+   "Wide eye-level shot of the traditional stone and brass-walled Manimandapam shrine atop Sabarimala hill nestled among tall forest trees, bathed in warm golden dawn light and soft incense haze, peaceful devotional atmosphere."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-09T16:38+00:00",
+ "for_slot": "2026-12-09 slot 3"
+}

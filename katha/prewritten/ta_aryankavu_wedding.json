@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "சாஸ்தா கல்யாணத்தில் உள்ளே கேரளா வெளியே தமிழ்நாடு ஏன் 🙏",
+  "hook_text": "சாஸ்தா கல்யாணத்தில் நடந்த விசித்திர சடங்கு",
+  "kicker": "திருக்கல்யாணம்",
+  "sentences": [
+   "சபரிமலை சீசனில் சாஸ்தாவுக்கு நடக்கும் கல்யாணத்தில் ஒரு விசித்திரமான முறை இருக்கு.",
+   "ஒவ்வொரு டிசம்பரிலும் ஆரியங்காவில் சாஸ்தாவுக்கும் புஷ்கலாதேவிக்கும் திருக்கல்யாணம் நடக்குது.",
+   "சௌராஷ்டிரா சமூக வழக்கப்படி இந்தத் திருமணச் சடங்குகள் ஒரு மண்டபத்தில் நடக்குது.",
+   "ஆனால் இந்த வழிபாட்டில் ஒரு ஆச்சரியமான பிரிவு இருக்கு.",
+   "கோயிலுக்கு உள்ளே முழுக்க முழுக்க கேரள முறைப்படி பூஜைகள் நடக்குது.",
+   "அதே சமயம் கோயிலுக்கு வெளியே தமிழ்நாட்டு முறைப்படி சடங்குகள் நடக்குது.",
+   "கல்யாணம் கைகூட வேண்டி ஏராளமான பெண்களும் இந்தத் திருக்கல்யாணத்திற்கு வராங்க.",
+   "ஒரே தெய்வத்திற்கு இரு மாநில முறைப்படி நடக்கும் வினோத கல்யாணம் இது."
+  ],
+  "cta": "கருத்தைப் பகிருங்கள்",
+  "description": "ஆரியங்காவு சாஸ்தா கோயிலில் நடக்கும் புகழ்பெற்ற திருக்கல்யாண வைபவம்.\nஉள்ளே கேரளா முறையிலும் வெளியே தமிழ்நாடு முறையிலும் நடக்கும் விசித்திர சடங்கு.",
+  "hashtags": [
+   "Aryankavu",
+   "SasthaTemple",
+   "ThiruKalyanam",
+   "KeralaTemples",
+   "ஆரியங்காவு"
+  ],
+  "visuals": [
+   "Aryankavu Sastha Temple",
+   "Aryankavu temple mandapam",
+   "Aryankavu Sastha idol"
+  ],
+  "claims_en": [
+   "During Sabarimala pilgrimage season, Aryankavu Sastha temple hosts a divine marriage ceremony called Thiru Kalyanam in December.",
+   "According to legends, Shasta married Shri Pushkaladevi at Aryankavu.",
+   "The marriage rituals follow the traditions of the Saurashtra community in a dedicated mandapa.",
+   "Inside the temple, Kerala rituals are performed during the festival.",
+   "Outside the temple, Tamil rituals are observed during the festival.",
+   "Many unmarried girls visit the temple on the occasion of Thiru Kalyanam."
+  ],
+  "scenes": [
+   "Extreme close-up of teenage deity Shasta with serene yet intense eyes, wearing traditional crown and divine ornaments, dramatic warm temple oil lamp lighting.",
+   "Mid shot of teenage deity Shasta seated on an elephant alongside Pushkaladevi, surrounded by traditional flower garlands in an ancient stone sanctum.",
+   "Wide shot of a traditional stone mandapa decorated for a divine wedding, priests dressed in Saurashtra ceremonial attire performing marriage rites.",
+   "Split view of the Aryankavu temple architecture showing the transition between inner sanctum and outer courtyard under soft dawn light.",
+   "Priests inside the sanctum sanctorum dressed in Kerala style mundu performing traditional Kerala puja rituals with lighted bronze lamps.",
+   "Priests and devotees in the outer courtyard of the temple performing traditional Tamil wedding customs with nadaswaram players and festive offerings.",
+   "Group of young unmarried women praying reverently with joined hands, looking with hope at the temple mandapa during the wedding festival.",
+   "Wide cinematic shot of the Aryankavu temple nestled below the road level, showing traditional combined Kerala and Tamil architectural rooflines amidst sacred greenery."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-09T16:31+00:00",
+ "for_slot": "2026-12-09 slot 2"
+}
