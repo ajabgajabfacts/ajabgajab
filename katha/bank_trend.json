@@ -1440,5 +1440,54 @@
    "score": 8
   },
   "added": "2026-12-08"
+ },
+ {
+  "key": "tr_bharati_elephant",
+  "lang": "ta",
+  "kind": "people",
+  "wiki": [
+   "Subramania Bharati"
+  ],
+  "art": [
+   "Subramania Bharati",
+   "Bharathiyar house Triplicane",
+   "Parthasarathy Temple Triplicane"
+  ],
+  "angle": "Mahakavi Bharati was attacked by Lavanya, the Triplicane Parthasarathy temple elephant he used to feed, when he held out a coconut; he survived but his health failed, he died months later on 11 September 1921, and only 14 people came to his funeral",
+  "trend": {
+   "why": "Bharathiyar's birth anniversary is 11 December, marked across Tamil Nadu with state tributes",
+   "signals": [
+    "ta.wikipedia most-read #14 சுப்பிரமணிய பாரதி (264 views, 12-07)",
+    "born 11 December 1882 (en.wikipedia); TN government and Governor pay tribute every 11 Dec (dtnext, thenewsminute coverage of 2025)"
+   ],
+   "until": "2026-12-11",
+   "score": 7
+  },
+  "added": "2026-12-10"
+ },
+ {
+  "key": "tr_edward_abdication",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Edward VIII#Upon his father's death",
+   "Abdication of Edward VIII"
+  ],
+  "art": [
+   "Edward VIII",
+   "Wallis Simpson 1936",
+   "Fort Belvedere"
+  ],
+  "angle": "while American papers covered King Edward VIII's holiday with Wallis Simpson, the British press kept a self-imposed silence about its own king for months; when the government threatened to resign over the marriage he gave up the throne after a reign of 326 days",
+  "trend": {
+   "why": "90th anniversary of Edward VIII's abdication (signed 10 Dec 1936, took effect 11 Dec)",
+   "signals": [
+    "90th anniversary 10-11 Dec 2026 (Gulf Times 'Remembering the abdication crisis')",
+    "UK audience: earlier 75th/80th anniversaries drew HuffPost UK, CBS, Gazette coverage"
+   ],
+   "until": "2026-12-11",
+   "score": 8
+  },
+  "added": "2026-12-10"
  }
 ]

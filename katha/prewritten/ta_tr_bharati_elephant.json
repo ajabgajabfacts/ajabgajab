@@ -1,0 +1,66 @@
+{
+ "script": {
+  "title": "தினமும் உணவு தந்த கோயில் யானையே பாரதியைத் தாக்கியது 😱",
+  "hook_text": "பாரதியைத் தாக்கிய கோயில் யானை",
+  "kicker": "உண்மைக் கதை",
+  "sentences": [
+   "தான் உணவு கொடுத்து வந்த கோயில் யானையே பாரதியைத் தாக்கியது.",
+   "1882 டிசம்பர் 11 அன்று பிறந்த பாரதி, திருவல்லிக்கேணி பார்த்தசாரதி கோயில் யானை லாவண்யாவுக்கு அடிக்கடி உணவு கொடுப்பார்.",
+   "அன்று ஒரு தேங்காயை நீட்டியபோது, அதே யானை அவரைத் தாக்கியது.",
+   "பிரிட்டிஷ் கைதுக்குப் பயந்து, சுமார் பத்து ஆண்டுகள் பிரெஞ்சுப் புதுச்சேரியில் வாழ்ந்தவர் அவர்.",
+   "சிறையும் வறுமையும் ஏற்கனவே அவர் உடலைத் தளர்த்தியிருந்தன.",
+   "யானையிடமிருந்து பிழைத்தார், ஆனால் உடல்நிலை மோசமானது.",
+   "சில மாதங்களில், 1921 செப்டம்பர் 11 அதிகாலையில் அவர் மறைந்தார்.",
+   "மகாகவியின் இறுதிச் சடங்குக்கு வந்தவர்கள் வெறும் 14 பேர்.",
+   "அவர் கடைசியாகப் பேசிய தலைப்பு, மனிதனுக்கு மரணமில்லை."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "டிசம்பர் 11, மகாகவி பாரதியின் பிறந்த நாள்.\nதிருவல்லிக்கேணி கோயில் யானை லாவண்யாவும் பாரதியின் கடைசி நாட்களும்.",
+  "hashtags": [
+   "பாரதியார்",
+   "மகாகவி",
+   "Bharathiyar",
+   "SubramaniaBharati",
+   "TamilHistory"
+  ],
+  "visuals": [
+   "Subramania Bharati",
+   "Parthasarathy Temple Triplicane",
+   "Bharathiyar house Triplicane"
+  ],
+  "claims_en": [
+   "Bharati was attacked by a temple elephant that he used to feed",
+   "Bharati was born on 11 December 1882",
+   "The elephant was named Lavanya, at the Thiruvallikeni Parthasarathy Temple",
+   "He used to feed the elephant often",
+   "When he fed a coconut to the elephant, it attacked him",
+   "Facing imminent arrest by the British, he escaped to Pondicherry, under French rule, and lived there about ten years",
+   "He was badly affected by imprisonments and was stricken by poverty and ill health",
+   "He survived the elephant attack but his health deteriorated",
+   "A few months later he died in the early morning of 11 September 1921",
+   "He is known by the nickname Mahakavi",
+   "Only 14 people attended his funeral",
+   "His last speech was on the topic Man is Immortal"
+  ],
+  "scenes": [
+   "Extreme close-up of the Tamil poet Subramania Bharati, turban and thick moustache, eyes wide in shock as a huge shadow looms over him, temple courtyard at morning, illustrated",
+   "Bharati in white dhoti, turban and coat, smiling as he feeds a temple elephant decorated with forehead markings in the stone courtyard of a South Indian Vishnu temple, warm morning light, medium shot",
+   "Bharati holding out a coconut to the elephant, the elephant suddenly rearing its trunk, his face startled, temple pillars behind, dramatic low angle, no injury shown",
+   "Bharati walking at night along a coastal road toward a French colonial town with lamplit buildings, looking back over his shoulder, tense face, wide shot",
+   "Bharati thin and tired, sitting at a small desk in a bare room writing by an oil lamp, worried face, 1910s Madras, medium close-up",
+   "Bharati lying weak on a simple cot in a modest Triplicane house, his wife beside him, pale morning light through a window, sorrowful mood, medium shot",
+   "An empty writing desk with a pen and a turban folded on it in a quiet room at dawn, soft grey light, still life close shot",
+   "A handful of mourners in 1920s Tamil dress walking along an empty street at dawn, heads bowed, long shadows, wide shot",
+   "Bharati standing at a lectern speaking to a small library audience, fiery hopeful eyes, warm lamplight, medium shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-09T01:00Z",
+ "for_slot": "trend 2026-12-10"
+}
