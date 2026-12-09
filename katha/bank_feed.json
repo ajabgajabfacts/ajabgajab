@@ -1534,5 +1534,69 @@
   "angle": "Heavy industrial pollution caused Ohio's Cuyahoga River to catch fire at least fourteen separate times.",
   "score": 8,
   "added": "2026-12-08"
+ },
+ {
+  "key": "catatumbo_lightning",
+  "lang": "en",
+  "kind": "nature",
+  "wiki": [
+   "Catatumbo lightning"
+  ],
+  "art": [
+   "Catatumbo lightning",
+   "Relampago del Catatumbo",
+   "Catatumbo lightning"
+  ],
+  "angle": "A Venezuelan river basin experiences lightning storms lasting nine hours a night for half the year.",
+  "score": 9,
+  "added": "2026-12-09"
+ },
+ {
+  "key": "puckle_gun",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "Puckle gun"
+  ],
+  "art": [
+   "Puckle gun",
+   "James Puckle machine gun",
+   "Puckle gun"
+  ],
+  "angle": "An eighteenth-century inventor patented a revolving gun designed to shoot square bullets against Muslim enemies.",
+  "score": 9,
+  "added": "2026-12-09"
+ },
+ {
+  "key": "pigeon_photography",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "Pigeon photography"
+  ],
+  "art": [
+   "Pigeon photography Julius Neubronner",
+   "Pigeon with camera",
+   "Pigeon photography"
+  ],
+  "angle": "A German apothecary strapped miniature automatic cameras onto homing pigeons to take pioneering aerial reconnaissance photographs.",
+  "score": 9,
+  "added": "2026-12-09"
+ },
+ {
+  "key": "bunkers_in_albania",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "Bunkers in Albania"
+  ],
+  "art": [
+   "Albania bunkers",
+   "Bunker Albania concrete",
+   "Bunkers in Albania"
+  ],
+  "angle": "Albania's communist dictator built over 170,000 concrete military bunkers across the country that were never used.",
+  "score": 9,
+  "added": "2026-12-09"
  }
 ]
