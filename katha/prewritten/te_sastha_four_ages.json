@@ -1,37 +1,64 @@
-{"script": {"title": "ఒకే అయ్యప్ప స్వామి, కేరళ నాలుగు గుడుల్లో నాలుగు వయసులు 🙏",
-"hook_text": "నాలుగు గుడుల్లో నాలుగు వయసుల అయ్యప్ప",
-"kicker": "పురాణ కథ",
-"sentences": [
-"అయ్యప్ప స్వామి ఒక్కో గుడిలో ఒక్కో వయసులో కనిపిస్తారు.",
-"కేరళలో శాస్తాకి ఐదు ముఖ్యమైన గుడులు ఉన్నాయి, వాటిని పరశురాముడు స్థాపించాడని పురాణ కథ.",
-"కుళత్తుపుళలో ఆయన చిన్న పిల్లవాడు.",
-"ఆర్యంకావులో యుక్తవయసు కుర్రాడు, ఏనుగు మీద కూర్చుని ఉంటారు, పక్కనే పుష్కల దేవి.",
-"అక్కడ ప్రతి డిసెంబర్‌లో ఆయనకి \"తిరు కళ్యాణం\" అనే పెళ్లి వేడుక జరుగుతుంది.",
-"అచ్చన్‌కోవిల్‌లో ఆయన సంసారి, పూర్ణ, పుష్కల అనే ఇద్దరు భార్యలు చెరో పక్కన.",
-"శబరిమలలో మాత్రం ఆయన బ్రహ్మచారి అని భక్తుల నమ్మకం.",
-"ఒక గుడిలో పెళ్లి వేడుక, ఇంకో గుడిలో బ్రహ్మచర్యం, ఒకే దేవుడికి."
-],
-"cta": "కామెంట్ చేయండి",
-"description": "బాలుడు, యువకుడు, సంసారి, బ్రహ్మచారి.\nఒకే అయ్యప్ప, కేరళలోని వేర్వేరు గుడుల్లో.",
-"hashtags": ["అయ్యప్ప", "శబరిమల", "Ayyappa", "Sabarimala", "KeralaTemples"],
-"visuals": ["Aryankavu Sastha Temple", "Achankovil Sastha Temple", "Kulathupuzha Sastha Temple"],
-"claims_en": [
-"Ayyappan/Sastha is depicted at different stages of life in different temples.",
-"Kerala has five important Sastha temples; according to legend they were founded by Parashurama.",
-"At Kulathupuzha the deity is in child form.",
-"At Aryankavu the deity is in the form of a teenager, seated on an elephant, with consort Pushkala beside him.",
-"Aryankavu hosts an annual ritual marriage ceremony, Thiru Kalyanam, in December.",
-"At Achankovil Shasta is depicted as a householder with two consorts, Purna and Pushkala, on either side.",
-"At Sabarimala the deity is believed to be celibate."
-],
-"scenes": [
-"Extreme close-up of Lord Ayyappa's serene face in traditional iconography, eyes calm and knowing, a bell at his neck, glowing oil-lamp light, dignified",
-"Lush green Kerala forest hills with five traditional temples with sloping tiled roofs scattered among them, morning mist, golden light",
-"The child Sastha as a small boy-god seated in a lamp-lit Kerala sanctum, innocent gentle smile, warm light",
-"Young teenage Sastha seated on a decorated elephant, right leg hanging and left leg folded, his consort Pushkala beside him, temple mural style, soft light",
-"A traditional temple wedding mandapa decorated with flowers and lamps for the divine wedding, devotees gathered joyfully, evening light",
-"Sastha as a dignified householder seated between his two consorts Purna and Pushkala, calm faces, ornate Kerala sanctum, warm lamp glow",
-"Ayyappa seated in a yogic posture on a forest hilltop shrine, eyes half-closed in meditation, ascetic and serene, dawn light",
-"Split composition: a flower-decked wedding mandapa on one side and a quiet hilltop shrine of the meditating Ayyappa on the other, twilight"
-]},
-"check": {"ok": true, "problems": [], "by": "claude self-check"}, "verified": false, "by": "claude-routine", "written": "2026-12-08T19:44Z", "for_slot": "2026-12-09 slot 3"}
+{
+ "script": {
+  "title": "ఒకే అయ్యప్ప స్వామి, కేరళ నాలుగు గుడుల్లో నాలుగు వయసులు 🙏",
+  "hook_text": "నాలుగు గుడుల్లో నాలుగు వయసుల అయ్యప్ప",
+  "kicker": "పురాణ కథ",
+  "sentences": [
+   "అయ్యప్ప స్వామి ఒక్కో గుడిలో ఒక్కో వయసులో కనిపిస్తారు.",
+   "కేరళలో శాస్తాకి ఐదు ముఖ్యమైన గుడులు ఉన్నాయి, వాటిని పరశురాముడు స్థాపించాడని పురాణ కథ.",
+   "కుళత్తుపుళలో ఆయన చిన్న పిల్లవాడు.",
+   "ఆర్యంకావులో యుక్తవయసు కుర్రాడు, ఏనుగు మీద కూర్చుని ఉంటారు, పక్కనే పుష్కల దేవి.",
+   "అక్కడ ప్రతి డిసెంబర్‌లో ఆయనకి \"తిరు కళ్యాణం\" అనే పెళ్లి వేడుక జరుగుతుంది.",
+   "అచ్చన్‌కోవిల్‌లో ఆయన సంసారి, పూర్ణ, పుష్కల అనే ఇద్దరు భార్యలు చెరో పక్కన.",
+   "శబరిమలలో మాత్రం ఆయన బ్రహ్మచారి అని భక్తుల నమ్మకం.",
+   "ఒక గుడిలో పెళ్లి వేడుక, ఇంకో గుడిలో బ్రహ్మచర్యం, ఒకే దేవుడికి."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "బాలుడు, యువకుడు, సంసారి, బ్రహ్మచారి.\nఒకే అయ్యప్ప, కేరళలోని వేర్వేరు గుడుల్లో.",
+  "hashtags": [
+   "అయ్యప్ప",
+   "శబరిమల",
+   "Ayyappa",
+   "Sabarimala",
+   "KeralaTemples"
+  ],
+  "visuals": [
+   "Aryankavu Sastha Temple",
+   "Achankovil Sastha Temple",
+   "Kulathupuzha Sastha Temple"
+  ],
+  "claims_en": [
+   "Ayyappan/Sastha is depicted at different stages of life in different temples.",
+   "Kerala has five important Sastha temples; according to legend they were founded by Parashurama.",
+   "At Kulathupuzha the deity is in child form.",
+   "At Aryankavu the deity is in the form of a teenager, seated on an elephant, with consort Pushkala beside him.",
+   "Aryankavu hosts an annual ritual marriage ceremony, Thiru Kalyanam, in December.",
+   "At Achankovil Shasta is depicted as a householder with two consorts, Purna and Pushkala, on either side.",
+   "At Sabarimala the deity is believed to be celibate."
+  ],
+  "scenes": [
+   "Extreme close-up of Lord Ayyappa's serene face in traditional iconography, eyes calm and knowing, a bell at his neck, glowing oil-lamp light, dignified",
+   "Lush green Kerala forest hills with five traditional temples with sloping tiled roofs scattered among them, morning mist, golden light",
+   "The child Sastha as a small boy-god seated in a lamp-lit Kerala sanctum, innocent gentle smile, warm light",
+   "Young teenage Sastha seated on a decorated elephant, right leg hanging and left leg folded, his consort Pushkala beside him, temple mural style, soft light",
+   "A traditional temple wedding mandapa decorated with flowers and lamps for the divine wedding, devotees gathered joyfully, evening light",
+   "Sastha as a dignified householder seated between his two consorts Purna and Pushkala, calm faces, ornate Kerala sanctum, warm lamp glow",
+   "Ayyappa seated in a yogic posture on a forest hilltop shrine, eyes half-closed in meditation, ascetic and serene, dawn light",
+   "Split composition: a flower-decked wedding mandapa on one side and a quiet hilltop shrine of the meditating Ayyappa on the other, twilight"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": true,
+ "by": "claude-routine",
+ "written": "2026-12-08T19:44Z",
+ "for_slot": "2026-12-09 slot 3",
+ "gemini_check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ }
+}

@@ -1,38 +1,65 @@
-{"script": {"title": "குழந்தை சாஸ்தா மேல ஆசைப்பட்ட ஜலகன்னிகைக்கு என்ன ஆச்சு 🙏",
-"hook_text": "சாஸ்தா மேல ஆசைப்பட்ட ஜலகன்னிகை",
-"kicker": "ஐதீகம்",
-"sentences": [
-"கதைப்படி, குழந்தை சாஸ்தா மேல ஒரு ஜலகன்னிகை ஆசைப்பட்டா.",
-"இது கேரளா, கொல்லம் மாவட்டத்து குளத்துப்புழை சாஸ்தா கோயில்.",
-"இங்க சாஸ்தா ஒரு சின்னப் பையன், பேரே \"குளத்துப்புழை பாலகன்\".",
-"பரசுராமர் நிறுவினதா நம்பப்படுற அவர் சிலை, எட்டு கல் துண்டுகளால ஆனது.",
-"குழந்தைதான், ஆனா உக்கிரமும் மங்களமும் சேர்ந்த மூர்த்தி.",
-"அந்தக் கோயில் குளத்து மீன்களை யாரும் பிடிக்கவே கூடாது, அவங்க பேரு \"திருமக்கள்\", அதாவது தெய்வக் குழந்தைகள்.",
-"ஏன்னா, ஐதீகப்படி சாஸ்தா அந்த ஜலகன்னிகையை மீன் வடிவத்துல அதே குளத்துல வாழ விட்டார்.",
-"பக்தர்கள் போடுற சாப்பாட்டைத் திங்கிற அந்த மீன்கள்ல, அவள் எது?"
-],
-"cta": "கமெண்ட் பண்ணுங்க",
-"description": "குளத்துப்புழை பாலகனும் கோயில் குளத்து மீன்களும்.\nதிருமக்கள்னு ஏன் கூப்பிடுறாங்க தெரியுமா?",
-"hashtags": ["குளத்துப்புழை", "சாஸ்தா", "Kulathupuzha", "Sabarimala", "KeralaTemples"],
-"visuals": ["Kulathupuzha Sastha Temple", "Kulathupuzha temple pond fish", "Kulathupuzha river"],
-"claims_en": [
-"According to legend, a Jala Kanyaka (mermaid) desired Sastha.",
-"Kulathupuzha Sastha Temple is in Kollam district, Kerala.",
-"The deity is in child form (Balasastha), commonly known as Kulathupuzha Balakan.",
-"The idol is believed to have been installed by Parashurama and is made of eight pieces of stone.",
-"The deity is in a fierce mood as well as an auspicious mood.",
-"Fishing is strictly prohibited in the temple pond; the fish are known as Thirumakkal (divine children).",
-"According to legend, Sastha allowed the Jala Kanyaka to live in the temple pond in the form of a fish.",
-"Devotees offer Meenoottu (fish feeding) at the temple."
-],
-"scenes": [
-"Extreme close-up of a graceful water nymph's face rising from dark temple-pond water, eyes wide with longing, droplets on her skin, soft dawn light, dignified and fully clothed in traditional Kerala attire",
-"Wide view of a traditional Kerala temple with sloping tiled roofs beside a forest river, morning mist, warm golden light",
-"The child deity Sastha in traditional iconography, a small serene boy-god seated in a lamp-lit Kerala sanctum, calm smiling face, oil lamps glowing",
-"The sage Parashurama with his axe, solemnly installing a dark stone idol made of joined pieces in a forest shrine, focused reverent face, shafts of light",
-"The child Sastha with a stern yet gentle expression, half his face in warm lamplight and half in shadow, temple interior, medium close-up",
-"A calm green temple pond full of large silvery mahseer fish near the surface, stone steps, devotees watching quietly from the edge, soft afternoon light",
-"The child Sastha raising a small hand in blessing as the water nymph sinks into the temple pond, her form turning into a shimmering fish, moonlit water, gentle and dignified",
-"Close-up of a devotee's hands scattering rice into the temple pond as many fish swirl up, one fish glinting differently in the light, warm evening glow"
-]},
-"check": {"ok": true, "problems": [], "by": "claude self-check"}, "verified": false, "by": "claude-routine", "written": "2026-12-08T19:44Z", "for_slot": "2026-12-09 slot 2"}
+{
+ "script": {
+  "title": "குழந்தை சாஸ்தா மேல ஆசைப்பட்ட ஜலகன்னிகைக்கு என்ன ஆச்சு 🙏",
+  "hook_text": "சாஸ்தா மேல ஆசைப்பட்ட ஜலகன்னிகை",
+  "kicker": "ஐதீகம்",
+  "sentences": [
+   "கதைப்படி, குழந்தை சாஸ்தா மேல ஒரு ஜலகன்னிகை ஆசைப்பட்டா.",
+   "இது கேரளா, கொல்லம் மாவட்டத்து குளத்துப்புழை சாஸ்தா கோயில்.",
+   "இங்க சாஸ்தா ஒரு சின்னப் பையன், பேரே \"குளத்துப்புழை பாலகன்\".",
+   "பரசுராமர் நிறுவினதா நம்பப்படுற அவர் சிலை, எட்டு கல் துண்டுகளால ஆனது.",
+   "குழந்தைதான், ஆனா உக்கிரமும் மங்களமும் சேர்ந்த மூர்த்தி.",
+   "அந்தக் கோயில் குளத்து மீன்களை யாரும் பிடிக்கவே கூடாது, அவங்க பேரு \"திருமக்கள்\", அதாவது தெய்வக் குழந்தைகள்.",
+   "ஏன்னா, ஐதீகப்படி சாஸ்தா அந்த ஜலகன்னிகையை மீன் வடிவத்துல அதே குளத்துல வாழ விட்டார்.",
+   "பக்தர்கள் போடுற சாப்பாட்டைத் திங்கிற அந்த மீன்கள்ல, அவள் எது?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "குளத்துப்புழை பாலகனும் கோயில் குளத்து மீன்களும்.\nதிருமக்கள்னு ஏன் கூப்பிடுறாங்க தெரியுமா?",
+  "hashtags": [
+   "குளத்துப்புழை",
+   "சாஸ்தா",
+   "Kulathupuzha",
+   "Sabarimala",
+   "KeralaTemples"
+  ],
+  "visuals": [
+   "Kulathupuzha Sastha Temple",
+   "Kulathupuzha temple pond fish",
+   "Kulathupuzha river"
+  ],
+  "claims_en": [
+   "According to legend, a Jala Kanyaka (mermaid) desired Sastha.",
+   "Kulathupuzha Sastha Temple is in Kollam district, Kerala.",
+   "The deity is in child form (Balasastha), commonly known as Kulathupuzha Balakan.",
+   "The idol is believed to have been installed by Parashurama and is made of eight pieces of stone.",
+   "The deity is in a fierce mood as well as an auspicious mood.",
+   "Fishing is strictly prohibited in the temple pond; the fish are known as Thirumakkal (divine children).",
+   "According to legend, Sastha allowed the Jala Kanyaka to live in the temple pond in the form of a fish.",
+   "Devotees offer Meenoottu (fish feeding) at the temple."
+  ],
+  "scenes": [
+   "Extreme close-up of a graceful water nymph's face rising from dark temple-pond water, eyes wide with longing, droplets on her skin, soft dawn light, dignified and fully clothed in traditional Kerala attire",
+   "Wide view of a traditional Kerala temple with sloping tiled roofs beside a forest river, morning mist, warm golden light",
+   "The child deity Sastha in traditional iconography, a small serene boy-god seated in a lamp-lit Kerala sanctum, calm smiling face, oil lamps glowing",
+   "The sage Parashurama with his axe, solemnly installing a dark stone idol made of joined pieces in a forest shrine, focused reverent face, shafts of light",
+   "The child Sastha with a stern yet gentle expression, half his face in warm lamplight and half in shadow, temple interior, medium close-up",
+   "A calm green temple pond full of large silvery mahseer fish near the surface, stone steps, devotees watching quietly from the edge, soft afternoon light",
+   "The child Sastha raising a small hand in blessing as the water nymph sinks into the temple pond, her form turning into a shimmering fish, moonlit water, gentle and dignified",
+   "Close-up of a devotee's hands scattering rice into the temple pond as many fish swirl up, one fish glinting differently in the light, warm evening glow"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": true,
+ "by": "claude-routine",
+ "written": "2026-12-08T19:44Z",
+ "for_slot": "2026-12-09 slot 2",
+ "gemini_check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ }
+}
