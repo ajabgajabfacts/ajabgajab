@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "అయ్యప్పను పెళ్ళి అడిగిన మహిషి, ఆయన పెట్టిన షరతు ఏమిటి? 🙏",
+  "hook_text": "అయ్యప్పకు పెళ్ళి ప్రతిపాదన",
+  "kicker": "సంప్రదాయం",
+  "sentences": [
+   "ప్రతి మకరవిళక్కుకి మాళికాపురత్తమ్మ శరంకుత్తి దాకా వెళ్ళి వెనక్కి తిరిగి వస్తారు.",
+   "ఒక కథ ప్రకారం, ఆమె ఒకప్పుడు మహిషి, అయ్యప్ప సంహరించాక పాపవిముక్తి పొందింది.",
+   "తనను పెళ్ళి చేసుకోమని ఆమె అయ్యప్పను అడిగింది.",
+   "తాను శాశ్వత బ్రహ్మచారినని అయ్యప్ప ఒప్పుకోలేదు.",
+   "ఆమె పట్టుబట్టడంతో, ఒక్క కన్నె అయ్యప్ప కూడా శబరిమలకు రాకపోతేనే పెళ్ళి అని షరతు పెట్టారు.",
+   "మకరవిళక్కు పండగలో ఆమె ఊరేగింపు మాళికాపురం నుండి పదునెట్టాంపడి వైపు సాగుతుంది.",
+   "చివరి రోజు శరంకుత్తి చేరుతుంది, అక్కడ కన్నె అయ్యప్పలు గుచ్చిన బాణాలు ఉంటాయి.",
+   "ఆ బాణాలు చూసి అమ్మవారు తన గుడికి తిరిగి వెళ్ళిపోతారు.",
+   "ఆ బాణాల్లో మీదీ ఒకటి ఉందా?"
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "మాళికాపురత్తమ్మ ఎందుకు శరంకుత్తి నుండి వెనక్కి వస్తారు?\nఅయ్యప్ప పెట్టిన షరతు కథ.",
+  "hashtags": [
+   "అయ్యప్ప",
+   "శబరిమల",
+   "Malikappuram",
+   "Sabarimala",
+   "Ayyappa"
+  ],
+  "visuals": [
+   "Malikappuram temple Sabarimala",
+   "Sabarimala temple",
+   "Sabarimala pilgrims"
+  ],
+  "claims_en": [
+   "Every Makaravilakku, Malikappurathamma's procession goes up to Saramkuthi and she returns.",
+   "In one story, Mahishi became free from sin after being slain (by Ayyappa).",
+   "Mahishi requested Ayyappa to marry her.",
+   "He declined on the grounds of his vow of eternal celibacy.",
+   "When she insisted, Ayyappa stipulated the marriage could occur only if no Kanni Ayyappans arrived at Sabarimala.",
+   "During the Makaravilakku festival the procession goes from the Malikappuram temple towards the Pathinettampadi.",
+   "On the concluding day it reaches Saramkuthi, where Kanni Ayyappans stick arrows.",
+   "After seeing the arrows, Malikapurathamma returns to her shrine."
+  ],
+  "scenes": [
+   "Extreme close-up of the goddess Malikappurathamma's face in traditional iconography, gold ornaments, eyes full of quiet longing as she looks at the forest ahead, torchlight, dignified and fully clothed",
+   "The freed Mahishi transformed into a radiant goddess before the young Ayyappa in a Kerala forest, divine light, serene faces, wide shot",
+   "The goddess with folded hands asking Ayyappa, who sits in yogic posture with a band around his knees, hopeful face, forest shrine, soft light, medium two-shot",
+   "Ayyappa in traditional iconography gently refusing with a calm raised palm, serene celibate ascetic expression, misty hills behind, medium close-up",
+   "Ayyappa speaking a solemn condition to the goddess, she listening intently, oil lamps, twilight on Sabarimala hill, medium shot",
+   "A night procession with torches, drums and a decorated caparisoned elephant moving from a small hill shrine toward eighteen golden steps, devotees in black, wide shot",
+   "Thousands of small arrows stuck into the ground at a forest clearing on the pilgrim path, torchlight falling on them, close shot",
+   "The goddess's procession pausing before the arrows, then turning back toward her shrine, her face calm and accepting, torchlight, wide shot",
+   "A young pilgrim in black clothes placing an arrow into the ground at the forest clearing, earnest face, evening light, medium shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-09T19:45Z",
+ "for_slot": "2026-12-10 slot 3"
+}

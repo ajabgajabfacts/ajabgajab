@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "ராத்திரி உலா போக ஐயனாருக்கு ஏன் மண் குதிரை? 🙏",
+  "hook_text": "ஐயனாருக்காக காத்திருக்கும் மண் குதிரைகள்",
+  "kicker": "நம்பிக்கை",
+  "sentences": [
+   "ஊர் எல்லையில மண் குதிரைகள் ஐயனாருக்காக வரிசையா நிக்குது.",
+   "தமிழ்நாட்டுல கிட்டத்தட்ட எல்லா கிராமத்துலயும் ஒரு ஐயனார் கோவில் இருக்கு, பெரும்பாலும் ஊர் எல்லையில.",
+   "பக்கத்துல குதிரை, யானை மேல ஏறின பெரிய பெரிய வண்ணச் சிலைகள்.",
+   "அவர் பேரு மூணாம் நூற்றாண்டு ஆர்க்காடு நடுகல்லுலயே வருது.",
+   "தமிழ் பக்தர்கள் கேரளாவோட ஐயப்பனையே ஐயனாரோட அவதாரமா பாக்குறாங்க.",
+   "சபரிமலை கொடிமரத்துல கூட ஐயனாரோட குதிரை இன்னும் இருக்கு.",
+   "சரி, கோவில் வாசல்ல இந்த மண் குதிரைகள் எதுக்கு?",
+   "நம்பிக்கைப்படி, ராத்திரி உலா போக ஐயனாருக்கு நேர்ந்து கொடுக்கற குதிரைகள் அவை.",
+   "உங்க ஊர் ஐயனார் வாசல்ல எத்தனை குதிரை நிக்குது?"
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "ஊர் எல்லையில நிக்கற மண் குதிரைகள் யாருக்காக?\nஐயனாரோட ராத்திரி உலா பற்றிய நம்பிக்கை.",
+  "hashtags": [
+   "ஐயனார்",
+   "ஐயனார்கோவில்",
+   "Aiyanar",
+   "TamilNadu",
+   "VillageDeity"
+  ],
+  "visuals": [
+   "Ayyanar horse statue Tamil Nadu",
+   "Aiyanar temple terracotta horses",
+   "Sabarimala flagstaff"
+  ],
+  "claims_en": [
+   "Terracotta horses are placed outside Aiyanar temples.",
+   "Almost all villages of Tamil Nadu have an Aiyanar kovil.",
+   "Aiyanar shrines are usually located at the boundaries of villages.",
+   "Aiyanar temples are flanked by gigantic colourful statues riding horses or elephants.",
+   "The earliest references to Ayyanar are in hero stones from Arcot dated to the 3rd century CE.",
+   "Tamil devotees believe Ayyappan is the avatar of Ayyanar.",
+   "The horse mount of Aiyanar is still visible in the flag staff of the Sabarimala Ayyappan temple.",
+   "The terracotta horses are given to the god as steeds for his night time perambulations (belief)."
+  ],
+  "scenes": [
+   "Extreme close-up of the face of the Tamil village guardian deity Aiyanar in traditional iconography, dark complexion, fierce protective eyes wide and watchful, crown and earrings, lit by moonlight at the edge of a village, dignified and fully clothed",
+   "Wide shot of a rural Tamil Nadu village boundary at dusk, a small Aiyanar shrine under a banyan tree beyond the last houses, paddy fields, warm orange sky",
+   "Low-angle shot of gigantic brightly painted statues of Aiyanar and companions riding horses and elephants beside a village shrine, awe-inspiring scale, afternoon sun",
+   "Ancient hero stone with carved figures standing in dry scrubland of Arcot, 3rd century, soft golden light, close medium shot, weathered stone surface without readable letters",
+   "Tamil devotees in black dhotis bowing before a shrine where Aiyanar's presence is felt, faces devoted and calm, oil lamps glowing, medium shot",
+   "Tall flagstaff of a Kerala hill temple with a small horse figure at its top, forest hills behind, misty morning light, low-angle shot",
+   "A curious village child standing among rows of clay terracotta horses outside an Aiyanar shrine, looking up with wonder, evening light, eye-level shot",
+   "Aiyanar in traditional iconography riding a white horse through a sleeping Tamil village at night, holding a sword, calm protective face, moonlight, wide cinematic shot",
+   "Row of terracotta horses at a village boundary shrine under a starry sky, an oil lamp flickering, still and quiet, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-09T19:45Z",
+ "for_slot": "2026-12-09 slot 2"
+}

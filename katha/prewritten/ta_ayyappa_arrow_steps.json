@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "மணிகண்டன் எய்த அம்பு, ராஜாவுக்கு வந்த 18 படி சவால் 🙏",
+  "hook_text": "மணிகண்டன் எய்த அம்பு எங்கே?",
+  "kicker": "ஐதீகம்",
+  "sentences": [
+   "மணிகண்டன் வானத்துல எய்த அம்பு சபரிமலை உச்சியில போய் விழுந்தது.",
+   "ஐதீகப்படி, மகிஷியை வென்ற பிறகு அவர் தங்க ஒரு கோவில் வேணும்னு கேட்டார்.",
+   "வளர்த்த அப்பா ராஜசேகர ராஜாவும் ஊர் மக்களும் கூடவே போனாங்க.",
+   "தரையிலிருந்து உச்சி வரை பதினெட்டு படிகள் மட்டும் கட்டச் சொல்லிட்டு மணிகண்டன் சொர்க்கத்துக்குப் போயிட்டார்.",
+   "அவ்வளவு உயரமான மலைக்கு 18 படியா, முடியாதுன்னு ராஜா நினைச்சார்.",
+   "அப்போ பரசுராமர் ராஜா முன்னாடி தோன்றி, கோவில் கட்ட நான் உதவறேன்னு சொன்னார்.",
+   "கோவில் எழுந்தது, மணிகண்டனோட கல் சிலையை பரசுராமரே பிரதிஷ்டை பண்ணார்.",
+   "அம்பு விழுந்த இடம் தான் மணிமண்டபம், மகரவிளக்கு சமயத்துல ஆறு நாள் மட்டும் திறக்கும்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "மணிகண்டன் எய்த அம்பு விழுந்த இடத்துல தான் சபரிமலை.\n18 படிக்குப் பின்னால இருக்கற ஐதீகம்.",
+  "hashtags": [
+   "சபரிமலை",
+   "ஐயப்பன்",
+   "Sabarimala",
+   "Ayyappa",
+   "Pathinettampadi"
+  ],
+  "visuals": [
+   "Pathinettampadi Sabarimala",
+   "Sabarimala temple",
+   "Ayyappan painting"
+  ],
+  "claims_en": [
+   "According to legend, Manikandan shot an arrow into the sky and it landed at the summit of Sabarimala hill.",
+   "This is the legend as told in Bhutnathopakhyanam (framed as legend in the script).",
+   "After killing Mahishi, Manikandan said he needed a temple to live in.",
+   "He asked his father (King Rajashekhara) and the citizens to accompany him.",
+   "He asked the king to build only 18 steps from the ground to the summit and then ascended to heaven.",
+   "Rajashekhara thought 18 steps up a tall hill was impossible.",
+   "Parashurama appeared and told the king he would help build the temple.",
+   "The temple was built and Parashurama installed a stone idol of Manikandan.",
+   "The Manimandapam is the place where the arrow landed and is open for only six days during Makara Vilakku."
+  ],
+  "scenes": [
+   "Extreme close-up of the young divine Manikandan's face in traditional Ayyappa iconography, calm resolute eyes looking up to the sky as he releases an arrow, forest light, dignified and fully clothed",
+   "Young Manikandan standing before the kneeling Pandalam king in a royal court of old Kerala, gentle commanding expression, oil lamps, medium shot",
+   "King Rajashekhara and villagers in traditional Kerala dress walking behind Manikandan along a jungle path in the Western Ghats, morning mist, wide shot",
+   "Manikandan pointing up to a forested hill summit where an arrow stands in the ground, then rising in divine golden light, the king looking up in awe, wide cinematic shot",
+   "King Rajashekhara staring up at a steep jungle hill, worried and doubtful face, hand on his forehead, evening light, medium close-up",
+   "Sage Parashurama with his axe in traditional iconography appearing in a glow before the astonished king in a forest clearing, reassuring face, rays of light",
+   "Parashurama installing a seated stone idol of Ayyappan in yogic posture inside a newly built hill temple, priests and the king watching, lamp light",
+   "The Manimandapam shrine on Sabarimala hill at Makaravilakku time, brass plates glowing, pilgrims in black at a distance, twilight, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-09T19:45Z",
+ "for_slot": "2026-12-10 slot 2"
+}

@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "Anna Anderson said she was Anastasia. Then the DNA... 🤯",
+  "hook_text": "She swore she was Anastasia",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Anna Anderson swore she was the Tsar's missing daughter.",
+   "In 1920, police pulled her out of a Berlin canal, nameless and without papers.",
+   "By 1922, some Russian exiles were sure she was Grand Duchess Anastasia.",
+   "The Tsar's sister visited her, and denied it.",
+   "In 1927, a detective hired by the Tsarina's brother named her Franziska Schanzkowska, a Polish factory worker.",
+   "German courts ruled she had failed to prove her claim.",
+   "After her death in 1984, DNA from her hair matched a great-nephew of Franziska Schanzkowska.",
+   "Her ashes lie at Castle Seeon, where she was staying when the detective named her."
+  ],
+  "cta": "Comment below",
+  "description": "A woman pulled from a Berlin canal claimed to be a Russian grand duchess.\nIt took DNA to settle it.",
+  "hashtags": [
+   "AnnaAnderson",
+   "Anastasia",
+   "Romanov",
+   "history",
+   "truestory"
+  ],
+  "visuals": [
+   "Anna Anderson",
+   "Grand Duchess Anastasia Nikolaevna",
+   "Castle Seeon"
+  ],
+  "claims_en": [
+   "Anna Anderson claimed to be the Tsar's daughter, Grand Duchess Anastasia.",
+   "In 1920 a police sergeant rescued her from the Landwehrkanal in Berlin; she had no papers and refused to identify herself.",
+   "By 1922 some Russian emigres (Schwabe, Tolstoy) believed she was Anastasia.",
+   "The Tsar's sister, Grand Duchess Olga, visited her and eventually denied she was Anastasia.",
+   "In 1927 a private detective hired by the Tsarina's brother identified her as Franziska Schanzkowska, a Polish factory worker.",
+   "German courts ruled she had failed to prove she was Anastasia.",
+   "She died in 1984; DNA tests on a lock of her hair matched Karl Maucher, a great-nephew of Franziska Schanzkowska.",
+   "Her ashes were buried at Castle Seeon, where she was staying when the detective reported she was Schanzkowska."
+  ],
+  "scenes": [
+   "Extreme close-up of a pale young woman in 1920s Berlin with intense haunted eyes and a defiant, pleading expression, short dark hair, dim grey window light, illustrated style",
+   "A 1920 police sergeant in a German uniform helping a soaked young woman up the stone bank of a Berlin canal at night, gas lamps, wide shot",
+   "Russian emigre aristocrats in 1920s coats gathered around the young woman in a Berlin sitting room, faces hopeful and amazed, lamplight, medium shot",
+   "An elderly Russian grand duchess in 1920s dark clothing at a hospital bedside, studying the frail young woman with a sad, doubtful face, soft window light",
+   "A 1920s private detective in a trench coat and hat reading a report in a castle corridor in Bavaria, serious face, low winter light, medium shot",
+   "A German courtroom with judges in robes and the older woman seated with her supporters, tense faces, wood panelling, wide shot",
+   "A small lock of dark hair in a sealed sample dish beside DNA test results on a 1990s laboratory bench, a scientist's gloved hands, cool white light, close shot",
+   "A quiet churchyard beside a lakeside Bavarian castle in autumn, a simple grave, mist over the water, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-09T19:45Z",
+ "for_slot": "2026-12-10 slot 5"
+}

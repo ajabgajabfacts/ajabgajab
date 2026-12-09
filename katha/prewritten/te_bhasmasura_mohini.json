@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "వరం ఇచ్చిన శివుడి తలపైనే చేయి పెట్టబోయిన భస్మాసురుడు 🔥",
+  "hook_text": "శివుడి తలపైనే భస్మాసురుడి చేయి",
+  "kicker": "పురాణ కథ",
+  "sentences": [
+   "వరం ఇచ్చిన శివుడి తలపైనే చేయి పెట్టాలనుకున్నాడు భస్మాసురుడు.",
+   "కథ ప్రకారం, కఠోర తపస్సు చేసి వాడు శివుణ్ణి మెప్పించాడు.",
+   "ఎవరి తల మీద చేయి పెడితే వాళ్ళు బూడిదైపోవాలని వరం అడిగాడు.",
+   "శివుడు ఇచ్చేశాడు, వాడు మొదట శివుడి మీదే పరీక్షించాలనుకున్నాడు.",
+   "శివుడు విష్ణువు సాయం కోరాడు, విష్ణువు మోహినిగా మారి వచ్చాడు.",
+   "మోహినిని చూసి భస్మాసురుడు పెళ్ళి చేసుకుంటానన్నాడు.",
+   "తను చేసే నాట్యాన్ని అడుగు అడుగుకీ అచ్చం అలాగే చేయాలని మోహిని షరతు పెట్టింది.",
+   "నాట్యం మధ్యలో మోహిని తన తల మీద చేయి పెట్టుకుంది, వాడూ అదే చేసి బూడిదైపోయాడు.",
+   "శివుడు ఇచ్చిన వరం వాడి తల మీదే పనిచేసింది."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "శివుడి వరంతో శివుడినే బెదిరించిన భస్మాసురుడు.\nమోహిని నాట్యంతో కథ ఎలా ముగిసింది?",
+  "hashtags": [
+   "భస్మాసురుడు",
+   "మోహిని",
+   "Bhasmasura",
+   "Mohini",
+   "TeluguStories"
+  ],
+  "visuals": [
+   "Mohini Bhasmasura painting",
+   "Bhasmasura",
+   "Mohini painting"
+  ],
+  "claims_en": [
+   "According to the legend, Bhasmasura wanted to place his hand on the head of Shiva, who had given him the boon.",
+   "Bhasmasura pleased Shiva by performing severe penances.",
+   "He asked for the power to turn anyone to ashes by touching their head.",
+   "Shiva granted it, and the demon decided to try the power on Shiva himself.",
+   "Shiva requested Vishnu for help and Vishnu transformed into Mohini.",
+   "Bhasmasura was taken by Mohini and asked her to marry him.",
+   "Mohini agreed on the condition that he follow her move for move in a dance.",
+   "In the dance she placed her hand on her head; Bhasmasura mimicked it and reduced himself to ashes."
+  ],
+  "scenes": [
+   "Extreme close-up of the demon Bhasmasura's face, wild arrogant grin, eyes blazing with greed, raised open palm glowing with fire near the frame, dark Himalayan night, illustrated mythological style",
+   "Bhasmasura in deep penance on a snowy mountain ledge, eyes closed, ash-smeared body, simple dhoti, cold blue dawn light, wide shot",
+   "Lord Shiva in traditional iconography with crescent moon, matted hair and serpent, raising a hand in blessing before the kneeling Bhasmasura, calm face, divine glow, medium shot",
+   "Bhasmasura chasing toward Lord Shiva across Mount Kailash, hand outstretched, menacing grin, Shiva turning with a composed face, storm clouds, dynamic wide shot",
+   "Lord Vishnu in traditional iconography transforming into the enchantress Mohini in a swirl of golden light, serene smile, fully clothed in silk and jewellery, celestial setting",
+   "Bhasmasura stunned and smitten, staring at Mohini in a forest clearing, mouth open, Mohini in graceful silk saree, soft golden evening light, medium two-shot",
+   "Mohini in an elegant classical dance pose facing Bhasmasura who copies her stance clumsily, forest glade, lamps and moonlight, wide shot",
+   "Mohini placing her hand on her own head in a dance pose, Bhasmasura copying the gesture, his body dissolving into glowing grey ash particles, no gore, dramatic light",
+   "A small heap of grey ash on the forest floor where the dancers stood, Mohini walking away calmly in the distance, quiet dawn light, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-09T19:45Z",
+ "for_slot": "2026-12-09 slot 3"
+}
