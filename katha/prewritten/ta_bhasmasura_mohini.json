@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "சிவனையே எரிக்கப் போன பஸ்மாசுரனை மோகினி வென்றது எப்படி 🔥",
+  "hook_text": "சிவனையே சாம்பலாக்கப் போன பஸ்மாசுரன்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "வரம் கொடுத்த சிவன் தலையிலேயே கை வைக்கப் போனான் பஸ்மாசுரன்.",
+   "புராணக் கதைப்படி, கடுமையா தவம் செஞ்சு சிவன்கிட்ட அந்த சக்திய வாங்கினான்.",
+   "யாரு தலையத் தொட்டாலும் உடனே சாம்பலாயிடுவாங்க.",
+   "அவனைத் தடுக்க சிவன் விஷ்ணுகிட்ட உதவி கேட்டார்.",
+   "விஷ்ணு அழகான மோகினி அவதாரம் எடுத்து பஸ்மாசுரன் முன்னாடி நின்னார்.",
+   "மயங்கிய பஸ்மாசுரன் கல்யாணம் கேட்க, தன் மாதிரியே ஆடணும்னு மோகினி சொன்னாங்க.",
+   "ஆட்டத்துல மோகினி தன் தலையில கை வைக்க, பஸ்மாசுரனும் அப்படியே செஞ்சு சாம்பலானான்.",
+   "சிவன் தலையத் தேடின கை, கடைசியில தன் தலையிலேயே விழுந்துச்சு."
+  ],
+  "cta": "கீழே கருத்து சொல்லுங்க",
+  "description": "வரம் கொடுத்த சிவனையே அழிக்க நினைத்த பஸ்மாசுரனின் புராணக் கதை.\nவிஷ்ணு எடுத்த மோகினி அவதாரம் அவனை எப்படி வென்றதுன்னு பாருங்க.",
+  "hashtags": [
+   "பஸ்மாசுரன்",
+   "மோகினி",
+   "தமிழ்கதைகள்",
+   "Bhasmasura",
+   "Mohini"
+  ],
+  "visuals": [
+   "Mohini Bhasmasura painting",
+   "Vishnu Mohini avatar sculpture",
+   "Shiva meditation mural India",
+   "Mohini dance traditional Indian art"
+  ],
+  "claims_en": [
+   "According to Hindu legend, Bhasmasura went to place his hand on the head of Shiva, who had granted him the boon.",
+   "Bhasmasura performed severe penances to Shiva to obtain that power.",
+   "Anyone whose head Bhasmasura touched would immediately turn into ashes.",
+   "Shiva asked Vishnu for help to stop Bhasmasura.",
+   "Vishnu assumed the enchanting female form of Mohini and appeared before Bhasmasura.",
+   "Infatuated, Bhasmasura asked to marry Mohini, and she told him he must dance just like her.",
+   "During the dance, Mohini placed her hand on her own head, and Bhasmasura did the same and burned into ashes."
+  ],
+  "scenes": [
+   "Extreme close-up of Bhasmasura's face at the peak of fierce arrogance and determination, intense wide eyes, dark mustache and ornate demon crown, warm torchlit cavern background, dramatic shadows, traditional Indian mythological illustration style, no text or blood.",
+   "Medium wide shot of Bhasmasura kneeling in deep penance before Lord Shiva in traditional iconography with crescent moon, matted hair, tiger-skin garment, and trident, golden divine aura as Shiva grants a boon, rocky Himalayan mountain backdrop at dawn.",
+   "Medium shot of Bhasmasura looking down at his own glowing right palm held forward, subtle golden embers swirling cleanly around his fingers, expression of dark pride, dramatic warm rim lighting against a dusky rocky landscape.",
+   "Medium two-shot of Lord Shiva in traditional matted hair and crescent moon iconography speaking urgently with Lord Vishnu in regal golden silk attire with conch and discus symbols, set in celestial clouds, serene blue and gold lighting.",
+   "Full-body framing of Mohini dressed modestly in a traditional ornate silk saree and classical gold jewelry, standing gracefully in a sunlit forest clearing while Bhasmasura watches from the side in stunned awe, warm golden sunlight filtering through trees.",
+   "Medium two-shot in the forest clearing: Bhasmasura gesturing eagerly in a marriage proposal with an infatuated smile, while Mohini stands poised in a classical Indian dance stance with a calm knowing expression, warm afternoon light.",
+   "Dynamic wide shot of Mohini gracefully placing her palm atop her own head mid-dance while Bhasmasura mirrors the exact pose, touching his own crown as clean golden flames and grey ash swirl around him, dramatic warm lighting, no gore.",
+   "Quiet atmospheric wide shot of the forest clearing where a small mound of grey ash rests on the earth beneath golden rays of light, Mohini standing peacefully in the distance looking on with calm composure."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-10T18:20+00:00",
+ "for_slot": "2026-12-11 slot 2"
+}

@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "Why Joseph Stalin Had a Hidden Subway Under Moscow 🤯",
+  "hook_text": "Joseph Stalin's secret Kremlin railway",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Beneath the Kremlin, Joseph Stalin kept a secret single-track railway.",
+   "It ran straight to his country house in Volynskoye.",
+   "After Stalin, the tunnels multiplied.",
+   "Engineers dug 189 metres deep behind Moscow State University, packing shafts with power and air filters.",
+   "They linked deep shelters under central Moscow, from the Kremlin to Lubyanka.",
+   "They even laid train tracks inside a giant air-intake tunnel.",
+   "What started with Stalin's fear of assassins became Metro-2, a KGB escape line for nuclear war.",
+   "Today, the FSB and Moscow's metro officials still neither confirm nor deny it exists."
+  ],
+  "cta": "Comment below",
+  "description": "Beneath Moscow's famous public Metro lies a far deeper, unacknowledged KGB rail network.\nBuilt to connect key Soviet facilities, Metro-2 has never been officially confirmed.",
+  "hashtags": [
+   "Metro2",
+   "Moscow",
+   "ColdWarHistory",
+   "SecretTunnels",
+   "HistoryShorts"
+  ],
+  "visuals": [
+   "Joseph Stalin Kremlin Moscow portrait",
+   "Moscow Kremlin walls aerial view",
+   "Moscow State University main building",
+   "Lubyanka Building Moscow",
+   "Moscow Metro deep tunnel"
+  ],
+  "claims_en": [
+   "In the days of Joseph Stalin, a secret single-track underground railway line ran from the Kremlin.",
+   "That single-track underground railway line went from the Kremlin to Stalin's Nearby Dacha in Volynskoye.",
+   "After Stalin's era, additional deep underground tunnels and sites were constructed beneath Moscow.",
+   "Site 54 behind Moscow State University connected to the deep single-track tunnel at a depth of 189 metres and included air filtering stations and power generation shafts.",
+   "Site 103 in central Moscow linked protected shelters and workspaces between the Kremlin and Lubyanka.",
+   "The DV-1 remote air-intake supply tunnel was retrofitted with train track and joined the network.",
+   "Joseph Stalin feared assassination attempts, and the secret underground railway system supposedly started during his time became Metro-2, a KGB wartime evacuation network.",
+   "The FSB and the Moscow Metro administration neither confirm nor deny the existence of Metro-2."
+  ],
+  "scenes": [
+   "Extreme close-up of Joseph Stalin's face, tense and suspicious eyes glancing sideways in dim warm lamp light inside a dark 1940s Kremlin study, heavy wool military tunic collar, high-contrast chiaroscuro illustration, no text or logos.",
+   "Wide atmospheric illustration of a lone dark armored vintage Soviet railcar speeding through a narrow dimly lit stone-and-steel single-track underground tunnel toward a misty wooded estate in Volynskoye, dramatic moody lighting, 1950s period style, no text or letters.",
+   "Dramatic architectural cutaway illustration beneath snowy Moscow showing a branching web of deep subterranean tunnels spreading below mid-century Soviet landmarks, stark cold blue and amber subterranean lighting, wide angle, no text or logos.",
+   "Low-angle medium shot of 1950s Soviet tunnel engineers in hard hats and canvas coats inspecting towering subterranean cylindrical shafts packed with industrial air filtration ducts and generators deep beneath Moscow State University, warm tungsten work lights in dusty air, no text or letters.",
+   "Wide interior illustration of vast reinforced concrete underground bunkers beneath central Moscow, heavy steel blast doors opening onto a guarded corridor connecting dim command rooms, muted slate and ochre lighting, 1960s Soviet style, no text or logos.",
+   "Medium-wide illustration of Soviet railway workers in 1960s work gear hammering steel rails along the floor of an enormous curved concrete air-intake tunnel, harsh headlamp beams cutting through deep shadows, no text or letters.",
+   "Tense wide shot of uniformed 1960s Soviet security officers walking briskly beside a dark green secret subway train parked at a stark concrete platform deep underground, cold fluorescent overhead glow, dramatic shadows, no text, logos, or insignia.",
+   "Atmospheric wide shot of an ornate empty Moscow metro station platform at night with a dark sealed maintenance door tucked into the marble wall behind a wrought-iron barrier, cool moody lighting, no people, no text, letters, or logos."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-10T18:25+00:00",
+ "for_slot": "2026-12-11 slot 5"
+}
