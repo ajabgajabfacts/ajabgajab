@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "A newspaper declared Alfred Nobel dead while he was alive 😱",
+  "hook_text": "Nobel's obituary ran while he lived",
+  "kicker": "True story",
+  "sentences": [
+   "Alfred Nobel was alive when a newspaper announced his death.",
+   "On 15 April 1888, the Figaro's front page called him the inventor of dynamite.",
+   "It said he could hardly be considered a benefactor of mankind.",
+   "The paper retracted it the next day.",
+   "A harsher headline, the merchant of death, has never been verified.",
+   "In that story, he was appalled at being remembered this way.",
+   "In 1895 he signed a one-page will.",
+   "It left 94 percent of his assets to five yearly prizes, one of them for peace.",
+   "The dynamite man's name ended up on a peace prize."
+  ],
+  "cta": "Comment below",
+  "description": "A newspaper declared Alfred Nobel dead in 1888.\nHe lived eight more years and wrote the will behind the Nobel Prize.",
+  "hashtags": [
+   "NobelPrize",
+   "AlfredNobel",
+   "history",
+   "truestory",
+   "NobelDay"
+  ],
+  "visuals": [
+   "Alfred Nobel",
+   "Le Figaro 1888 Nobel obituary",
+   "Alfred Nobel will"
+  ],
+  "claims_en": [
+   "Alfred Nobel was alive when a newspaper published his obituary (he died in 1896).",
+   "On 15 April 1888 the Figaro published it on its front page, calling him Mr. Nobel, inventor of dynamite.",
+   "It said he could only with the utmost difficulty be considered a benefactor of mankind.",
+   "It was retracted the next day.",
+   "The well-known story of a French paper saying 'the merchant of death is dead' has never been verified by historians.",
+   "In that story, Nobel was appalled at the idea he would be remembered that way.",
+   "On 27 November 1895 Nobel signed his last will; his testament was one page.",
+   "The will allocated 94% of his total assets to establish five Nobel Prizes awarded annually; the fifth is for peace (fraternity between nations, peace congresses).",
+   "Nobel invented dynamite."
+  ],
+  "scenes": [
+   "Extreme close-up of Alfred Nobel, a bearded Swedish man in his fifties in 1880s clothing, staring in shock at a newspaper held close to his face, cold morning light",
+   "A 19th-century Paris newspaper front page lying on a breakfast table beside coffee, Nobel's hand gripping its edge, period interior, close shot with blank unreadable print",
+   "Nobel standing by a tall window in a dark frock coat, jaw tight, newspaper lowered, grey sky outside, medium shot",
+   "A busy 1888 newspaper printing room with a printer pausing over a press, gaslight, wide shot",
+   "Nobel sitting alone in a study at night, lamp light on his face, troubled thoughtful expression, piles of papers, medium close-up",
+   "Nobel holding the newspaper in a shadowy study, eyes downcast, quiet dismay, candlelight, close-up",
+   "Nobel at a writing desk in a Paris club room in 1895, signing a single sheet of paper with a quill, two witnesses standing behind, warm lamplight",
+   "Five elegant medals laid out on dark velvet beside a single handwritten page, soft golden light, no text",
+   "An old portrait of Alfred Nobel in a quiet hall lit by a single beam of sunlight, dignified, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-10T00:55+00:00",
+ "for_slot": "trend 2026-12-10"
+}

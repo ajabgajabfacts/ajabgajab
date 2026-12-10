@@ -1489,5 +1489,69 @@
    "score": 8
   },
   "added": "2026-12-10"
+ },
+ {
+  "key": "karuppu_swami_steps",
+  "lang": "ta",
+  "trend": {
+   "why": "Karuppasamy, Ayyappa's guardian beside the 18 steps, is the Tamil Shorts feed's hottest Sabarimala topic this week, and our own Pathinettampadi Short broke out at 44k",
+   "signals": [
+    "competitor: surascope 121k in 43 h, x1865 (Karuppasamy, Ayyappan yatra)",
+    "competitor: vinayagan tenkasi 222k in 48 h, x51.7 (Karuppasamy, Aryankavu Ayyappan bhajan)",
+    "competitor: Prabu 360 23k in 15 h, x6.6 (Karuppasamy at Malikappuram)",
+    "our breakout mSncBzlX164 pathinettampadi_meaning 44,044 views (ta)"
+   ],
+   "until": "2026-12-12",
+   "score": 8
+  },
+  "added": "2026-12-10"
+ },
+ {
+  "key": "tr_ambalappuzha_chess",
+  "lang": "te",
+  "kind": "myth",
+  "wiki": [
+   "Ambalappuzha Sri Krishna Temple"
+  ],
+  "art": [
+   "Ambalappuzha Sri Krishna Temple",
+   "Ambalappuzha palpayasam",
+   "Chaturanga chess board"
+  ],
+  "angle": "Krishna came as a sage, beat the king of Chembakassery at chess and asked only for rice doubling on each of 64 squares; the granary ran dry at 18,446,744,073,709,551,615 grains, so the king pays it off by serving free paal-payasam to pilgrims every day",
+  "trend": {
+   "why": "the World Chess Championship (Gukesh vs Sindarov) reaches its last games 10-12 Dec; chess is all over Indian feeds and this is India's own chess legend, new to Telugu",
+   "signals": [
+    "Chess.com/ESPN: Sindarov wins Game 12 on 8 Dec, leads 7-5, Game 14 on 11 Dec, tiebreaks 12 Dec",
+    "YouTube most popular IN: 'Gukesh vs Sindarov | Game 12' and US: 'Brilliant queen sacrifice at World Chess Championship'"
+   ],
+   "until": "2026-12-12",
+   "score": 7
+  },
+  "added": "2026-12-10"
+ },
+ {
+  "key": "tr_nobel_obituary",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Alfred Nobel"
+  ],
+  "art": [
+   "Alfred Nobel",
+   "Alfred Nobel will",
+   "Nobel Prize medal"
+  ],
+  "angle": "Le Figaro printed Alfred Nobel's obituary on its front page on 15 April 1888 while he was alive, calling him hardly a benefactor of mankind; seven years later he signed a one-page will leaving 94% of his assets to five annual prizes",
+  "trend": {
+   "why": "10 December is Nobel Day: the Nobel Prize ceremonies in Stockholm and Oslo are today, on the anniversary of Nobel's death",
+   "signals": [
+    "Nobel Prize award ceremonies 10 Dec 2026 (annual, the anniversary of Nobel's death on 10 Dec 1896)",
+    "competitor: HistoryDecoded 47k in 44 h, x11.3 (19th-century tycoon story)"
+   ],
+   "until": "2026-12-11",
+   "score": 8
+  },
+  "added": "2026-12-10"
  }
 ]

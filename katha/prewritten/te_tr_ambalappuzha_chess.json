@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "సాధువు వేషంలో కృష్ణుడు రాజుతో ఆడిన చదరంగం పందెం 🙏",
+  "hook_text": "కృష్ణుడు రాజుతో చదరంగం పందెం",
+  "kicker": "ఐతిహ్యం",
+  "sentences": [
+   "సాధువు వేషంలో వచ్చిన కృష్ణుడు ఓ రాజును చదరంగానికి సవాలు చేశాడు.",
+   "అంబలప్పుళ ఆలయ ఐతిహ్యం ప్రకారం, చెంబకస్సేరి రాజుకు చదరంగం అంటే మహా ఇష్టం.",
+   "గెలిస్తే సాధువు అడిగింది కొన్ని బియ్యపు గింజలే.",
+   "మొదటి గడిలో ఒక గింజ, ప్రతి గడిలో రెట్టింపు, అలా అరవై నాలుగు గడుల దాకా.",
+   "రాజు ఓడిపోయాడు.",
+   "గింజలు పేర్చుతుంటే రాజుగారి ధాన్యాగారమే ఖాళీ అయిపోయింది.",
+   "మొత్తం లెక్క ఇరవై అంకెల సంఖ్య, లక్షల కోట్ల టన్నుల బియ్యం.",
+   "సాధువు నిజ రూపం చూపించి, రోజూ యాత్రికులకు పాల పాయసం ఉచితంగా పెడుతూ అప్పు తీర్చమన్నాడు.",
+   "ఆ అప్పు తీరడానికి ఇంకా ఎన్ని గిన్నెల పాయసం కావాలో?"
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "అంబలప్పుళ కృష్ణుడి చదరంగం ఐతిహ్యం.\nఒక్క గింజతో మొదలై ధాన్యాగారం ఖాళీ చేసిన పందెం.",
+  "hashtags": [
+   "చదరంగం",
+   "కృష్ణుడు",
+   "Chess",
+   "Ambalappuzha",
+   "WorldChessChampionship"
+  ],
+  "visuals": [
+   "Ambalappuzha Sri Krishna Temple",
+   "Ambalappuzha palpayasam",
+   "Chaturanga chess board"
+  ],
+  "claims_en": [
+   "Krishna appeared in the form of a sage and challenged the king to a game of chess.",
+   "According to the legend of the Ambalappuzha temple, the king of Chembakassery was a chess enthusiast.",
+   "If he won, the sage asked only for a few grains of rice.",
+   "One grain on the first square, two on the second, four on the third, doubling up to the 64th square.",
+   "The king lost the game.",
+   "As he started adding grains, the royal granary ran out of rice.",
+   "The total was 18,446,744,073,709,551,615 grains (a 20-digit number), trillions of tons of rice.",
+   "The sage appeared in his true form and told the king he could pay the debt over time by serving paal-payasam free to pilgrims every day.",
+   "(Closing question, no claim.)"
+  ],
+  "scenes": [
+   "Extreme close-up of Lord Krishna disguised as an old sage with a white beard and saffron robe, a knowing playful smile and bright eyes, warm lamplight of a Kerala palace, dignified",
+   "An old Kerala king in a traditional royal mundu and gold ornaments, leaning eagerly over a wooden chessboard in a lamp-lit wooden palace hall, delighted face, medium shot",
+   "The king gesturing generously across the chessboard while the humble sage holds up a few grains of rice in his palm, courtiers watching, medium close-up",
+   "Close shot of a wooden chessboard with grains of rice on the first squares, one, two, four, growing piles, hands of a servant placing grains, soft light",
+   "The king staring at the chessboard in shock after losing, hand on his forehead, the calm sage sitting opposite, dramatic lamplight",
+   "Servants carrying sacks of rice into the palace hall as heaps overflow the chessboard, an empty granary behind them, the king watching in dismay, wide shot",
+   "The king surrounded by mountains of rice sacks stretching to the horizon, a small figure in the middle, overwhelmed expression, dusk light",
+   "The sage glowing as Lord Krishna in traditional iconography with flute and peacock feather, gently blessing the kneeling king in the palace hall, golden light",
+   "Pilgrims in a Kerala temple courtyard receiving sweet milk payasam in brass vessels, oil lamps, warm evening light, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-10T00:55+00:00",
+ "for_slot": "trend 2026-12-10"
+}
