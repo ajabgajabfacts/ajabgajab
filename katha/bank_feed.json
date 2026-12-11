@@ -1662,5 +1662,69 @@
   "angle": "Mattel accidentally designed a Ken doll that became a massive bestseller and cultural icon among gay men.",
   "score": 8,
   "added": "2026-12-10"
+ },
+ {
+  "key": "german_submarine_u_1206",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "German submarine U-1206"
+  ],
+  "art": [
+   "German submarine U-1206",
+   "Type VIIC submarine",
+   "German submarine U-1206"
+  ],
+  "angle": "A German submarine sank in World War II after its captain incorrectly flushed its complex high-pressure toilet.",
+  "score": 9,
+  "added": "2026-12-11"
+ },
+ {
+  "key": "sixto_rodriguez",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Sixto Rodriguez"
+  ],
+  "art": [
+   "Sixto Rodriguez musician",
+   "Searching for Sugar Man",
+   "Sixto Rodriguez"
+  ],
+  "angle": "A Detroit construction worker lived in obscurity unaware he was a platinum-selling superstar in South Africa.",
+  "score": 9,
+  "added": "2026-12-11"
+ },
+ {
+  "key": "bullfrog_county_nevada",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Bullfrog County, Nevada"
+  ],
+  "art": [
+   "Yucca Mountain Nevada",
+   "Bullfrog County Nevada map",
+   "Bullfrog County, Nevada"
+  ],
+  "angle": "Nevada created an uninhabited county with zero residents specifically to block a proposed federal nuclear waste repository.",
+  "score": 8,
+  "added": "2026-12-11"
+ },
+ {
+  "key": "dunwich_constituency",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Dunwich (constituency)"
+  ],
+  "art": [
+   "Dunwich Suffolk ruins",
+   "All Saints Church Dunwich",
+   "Dunwich (constituency)"
+  ],
+  "angle": "An English coastal town swallowed by the sea continued electing two members of Parliament for centuries.",
+  "score": 8,
+  "added": "2026-12-11"
  }
 ]
