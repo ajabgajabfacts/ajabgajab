@@ -1553,5 +1553,78 @@
    "score": 8
   },
   "added": "2026-12-10"
+ },
+ {
+  "key": "tr_anasuya_trimurti",
+  "lang": "te",
+  "kind": "myth",
+  "wiki": [
+   "Anasuya",
+   "Dattatreya"
+  ],
+  "art": [
+   "Anasuya Atri Trimurti infants painting",
+   "Dattatreya three heads painting",
+   "Atri Anasuya hermitage"
+  ],
+  "angle": "in the legend Brahma, Vishnu and Shiva came disguised as sages to test Anasuya's virtue with an impossible condition; she sprinkled water and turned them into infants, then asked as her boon that they be born as her children, and in one version they merged into her three-headed son Dattatreya",
+  "trend": {
+   "why": "Dattatreya and Guru Charitra stories are the top Telugu devotional Shorts this week, in Margasira masam (began 9 Dec) with Datta Jayanti on 23 Dec",
+   "signals": [
+    "competitor: NannaLoop 254k in 23 h, x121 (Guru Charitra, Dattatreya devotee)",
+    "Margasira masam began 2026-12-09 (Telugu calendar); Datta Jayanti 2026-12-23 (prokerala, hindutone)"
+   ],
+   "until": "2026-12-14",
+   "score": 8
+  },
+  "added": "2026-12-11"
+ },
+ {
+  "key": "tr_peter_beard_tax",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Beard tax"
+  ],
+  "art": [
+   "Russian beard token 1705",
+   "Peter I of Russia portrait",
+   "Peter the Great cutting beards boyars"
+  ],
+  "angle": "in 1698 Tsar Peter I made Russian men pay to keep their beards, let police publicly shave anyone who refused, and made payers carry a token stamped with a bearded face",
+  "trend": {
+   "why": "history Shorts about absurd royal taxes are being pushed hard to the English feed this week",
+   "signals": [
+    "competitor: HypoScale 'The Emperor Who Taxed Beards' 20.8k in 46 h, x50",
+    "competitor: Storyfall 'This Sultan Let EVERY Home Print Money' 20.5k in 53 h, x15.9"
+   ],
+   "until": "2026-12-14",
+   "score": 8
+  },
+  "added": "2026-12-11"
+ },
+ {
+  "key": "tr_amundsen_letter_scott",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Polheim"
+  ],
+  "art": [
+   "Roald Amundsen South Pole 1911 tent",
+   "Polheim Amundsen flag",
+   "Robert Falcon Scott party at South Pole"
+  ],
+  "angle": "Roald Amundsen reached the South Pole on 14 December 1911 and left behind a tent with a letter asking his rival Scott to deliver it to King Haakon VII in case Amundsen died; the letters were found with the bodies of Scott and his companions, and the tent probably lies 17 m under the snow today",
+  "trend": {
+   "why": "115th anniversary of the first men at the South Pole, 14 December 1911",
+   "signals": [
+    "anniversary: Amundsen reached the South Pole 14 Dec 1911 (Polheim)",
+    "competitor en: survival/explorer stories are outliers this week (Mamun's Travel 'Alan Magee' 61k in 46 h, x6.1)"
+   ],
+   "until": "2026-12-14",
+   "score": 7
+  },
+  "added": "2026-12-13"
  }
 ]
