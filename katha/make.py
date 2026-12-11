@@ -88,23 +88,32 @@ def family_blocked(lang, day=None):
     return {k for fam in bank.FAMILIES.values() if recent & set(fam) for k in fam}
 
 
+TREND_PER_DAY = 1        # trend-scout stories per channel per day (Ajab = every non-en language, WTR = en)
+
+
+def _trends_today(lang, day):
+    """Trend-scout stories already posted on `day` on lang's channel. A row counts when its (key, lang) is a
+    bank_trend.json pick whose window covers that day, whichever path posted it."""
+    d = str(day)
+    picks = {(e["key"], e["lang"]) for e in trends.active(day)}
+    return sum(1 for r in ledger() if r.get("date") == d and r.get("status") == "posted"
+               and (r.get("lang") == "en") == (lang == "en") and (r.get("key"), r.get("lang")) in picks)
+
+
 def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
     if force_key:
         return next(s for s in bank.S if s["key"] == force_key)
     done = {(r["key"], r["lang"]) for r in ledger() if r.get("status") in ("posted", "failed_check")}
     done |= {(k, lang) for k in exclude}
     done |= {(k, lang) for k in family_blocked(lang, day)}     # same plot as a recent Short (bank.FAMILIES)
-    # What the audience is talking about today goes first (trends.py, 2026-11-14: the daily Claude trend scout).
-    # A script the scout wrote must pass Gemini's check before it posts; with no script, Gemini writes one now.
-    for k in trends.keys_for(lang, day or dt.date.today()):
-        pre = PREWRITTEN / f"{lang}_{k}.json"
-        s = next((s for s in bank.S if s["key"] == k), None)
-        if s and (k, lang) not in done and (not pre.exists() or ALLOW_UNVERIFIED or _verified(pre)) \
-                and not (ALLOW_UNVERIFIED and not pre.exists()):     # Gemini down: only a story with a script
-            print(f"[trend] {lang}: {k}")
-            return s
-    # A festival happening now goes first (festivals.py, 2026-11-01): the only breakouts we ever had were
-    # festival-day stories (Mysore Palace 89k, Dasara elephant 28k on Jamboo Savari day).
+    # A festival or season happening now goes first (festivals.py, 2026-11-01): the only breakouts we ever had
+    # were festival-day and season stories (Mysore Palace 89k, Dasara elephant 28k on Jamboo Savari day, ta
+    # Harivarasanam 8.9k, ta pathinettampadi_meaning 46k on 12-06).
+    # 2026-12-12, owner "do all": this used to come AFTER the trend scout's picks. Over 11-27..12-11 (Shorts 36 h+
+    # old) scout picks trailed the stories they displaced: ta median 68 vs 266 for season stories, te 40 vs 130,
+    # WTR 463 vs 886 for normal picks, and the score-10 follow-ups to the 46k breakout got 13-203. So the season
+    # lists (Ayyappa evenings, Devotee miracles / Margazhi mornings) now keep their slots, and a trend story only
+    # fills a slot with no season story waiting, at most TREND_PER_DAY a day per channel (_trends_today).
     for k in festivals.keys_for(lang, day or dt.date.today(), slot=slot):   # evening slots, or EVENT_SLOTS
         # Gemini down (main() sets ALLOW_UNVERIFIED): a festival story with no script would fail all 3 retries,
         # because pick() keeps returning it. Skip to stories that have one (2026-12-04).
@@ -114,6 +123,21 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
             s = next((s for s in bank.S if s["key"] == k), None)
             if s:
                 print(f"[festival] {lang}: {k}")
+                return s
+    # What the audience is talking about today (trends.py, 2026-11-14: the daily Claude trend scout), now after
+    # the season lists and capped (see above). A script the scout wrote must pass Gemini's check before it
+    # posts; with no script, Gemini writes one now.
+    n_tr = _trends_today(lang, day or dt.date.today())
+    if n_tr >= TREND_PER_DAY:
+        if trends.keys_for(lang, day or dt.date.today()):
+            print(f"[trend] {lang}: {n_tr} trend story already posted today on this channel (cap {TREND_PER_DAY})")
+    else:
+        for k in trends.keys_for(lang, day or dt.date.today()):
+            pre = PREWRITTEN / f"{lang}_{k}.json"
+            s = next((s for s in bank.S if s["key"] == k), None)
+            if s and (k, lang) not in done and (not pre.exists() or ALLOW_UNVERIFIED or _verified(pre)) \
+                    and not (ALLOW_UNVERIFIED and not pre.exists()):     # Gemini down: only a story with a script
+                print(f"[trend] {lang}: {k}")
                 return s
     # Backup stories are held for a day Gemini can't write; main() moves one into PREWRITTEN then.
     done |= {(p.stem[len(lang) + 1:], lang) for p in BACKUP.glob(f"{lang}_*.json")}

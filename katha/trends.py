@@ -26,6 +26,7 @@ An existing bank story only needs key, lang (the language to tell it in), trend 
     python katha/trends.py status         # active picks, posted or not, and today's slot languages
     python katha/trends.py bank <lang>    # unposted bank stories in a language (to reuse one)
     python katha/trends.py validate       # shape check (the routine runs it before pushing)
+    python katha/trends.py scorecard      # how past picks did vs everything else (the scout reads it daily)
 """
 import datetime as dt, json, sys
 from pathlib import Path
@@ -123,6 +124,58 @@ def status():
               + "  (WTR slots 4/5 = en)")
 
 
+def _signal(e):
+    """The kind of evidence a pick rested on, for the scorecard: the first that applies."""
+    tr = e.get("trend") or {}
+    sig = " | ".join(tr.get("signals") or []).lower()
+    if tr.get("followup_of"):
+        return "follow-up"
+    if "competitor" in sig:
+        return "competitor"
+    if "wikipedia" in sig:
+        return "wikipedia"
+    if "google trends" in sig:
+        return "google-trends"
+    return "news/calendar"
+
+
+def scorecard(days=21, min_age_h=36):
+    """How the scout's own picks did against everything else posted in the same language (owner 2026-12-12:
+    the scout never saw its results; over 11-27..12-11 its picks trailed the stories they displaced). Reads
+    only repo files: views from insights.json (refreshed daily), dates from ledger.json, picks from this file."""
+    import statistics, insights, make
+    ins = insights.load()
+    vids = {v["video_id"]: v for ch in (ins.get("channels") or {}).values() for v in ch.get("videos", [])}
+    since = str(dt.date.today() - dt.timedelta(days=days))
+    picks = load()
+    rows = []
+    for r in make.ledger():
+        v = vids.get(r.get("video_id"))
+        if r.get("status") != "posted" or not v or r.get("date", "") < since or v.get("age_h", 0) < min_age_h:
+            continue
+        hit = [e for e in picks if e["key"] == r["key"] and e["lang"] == r["lang"] and e.get("added", "") <= r["date"]]
+        rows.append(dict(date=r["date"], lang=r["lang"], key=r["key"], views=v.get("yt", 0),
+                         pick=hit[-1] if hit else None))
+    med = lambda xs: f"{len(xs):>2} / median {int(statistics.median(xs)):>6,} / best {max(xs):>6,}" if xs else " 0"
+    print(f"Scout scorecard: Shorts posted since {since}, at least {min_age_h} h old "
+          f"(views: insights.json, updated {ins.get('updated', '?')})")
+    print("lang | your picks                       | everything else in that language")
+    for lang in sorted({r["lang"] for r in rows}):
+        mine = [r["views"] for r in rows if r["lang"] == lang and r["pick"]]
+        rest = [r["views"] for r in rows if r["lang"] == lang and not r["pick"]]
+        print(f"{lang:4} | {med(mine):32} | {med(rest)}")
+    print("By the evidence a pick rested on (all languages):")
+    for s in ("follow-up", "competitor", "wikipedia", "google-trends", "news/calendar"):
+        xs = [r["views"] for r in rows if r["pick"] and _signal(r["pick"]) == s]
+        if xs:
+            print(f"  {s:14} {med(xs)}")
+    print("Each pick, newest first (date lang key score -> views, evidence):")
+    for r in sorted((r for r in rows if r["pick"]), key=lambda r: r["date"], reverse=True):
+        p = r["pick"]
+        print(f"  {r['date']} {r['lang']} {r['key'][:30]:30} score {p['trend'].get('score')} -> {r['views']:>6,}  "
+              f"({_signal(p)}) {p['trend'].get('why', '')[:70]}")
+
+
 def bank_list(lang):
     import bank, make
     done = {(r["key"], r["lang"]) for r in make.ledger() if r.get("status") in ("posted", "failed_check")}
@@ -138,5 +191,7 @@ if __name__ == "__main__":
         sys.exit(0 if validate() else 1)
     elif cmd == "bank":
         bank_list(sys.argv[2])
+    elif cmd == "scorecard":
+        scorecard()
     else:
         status()
