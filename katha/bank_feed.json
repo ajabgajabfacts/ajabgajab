@@ -1726,5 +1726,69 @@
   "angle": "An English coastal town swallowed by the sea continued electing two members of Parliament for centuries.",
   "score": 8,
   "added": "2026-12-11"
+ },
+ {
+  "key": "sergeant_reckless",
+  "lang": "en",
+  "kind": "animal",
+  "wiki": [
+   "Sergeant Reckless"
+  ],
+  "art": [
+   "Staff Sergeant Reckless horse",
+   "Sergeant Reckless Korean War",
+   "Sergeant Reckless"
+  ],
+  "angle": "A small Mongolian mare made dozens of solo ammunition runs under enemy fire during the Korean War.",
+  "score": 9,
+  "added": "2026-12-12"
+ },
+ {
+  "key": "chicago_river",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "Chicago River"
+  ],
+  "art": [
+   "Chicago Sanitary and Ship Canal construction",
+   "Chicago River 1900",
+   "Chicago River"
+  ],
+  "angle": "Engineers permanently reversed the flow of the Chicago River to flush urban wastewater away from Lake Michigan.",
+  "score": 8,
+  "added": "2026-12-12"
+ },
+ {
+  "key": "rough_and_ready_california",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Rough and Ready, California"
+  ],
+  "art": [
+   "Rough and Ready California blacksmith shop",
+   "Rough and Ready California historical marker",
+   "Rough and Ready, California"
+  ],
+  "angle": "In 1850, a California mining town seceded from the United States to avoid paying new mining taxes.",
+  "score": 8,
+  "added": "2026-12-12"
+ },
+ {
+  "key": "jamaica_national_bobsleigh_team",
+  "lang": "en",
+  "kind": "sport",
+  "wiki": [
+   "Jamaica national bobsleigh team"
+  ],
+  "art": [
+   "Jamaica bobsleigh Calgary 1988",
+   "Jamaica national bobsleigh team",
+   "Jamaica national bobsleigh team"
+  ],
+  "angle": "A tropical Caribbean island with no snow created a bobsleigh team that reached the Winter Olympics.",
+  "score": 8,
+  "added": "2026-12-12"
  }
 ]
