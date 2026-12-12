@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "Roald Amundsen asked his rival Scott to carry a letter 😱",
+  "hook_text": "Amundsen's letter for his rival",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Roald Amundsen left his rival a letter for Norway's king.",
+   "December 1911, and he'd just reached the South Pole.",
+   "To leave no doubt, his skiers boxed in the pole with black flags.",
+   "Each flag carried a note for Robert Falcon Scott.",
+   "Leaving, he left behind a spare tent and two letters.",
+   "One for Scott, and one for Scott to hand King Haakon VII if Amundsen never returned.",
+   "Scott got there more than a month later.",
+   "Both letters were found with the bodies of Scott and his companions.",
+   "The tent probably lies 17 metres under the snow today."
+  ],
+  "cta": "Comment below",
+  "description": "In December 1911 Amundsen left a tent and two letters at the South Pole.\nScott found them.",
+  "hashtags": [
+   "Amundsen",
+   "SouthPole",
+   "Polheim",
+   "TrueStory",
+   "Shorts"
+  ],
+  "visuals": [
+   "Roald Amundsen South Pole 1911 tent",
+   "Polheim Amundsen flag",
+   "Robert Falcon Scott party at South Pole"
+  ],
+  "claims_en": [
+   "Amundsen left a letter intended for Scott to deliver to King Haakon VII of Norway.",
+   "Amundsen arrived at the South Pole on 14 December 1911 with four other members of his expedition.",
+   "Because of earlier disputes over polar claims, Amundsen took special care, and had skiers 'box' the pole.",
+   "Each skier erected a sledge runner with a black flag and a note for Robert Falcon Scott.",
+   "On 18 December 1911 Amundsen's expedition left Polheim, leaving behind his reserve tent.",
+   "He left a letter for Scott and a letter for Scott to deliver to King Haakon VII in case Amundsen failed to return.",
+   "Scott did not arrive until more than a month later.",
+   "Both letters were later found with the bodies of Scott and his companions.",
+   "The tent has not been seen since Scott's party left it in January 1912.",
+   "It probably lies 17 m below the present snow surface."
+  ],
+  "scenes": [
+   "Extreme close-up of Roald Amundsen's weathered, frost-bearded face in a fur-trimmed hood, eyes intense and solemn as he seals a letter, white polar glare, illustrated style.",
+   "Five Norwegian explorers in 1911 fur polar clothing standing on a vast flat white ice plateau beside sledges and dogs, a Norwegian flag planted, low sun, wide shot.",
+   "A lone skier in fur clothing gliding away across endless white snow toward the horizon, determined face, long low-sun shadows.",
+   "Close-up of a gloved hand tying a folded paper note to an upright wooden sledge runner topped with a black flag, snow blowing, cold blue light.",
+   "A small dark canvas tent standing alone on the snow plateau as a party of explorers and dog sledges leaves it behind, low sun, wide shot.",
+   "Inside the tent, Amundsen's gloved hands placing two envelopes on a wooden box, his face thoughtful and grave, dim light through canvas.",
+   "Robert Falcon Scott in 1912 British polar clothing, face exhausted and stunned, standing before the small tent with a black flag nearby, overcast light.",
+   "Two old envelopes resting on a snow-dusted canvas sledging bag, a quiet, mournful polar scene, soft grey light.",
+   "A flat endless white snowfield under a pale sky, nothing visible, faint wind-blown snow, wide still shot."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-12T01:05Z",
+ "for_slot": "trend 2026-12-13"
+}
