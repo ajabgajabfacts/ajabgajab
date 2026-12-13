@@ -1651,5 +1651,29 @@
    "score": 8
   },
   "added": "2026-12-12"
+ },
+ {
+  "key": "tr_vulovic_fall",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Vesna Vulović"
+  ],
+  "art": [
+   "Vesna Vulović",
+   "JAT Flight 367 DC-9",
+   "Srbská Kamenice"
+  ],
+  "angle": "flight attendant Vesna Vulović survived the highest fall without a parachute (10,160 m / 33,330 ft) as the sole survivor of JAT Flight 367; doctors said her low blood pressure, which she had hidden by drinking excessive coffee before her medical, made her pass out and kept her heart from bursting on impact",
+  "trend": {
+   "why": "the 33,000-foot fall survivor is the top outlier in the English true-story Shorts feed this week",
+   "signals": [
+    "competitor: PixaForge Studio 'The Only Person To Survive A 33,000 Foot Drop' 63k in 49 h, x47.9",
+    "plain astonishing true stories lead the en record (prairie madness 1,956, mailed bank 980)"
+   ],
+   "until": "2026-12-17",
+   "score": 8
+  },
+  "added": "2026-12-14"
  }
 ]
