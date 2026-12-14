@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "అగస్త్యుడి శాపంతో యాగంటికి కాకులు రావు, శని సంగతేంటి 🙏",
+  "hook_text": "అగస్త్యుడి శాపం, కాకులు రావు",
+  "kicker": "ఐతిహ్యం",
+  "sentences": [
+   "అగస్త్య మహర్షి ఒక్క శాపం, యాగంటిలో కాకులే రావట.",
+   "నంద్యాల జిల్లాలోని ఈ చోట ఆయన వెంకటేశ్వర స్వామికి గుడి కట్టాలనుకున్నారని కథనం.",
+   "కానీ విగ్రహం కాలి గోరు విరిగింది, ప్రతిష్ఠ ఆగిపోయింది.",
+   "బాధపడ్డ అగస్త్యుడు శివుడి కోసం తపస్సుకు కూర్చున్నారు.",
+   "ఆ తపస్సు జరుగుతుండగా కాకులు వచ్చి ఆయనకు భంగం కలిగించాయి.",
+   "ఇక ఈ చోటికి కాకులు రాలేవని ఆయన శపించారని ఐతిహ్యం.",
+   "కాకి అంటే శనిదేవుడి వాహనం.",
+   "వాహనమే రాలేని చోటికి శని కూడా రాలేడని భక్తుల నమ్మకం.",
+   "అగస్త్యుడి తపస్సు మాత్రం ఫలించింది, శివపార్వతులు అక్కడ ఒకే రాతిలో ఉమామహేశ్వరులుగా వెలిశారు."
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "యాగంటిలో కాకులు ఎందుకు కనిపించవు అనే ఐతిహ్యం.\nఅగస్త్య మహర్షి శాపం, శనిదేవుడి వాహనం కథ.",
+  "hashtags": [
+   "యాగంటి",
+   "Yaganti",
+   "శనిదేవుడు",
+   "అగస్త్యమహర్షి",
+   "YagantiTemple"
+  ],
+  "visuals": [
+   "Yaganti temple",
+   "Yaganti Uma Maheswara temple Nandyal",
+   "Agastya cave Yaganti"
+  ],
+  "claims_en": [
+   "Legend says crows cannot come to Yaganti because of a curse by Sage Agastya",
+   "Yaganti is in Nandyal district",
+   "According to the story, Agastya wanted to build a temple for Lord Venkateswara at this site",
+   "The toe nail of the idol broke, so it could not be installed",
+   "Agastya was upset and performed penance for Shiva",
+   "While he was performing penance, crows disturbed him",
+   "Legend says he cursed that crows cannot enter the place",
+   "The crow is the vahana of Lord Shani",
+   "Devotees believe Shani cannot enter this place",
+   "Shiva appeared and, at Agastya's request, gave the devotees Uma Maheswara (Shiva and Parvati) in a single stone"
+  ],
+  "scenes": [
+   "Extreme close-up of the ancient sage Agastya's face, eyes blazing with stern resolve, grey matted hair and beard, rudraksha beads, raising his palm to pronounce a curse, crows scattering in the blurred background, warm dusk light on a rocky hill",
+   "Sage Agastya in saffron robes standing on a rocky hillside among caves in Andhra Pradesh, looking at a chosen spot with hope, planning a temple for Lord Venkateswara, soft morning light, wide shot",
+   "Sage Agastya kneeling beside a newly carved stone idol of Lord Venkateswara, staring in dismay at its broken toe nail, stone chisels nearby, dim cave light, medium close shot",
+   "Sage Agastya seated in deep penance in a rock cave, eyes closed, face sorrowful yet determined, hands in meditation, single beam of light falling on him",
+   "Black crows swooping and cawing around the meditating sage Agastya in the cave mouth, his brow furrowed as his concentration breaks, dramatic side light, medium shot",
+   "Sage Agastya rising with his palm raised, pronouncing a curse, crows flying away from the hill into the evening sky, his face stern, golden hour light, low angle",
+   "Lord Shani in traditional iconography, dark-complexioned, dignified and fully clothed in blue-black garments, seated on his crow vahana, calm stern expression, deep blue night sky",
+   "Hindu devotees in a quiet stone temple courtyard on a hill looking up at an empty sky with no birds, peaceful expressions, ancient Vijayanagara-style temple behind them, clear daylight",
+   "Lord Shiva and Goddess Parvati appearing together as Uma Maheswara carved in a single stone in a temple sanctum, sage Agastya with folded hands in joyful devotion, oil lamps glowing, warm light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-14T00:55Z",
+ "for_slot": "trend 2026-12-14"
+}
