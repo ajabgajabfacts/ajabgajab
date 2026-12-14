@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "When rivals tried to ruin Timothy Dexter, this happened 🤯",
+  "hook_text": "Tricked into shipping bed warmers",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Rivals tricked Timothy Dexter into shipping bed warmers to the tropics.",
+   "Competitors in Massachusetts gave the uneducated merchant terrible business ideas to bankrupt him.",
+   "His ship's captain profitably sold them as ladles to the local molasses industry.",
+   "Dexter next shipped wool mittens to the same tropical islands.",
+   "Asian merchants bought the mittens there for export to Siberia.",
+   "After people jokingly told him to ship coal to Newcastle, Dexter supposedly sent shipments anyway.",
+   "His cargo arrived during a Newcastle miners' strike and sold at a premium.",
+   "Even when rivals tried to ruin him, Dexter's improbable ventures kept paying off."
+  ],
+  "cta": "Share your thoughts",
+  "description": "How 18th-century eccentric Timothy Dexter turned terrible business advice into a fortune.\nEvery attempt to bankrupt him failed completely.",
+  "hashtags": [
+   "history",
+   "timothydexter",
+   "historicalfacts",
+   "weirdhistory",
+   "americanhistory"
+  ],
+  "visuals": [
+   "Timothy Dexter Newburyport mansion engraving",
+   "Timothy Dexter portrait A Pickle for the Knowing Ones",
+   "Eighteenth century bed warmer brass antique",
+   "Port of Newcastle 18th century coal shipping"
+  ],
+  "claims_en": [
+   "Timothy Dexter was advised to send bed warmers for resale in the West Indies as a deliberate ploy by rivals to bankrupt him.",
+   "Dexter was an uneducated American merchant based in Massachusetts.",
+   "His ship's captain sold the bed warmers as ladles to the local molasses industry and made a handsome profit.",
+   "Dexter sent wool mittens to the West Indies.",
+   "Asian merchants bought the wool mittens in the West Indies for export to Siberia.",
+   "After being jokingly told to ship coal to Newcastle, Dexter supposedly sent shipments of coal to Newcastle.",
+   "Dexter's coal cargo arrived during a Newcastle miners' strike and was sold at a premium.",
+   "Rivals attempted to ruin Dexter, but his improbable investments repeatedly proved profitable."
+  ],
+  "scenes": [
+   "Extreme close-up on the smug, eccentric face of Timothy Dexter in 1780s Massachusetts attire, eyes gleaming with foolish confidence, candlelit room, cinematic lighting.",
+   "Medium shot of two well-dressed 18th-century merchants whispering and smirking together in a foggy New England cobblestone port alley.",
+   "Tropical port warehouse in the West Indies, Caribbean workers using brass bed-warming pans as ladles in giant vats of thick dark molasses, bright midday sun.",
+   "Sunny West Indies dockside with wooden crates labeled with mittens, palm trees in the background, sailors unloading bundles of heavy knit wool mittens.",
+   "Port harbor in the West Indies, Asian merchants in period robes examining wool mittens aboard a wooden trading ship preparing for northern voyages.",
+   "A dimly lit tavern in Massachusetts where smirking patrons joke with Dexter over pints of ale while pointing at a map of England.",
+   "Harbor of Newcastle, England, during an 18th-century miners' strike, empty coal wagons idling on wooden tracks while Dexter's merchant vessel unloads coal sacks to eager buyers.",
+   "Timothy Dexter standing proudly in front of his grand Newburyport mansion, wearing an ornate eccentric coat, looking triumphant under a clear sky."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-14T19:08+00:00",
+ "for_slot": "2026-12-15 slot 5"
+}
