@@ -1,0 +1,54 @@
+{
+ "script": {
+  "title": "రోడ్డంతా ఒకే ముగ్గు వేసిన యువతి.. అసలు కారణం తెలిస్తే 🤯",
+  "hook_text": "రోడ్డంతా ఒకే ముగ్గు వేసిన యువతి",
+  "kicker": "ఆసక్తికర సత్యం",
+  "sentences": [
+   "ఒక యువతి నేలమీద నుంచి లేవకుండా రోడ్డంతా ఒకే ముగ్గు వేసింది.",
+   "మార్గశిర మాసంలో తన నైపుణ్యం చూపించడానికి ఆమె ఈ పని చేసింది.",
+   "చూసేవారికి ఇది ఇంటి ముందరి అందమైన అలంకరణలా మాత్రమే కనిపించింది.",
+   "కానీ ఆమె రంగుల పొడికి బదులు గరుకు బియ్యం పిండిని మాత్రమే వాడింది.",
+   "దుష్ట శక్తులు రాకుండా గీతలు ఎక్కడా తెగకుండా చుక్కల చుట్టూ తిప్పింది.",
+   "చీమలు తిండి కోసం ఎక్కువ దూరం నడవకూడదనే ఆమె ఆ పిండిని పరిచింది.",
+   "ఒక చిన్న చీమ ఆకలి తీర్చడానికే రోడ్డంతా అంత పెద్ద కళ వెలిసింది."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "మార్గశిర మాసంలో వీధుల నిండా ముగ్గులు ఎందుకు వేసేవారో తెలుసా.\nముగ్గుల వెనుక ఉన్న అసలైన పరమార్థం ఇదే.",
+  "hashtags": [
+   "telugufacts",
+   "muggulu",
+   "kolam",
+   "southindianculture",
+   "telugustories"
+  ],
+  "visuals": [
+   "Margazhi street kolam Tamil Nadu",
+   "Rice flour kolam drawing dots",
+   "Traditional Indian doorstep muggu"
+  ],
+  "claims_en": [
+   "In Margazhi / Margasira month, young women showcased their skills by covering the entire width of the road with one big kolam without standing up in between.",
+   "Kolam is traditionally drawn using coarse white rice flour on swept and water-sprinkled ground.",
+   "Folklore mandated that lines must be closed around dots to prevent evil spirits from entering.",
+   "Kolams were drawn with coarse rice flour so that ants and small creatures would not have to walk far for a meal."
+  ],
+  "scenes": [
+   "Extreme close-up of a young South Indian woman's face at dawn, focused determination and sweat on her brow as she bends toward the ground, morning twilight, cinematic lighting.",
+   "Wide shot of a traditional village street during dawn in Margasira month, the young woman bent low, drawing an immense geometric white powder kolam stretching across the entire width of the dirt road.",
+   "Medium shot of curious village neighbors standing beside house verandas in the morning mist, watching the massive white floor pattern with admiration.",
+   "Close-up of the woman's fingers releasing coarse white rice flour onto the damp earth, leaving crisp geometric white lines without using any bright colored powder.",
+   "High-angle shot showing the continuous interlocking loops and sikku lines twisting seamlessly around a symmetrical grid of white dots on the ground.",
+   "Extreme macro shot at ground level showing a line of tiny ants happily discovering coarse grains of white rice flour along the floor pattern.",
+   "Wide cinematic crane shot looking down at the magnificent symmetrical white rice flour kolam filling the whole road, glowing softly under the early morning golden sunlight."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-15T22:59+00:00",
+ "for_slot": "2026-12-16 slot 1"
+}
