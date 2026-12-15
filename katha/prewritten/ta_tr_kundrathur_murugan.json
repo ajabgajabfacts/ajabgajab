@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "வள்ளி, தெய்வானையோட முருகன், ஆனா ஒருவர்தான் தெரிவார் 🙏",
+  "hook_text": "இரு தேவியர், ஆனா ஒருவர்தான் தெரிவார்",
+  "kicker": "அதிசயம்",
+  "sentences": [
+   "வள்ளி, தெய்வானை ரெண்டு பேரோடயும் நிக்கிற முருகன், ஆனா ஒரே நேரத்துல பார்க்க முடியாது.",
+   "புராணப்படி, திருப்போரூர்ல அசுரர்களை ஜெயிச்ச முருகன் சந்தோஷமா திருத்தணிக்கு கிளம்பினார்.",
+   "வழியில சென்னை பக்கத்துல இருக்கிற குன்றத்தூர் மலையில தங்கினார்.",
+   "அங்கே ஒரு சிவலிங்கம் வச்சு, பூஜை பண்ணி, ஆழ்ந்த தியானத்துல இருந்தார்.",
+   "அந்த சிவன் தனி சன்னதியில கந்தளீஸ்வரரா அருள் தர்றார்.",
+   "பின்னாடி இரண்டாம் குலோத்துங்க சோழன் இங்கே கோவில் கட்டினார்.",
+   "தமிழ்நாட்டுல வடக்கு பார்த்து நிக்கிற ஒரே முருகன் இவர்தான், திருத்தணியை நோக்கி.",
+   "ஒரு பக்கம் நின்னு பார்த்தா வள்ளியோட, மறு பக்கம் நின்னு பார்த்தா தெய்வானையோட தெரிவார்.",
+   "நீங்க முதல்ல எந்தப் பக்கம் நிப்பீங்க?"
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "சஷ்டி அன்னைக்கு குன்றத்தூர் முருகன் அதிசயம்.\nவள்ளியோடவா, தெய்வானையோடவா, எந்தப் பக்கம் நின்னு பார்க்கறீங்களோ அதைப் பொறுத்து.",
+  "hashtags": [
+   "முருகன்",
+   "சஷ்டி",
+   "குன்றத்தூர்",
+   "Murugan",
+   "Kundrathur"
+  ],
+  "visuals": [
+   "Kundrathur Murugan Temple",
+   "Kundrathur hill temple Chennai",
+   "Murugan with Valli and Deivanai"
+  ],
+  "claims_en": [
+   "Murugan at Kundrathur stands with both goddesses Valli and Deivayanai, but can be seen with only one goddess at a time.",
+   "According to legend, after winning over the demons at Thiruporur, Murugan set out for Thiruttani in a joyous spirit.",
+   "On the way he stayed on the hill at Kundrathur, a suburb of Chennai.",
+   "There he placed a Siva Linga, performed pooja and meditated deep.",
+   "That Shiva, worshipped by Murugan, graces worshippers as Kandaleeswarar in a separate shrine.",
+   "The temple was constructed by King Kulothunga Chola II.",
+   "It is the only Murugan temple in Tamil Nadu where the god stands facing north, towards Thanigai (Thiruttani).",
+   "Viewed from one side he is seen with Valli; viewed from the other side, with Deivayanai."
+  ],
+  "scenes": [
+   "Extreme close-up of the youthful face of Lord Murugan in traditional Tamil iconography, gentle knowing smile, gem-studded crown, peacock feather glint, warm oil-lamp glow, dignified, fully clothed",
+   "Lord Murugan with his vel, radiant and joyful, setting out across a green Tamil countryside at sunrise after victory, peacock beside him, wide cinematic shot",
+   "Lord Murugan resting on a small rocky hill dotted with trees on the plains near the coast, evening light, calm expression, medium-wide shot",
+   "Lord Murugan seated in deep meditation before a small stone Shiva Linga he has just placed, flowers and a lamp in front, eyes closed, serene, soft dawn light, medium shot",
+   "A separate small granite shrine with a Shiva Linga adorned with flowers and lamps, devotees in traditional dress bowing, warm interior light, eye-level shot",
+   "Chola king Kulothunga II in period royal attire watching masons raise a stone temple on a hilltop, proud and devout, bright afternoon, wide shot",
+   "Stone temple on a hill seen from below with its shrine facing north toward distant hills, morning mist, low-angle shot",
+   "Inside a granite sanctum, Lord Murugan standing with consorts Valli and Deivanai on either side, viewed at an angle so only one consort is visible beside him, devotee peering from the side in wonder, lamp light, fully clothed, traditional iconography",
+   "A devotee family at the shrine entrance pausing and choosing which side to stand on, curious smiles, oil lamps flickering, warm evening light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-15T00:55Z",
+ "for_slot": "trend 2026-12-15"
+}

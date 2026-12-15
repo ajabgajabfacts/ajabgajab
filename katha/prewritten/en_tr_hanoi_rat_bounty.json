@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "Hanoi paid a cent per rat tail, then saw tailless rats 🤯",
+  "hook_text": "Hanoi's rats had no tails",
+  "kicker": "True story",
+  "sentences": [
+   "French officials in Hanoi started spotting rats with no tails.",
+   "The city had just built over 19 kilometers of sewers, and rats had moved in.",
+   "It was 1902, plague was spreading across Asia, and the French panicked.",
+   "They hired Vietnamese rat-catchers, who killed 20,112 rats on a single June day.",
+   "It barely dented the population.",
+   "So they offered one cent per rat killed, paid on handing in the tail.",
+   "The catchers were cutting off tails and releasing the rats back into the sewers to breed more.",
+   "One historian says the cobra effect should really be renamed the Rat Effect."
+  ],
+  "cta": "Comment below",
+  "description": "In 1902 Hanoi paid a cent for every rat tail.\nThen the rats with no tails showed up.",
+  "hashtags": [
+   "TrueStory",
+   "History",
+   "Hanoi",
+   "CobraEffect",
+   "RatEffect"
+  ],
+  "visuals": [
+   "Great Hanoi Rat Massacre",
+   "Hanoi 1902 French Indochina",
+   "Hanoi sewer colonial"
+  ],
+  "claims_en": [
+   "French colonial officials in Hanoi began noticing rats with no tails.",
+   "By 1902 over 19 kilometers of sewers had been built beneath Hanoi, and rats took over the sewers.",
+   "The events took place in 1902, during a global plague pandemic that spread through Asia, and the rats caused panic among French health officials.",
+   "The authorities hired professional Vietnamese rat-catchers, who reported killing 20,112 rats on 21 June alone.",
+   "The professional rat-catchers were not making a dent in the rat population.",
+   "The authorities created a bounty of 1 cent per rat killed; to collect it, people had to provide the severed tail.",
+   "Rat catchers captured rats, severed their tails and released them back into the sewers so they could produce more rats.",
+   "A historian argues the cobra effect should be renamed the Rat Effect."
+  ],
+  "scenes": [
+   "Extreme close-up of a French colonial official's face in 1902 Hanoi, white linen suit and pith helmet, eyes wide in disbelief as he stares down at the street, harsh tropical daylight",
+   "Brick-lined colonial sewer tunnel under Hanoi in 1902, a few brown rats scurrying along a ledge, lantern light, low-angle wide shot",
+   "Worried French health officials in white suits gathered around a desk with a map of Asia in a colonial office, tense faces, ceiling fan, afternoon light through shutters",
+   "Vietnamese rat-catchers in 1902 work clothes climbing down into a sewer opening with lanterns and cages, determined faces, early morning street",
+   "A tired colonial official looking at a tall ledger on his desk, frowning, piles of paperwork, dim lamp light, medium shot",
+   "A Vietnamese man handing a small bundle to a French clerk at a wooden counter as a coin is placed down, outside a colonial office, curious crowd, bright day",
+   "A sly Vietnamese rat-catcher crouched at a sewer grate, opening a cage so tailless rats slip back underground, faint smile, dusk light, medium shot",
+   "A historian in a quiet archive holding an old yellowed French document, thoughtful expression, warm desk lamp, close medium shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-15T00:55Z",
+ "for_slot": "trend 2026-12-15"
+}

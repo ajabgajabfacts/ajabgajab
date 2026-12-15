@@ -1700,5 +1700,54 @@
    "score": 8
   },
   "added": "2026-12-14"
+ },
+ {
+  "key": "tr_kundrathur_murugan",
+  "lang": "ta",
+  "kind": "myth",
+  "wiki": [
+   "Kundrathur Murugan Temple"
+  ],
+  "art": [
+   "Kundrathur Murugan Temple",
+   "Kundrathur hill temple",
+   "Murugan Valli Deivanai sculpture"
+  ],
+  "angle": "at Kundrathur, Murugan stands with both Valli and Deivayanai, yet from one side you see him only with Valli and from the other only with Deivayanai; the only north-facing Murugan in Tamil Nadu, facing Thiruttani",
+  "trend": {
+   "why": "today (15 Dec) is the monthly Skanda Sashti fast, and the Tamil Shorts feed is pushing exactly this Kundrathur Murugan wonder",
+   "signals": [
+    "competitor: Nandeesar Mavatta Malar 'ore Murugan sannathiyil Valliyum Deivanaiyum, Kundrathur athisayam' 100,211 in 28 h, x73.0",
+    "calendar: Skanda Sashti (Margashirsha Shukla Shashthi) Tue 15 Dec 2026 (Drik Panchang, Tamil fasting calendar)",
+    "ta.wikipedia: Arupadai Veedu #13 (197 views) in yesterday's most-read"
+   ],
+   "until": "2026-12-15",
+   "score": 7
+  },
+  "added": "2026-12-15"
+ },
+ {
+  "key": "tr_hanoi_rat_bounty",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Great Hanoi Rat Massacre"
+  ],
+  "art": [
+   "Great Hanoi Rat Massacre",
+   "Hanoi French Indochina 1902",
+   "Hanoi colonial sewer"
+  ],
+  "angle": "Hanoi paid one cent per rat tail in 1902, so rat-catchers cut the tails off live rats and released them into the sewers to breed more",
+  "trend": {
+   "why": "the 'they tried to kill rats and made more' story is an outlier in the English true-story Shorts feed this week, and astonishing plain true stories lead our en record",
+   "signals": [
+    "competitor: Blindspot Labs 'They tried to kill rats and made more' 12,821 in 18 h, x9.8",
+    "en record: plain astonishing true stories (prairie madness 1,956, mailed bank 981, Slotin 885) beat date tie-ins (5-53)"
+   ],
+   "until": "2026-12-18",
+   "score": 7
+  },
+  "added": "2026-12-15"
  }
 ]
