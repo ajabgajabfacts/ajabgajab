@@ -3210,5 +3210,24 @@
   "seconds": 33.6,
   "slot": 5,
   "edit": "v1"
+ },
+ {
+  "key": "wicked_bible",
+  "lang": "en",
+  "date": "2026-12-16",
+  "status": "failed_check",
+  "why": "only 0 usable images"
+ },
+ {
+  "key": "john_frum",
+  "lang": "en",
+  "date": "2026-12-16",
+  "utc": "10:10",
+  "status": "posted",
+  "video_id": "yWLIuiqWROo",
+  "title": "Why Tanna Villagers March With Bamboo Guns for John Frum 🤯",
+  "seconds": 31.8,
+  "slot": 4,
+  "edit": "v1"
  }
 ]
