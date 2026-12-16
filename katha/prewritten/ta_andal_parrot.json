@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "ஆண்டாள் கையில் தினமும் புதிதாகச் செய்யும் கிளி, எதனால்? 🙏",
+  "hook_text": "ஆண்டாளின் கிளி தினமும் புதுசு",
+  "kicker": "ஐதீகம்",
+  "sentences": [
+   "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் கையில இருக்கற கிளி, தினமும் புதுசு.",
+   "விஷ்ணுவைத் தவிர யாரையும் கல்யாணம் பண்ண மாட்டேன்னு முடிவெடுத்தவங்க இந்த ஆண்டாள்.",
+   "மார்கழியில பக்தர்கள் பாடுற திருப்பாவையை எழுதினதும் அவங்க தான்.",
+   "அந்தக் கிளி எப்பவும் அவங்க இடது கையில தான் இருக்கும்.",
+   "அதோட அலகும் வாயும் ஒரு மாதுளம் பூ.",
+   "கால்கள் மூங்கில் குச்சி, உடம்பு ஒரு வாழைப்பழம்.",
+   "இறகுகள் இளஞ்சிவப்பு அரளிப் பூ இதழ்கள், தலை ஒரு நந்தியாவட்டை பூ.",
+   "அது முழுக்க பச்சை இலையும் பூவும் வெச்சு கையால செய்யறது, அதான் தினமும் புதுசா செய்யறாங்க.",
+   "அடுத்த தடவை ஸ்ரீவில்லிபுத்தூர் போனா, அந்தக் கிளியோட மாதுளம் பூ அலகைக் கவனிப்பீங்களா?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் கையில் இருக்கும் கிளி தினமும் புதிதாக செய்யப்படுகிறது.\nஅது எதால் செய்யப்படுகிறது தெரியுமா?",
+  "hashtags": [
+   "ஆண்டாள்",
+   "ஸ்ரீவில்லிபுத்தூர்",
+   "மார்கழி",
+   "Andal",
+   "Srivilliputhur"
+  ],
+  "visuals": [
+   "Andal Srivilliputhur parrot",
+   "Srivilliputhur Andal temple",
+   "Andal painting"
+  ],
+  "claims_en": [
+   "The parrot in the hand of Srivilliputhur Andal is hand-crafted fresh every day.",
+   "Andal decided to marry only Vishnu himself.",
+   "Andal composed the Tiruppavai, which devotees recite in the month of Margazhi.",
+   "The parrot is kept in Andal's left hand.",
+   "A pomegranate flower is used for the beak and mouth.",
+   "Bamboo sticks are used for the legs and a banana fruit for the body.",
+   "Petals of pink oleander flowers are used for feathers and a pinwheel flower for the head.",
+   "The parrot is made with fresh green leaves every day."
+  ],
+  "scenes": [
+   "Extreme close-up of the goddess Andal's serene face in traditional Srivilliputhur iconography, hair bun tilted to the side with jasmine and gold jewellery, a small fresh green leaf parrot near her cheek, soft oil-lamp glow, devotional calm",
+   "Young Andal in a traditional Tamil silk saree standing in a temple garden at dawn, hands folded, determined loving gaze toward a Vishnu shrine, medium shot",
+   "Women devotees in Margazhi dawn singing before a Tamil temple, kolam on the ground, misty blue light, Andal's image on the shrine wall, wide shot",
+   "Close shot of Andal's left hand in temple iconography holding a green parrot, gold bangles, jasmine flowers, warm lamp light",
+   "Macro shot of a red pomegranate flower shaped into a parrot's beak against fresh green leaves, temple flower-room setting, soft morning light",
+   "Hands of a temple flower artisan tying thin bamboo sticks as legs to a banana wrapped in green leaves, focused, close-up, warm light",
+   "Pink oleander petals arranged as feathers and a white pinwheel flower as a head on a leaf parrot, close-up, morning light",
+   "A finished fresh leaf-and-flower parrot resting on a banana leaf in a temple courtyard at sunrise, gopuram in the background, medium shot",
+   "A Tamil family at the gopuram of Srivilliputhur temple looking up in wonder, evening light, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-16T19:50Z",
+ "for_slot": "2026-12-17 slot 0"
+}

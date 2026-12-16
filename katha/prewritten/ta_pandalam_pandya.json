@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "ஐயப்பனை வளர்த்த பந்தளம் ராஜா, மதுரைப் பாண்டியர் வம்சமா? 🙏",
+  "hook_text": "ஐயப்பனை வளர்த்தது பாண்டியர் வம்சம்",
+  "kicker": "வரலாறு",
+  "sentences": [
+   "ஐயப்பனை வளர்த்த பந்தளம் ராஜா, மதுரைப் பாண்டியர் வம்சம்.",
+   "ஐதீகப்படி, வேட்டைக்குப் போன ராஜசேகர ராஜா, பம்பை ஆத்தங்கரையில ஒரு குழந்தை அழுறதைக் கேட்டாரு.",
+   "கழுத்துல ஒரு மணி, சுத்தி ஒரு ஒளி.",
+   "பிள்ளை இல்லாத ராஜாவுக்கு, கூட்டிட்டுப் போகலாமான்னு சந்தேகம்.",
+   "அகத்திய முனிவர் வந்து, இது தெய்வங்கள் தந்த வரம்னு சொன்னாரு, குழந்தைக்கு மணிகண்டன்னு பேர் வெச்சாங்க.",
+   "பந்தளம் அரண்மனை பூஜை அறையில மீனாட்சி அம்மன் சிலையும் இருக்கு.",
+   "காரணம், இந்த ராஜ குடும்பம் மதுரைப் பாண்டிய மன்னர்களோட வாரிசுகள்.",
+   "ஒரு ஸ்லோகம் ஐயப்பனை 'பாண்டியேச வம்ச திலகம்'னு போற்றுது.",
+   "ஐயப்பனை வளர்த்த குடும்பம் மதுரையிலிருந்து வந்ததுன்னு நீங்க நினைச்சிருப்பீங்களா?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "ஐயப்பனை வளர்த்த பந்தளம் ராஜ குடும்பம் மதுரைப் பாண்டியர் வழி வந்தது.\nபந்தளம் அரண்மனையில் மீனாட்சி அம்மன் சிலையும் உண்டு.",
+  "hashtags": [
+   "ஐயப்பன்",
+   "பந்தளம்",
+   "சபரிமலை",
+   "Ayyappa",
+   "Pandalam"
+  ],
+  "visuals": [
+   "Pandalam Palace",
+   "Valiyakoikkal Temple Pandalam",
+   "Pandalam"
+  ],
+  "claims_en": [
+   "Ayyappa's kinship is with the Pandalam royal family; Raja Rajasekhara of this dynasty raised Manikanta as his elder son.",
+   "The Pandalam royal family are descendants of the Pandya kings of Madurai.",
+   "According to legend, Raja Rajasekhara, during a hunting expedition, heard a baby crying near the banks of the Pamba.",
+   "The infant wore a bead on his neck and was surrounded by a halo.",
+   "The childless raja doubted whether to take the child with him.",
+   "Sage Agastya arrived and told him the child was a boon from the Gods.",
+   "The child was named Manikanta (Mani means bead, Kanta the neck).",
+   "The prayer rooms of the Pandalam palaces keep idols of 28 gods and goddesses, including a Minakshi Amman idol, showing the Pandya relation.",
+   "A verse describes Ayyappa as the Thilak of the Pandya vamsa ('Pandyesha vamsha thilakam')."
+  ],
+  "scenes": [
+   "Extreme close-up of an old Kerala king's face, Raja Rajasekhara of Pandalam, in period royal attire with gold ornaments, eyes wide with wonder and tenderness as he looks down at something precious, forest light",
+   "A Kerala king on a hunting expedition stopping on the forested banks of the Pamba river, turning toward a sound, misty morning light, wide shot",
+   "A glowing infant wearing a single bead on a thread around his neck, surrounded by a soft halo, lying on leaves by the riverbank, the king kneeling uncertain beside him, medium shot",
+   "Sage Agastya, a short bearded sage with matted hair and a water pot, arriving and gently blessing the infant while the king listens with folded hands, forest clearing, golden light",
+   "The king carrying the baby Manikanta into a traditional Kerala palace with wooden gables, the queen and attendants smiling, warm evening light, medium shot",
+   "A carved wooden prayer room in the Pandalam palace with many small brass idols lit by oil lamps, an idol of goddess Meenakshi holding a parrot among them, close shot",
+   "A Pandya-era royal procession leaving a great South Indian temple city toward the green hills of Kerala, period clothing, dawn light, wide shot",
+   "A priest chanting from a palm-leaf manuscript before an image of Ayyappa in traditional seated posture with a band around his knees, oil lamps, medium shot",
+   "Pilgrims in black clothes at the Valiyakoikkal temple on the banks of the Achankovil river at dusk, lamps reflected in water, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-16T19:50Z",
+ "for_slot": "2026-12-17 slot 2"
+}

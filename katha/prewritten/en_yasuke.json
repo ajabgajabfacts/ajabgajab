@@ -1,0 +1,65 @@
+{
+ "script": {
+  "title": "Nobunaga thought Yasuke's skin was ink, so had it washed 🤯",
+  "hook_text": "Nobunaga ordered Yasuke scrubbed clean",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Yasuke stood before Oda Nobunaga while his skin was scrubbed.",
+   "He had reached Japan in 1579 with an Italian Jesuit.",
+   "Nobunaga, Japan's most powerful man, had never seen a black man.",
+   "He refused to believe the colour was natural and suspected ink.",
+   "But the more Yasuke was washed and scrubbed, the darker his skin became.",
+   "Nobunaga was impressed and gave him the name Yasuke.",
+   "Then came a stipend, a sword and a house, which historians call the rank of samurai.",
+   "The next year Yasuke fought beside Nobunaga at Honnō-ji, and was spared.",
+   "After that, no record mentions him again."
+  ],
+  "cta": "Comment below",
+  "description": "In 1581 Oda Nobunaga had Yasuke scrubbed, sure his skin was ink.\nThen he made him a samurai.",
+  "hashtags": [
+   "Yasuke",
+   "samurai",
+   "OdaNobunaga",
+   "Japanhistory",
+   "history"
+  ],
+  "visuals": [
+   "Yasuke African samurai artwork",
+   "Oda Nobunaga Japanese portrait",
+   "Honno-ji Kyoto"
+  ],
+  "claims_en": [
+   "Nobunaga made Yasuke undress from the waist up and wash his body.",
+   "Yasuke arrived in Japan in 1579 in the service of the Italian Jesuit Alessandro Valignano.",
+   "Oda Nobunaga was the most powerful man in Japan.",
+   "Nobunaga was seeing a black man for the first time.",
+   "Nobunaga refused to believe his skin colour was natural and suspected ink.",
+   "The more Yasuke was washed and scrubbed, the darker his skin became.",
+   "Nobunaga was impressed by Yasuke and gave him the name Yasuke.",
+   "He was given a stipend, a sword and a private residence; historians say this was equivalent to bestowing samurai rank.",
+   "On 21 June 1582 (the year after 1581) Yasuke was with Nobunaga at Honnō-ji and fought.",
+   "Yasuke was captured, and Mitsuhide suggested his life be spared; it is certain he did not die.",
+   "There are no historical sources about him after that."
+  ],
+  "scenes": [
+   "Extreme close-up of Yasuke's face, a tall young African man in 16th-century attire, water running down his skin, jaw set, eyes calm and proud under scrutiny, warm lamplight in a Japanese castle hall",
+   "A Jesuit missionary in black robes and Yasuke arriving at a Japanese port in 1579, wooden ships and townsfolk, bright daylight, wide shot",
+   "Oda Nobunaga in formal Sengoku-era robes and topknot, seated on a raised dais, leaning forward with astonished curiosity, tatami hall, medium shot",
+   "Nobunaga narrowing his eyes in disbelief and pointing, attendants holding water basins and cloths, tense atmosphere, medium two-shot",
+   "Attendants scrubbing Yasuke's shoulders with cloth beside a wooden basin, Yasuke standing tall and patient, Nobunaga watching amazed, soft light, medium shot",
+   "Nobunaga smiling with delight, Yasuke standing beside him, golden screens behind, medium shot",
+   "Yasuke kneeling as Nobunaga presents him with a sheathed katana, a small house with a tiled roof visible through an open screen, dignified ceremony, warm light",
+   "Yasuke in samurai armour standing guard at night at a Kyoto temple gate lit by torches, smoke in the air, determined face, wide shot",
+   "Yasuke walking alone away from a burned temple at dawn down an empty Kyoto street, seen from behind, misty light, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-16T19:50Z",
+ "for_slot": "2026-12-17 slot 5"
+}
