@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "தாய்லாந்து மன்னரின் முடிசூட்டு விழாவில் ஒலித்த தமிழ் பாசுரம் 👑",
+  "hook_text": "தாய்லாந்து மன்னருக்குத் தமிழ் பாசுரங்கள்",
+  "kicker": "உண்மை வரலாறு",
+  "sentences": [
+   "தாய்லாந்து மன்னரின் முடிசூட்டு விழாவில் தமிழ் பாசுரங்கள் பாடப்பட்டன.",
+   "அந்நாட்டின் முக்கிய நகரங்களில் 1935 வரை பிரம்மாண்ட ஊஞ்சல் திருவிழா நடந்தது.",
+   "பாதுகாப்புக் காரணங்களால் நிறுத்தப்பட்ட அந்த விழாவின் பெயர் திரியம்பாவை-திரிபாவை.",
+   "மாணிக்கவாசகரின் திருவெம்பாவை மற்றும் ஆண்டாளின் திருப்பாவையின் பெயரே இப்படி மருவி இருக்கிறது.",
+   "அங்கு சிவனின் வாசலைத் திறக்கும் திருவெம்பாவைப் பாடல்கள் சடங்குகளில் முழங்கின.",
+   "ஆய்வாளர் மீனாட்சிசுந்தரனாரின் கூற்றுப்படி, ஆண்டாளின் திருப்பாவையும் அங்கு பாடப்பட்டிருக்கலாம்.",
+   "மார்கழி நோன்புப் பாடல்கள் தாய்லாந்து அரியணை வரை சென்றது விசித்திரமான வரலாறு."
+  ],
+  "cta": "கருத்தைப் பகிருங்கள்",
+  "description": "தாய்லாந்து மன்னரின் முடிசூட்டு விழாவிலும் ஊஞ்சல் திருவிழாவிலும் ஒலித்த தமிழ் பாசுரங்கள்.\nதிருப்பாவை மற்றும் திருவெம்பாவையின் சுவாரஸ்யமான வரலாறு.",
+  "hashtags": [
+   "Tiruppavai",
+   "Thiruvempavai",
+   "திருப்பாவை",
+   "ThailandHistory",
+   "மார்கழி"
+  ],
+  "visuals": [
+   "Giant Swing Bangkok Thailand",
+   "Triyampavai ceremony Giant Swing",
+   "Coronation of the Thai monarch",
+   "Thiruvempavai Tamil palm leaf manuscript"
+  ],
+  "claims_en": [
+   "Tamil verses were recited at the coronation ceremony of the Thai king.",
+   "An annual Giant Swing ceremony was held in major cities of Thailand until 1935.",
+   "The swing ceremony was abolished in 1935 for safety reasons and was named Triyampavai-Tripavai.",
+   "The name was derived from Tamil Hindu chants Thiruvempavai and Tiruppavai.",
+   "Verses from Thiruvempavai about opening the portals of Shiva's home were recited at the ceremony.",
+   "T.P. Meenakshisundaram stated that Tiruppavai might have been recited there as well.",
+   "Margazhi pavai hymns historically reached the royal court of Thailand."
+  ],
+  "scenes": [
+   "Extreme close-up of a Thai monarch during a royal coronation ceremony, face solemn and regal, decorated in ornate golden ceremonial vestments, framed in cinematic golden light.",
+   "A bustling historic Thai city square prior to 1935, with a massive wooden Giant Swing towering over festive crowds in traditional period attire.",
+   "Close view of the monumental red wooden pillars of the Thai giant swing, standing tall against the early morning sky.",
+   "Ancient palm-leaf manuscript bearing classical Tamil script gently resting beside traditional Thai temple artifacts.",
+   "Royal court priests in spotless traditional white robes performing a solemn ceremony before a shrine, lips parted in chant under temple torches.",
+   "Scholarly study setting with an Indian scholar examining historical records and comparative literature by the soft glow of a desk lamp.",
+   "Wide shot of a grand Thai royal throne room bathed in warm morning light, empty throne glistening in silent historical majesty."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-16T14:46+00:00",
+ "for_slot": "2026-12-17 slot 0"
+}
