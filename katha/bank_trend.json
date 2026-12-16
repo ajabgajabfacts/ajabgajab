@@ -1749,5 +1749,29 @@
    "score": 7
   },
   "added": "2026-12-15"
+ },
+ {
+  "key": "tr_shiratori_miso_escape",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Yoshie Shiratori"
+  ],
+  "art": [
+   "Abashiri Prison",
+   "Abashiri Prison Museum Shiratori",
+   "Meiji era prison Japan"
+  ],
+  "angle": "a Japanese prisoner rusted his iron handcuffs and cell window bars by spitting miso soup on them for months, then slipped out",
+  "trend": {
+   "why": "prisoner-escape stories are being pushed hard to the English true-story Shorts feed, and the miso-soup escape is this week's top outlier",
+   "signals": [
+    "competitor: What If Files 15,925 in 24 h, x114.6 (The Prisoner Who Escaped Using Miso Soup)",
+    "competitor: Monsieur Ruse 56,018 in 69 h, x15.0 (prison-themed)"
+   ],
+   "until": "2026-12-19",
+   "score": 7
+  },
+  "added": "2026-12-16"
  }
 ]

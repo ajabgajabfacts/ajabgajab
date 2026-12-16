@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "Shiratori dripped miso soup on his handcuffs. Then he ran 😱",
+  "hook_text": "Prisoner escapes using miso soup",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Yoshie Shiratori escaped Japan's northernmost prison using miso soup.",
+   "He had escaped two prisons before, so Abashiri's guards locked him in special handcuffs.",
+   "They rarely came off.",
+   "At every meal, he dripped miso soup on the cuffs and his door's food slot.",
+   "The salt ate into the metal until he could break them.",
+   "Guards could lose pay over an escape, so on a kind guard's shift, he waited a day.",
+   "In August 1944, he dislocated both shoulders and slipped out through the food slot.",
+   "Years later, the story goes, a policeman offered him a cigarette, and he turned himself in."
+  ],
+  "cta": "Comment below",
+  "description": "Japan's northernmost prison gave Yoshie Shiratori special handcuffs.\nHe had a bowl of miso soup.",
+  "hashtags": [
+   "PrisonEscape",
+   "Shiratori",
+   "History",
+   "TrueStory",
+   "Shorts"
+  ],
+  "visuals": [
+   "Abashiri Prison",
+   "Abashiri Prison Museum",
+   "Abashiri Hokkaido prison building"
+  ],
+  "claims_en": [
+   "Yoshie Shiratori escaped from Abashiri prison, the country's northernmost prison, in Northern Hokkaido.",
+   "Before Abashiri he had escaped from Aomori prison and Akita prison.",
+   "At Abashiri he was fitted with specially made handcuffs, which were rarely taken off (only for bathing and meals).",
+   "When the guards delivered meals, he dripped miso soup on the handcuffs and the food slot.",
+   "The salt content of the miso soup corroded them, allowing him to break the handcuffs.",
+   "Guards who allowed an escape were subject to penalties such as pay deductions.",
+   "On days when a kind guard was on duty, the escape was postponed by one day.",
+   "On August 26, 1944, he dislocated both of his shoulders to slip through the narrow food slot in his cell door, using a wartime blackout as cover.",
+   "He escaped prison four times; it is said that years later, after his last escape, a police officer offered him a cigarette and, touched, he offered to be turned in."
+  ],
+  "scenes": [
+   "Extreme close-up of Yoshie Shiratori's face, a gaunt Japanese prisoner in his thirties, eyes narrowed in fierce determination, breath fogging in the freezing air of a 1940s wooden prison cell, cold blue dawn light, illustrated style.",
+   "Two stern Japanese prison guards in 1940s uniforms clamping heavy custom iron handcuffs onto Shiratori's wrists inside a snowbound wooden Hokkaido prison, his face tense and defiant, dim lamplight, medium shot, illustrated style.",
+   "Close-up of Shiratori staring down at the heavy custom iron handcuffs locked on his wrists, his face bitter and exhausted, a bare freezing wooden cell, grey winter light, illustrated style.",
+   "Shiratori crouched by the small food slot of his wooden cell door, carefully tipping a wooden bowl of miso soup so drops fall onto his iron handcuffs, face focused and secretive, faint lantern light, close shot, illustrated style.",
+   "Close-up of rusted, corroded iron handcuffs on Shiratori's wrists, flakes of rust on the metal, his hands straining as the metal gives way, his jaw clenched, cold morning light, illustrated style.",
+   "Shiratori sitting still in his cell watching through the food slot as a gentle older guard in 1940s uniform walks past with a lantern, Shiratori's face softening with hesitation, quiet night, illustrated style.",
+   "Shiratori squeezing his body through a narrow food slot in a wooden cell door at night, face strained in silent pain, the prison corridor pitch dark under a wartime blackout, dramatic low angle, illustrated style.",
+   "Years later, an older Shiratori sitting on a park bench as a 1940s Japanese policeman offers him a cigarette, Shiratori's tired face moved and grateful, soft afternoon light, medium shot, illustrated style."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-16T00:45Z",
+ "for_slot": "trend 2026-12-16"
+}
