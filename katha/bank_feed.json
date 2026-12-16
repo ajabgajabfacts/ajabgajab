@@ -1902,5 +1902,53 @@
   "angle": "A Chilean goalkeeper used a hidden razor blade to cut his own head, pretending a firework hit him.",
   "score": 9,
   "added": "2026-12-15"
+ },
+ {
+  "key": "buzludzha_monument",
+  "lang": "en",
+  "kind": "wonder",
+  "wiki": [
+   "Buzludzha monument"
+  ],
+  "art": [
+   "Buzludzha monument exterior",
+   "Buzludzha monument interior",
+   "Buzludzha monument"
+  ],
+  "angle": "Bulgaria built a colossal communist monument resembling a flying saucer atop an isolated mountain peak.",
+  "score": 8,
+  "added": "2026-12-16"
+ },
+ {
+  "key": "exploding_head_syndrome",
+  "lang": "en",
+  "kind": "science",
+  "wiki": [
+   "Exploding head syndrome"
+  ],
+  "art": [
+   "Sleeping person brain scan",
+   "Electroencephalography sleep study",
+   "Exploding head syndrome"
+  ],
+  "angle": "People with exploding head syndrome awaken to terrifying phantom noises that sound like real bomb blasts.",
+  "score": 8,
+  "added": "2026-12-16"
+ },
+ {
+  "key": "wife_carrying",
+  "lang": "en",
+  "kind": "sport",
+  "wiki": [
+   "Wife-carrying"
+  ],
+  "art": [
+   "Wife carrying competition Finland",
+   "Wife carrying World Championships",
+   "Wife-carrying"
+  ],
+  "angle": "In Finnish wife-carrying competitions, male contestants navigate obstacle courses while carrying women upside down.",
+  "score": 8,
+  "added": "2026-12-16"
  }
 ]
