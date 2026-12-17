@@ -1,0 +1,57 @@
+{
+ "script": {
+  "title": "அமைச்சரை மன்னர் தண்டிக்க முயன்றபோது தடுத்த மணிகண்டன் 🙏",
+  "hook_text": "துரோகம் செய்த அமைச்சரைக் காப்பாற்றிய மணிகண்டன்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "புராணக் கதையின்படி, புலிகளோடு திரும்பிய மணிகண்டன் துரோகம் செய்த அமைச்சரைத் தண்டிக்க விடவில்லை.",
+   "பந்தள மன்னர் ராஜசேகரனின் வளர்ப்பு மகனான பன்னிரண்டு வயது மணிகண்டனை அழிக்க அமைச்சர் சதி செய்தார்.",
+   "நோய்வாய்ப்பட்டதாகவும் புலிப்பால் மட்டுமே மருந்து என்றும் பொய் சொல்லுமாறு ராணியிடம் கூறி, மணிகண்டனைக் காட்டுக்குச் செல்ல வைத்தார்.",
+   "வழியில் மகிஷியை வதம் செய்த மணிகண்டன், புலிகளாக உருமாறிய தேவர்களுடன் நாடு திரும்பினார்.",
+   "சதியை உணர்ந்த மன்னர், உடனே அமைச்சரைத் தண்டிக்க முற்பட்டார்.",
+   "ஆனால் தன் தெய்வீகப் பணியை இந்த அமைச்சர்தான் விரைவுபடுத்தினார் என்று மணிகண்டன் அவரைத் தடுத்தார்.",
+   "துரோகியையும் தன் நோக்கத்திற்கு உதவியாகப் பார்த்த பெருந்தன்மை அது."
+  ],
+  "cta": "கருத்துக்களைப் பகிருங்கள்",
+  "description": "மன்னர் ராஜசேகரன் அமைச்சரைத் தண்டிக்க முயன்றபோது மணிகண்டன் தடுத்த புராணக் கதை.\nசபரிமலை ஐயப்பனின் கருணை வரலாறு.",
+  "hashtags": [
+   "sabarimala",
+   "ayyappan",
+   "manikandan",
+   "tamilshorts",
+   "devotional"
+  ],
+  "visuals": [
+   "Ayyappan riding tiger Pandalam palace painting",
+   "Sabarimala temple Sannidhanam",
+   "Pandalam palace Kerala"
+  ],
+  "claims_en": [
+   "According to legend, Manikandan returned with tigers and stopped the king from punishing the minister who plotted against him.",
+   "The prime minister plotted to eliminate twelve-year-old Manikandan, the adopted son of King Rajashekhara of the Panthalam dynasty.",
+   "The minister asked the queen to lie about her sickness and claim that only tiger's milk could cure her, causing Manikandan to enter the wilderness.",
+   "On his journey, Manikandan killed Mahishi and returned accompanied by gods who transformed into tigers.",
+   "Upon discovering the truth behind the prime minister, King Rajashekhara proceeded to punish him.",
+   "Manikandan stopped the king, stating the minister had hastened his divine mission to kill Mahishi.",
+   "Manikandan viewed even the betrayer as someone who served his purpose."
+  ],
+  "scenes": [
+   "Extreme close-up of young Lord Manikandan with a bell tied around his neck, displaying a calm and compassionate expression, palace courtyard background, cinematic warm lighting.",
+   "Medium shot of the worried King Rajashekhara wearing royal attire beside his young adopted son Manikandan, while a cunning prime minister schemes in the background shadows.",
+   "The queen lying on a royal bed feigning illness, with the deceitful minister whispering next to her, gesturing towards the dangerous wilderness outside.",
+   "Wide shot of twelve-year-old radiant Manikandan triumphantly returning from the forest, surrounded by divine tigers with glowing eyes.",
+   "King Rajashekhara in the palace hall, face filled with anger, raising his royal hand to order the punishment of the trembling prime minister.",
+   "Lord Manikandan gently stepping forward and raising his hand to halt King Rajashekhara, defending the trembling prime minister with divine serenity.",
+   "Full shot of Lord Manikandan smiling gracefully in the royal court, while the king and subjects bow in reverence."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-17T10:09+00:00",
+ "for_slot": "2026-12-17 slot 2"
+}

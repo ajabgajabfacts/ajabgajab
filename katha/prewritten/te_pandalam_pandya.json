@@ -1,0 +1,55 @@
+{
+ "script": {
+  "title": "పంపా తీరంలో దొరికిన బిడ్డను పాండ్య రాజు ఎందుకు స్వీకరించాడు? 👑",
+  "hook_text": "పసిబిడ్డను చూసిన పాండ్య రాజు",
+  "kicker": "చారిత్రక గాథ",
+  "sentences": [
+   "రాజశేఖర రాజు పంపా తీరంలో మెడలో మణి ఉన్న పసిబిడ్డను చూశాడు.",
+   "పిల్లలు లేని ఆ రాజు వేటకు వెళ్లినప్పుడు ఈ శిశువు దొరికాడని కథ.",
+   "రాజు సంశయిస్తే అగస్త్య మహర్షి వచ్చి ఆ బిడ్డను పెంచుకోమని చెప్పాడు.",
+   "అతనే పెరిగి మణికంఠుడిగా ఆ రాజ్యానికి యువరాజు అయ్యాడు.",
+   "అయితే ఈ పందళం రాజవంశం కేరళ స్థానికులది కాదు.",
+   "మధురై నుండి పారిపోయి కేరళ చేరిన పాండ్య రాజులదే ఈ వంశం.",
+   "అందుకే ఇప్పటికీ ఆ దేవుణ్ణి పాండ్య వంశ తిలకం అని పిలుస్తారు."
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "కేరళ పందళం రాజవంశానికి మధురై పాండ్య రాజులతో ఉన్న సంబంధం ఏమిటి? అయ్యప్ప స్వామి చరిత్రలోని ఆసక్తికర కథనం.",
+  "hashtags": [
+   "Ayyappa",
+   "Pandalam",
+   "PandyaDynasty",
+   "TeluguHistory",
+   "Sabarimala"
+  ],
+  "visuals": [
+   "Pandalam Palace Achankovil river Pathanamthitta",
+   "Valiyakoikkal Temple Pandalam",
+   "Pamba river forest Pathanamthitta"
+  ],
+  "claims_en": [
+   "King Rajasekhara found a baby with a bead around his neck by the banks of the Pamba river.",
+   "Sage Agastya advised the childless king to adopt the child as a boon from the gods.",
+   "The child was named Manikanta and made the Yuvaraja of Pandalam.",
+   "The Pandalam royal family were descendants of the Pandya kings of Madurai who moved to Kerala.",
+   "An ancient verse describes Ayyappa as the Thilak of the Pandya lineage."
+  ],
+  "scenes": [
+   "Extreme close-up on the stunned face of Raja Rajasekhara with royal crown and traditional ornaments, looking down in awe by the riverbank under canopy light.",
+   "Mid shot of Raja Rajasekhara in hunting attire discovering a radiant baby wearing a golden bead around his neck beside the flowing river Pamba.",
+   "Sage Agastya with long beard and ascetic robes gently speaking to King Rajasekhara, gesturing towards the glowing child with reassurance.",
+   "A royal gurukulam court where young Manikanta in princely silk attire is formally announced as the Yuvaraja before courtiers.",
+   "Exterior view of the wooden Pandalam Palace architectural compound on the lush green banks of Achankovil river.",
+   "Pandya royal family carrying traditional royal emblems and deities trekking through forested hills from Madurai into Kerala territory.",
+   "Golden-lit shrine painting depicting Lord Manikanta framed by ancient Tamil and Malayalam inscriptions declaring him the jewel of the Pandya line."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-17T10:22+00:00",
+ "for_slot": "2026-12-17 slot 3"
+}
