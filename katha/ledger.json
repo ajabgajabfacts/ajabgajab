@@ -3277,5 +3277,24 @@
   "seconds": 39.1,
   "slot": 0,
   "edit": "v2"
+ },
+ {
+  "key": "kolam_ants",
+  "lang": "te",
+  "date": "2026-12-17",
+  "status": "failed_check",
+  "why": "festival story with only 4 usable images (need 6)"
+ },
+ {
+  "key": "andal_garland",
+  "lang": "te",
+  "date": "2026-12-17",
+  "utc": "09:18",
+  "status": "posted",
+  "video_id": "ZdIX_kC971w",
+  "title": "కోదై దేవుడి దండను తనే వేసుకున్నప్పుడు పెరియాళ్వార్ ఏం చేశారు 🙏",
+  "seconds": 31.9,
+  "slot": 1,
+  "edit": "v2"
  }
 ]
