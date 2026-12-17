@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "This fish lives in one Nevada hole. Then the water dropped 😱",
+  "hook_text": "One fish, one hole, falling water",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "A blue fish, barely an inch long, lives in one hole.",
+   "It's the Devils Hole pupfish, in a water-filled Nevada cavern.",
+   "The cavern drops past 430 feet, but the pupfish stay in the top 80.",
+   "They feed and spawn on one small, shallow rock shelf.",
+   "In the 1960s, nearby farm irrigation dropped the water, and the shelf started coming up dry.",
+   "Bumper stickers said Kill the Pupfish, or Save the Pupfish.",
+   "The Supreme Court ruled that protecting Devils Hole in 1952 also covered enough groundwater for its fish.",
+   "In fall 2026, the whole species added up to 137 fish."
+  ],
+  "cta": "Comment below",
+  "description": "An entire fish species lives in one water-filled cavern in Nevada.\nWhen its rock shelf started drying out, the case went to the Supreme Court.",
+  "hashtags": [
+   "DevilsHole",
+   "pupfish",
+   "Nevada",
+   "endangeredspecies",
+   "truestory"
+  ],
+  "visuals": [
+   "Devils Hole pupfish",
+   "Devils Hole Nevada entrance",
+   "Devils Hole pupfish underwater"
+  ],
+  "claims_en": [
+   "The Devils Hole pupfish is up to about 1.2 inches long; males are metallic blue.",
+   "It is found only in Devils Hole.",
+   "Devils Hole is a water-filled cavern in Nevada.",
+   "Devils Hole is more than 430 ft deep, but pupfish are only found in the upper 80 ft.",
+   "A small, shallowly submerged rock shelf provides critical feeding and spawning habitat.",
+   "Nearby agricultural irrigation in the 1960s and 1970s caused the water to drop, leaving less and less of the shelf submerged.",
+   "Bumper stickers were distributed reading 'Kill the Pupfish' or 'Save the Pupfish'.",
+   "In Cappaert v. United States, the Supreme Court determined that preserving Devils Hole as a National Monument in 1952 implicitly included preserving adequate groundwater for the pool and its fauna.",
+   "The fall 2026 count found 137 pupfish."
+  ],
+  "scenes": [
+   "Extreme close-up of a tiny metallic-blue pupfish's face and iridescent blue eye, gill covers shimmering violet, warm turquoise water, shafts of light from above, illustrated nature style",
+   "The narrow rocky opening of a water-filled cavern in Nevada, still blue-green water at the bottom of the rock walls, harsh midday sun, wide shot",
+   "Cross-section illustration of a deep dark cavern with small blue fish gathered only near the sunlit top, the depths fading to black below, dramatic contrast",
+   "Small blue and yellow pupfish feeding on algae along a shallow underwater rock shelf, sunlight rippling across it, close-up",
+   "The same rock shelf now half exposed above a lowered waterline, pupfish crowded in the remaining shallow water, 1960s irrigation sprinklers on distant fields, worried mood, wide shot",
+   "1970s pickup trucks in a dusty Nevada parking lot with blank bumper stickers, ranchers and conservationists arguing beside them, afternoon light, medium shot, no readable text",
+   "A grand 1970s courtroom with judges in black robes at the bench, lawyers standing, a framed illustration of a small blue fish on an easel, solemn light, wide shot",
+   "A single tiny blue pupfish hovering above the rock shelf in the glowing water, alone and fragile, soft light from above, close-up"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-17T19:36Z",
+ "for_slot": "2026-12-18 slot 4"
+}

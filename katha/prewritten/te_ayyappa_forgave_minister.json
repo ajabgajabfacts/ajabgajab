@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "మంత్రిని శిక్షించబోయిన రాజును మణికంఠుడు ఎందుకు ఆపారు 🙏",
+  "hook_text": "పులులతో తిరిగొచ్చిన మణికంఠుడు",
+  "kicker": "పురాణ కథ",
+  "sentences": [
+   "పన్నెండేళ్ల మణికంఠుడు పులులతో కలిసి రాజ్యానికి తిరిగొచ్చారు.",
+   "పురాణం ప్రకారం, పందళం రాజు రాజశేఖరుడు పంపా నది ఒడ్డున ఈ బిడ్డను కనుగొని పెంచుకున్నారు.",
+   "మణికంఠుడంటే గిట్టని ప్రధానమంత్రి, ఆయన్ని అడ్డు తొలగించడానికి పథకం వేశాడు.",
+   "రాణితో జబ్బని అబద్ధం చెప్పించి, పులి పాలు తాగితేనే నయమవుతుందన్నాడు.",
+   "తల్లి కోసం అడవికి వెళ్ళిన మణికంఠుడు, దారిలో మహిషిని సంహరించారు.",
+   "ఇంద్రుడు, అగ్ని, వరుణుడు, వాయువు, కుబేరుడు పులులుగా మారి ఆయన వెంట వచ్చారు.",
+   "నిజం తెలిసిన రాజు మంత్రిని శిక్షించబోతే, మణికంఠుడే అడ్డుకున్నారు.",
+   "ఆ పథకం వల్లే మహిషి సంహారం అనే దైవకార్యం త్వరగా జరిగిందని ఆయన చెప్పారు."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "పులి పాల కోసం అడవికి వెళ్ళిన మణికంఠుడి కథ.\nతనకు కీడు తలపెట్టిన మంత్రిని ఆయన ఎందుకు కాపాడారు?",
+  "hashtags": [
+   "అయ్యప్ప",
+   "మణికంఠుడు",
+   "శబరిమల",
+   "Ayyappa",
+   "Sabarimala"
+  ],
+  "visuals": [
+   "Ayyappan riding tiger",
+   "Ayyappan painting",
+   "Pandalam Palace"
+  ],
+  "claims_en": [
+   "According to legend, twelve-year-old Manikandan returned to the kingdom accompanied by tigers.",
+   "King Rajashekhara of the Pandalam dynasty found the child on the banks of the Pampa River and raised him.",
+   "The prime minister disliked Manikandan and devised a scheme to eliminate him.",
+   "He had the queen lie about being sick, claiming only tiger's milk could cure her.",
+   "Manikandan went into the forest for tiger's milk for his adoptive mother and killed Mahishi on the way.",
+   "Indra, Agni, Varuna, Vayu and Kubera transformed into tigers and came with him.",
+   "When the king learned the truth and moved to punish the prime minister, Manikandan stopped him.",
+   "Manikandan said the scheme had hastened the divine mission of killing Mahishi."
+  ],
+  "scenes": [
+   "Extreme close-up of the boy Manikandan (young Ayyappa) in traditional iconography, calm radiant face with a small bell at his neck, serene confident eyes, a tiger's head just behind him, golden forest light, devotional painting style",
+   "King Rajashekhara in Kerala royal attire kneeling on the banks of the Pampa River, lifting a glowing baby with a bell at his neck, face full of joy, misty morning light, medium shot",
+   "A scheming prime minister in a dim palace corridor of old Kerala, narrowed eyes and a tight frown, oil lamp light casting shadows, close-up",
+   "The queen lying on a palace bed pretending to be ill, the prime minister whispering beside her, worried attendants, dim lamp-lit chamber, medium shot",
+   "The twelve-year-old Manikandan walking alone into a dense Kerala forest with a bow, determined expression, shafts of light through tall trees, wide shot",
+   "Divine figures of Indra, Agni, Varuna, Vayu and Kubera in traditional iconography glowing as they take the form of tigers around the boy Manikandan, forest clearing, golden light, wide shot",
+   "The king raising his hand in anger toward the kneeling prime minister in the palace court while the boy Manikandan steps forward with a calm raised palm to stop him, tigers resting behind, warm court light, medium-wide shot",
+   "Close-up of Manikandan's gentle, forgiving face as he speaks to the king, the humbled prime minister in soft focus behind, warm palace lamp light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-17T19:36Z",
+ "for_slot": "2026-12-18 slot 3"
+}
