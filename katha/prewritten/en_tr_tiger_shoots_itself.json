@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "Pilot Tom Attridge shot down his own jet. How? 🤯",
+  "hook_text": "Pilot shot down his own jet",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "In 1956, pilot Tom Attridge shot down his own fighter jet.",
+   "He was flying the Grumman Tiger, a supersonic U.S. Navy fighter.",
+   "On 21 September, he took it up to test-fire its 20 mm cannons.",
+   "Midway through a shallow dive, he fired two bursts.",
+   "Then he kept the Tiger going down.",
+   "But the path of his shells was sagging too, toward his.",
+   "The two paths met, and his own rounds hit the jet and disabled it.",
+   "Attridge crash-landed and lived, with a broken leg and several broken vertebrae.",
+   "His Tiger became the first jet aircraft to shoot itself down."
+  ],
+  "cta": "Comment below",
+  "description": "In 1956 a fighter's cannon test went wrong in the strangest way.\nThe pilot was hit by his own shells.",
+  "hashtags": [
+   "avgeek",
+   "GrummanTiger",
+   "aviationhistory",
+   "truestory",
+   "history"
+  ],
+  "visuals": [
+   "Grumman F11F Tiger",
+   "Grumman F11F-1 Tiger in flight",
+   "F11F Tiger cannon"
+  ],
+  "claims_en": [
+   "In 1956 pilot Tom Attridge's Grumman F11F Tiger was shot down by its own cannon fire.",
+   "The Grumman F11F Tiger is a supersonic carrier-based fighter used by the U.S. Navy.",
+   "On 21 September 1956 Attridge was test-firing the Tiger's 20 mm cannons.",
+   "He fired two bursts midway through a shallow dive.",
+   "The Tiger continued its descent after he fired.",
+   "As the trajectory of the cannon rounds decayed, they crossed paths with the Tiger.",
+   "The rounds disabled the aircraft.",
+   "Attridge had to crash-land and survived with a broken leg and multiple broken vertebrae.",
+   "The Tiger was the first jet aircraft to shoot itself down."
+  ],
+  "scenes": [
+   "Extreme close-up of a 1950s American jet pilot's face inside a cockpit, white flight helmet and oxygen mask lowered, eyes wide with sudden shock, bright high-altitude sunlight glaring on the canopy",
+   "A sleek dark-blue 1950s swept-wing Navy fighter jet flying fast over the Atlantic ocean, clear blue sky, wide shot",
+   "The pilot climbing into the cockpit of the swept-wing jet on a 1950s airfield, ground crew nearby, calm focused face, morning light, medium shot",
+   "The jet in a shallow dive with bright muzzle flashes at its nose guns, tracer lines streaking ahead, high sky, wide shot",
+   "The jet still descending through thin clouds, pilot's gloved hands steady on the control stick, cockpit view, bright light",
+   "Wide diagram-like illustrated view of the sky with a faint curving line of tiny shells dropping in an arc and the jet's dive path heading to meet it, empty blue sky, dramatic perspective",
+   "Small sparks flashing on the jet's nose and engine intake as it shudders, smoke trailing, pilot's alarmed face visible through the canopy, wide shot",
+   "The damaged jet skidding to a crash-landing in a field with dust rising, emergency crews running toward it, late afternoon light, wide shot",
+   "The same 1950s swept-wing Navy fighter parked on a sunny airfield, a pilot's helmet resting on the wing, quiet ironic mood, medium shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-17T00:50Z",
+ "for_slot": "trend 2026-12-17"
+}

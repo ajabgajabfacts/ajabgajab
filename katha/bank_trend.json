@@ -1773,5 +1773,29 @@
    "score": 7
   },
   "added": "2026-12-16"
+ },
+ {
+  "key": "tr_tiger_shoots_itself",
+  "lang": "en",
+  "kind": "engineering",
+  "wiki": [
+   "Grumman F-11 Tiger"
+  ],
+  "art": [
+   "Grumman F11F Tiger",
+   "Grumman F11F-1 Tiger in flight",
+   "F11F Tiger cannon"
+  ],
+  "angle": "in 1956 pilot Tom Attridge fired the Grumman Tiger's cannons in a dive, kept descending, flew into his own falling shells and crash-landed: the first jet aircraft to shoot itself down",
+  "trend": {
+   "why": "plane-that-shot-itself-down Shorts are circulating in the English true-story feed this week, and the Tiger is the original case with a named pilot",
+   "signals": [
+    "competitor: UnclassifiedFilms 30,903 in 48 h, x1.5 (How This Fighter Jet Shot Itself Down) - not an outlier",
+    "en.wikipedia Grumman F-11 Tiger: 'the first jet aircraft to shoot itself down'"
+   ],
+   "until": "2026-12-20",
+   "score": 7
+  },
+  "added": "2026-12-17"
  }
 ]
