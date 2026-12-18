@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "ஆண்டாள் கையில் இருக்கும் கிளிக்கு தினமும் என்ன நடக்கும் தெரியுமா 🙏",
+  "hook_text": "ஆண்டாள் கையில் தினமும் புது கிளி",
+  "kicker": "கோவில் வழக்கம்",
+  "sentences": [
+   "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் தன் இடது கையில் தினமும் ஒரு புதுக் கிளியை ஏந்துகிறார்.",
+   "அந்தக் கிளி கல்லோ அல்லது தங்க ஆபரணமோ கிடையாது.",
+   "பசுமையான இலைகளோடு சேர்த்து சில விசித்திரமான பொருட்களால் அது செய்யப்படுகிறது.",
+   "கிளியின் உடம்பை முழுசாக ஒரு வாழைப்பழத்தால் உருவாக்குகிறார்கள்.",
+   "கால்களுக்கு மூங்கில் குச்சிகளையும் தலைக்கு நந்தியாவட்டை பூவையும் வைக்கிறார்கள்.",
+   "இறக்கைகளுக்கு ரோஜா நிற அரளி பூவின் இதழ்களை இணைக்கிறார்கள்.",
+   "சிவந்த மாதுளம் பூவை அதன் அலகாக வைத்து ஆண்டாளிடம் சேர்க்கிறார்கள்.",
+   "பழமும் பூக்களும் சேர்ந்து கிளியாக மாறும் விந்தையை எப்போதாவது பார்த்திருக்கிறீர்களா?"
+  ],
+  "cta": "கமெண்டில் சொல்லுங்க",
+  "description": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் கையில் இருக்கும் கிளி தினமும் எப்படி செய்யப்படுகிறது என்று பாருங்கள்.\nபழங்களும் பூக்களும் கொண்டு செய்யப்படும் பழங்கால வழக்கம்.",
+  "hashtags": [
+   "Andal",
+   "Srivilliputhur",
+   "TamilHistory",
+   "ஆண்டாள்",
+   "SpiritualTamil"
+  ],
+  "visuals": [
+   "Srivilliputhur Andal Temple idol parrot",
+   "Andal statue Srivilliputhur temple close up",
+   "Srivilliputhur Andal Temple gopuram",
+   "Andal iconography with parrot"
+  ],
+  "claims_en": [
+   "Andal at Srivilliputhur holds a parrot in her left hand.",
+   "The parrot is hand-crafted with fresh green leaves every single day.",
+   "A banana fruit is used to make the body of the parrot.",
+   "Bamboo sticks are used for the parrot's legs.",
+   "A pinwheel flower is used for the parrot's head.",
+   "Pink oleander flower petals are used for the feathers.",
+   "A pomegranate flower is used for the parrot's beak and mouth."
+  ],
+  "scenes": [
+   "Extreme close-up on the serene, divine face of goddess Andal, adorned with traditional ancient Tamil side bun, jasmine flowers, and radiant eyes, dramatic warm temple lamp lighting.",
+   "Medium shot focusing on the left hand of the Andal deity at Srivilliputhur temple, revealing an organic green parrot rather than gold or stone, soft sacred lighting.",
+   "Close-up of temple artisan hands carefully assembling vibrant fresh green leaves and flowers on a bronze tray inside the sacred temple corridor.",
+   "Macro detailed shot of a fresh yellow banana being sculpted and wrapped with green leaves to form the torso of the sacred parrot.",
+   "Close-up of slender bamboo sticks being inserted as legs and a pristine white pinwheel flower placed gracefully as the head of the parrot.",
+   "Macro shot of vivid pink oleander petals being delicately layered along the sides to create the vibrant feather wings of the floral bird.",
+   "Close-up of a brilliant red pomegranate flower placed meticulously as the curved beak, finishing the lifelike green bird placed in Andal's ornate left hand.",
+   "Eye-level shot of the complete Andal idol inside the Srivilliputhur sanctum, holding the fresh handcrafted parrot, surrounded by glowing oil lamps and devotees gazing in awe."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-18T09:30+00:00",
+ "for_slot": "2026-12-19 slot 0"
+}
