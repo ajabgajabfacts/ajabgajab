@@ -3332,5 +3332,24 @@
   "seconds": 30.9,
   "slot": 5,
   "edit": "v2"
+ },
+ {
+  "key": "tr_elephant_whisperer_vigil",
+  "lang": "en",
+  "date": "2026-12-18",
+  "status": "failed_check",
+  "why": "only 0 usable images"
+ },
+ {
+  "key": "devils_hole_pupfish",
+  "lang": "en",
+  "date": "2026-12-18",
+  "utc": "01:43",
+  "status": "posted",
+  "video_id": "g-0eHQvY63o",
+  "title": "This fish lives in one Nevada hole. Then the water dropped 😱",
+  "seconds": 36.3,
+  "slot": 4,
+  "edit": "v1"
  }
 ]
