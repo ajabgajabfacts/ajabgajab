@@ -1998,5 +1998,37 @@
   "angle": "Construction on the Crazy Horse mountain monument in South Dakota has continued since 1948.",
   "score": 8,
   "added": "2026-12-17"
+ },
+ {
+  "key": "oliver_cromwell_s_head",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Oliver Cromwell's head"
+  ],
+  "art": [
+   "Oliver Cromwell head",
+   "Oliver Cromwell embalmed head",
+   "Oliver Cromwell's head"
+  ],
+  "angle": "Oliver Cromwell's severed head spent nearly three centuries being displayed, sold, and traded before finally being buried.",
+  "score": 9,
+  "added": "2026-12-18"
+ },
+ {
+  "key": "josh_fight",
+  "lang": "en",
+  "kind": "folk",
+  "wiki": [
+   "Josh fight"
+  ],
+  "art": [
+   "Josh fight Nebraska",
+   "Josh fight pool noodle",
+   "Josh fight"
+  ],
+  "angle": "Hundreds of people named Josh gathered in a Nebraska park to battle with pool noodles for naming rights.",
+  "score": 8,
+  "added": "2026-12-18"
  }
 ]
