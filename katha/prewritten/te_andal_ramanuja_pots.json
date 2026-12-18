@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "ఆండాళ్ విష్ణువుకి వెయ్యి కుండల మొక్కు, తీర్చింది ఎవరు 🙏",
+  "hook_text": "ఆండాళ్ మొక్కు: వెయ్యి కుండలు",
+  "kicker": "భక్తి కథ",
+  "sentences": [
+   "ఆండాళ్ విష్ణువుకి ఒక మాట ఇచ్చారు, వెయ్యి కుండల అక్కారవడిసల్.",
+   "ఆమె ఎనిమిదో శతాబ్దపు తమిళ భక్త కవయిత్రి, పెంచిన తండ్రి పెరియాళ్వార్.",
+   "ఆమెకి కావాల్సింది ఒక్కటే, విష్ణువునే పెళ్లి చేసుకోవాలి.",
+   "నాచియార్ తిరుమొళి అనే తన పాటల్లో ఆమె ఒక షరతు పెట్టారు.",
+   "నువ్వు నన్ను పెళ్లాడితే వెయ్యి కుండల అక్కారవడిసల్ సమర్పిస్తా అని.",
+   "ఆ పాటల్లోనే ఆమె రంగనాథుడిగా ఆయన్ని పెళ్లాడతారు.",
+   "కానీ ఆ మాట నిలబెట్టింది మాత్రం వేరే మనిషి.",
+   "పన్నెండో శతాబ్దంలో రామానుజులు ఆ వెయ్యి కుండల మొక్కు తీర్చారు.",
+   "ఒక భక్తురాలు పాటలో ఇచ్చిన మాట, శతాబ్దాల తర్వాత నెరవేరింది."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "ఆండాళ్ పాటలో ఇచ్చిన వెయ్యి కుండల మాట.\nశతాబ్దాల తర్వాత రామానుజులు తీర్చారు.",
+  "hashtags": [
+   "ఆండాళ్",
+   "రామానుజులు",
+   "గోదాదేవి",
+   "Andal",
+   "Dhanurmasam"
+  ],
+  "visuals": [
+   "Andal painting",
+   "Ramanuja",
+   "Srivilliputhur Andal temple"
+  ],
+  "claims_en": [
+   "Andal said in her poems she would offer Vishnu 1000 pots of akkaravadisal",
+   "Andal was active in the eighth century CE and composed Tamil devotional works",
+   "Periyalvar was her adoptive father",
+   "Andal wanted to marry Vishnu",
+   "In Nachiyar Tirumoli she says she would offer 1000 pots of akkaravadisal when he marries her",
+   "In Nachiyar Tirumoli she marries Vishnu as Ranganatha",
+   "The promise was later fulfilled by Ramanuja in the 12th century CE"
+  ],
+  "scenes": [
+   "Extreme close-up of young Andal, the Tamil girl-saint, with her traditional side-knotted hair bun and parrot, eyes glistening with longing devotion, soft oil-lamp glow",
+   "Andal as a young girl seated in a temple garden in Srivilliputhur beside the elderly saint Periyalvar, eighth-century South Indian setting, warm afternoon light, medium shot",
+   "Andal gazing up at a reclining Vishnu idol in a stone sanctum, hands folded, face full of determined love, lamp light, medium close-up",
+   "Andal writing verses on a palm leaf with a stylus under a tree, focused tender expression, dappled light, close shot",
+   "Rows of a thousand clay pots of sweet rice pudding imagined before a radiant Vishnu, Andal smiling with hope, golden glow, wide shot",
+   "Andal in bridal attire beside Lord Ranganatha in traditional iconography, dignified, temple sanctum glowing with lamps, medium shot",
+   "An empty temple courtyard at dusk with palm leaf manuscripts on a stone ledge, sense of waiting, long shadows, wide shot",
+   "The 12th-century saint Ramanuja in saffron robes with tridandam, offering rows of clay pots of akkaravadisal in a temple, serene fulfilled face, morning light",
+   "Ramanuja looking up at an image of Andal in a temple shrine, gentle smile, lamps flickering, close-up"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-18T19:38Z",
+ "for_slot": "2026-12-19 slot 1"
+}

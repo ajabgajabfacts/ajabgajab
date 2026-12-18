@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "Anthropologists found a strange board on North Sentinel 🤯",
+  "hook_text": "A chessboard on North Sentinel",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Anthropologists in a Sentinelese forest camp found something like a chessboard.",
+   "It was 1967, on North Sentinel Island, whose people have usually been hostile to anyone who lands.",
+   "The board was soft, porous wood, divided into 64 squares.",
+   "Alternate squares were studded with bits of stone and shell.",
+   "No other Andamanese tribe makes anything like it.",
+   "Did the Sentinelese make it, or did it wash in as flotsam?",
+   "Nobody knows, and nobody knows what they use it for.",
+   "You can't just go and ask, since travel within 3 miles of the island is banned."
+  ],
+  "cta": "Comment below",
+  "description": "In 1967 a team found a 64-square board on North Sentinel Island.\nNobody knows who made it or why.",
+  "hashtags": [
+   "Sentinelese",
+   "NorthSentinelIsland",
+   "Mystery",
+   "History",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "North Sentinel Island",
+   "Sentinelese",
+   "North Sentinel Island aerial"
+  ],
+  "claims_en": [
+   "Anthropologists documented a board resembling a chessboard at a Sentinelese camp in the forest interior",
+   "The expedition was in 1967 on North Sentinel Island",
+   "The Sentinelese have usually been hostile to those who approach or land on the island",
+   "The board was made of soft porous wood and divided into 64 squares",
+   "Alternate squares were studded with pieces of stone and shell",
+   "Other Andamanese tribes do not produce similar artefacts",
+   "It is uncertain whether the Sentinelese produced it or it was encountered as flotsam",
+   "The purpose of the board for the Sentinelese is unknown",
+   "Travel within 3 miles (4.8 km) of North Sentinel Island is prohibited"
+  ],
+  "scenes": [
+   "Extreme close-up of a 1960s Indian anthropologist's face in a dim forest clearing, eyes wide with disbelief, dappled green light",
+   "A small 1960s expedition boat approaching a dense tropical island ringed by coral reef and a white beach, tense mood, wide shot",
+   "Hands of an anthropologist kneeling beside a weathered wooden board marked into a grid of squares on the forest floor, soft light, close-up",
+   "Close-up of a wooden board with alternate squares studded with small stones and seashells, dappled tropical light",
+   "Anthropologist sitting back on his heels comparing the board to notes in a field notebook, puzzled face, forest camp of leaf huts behind, medium shot",
+   "Driftwood and debris washed up on a remote tropical beach at sunset, a figure in 1960s field clothes looking at it thoughtfully, wide shot",
+   "Anthropologist holding the board up in a forest clearing, face full of questions, shafts of light through trees, medium shot",
+   "An island seen from far out at sea behind a patrol boat, dense green forest under a cloudy sky, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-18T19:38Z",
+ "for_slot": "2026-12-19 slot 5"
+}
