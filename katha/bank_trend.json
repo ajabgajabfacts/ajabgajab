@@ -1797,5 +1797,29 @@
    "score": 7
   },
   "added": "2026-12-17"
+ },
+ {
+  "key": "tr_elephant_whisperer_vigil",
+  "lang": "en",
+  "kind": "nature",
+  "wiki": [
+   "Lawrence Anthony"
+  ],
+  "art": [
+   "Lawrence Anthony conservationist",
+   "Thula Thula elephants",
+   "African elephant herd Zululand"
+  ],
+  "angle": "after Lawrence Anthony died in 2012, 21 elephants he had saved walked two days to his home, stood rigid for hours and made distress noises, though no one had told them he had died",
+  "trend": {
+   "why": "elephant-grief and animal-loyalty true stories are the top outlier topic in the English true-story Shorts feed this week; plain astonishing stories are what work on WTR",
+   "signals": [
+    "competitor: Opinly 56,773 in 49 h, x58.6 ('Elephants Walked 12 Hours to Say Their Final Goodbye')",
+    "competitor: Live The Story 45,084 in 47 h, x34.8 (baby monkey animal-bond story)"
+   ],
+   "until": "2026-12-21",
+   "score": 8
+  },
+  "added": "2026-12-18"
  }
 ]

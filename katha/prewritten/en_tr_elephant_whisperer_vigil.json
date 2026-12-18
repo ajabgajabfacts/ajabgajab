@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "Elephants walked two days to Lawrence Anthony's home. Why? 😱",
+  "hook_text": "21 elephants walked to his home",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Twenty-one wild elephants walked up to Lawrence Anthony's home.",
+   "Years earlier, the South African conservationist had saved their herd from being shot.",
+   "He reached their matriarch with nothing but his voice and his body language.",
+   "He moved them to his Thula Thula reserve, and people called him the Elephant Whisperer.",
+   "In March 2012, he died of a heart attack.",
+   "Within two days, the herd had walked to his house.",
+   "They stood rigid for hours, then started making distress noises.",
+   "No one had told them he was dead.",
+   "And on the anniversary of his death, they kept coming back for years."
+  ],
+  "cta": "Comment below",
+  "description": "A herd of elephants walked two days to the home of the man who saved them.\nNo one had told them he had died.",
+  "hashtags": [
+   "ElephantWhisperer",
+   "LawrenceAnthony",
+   "elephants",
+   "SouthAfrica",
+   "truestory"
+  ],
+  "visuals": [
+   "Thula Thula elephants",
+   "Lawrence Anthony conservationist",
+   "African elephant herd Zululand"
+  ],
+  "claims_en": [
+   "A group of 21 elephants walked to Lawrence Anthony's home.",
+   "Lawrence Anthony was a South African conservationist.",
+   "He rescued a group of elephants who were about to be shot.",
+   "He tried to communicate with the matriarch of the herd through the tone of his voice and body language, and eventually rescued them.",
+   "He brought them to the Thula Thula reserve and came to be known as the Elephant Whisperer.",
+   "He died of a heart attack on 2 March 2012.",
+   "Within two days of his death, the elephants he had saved walked two days to his home.",
+   "They stood rigid for hours, then began making distress noises.",
+   "No one communicated to the animals that Anthony had died.",
+   "For years after, on the anniversary of his death, the same herd repeated the journey to his home."
+  ],
+  "scenes": [
+   "Extreme close-up of an old African elephant matriarch's face, wrinkled skin, amber eye wet and half closed in grief, dust in the air, low golden morning light, illustrated style",
+   "A conservationist in a khaki shirt crouching in tall dry grass at dusk, watching a frightened elephant herd as armed rangers wait in the distance, tense mood, wide shot",
+   "The conservationist standing calm with open hands, speaking softly to a huge matriarch elephant facing him with ears spread, the herd behind her, red evening sky, medium shot",
+   "A herd of elephants walking peacefully through green Zululand bush on a game reserve, the conservationist watching from an open jeep with a quiet smile, warm afternoon light, wide shot",
+   "An empty wooden chair on the veranda of a thatched farmhouse in the African bush, a bush hat resting on it, grey overcast light, still and mournful, medium shot",
+   "A long line of wild elephants walking out of the bush toward a thatched farmhouse at dawn, dust rising behind them, wide shot",
+   "Elephants standing motionless in a half circle by a farmhouse fence, trunks lowered, heads bowed, soft grey morning light, wide shot",
+   "Close-up of a young elephant beside its mother at the fence, eyes glistening, ears drooping, the farmhouse soft in the background, quiet morning light",
+   "The same herd crossing golden grassland toward the distant farmhouse at sunset, a calf among them, peaceful wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-18T00:45Z",
+ "for_slot": "trend 2026-12-18"
+}
