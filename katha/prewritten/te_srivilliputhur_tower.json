@@ -1,0 +1,55 @@
+{
+ "script": {
+  "title": "మదురై సభలో గెలిచిన ధనంతో పెరియాళ్వార్ ఏం కట్టారు? 👑",
+  "hook_text": "రాజసభలో గెలిచిన ధనంతో పెరియాళ్వార్ ఏం చేశారు",
+  "kicker": "భక్తి గాథ",
+  "sentences": [
+   "పెరియాళ్వార్ మదురై రాజసభలో పండితులందరినీ వాదనలో నేరుగా ఓడించారు.",
+   "పాండ్య రాజు వల్లభ పాండ్యుడు పెట్టిన కఠినమైన ఆధ్యాత్మిక పోటీ అది.",
+   "ఒక సాధారణ భక్తుడు రాజసభకు వచ్చి ఇంతటి విద్వాంసులను గెలుస్తాడని ఎవరూ ఊహించలేదు.",
+   "ఆయన జ్ఞానాన్ని చూసి మెచ్చిన రాజు భారీ పారితోషికాన్ని బహుమానంగా ఇచ్చాడు.",
+   "కానీ ఆ బంగారాన్ని ఆయన తన ఇంటికి ఒక్క కాసు కూడా తీసుకెళ్లలేదు.",
+   "ఆ గెలుపు ధనంతోనే శ్రీవిల్లిపుత్తూరులో నూట తొంభై రెండు అడుగుల భారీ రాజగోపురాన్ని కట్టించారని చెబుతారు.",
+   "వాదనలో గెలిచిన పారితోషికం ఇంత ఆకాశమంత గోపురంగా మారుతుందని ఎవరు ఊహించారు?"
+  ],
+  "cta": "కింద కామెంట్ చేయండి",
+  "description": "మదురై రాజసభలో గెలిచిన పారితోషికంతో పెరియాళ్వార్ కట్టించిన శ్రీవిల్లిపుత్తూరు రాజగోపురం విశేషాలు.",
+  "hashtags": [
+   "Srivilliputhur",
+   "Periyalvar",
+   "తెలుగుచరిత్ర",
+   "AndalTemple",
+   "TeluguShorts"
+  ],
+  "visuals": [
+   "Srivilliputhur Andal temple rajagopuram",
+   "Periyalvar Alvar shrine painting",
+   "Pandya architecture Madurai hall"
+  ],
+  "claims_en": [
+   "Periyalvar defeated religious scholars in a debate.",
+   "The debate was held in the royal court of Vallaba Pandya in Madurai.",
+   "King Vallaba Pandya gave prize money for winning the religious debate.",
+   "Periyalvar did not take the prize money home for personal use.",
+   "The 192-foot gateway tower at Srivilliputhur is believed to have been built by Periyalvar using this prize money."
+  ],
+  "scenes": [
+   "Extreme close-up of Periyalvar's intense, determined face adorned with Vaishnava tilak, speaking boldly mid-debate in an ancient hall, dramatic warm light.",
+   "Wide view of the grand royal court of King Vallaba Pandya in Madurai, filled with courtiers, granite pillars, and royal banners.",
+   "Assembly of scholarly priests in traditional dhotis and shawls looking utterly stunned and humbled before a humble devotee.",
+   "King Vallaba Pandya seated on an ornate throne, handing a heavy brass chest of gold coins and royal prize money to Periyalvar.",
+   "Medium shot of Periyalvar with hands folded in deep devotion, looking at the treasure without any personal greed.",
+   "Majestic low-angle shot of the towering 192-foot multi-tiered stone rajagopuram rising high against the bright sun in Srivilliputhur.",
+   "Wide breathtaking view of the towering Srivilliputhur temple gateway piercing the blue sky, ancient granite architecture bathed in golden daylight."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-19T09:12+00:00",
+ "for_slot": "2026-12-20 slot 1"
+}

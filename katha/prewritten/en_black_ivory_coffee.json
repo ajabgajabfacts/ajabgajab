@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "Why Elephants Eat Coffee for Luxury Hotels 🤯",
+  "hook_text": "Elephants ate coffee for luxury hotels",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "A hungry sanctuary elephant swallowed thirty-three kilograms of fresh coffee fruit.",
+   "In northeast Thailand, handlers fed the giant sweet cherries alongside rice and bananas.",
+   "For up to seventy-two hours, the beans slowly fermented inside its massive stomach.",
+   "Most were crushed by heavy teeth or lost in the brush.",
+   "Local mahouts had to search through the dung to find whatever survived.",
+   "From that entire feast, barely one kilogram of intact beans remained.",
+   "Gut microbes stripped away the bitterness, creating an unusually smooth, chocolaty roast.",
+   "Today, luxury hotel guests gladly pay fifty dollars a cup to drink it."
+  ],
+  "cta": "tell us below",
+  "description": "How an elephant's diet in Thailand creates one of the world's rarest coffees.\nWould you pay fifty dollars for a cup of Black Ivory?",
+  "hashtags": [
+   "blackivorycoffee",
+   "coffeehistory",
+   "thailandtravel",
+   "elephantsoftiktok",
+   "luxuryfood"
+  ],
+  "visuals": [
+   "Asian elephant Surin province Thailand",
+   "Arabica coffee cherries harvest",
+   "Mahout with Asian elephant Thailand",
+   "Black Ivory Coffee beans"
+  ],
+  "claims_en": [
+   "An elephant consumes raw coffee cherries alongside rice and bananas.",
+   "In northeast Thailand, handlers feed coffee cherries to elephants.",
+   "Coffee beans ferment in an elephant's digestive tract for 10 to 72 hours.",
+   "Many coffee beans are crushed or lost during digestion and excretion.",
+   "Mahouts collect intact beans from elephant dung.",
+   "Thirty-three kilograms of coffee cherries yield only one kilogram of finished coffee.",
+   "Microbial fermentation in the elephant gut reduces bitterness and produces a smooth, chocolaty flavor.",
+   "Black Ivory coffee sells for fifty US dollars per cup at luxury hotels."
+  ],
+  "scenes": [
+   "Extreme close-up of an Asian elephant's wrinkled trunk and mouth chewing ripe red coffee cherries, warm golden morning light, deep focus on textured skin and intelligent eye.",
+   "A Thai mahout in simple cotton clothes offering a wooden bowl filled with bright red coffee fruit, bananas, and rice to a towering Asian elephant in a lush tropical clearing.",
+   "Illustration of the elephant's silhouette under soft jungle light, showing glowing red beans slowly passing through its massive body during digestion.",
+   "Close-up of elephant footprints in thick jungle undergrowth with scattered, crushed coffee seeds resting in the mud and leaf litter.",
+   "A Thai mahout kneeling patiently on the forest floor, carefully gathering intact coffee beans from elephant dung into a woven basket under dappled sunlight.",
+   "Macro shot of a small handful of clean, dried Arabica coffee parchment beans resting on a rustic wooden balance scale, morning sunlight highlighting the sparse pile.",
+   "A steaming pour of rich dark coffee filling an artisanal ceramic cup, highlighting velvety crema and deep chocolate tones against a dark slate background.",
+   "An elegant guest sitting at a polished marble table inside a five-star hotel lounge, lifting a delicate porcelain cup of coffee, luxury interior softly blurred in the background."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-19T09:15+00:00",
+ "for_slot": "2026-12-20 slot 4"
+}
