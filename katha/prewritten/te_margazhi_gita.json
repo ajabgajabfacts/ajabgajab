@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "కృష్ణుడు నేను మార్గశిరం అన్న నెలలో పెళ్ళిళ్ళు ఎందుకు లేవు 🙏",
+  "hook_text": "నేను మార్గశిరం అన్న కృష్ణుడు",
+  "kicker": "పురాణ కథ",
+  "sentences": [
+   "\"మాసాల్లో నేను మార్గశిరాన్ని\" అని శ్రీకృష్ణుడు భగవద్గీతలో చెప్పారు.",
+   "ఆ నెలే ధనుర్మాసం, సుమారు డిసెంబర్ రెండో సగం నుంచి జనవరి మొదటి సగం వరకు.",
+   "ఈ నెలలో పెళ్ళిళ్ళు చేయరు, ఆస్తులు కొనరు.",
+   "అందుకే దీన్ని శూన్య మాసం అని అంటారు.",
+   "సంప్రదాయం ప్రకారం, ఈ నెలలో దేవతలే సూర్యోదయానికి గంటన్నర ముందు, బ్రహ్మ ముహూర్తంలో లేచి శ్రీమహావిష్ణువును పూజిస్తారు.",
+   "మరి శుభకార్యాలకు అడ్డు ఎందుకు?",
+   "మనసు వేరే పనుల వైపు పోకుండా దేవుడి మీదే ఉండాలని, పాత శాస్త్రాలు ఈ నెల మొత్తాన్ని భక్తికే కేటాయించాయి.",
+   "ఫలశ్రుతి ప్రకారం, ఈ నెలలో ఒక్క రోజు విష్ణు పూజ వెయ్యేళ్ళ పూజతో సమానం."
+  ],
+  "cta": "కామెంట్ చేయండి",
+  "description": "శ్రీకృష్ణుడు గీతలో మెచ్చిన నెల ధనుర్మాసం.\nఈ నెలలో శుభకార్యాలు ఎందుకు చేయరో తెలుసా?",
+  "hashtags": [
+   "ధనుర్మాసం",
+   "శ్రీకృష్ణుడు",
+   "మార్గశిరం",
+   "Dhanurmasam",
+   "BhagavadGita"
+  ],
+  "visuals": [
+   "Krishna Arjuna Bhagavad Gita painting",
+   "Margazhi kolam dawn",
+   "Vishnu temple Dhanurmasa puja"
+  ],
+  "claims_en": [
+   "In the Bhagavad Gita, Krishna says 'Among the months, I am Margashira'",
+   "That month is Dhanurmasa, overlapping approximately the second half of December and the first half of January",
+   "Weddings and purchase of property are prohibited during this month",
+   "It is also called Shoonya Masa because it is advised not to conduct anything other than godly and holy functions",
+   "According to tradition, the Gods wake up early during Dhanurmas and pray to Vishnu in Brahma Muhurta, one and a half hours before sunrise",
+   "Old Hindu scriptures set this month apart to be completely focused on devotion so attention goes exclusively to worship of God without diversions",
+   "Per the Dhanurmas Phal Shruti, worshipping Vishnu on a single day in this period equals worshipping Vishnu with devotion for 1000 years"
+  ],
+  "scenes": [
+   "Extreme close-up of Lord Krishna's face in traditional iconography, blue skin, peacock feather crown, eyes calm and luminous as he speaks the Gita, golden battlefield dawn light behind, painterly illustration",
+   "Telugu village at dawn in winter, mist over fields, a calendar-like sky shifting from December to January, women in saris drawing rangoli, soft cool light, wide shot",
+   "A family in a traditional Andhra home quietly putting away wedding invitations and land papers, elders with thoughtful faces, oil lamp glow, medium shot",
+   "An empty decorated wedding pandal standing silent in a village, temple bells ringing in the distance, pale morning light, wide shot",
+   "Celestial gods in traditional iconography, dignified and fully clothed, rising before sunrise and offering prayers to Lord Vishnu reclining on Adisesha, starry pre-dawn sky, soft divine glow",
+   "A young Telugu devotee at a temple doorway before dawn looking puzzled and curious, lamp in hand, misty blue light, close-up",
+   "Devotees in a Vishnu temple at dawn with folded hands, faces fully absorbed in prayer, priests performing puja, lamp light and incense smoke, medium shot",
+   "A single devotee offering a flower to Lord Vishnu's idol in a quiet temple at dawn, face peaceful, warm golden light, close-up"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-19T19:34Z",
+ "for_slot": "2026-12-20 slot 1"
+}
