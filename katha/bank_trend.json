@@ -1821,5 +1821,29 @@
    "score": 8
   },
   "added": "2026-12-18"
+ },
+ {
+  "key": "tr_idaho_beaver_drop",
+  "lang": "en",
+  "kind": "nature",
+  "wiki": [
+   "Beaver drop"
+  ],
+  "art": [
+   "Idaho beaver drop 1948",
+   "Chamberlain Basin Idaho",
+   "North American beaver"
+  ],
+  "angle": "in 1948 Idaho parachuted 76 live beavers into the wilderness in spring-loaded boxes, tested first on a beaver nicknamed Geronimo, and 75 survived",
+  "trend": {
+   "why": "beaver stories are an outlier topic in the English true-story Shorts feed this week; this is the most astonishing true beaver story with a Wikipedia article",
+   "signals": [
+    "competitor: HistoryUnmasked 65,206 in 51 h, x36.3 ('8 Beavers Did What Humans Couldn't Do in 7 Years')",
+    "en.wikipedia: Beaver drop (not yet told on WTR)"
+   ],
+   "until": "2026-12-23",
+   "score": 8
+  },
+  "added": "2026-12-20"
  }
 ]
