@@ -519,8 +519,10 @@ add2("ayyappa_found_baby", "all", "myth", ["Ayyappan", "Pandalam"], ["Pandalam P
      "a childless king found a baby boy on the banks of the Pamba and raised him as his heir, Manikantha")
 add2("ayyappa_swami_vow", "all", "folk", ["Ayyappan"], ["Sabarimala pilgrims irumudi", "Sabarimala pilgrims", "Ayyappan painting"],
      "for the weeks of the Sabarimala vow every pilgrim calls every other pilgrim 'swami', god, and every difference of rank is dropped")
-add2("thiruvabharanam_pandalam", "all", "myth", ["Pandalam", "Makaravilakku"], ["Thiruvabharanam procession", "Pandalam Palace", "Valiyakoikkal Temple"],
-     "every year Ayyappa's sacred ornaments leave his foster father's palace at Pandalam for Sabarimala, three days before Makaravilakku")
+add2("thiruvabharanam_pandalam", "all", "myth", ["Thiruvabharanam", "Pandalam"], ["Thiruvabharanam procession", "Pandalam Palace", "Valiyakoikkal Temple"],
+     "every year Ayyappa's gold ornaments leave the Pandalam palace for Sabarimala three days before Makaravilakku, and the "
+     "procession starts only when a brahminy kite, which devotees believe is Garuda, is seen circling above the temple; "
+     "custom forbids the Pandalam king himself to go to Sabarimala, so he sends a family member on a palanquin")
 # Ayyappa season, part 2 (2026-12-01): ta harivarasanam thedrN_JATE hit 6.6k in 35 h, the best Ajab Short since
 # Dasara, while the first seven stories run out ~12-03. These 18 carry te/ta to the Thiruvabharanam/Makaravilakku
 # events (festivals.py). Each angle was checked against the FIRST 14,000 chars of its wiki list (write.py's cut),
@@ -559,7 +561,7 @@ add2("pettathullal_erumely", "all", "folk", ["Pettathullal", "Sabarimala Trek"],
      "at Erumely, pilgrims smear their faces with colour and charcoal and dance with arrows and maces to celebrate Mahishi's death; first-timers must carry a wooden arrow, and devotees believe the eagle circling overhead is Vishnu come to watch")
 add2("aiyanar_horses", "ta", "folk", ["Shasta (deity)", "Aiyanar"], ["Ayyanar horse statue", "Aiyanar temple", "Ayyanar statue Tamil Nadu"],
      "the giant horse and elephant statues outside Tamil villages belong to Aiyanar, the guardian of the village boundary, seen as the same god as Kerala's Ayyappan and named on hero stones from the 3rd century")
-add2("sabari_peedam", "te", "myth", ["Sabarimala Temple", "Shabari"], ["Shabari Rama painting", "Sabarimala hills", "Shabari"],
+add2("sabari_peedam", "all", "myth", ["Sabarimala Temple", "Shabari"], ["Shabari Rama painting", "Sabarimala hills", "Shabari"],
      "Sabarimala means the hill of Shabari: the old devotee who tasted every berry so Rama would get only sweet ones, and the spot where Rama is believed to have given her moksha is called Sabari Peedam")
 # Margazhi / Dhanurmasam season (owner 2026-12-01 "yes build the Margazhi season"): Dec 16 - Jan 14, the dawn
 # month of Andal's Tiruppavai in Tamil Nadu and Dhanurmasam in Andhra/Telangana (Tirumala swaps its Suprabhatam
@@ -648,6 +650,193 @@ add2("sambandar_milk", "all", "saint", ["Sambandar"],
      "and answered with a song, the first verse of the Tevaram")
 
 
+# ── Tamil-only top-up, 2026-12-21 (owner: "make it tamil targetted only starting today") ─────────────────────────────
+# Ajab posts Tamil in every slot from the 12-20 evening (festivals.TAMIL_ONLY), so the Tamil season lists, built for
+# one Tamil slot a day, would have run dry on 12-22. Every Ajab hit this season was a Tamil devotional "hidden why"
+# about something the viewer already knows: the tree planted after 18 climbs (57k), the Harivarasanam credit (8.9k),
+# Tirumala's Suprabhatam giving way to Andal (6.9k). So these are the same shape: a famous Tamil temple, saint or
+# custom, and the one surprising fact behind it. Each angle was checked 2026-12-21 against the text write.py gets
+# (the first 14,000 chars of the joined sources, or the 5,000 from a "#phrase").
+# Margazhi mornings: the Alvars and Nayanmars whose hymns are sung this month, and Vaishnava temple secrets.
+add2("madhurakavi_light", "ta", "saint", ["Madhurakavi Alvar", "Nammalvar"],
+     ["Nammalvar", "Alwarthirunagari temple", "Madhurakavi Alvar"],
+     "on pilgrimage in Ayodhya, Madhurakavi saw a light shining in the southern sky and followed it all the way to "
+     "Alwarthirunagari, where a sixteen-year-old boy had sat silent under a tamarind tree since birth; he asked the boy "
+     "a riddle, and Nammalvar spoke his first words")
+add2("athi_varadar_40yrs", "ta", "wonder", ["Varadharaja Perumal Temple, Kanchipuram"],
+     ["Varadharaja Perumal Temple Kanchipuram", "Athi Varadar", "Kanchipuram Varadharaja temple tank"],
+     "at Kanchipuram's Varadharaja temple the original idol, carved from the wood of the atti (fig) tree, is kept "
+     "under water in a secret chamber of the temple tank; it is brought out for worship only once every 40 years, for "
+     "48 days, and then immersed again for the next 40 years")
+add2("mudhal_alvars_rain", "ta", "saint", ["Poigai Alvar"],
+     ["Thirukoilur Ulagalantha Perumal temple", "Poigai Alvar", "Mudhal Alvars"],
+     "in a sudden storm at Thirukovilur three saints squeezed into a dark shelter with room for one, then felt a "
+     "fourth person push in; a flash of lightning showed them it was Vishnu, and to keep seeing his face Poigai sang "
+     "a hundred songs imagining the earth as a lamp of ghee with the sun as its wick")
+add2("parthasarathy_moustache", "ta", "wonder", ["Parthasarathy Temple, Chennai"],
+     ["Parthasarathy Temple Chennai", "Parthasarathy temple Triplicane gopuram", "Krishna Arjuna chariot painting"],
+     "Chennai's Parthasarathy temple is the only place where the presiding deity has a moustache, and the marks on "
+     "the image's face are believed to be wounds from Bhishma's arrows, taken while Krishna drove Arjuna's chariot "
+     "without carrying any weapon")
+add2("tiruppan_shoulders", "ta", "saint", ["Tiruppan Alvar"],
+     ["Srirangam Ranganathaswamy temple", "Tiruppan Alvar", "Kaveri river Srirangam"],
+     "a sage's stone hit a singer from the Panar community, lost in song by the Kaveri, and drew blood; back in the "
+     "temple the sage found blood flowing from the forehead of Ranganatha's image, and that night Vishnu told him to "
+     "carry the singer into Srirangam on his own shoulders")
+add2("sowriraja_hair", "ta", "myth", ["Neelamegha Perumal Temple"],
+     ["Sowriraja Perumal temple Thirukannapuram", "Thirukannapuram temple", "Neelamegha Perumal temple"],
+     "a king found a hair in the temple garland and the priest Rangabhatta said it was the god's own; when the "
+     "angry king came to check, Vishnu appeared wearing a sowri, a wig, to save his devotee, and at Thirukannapuram "
+     "he is still called Sowriraja Perumal")
+add2("tirumalisai_bed", "ta", "myth", ["Tirumalisai Alvar", "Yathothkari Perumal Temple"],
+     ["Yathothkari Perumal Temple", "Tiruvekka temple Kanchipuram", "Vishnu Adisesha painting"],
+     "when the Pallava king banished his disciple from Kanchipuram, the saint Tirumalisai told the god in the temple "
+     "to roll up his serpent bed and follow them, and Vishnu did; the god there is still called Sonna Vannam Seitha "
+     "Perumal, the Lord who did as he was told")
+add2("tirumangai_toe_ring", "ta", "saint", ["Thirumangai Alvar"],
+     ["Thirumangai Alvar", "Thirumangai Alvar statue", "Srirangam temple walls"],
+     "a chieftain who had promised to feed a thousand people every day ran out of money and turned highway robber; "
+     "he robbed a wedding party but could not pull off the groom's toe ring, and the groom turned out to be Vishnu, "
+     "who taught him Om Namo Narayanaya and made the robber a saint")
+add2("oppiliappan_salt", "ta", "myth", ["Oppiliappan Temple"],
+     ["Oppiliappan temple", "Oppiliappan Kovil gopuram", "Tulasi plant"],
+     "Vishnu came as an old man to marry sage Markandeya's young daughter, who was found as a baby under a tulasi "
+     "plant; told that she could not even cook with the right amount of salt, he said he would take her saltless food "
+     "as his best, and to this day the temple's food offering is cooked without salt")
+add2("thondaradippodi_wakeup", "ta", "saint", ["Thondaradippodi Alvar"],
+     ["Srirangam Ranganathaswamy temple", "Srirangam gopuram dawn", "Thondaradippodi Alvar"],
+     "Srirangam wakes Ranganatha at dawn with ten verses by Vipra Narayana, who worshipped even the dust of devotees' "
+     "feet and so was called Thondaradippodi; he planted a flower garden for the Lord, and when Thirumangai built the "
+     "temple walls he left that garden untouched though it stood in the wall's path")
+add2("kulasekhara_lanka", "ta", "saint", ["Kulasekhara Alvar"],
+     ["Kulasekhara Alvar", "Srirangam Ranganathaswamy temple", "Rama Ravana painting"],
+     "a Chera king was so lost in the Ramayana that when he heard how Ravana carried off Sita, he ordered his army to "
+     "march on Lanka; later he gave up his throne, gave all his wealth to Srirangam and married his daughter to its god")
+add2("andal_cloud_messenger", "ta", "art", ["Nachiyar Tirumoli"],
+     ["Andal painting", "Srivilliputhur Andal temple", "Tirumala hills clouds"],
+     "in her Nachiyar Tirumoli, Andal begs Vishnu not to knock down the sand castle she built on the Vaippar river, "
+     "asks a cuckoo to sing for him, sends the clouds of Srivilliputhur as her messengers to Vishnu at Tirupati, and "
+     "in Vaaranam Aayiram dreams her own wedding to him")
+add2("tiruvasagam_signed", "ta", "saint", ["Thiruvasagam"],
+     ["Nataraja Chidambaram", "Manikkavacakar", "Palm leaf manuscript Tamil"],
+     "Tiruvasagam is held to be the only work written down and signed by Shiva himself: a stranger wrote the hymns "
+     "as Manikkavacakar sang them and vanished, and the palm-leaf manuscript was found inside the locked sanctum of "
+     "Chidambaram's Nataraja, bearing the god's signature")
+add2("nathamuni_12000", "ta", "saint", ["Nathamuni"],
+     ["Sarangapani Temple Kumbakonam", "Alwarthirunagari temple", "Nathamuni"],
+     "at Kumbakonam Nathamuni heard ten verses of Nammalvar and learned that the rest of his 1,292 were lost; he "
+     "recited Madhurakavi's hymn 12,000 times under the tamarind tree at Alwarthirunagari, and Nammalvar appeared and "
+     "gave him all 4,000 verses of the Divya Prabandham")
+add2("araiyar_sevai", "ta", "art", ["Araiyar Sevai", "Nathamuni"],
+     ["Araiyar Sevai", "Srirangam Ranganathaswamy temple", "Srivilliputhur Andal temple"],
+     "Araiyar Sevai, the Alvars' hymns sung and acted out by men of a few hereditary families who play lovelorn "
+     "milkmaids longing for Krishna, survives only in a handful of temples such as Srirangam, Alwarthirunagari and "
+     "Srivilliputhur, and only at three festivals, Pongal among them")
+add2("periyalvar_pallandu", "ta", "saint", ["Periyalvar"],
+     ["Periyalvar", "Srivilliputhur Andal temple", "Madurai temple elephant procession"],
+     "when the gardener Vishnuchittar won the Pandya king's prize and was paraded through Madurai on an elephant, "
+     "Vishnu appeared in the sky; instead of asking anything for himself, the saint sang Pallandu, wishing God himself "
+     "a long life, and the song still opens Sri Vaishnava worship")
+# Arudra Darshan (24 Dec 2026): the emerald Nataraja is uncovered the day before.
+add2("uthirakosamangai_emerald", "ta", "wonder", ["Uthirakosamangai"],
+     ["Uthirakosamangai temple", "Mangalanathar temple Uthirakosamangai", "Nataraja bronze"],
+     "at Uthirakosamangai a six-foot Nataraja carved from emerald stays covered in sandal paste all year and is "
+     "uncovered for devotees only for Arudra; no drums are played in worship there, because even small vibrations "
+     "could damage the image")
+# Mandala Pooja, the season's peak (26-27 Dec): held back for it.
+add2("aravana_name", "all", "food", ["Sabarimala Temple#The prasadam at Sabarimala"],
+     ["Sabarimala Aravana", "Sabarimala temple", "Sabarimala prasadam"],
+     "the name of Sabarimala's prasadam Aravana holds its recipe: ara from ari (rice), va from vellam, na from neyy "
+     "(ghee); the other prasadam, Appam, is rice, banana and ghee, and the temple board has the Central Food "
+     "Technological Research Institute in Mysuru advise on their quality")
+# Makaravilakku (14 Jan): the hall that opens six days a year.
+add2("manimandapam_six_days", "all", "wonder", ["Sabarimala Temple#The Manimandapam is the place"],
+     ["Sabarimala Sannidhanam", "Sabarimala temple", "Makaravilakku Sabarimala"],
+     "the Manimandapam at Sabarimala stands where Ayyappa's arrow landed, the spot he chose as his abode; its walls "
+     "carry brass plates of his story, and it is open to devotees for only six days a year, during Makara Vilakku")
+# Bhogi (13 Jan), the Tamil telling.
+add2("bhogi_kappu", "ta", "folk", ["Bhogi"],
+     ["Bhogi bonfire Tamil Nadu", "Bhogi festival", "Neem leaves"],
+     "at Bhogi dawn, on the last day of Margazhi, homes burn old wooden furniture in a bonfire to close the year's "
+     "accounts, and in the Kongu region people tie neem, avaram and poolappu leaves along roofs and walls: kaappu "
+     "kattu, protection")
+# Thai month: Murugan (15-20 Jan) and Thaipusam (22 Jan 2027, prokerala / nationaltoday).
+add2("swamimalai_teacher", "ta", "myth", ["Swaminatha Swamy Temple"],
+     ["Swamimalai temple", "Swaminatha Swamy Temple Swamimalai", "Murugan painting"],
+     "at Swamimalai the boy Murugan explained the meaning of Om to his own father Shiva, so he is called the teacher "
+     "of God; his shrine stands on top of the hill with Shiva's below, and its sixty steps are named after the sixty "
+     "Tamil years")
+add2("tiruttani_365", "ta", "wonder", ["Subramaniya Swamy Temple, Tiruttani"],
+     ["Tiruttani Murugan temple", "Thiruthani temple steps", "Murugan Valli painting"],
+     "Tiruttani's 365 steps stand for the days of the year; Murugan came here to cool his anger after killing "
+     "Surapadman and married Valli here, and in this temple he holds a thunderbolt instead of his vel and rides an "
+     "elephant instead of a peacock")
+add2("avvaiyar_naaval", "ta", "myth", ["Murugan Temple, Pazhamudircholai"],
+     ["Pazhamudircholai temple", "Avvaiyar", "Jamun tree fruit"],
+     "the boy sitting in a naaval tree who shook down fruit to test the poet Avvaiyar was Murugan in disguise, and the "
+     "scattered fruit named the place: Pazhamudircholai, the orchard where the fruit fell")
+add2("idumban_kavadi", "ta", "folk", ["Idumban", "Kavadi Aattam"],
+     ["Kavadi Thaipusam", "Palani Murugan Temple", "Idumban temple Palani"],
+     "the kavadi Murugan devotees carry began with Idumban, who carried two hills for sage Agastya on a pole across "
+     "his shoulders, set them down near Palani to rest, and could not lift them again because a youth, Murugan, "
+     "claimed them as his own")
+# More Tamil temple secrets (same check), for the Margazhi mornings and the general pool.
+add2("srirangam_faces_south", "ta", "myth", ["Ranganathaswamy Temple, Srirangam"],
+     ["Srirangam Ranganathaswamy temple", "Srirangam vimana golden", "Ranganatha reclining"],
+     "Srirangam's reclining Ranganatha faces south, towards Lanka: Vibhishana was carrying the shrine home from Ayodhya "
+     "when it refused to move from the island, so he left it with a local king on the condition that it face south "
+     "forever, blessing Lanka")
+add2("rameswaram_two_lingams", "ta", "myth", ["Ramanathaswamy Temple"],
+     ["Ramanathaswamy Temple Rameswaram corridor", "Rameswaram temple", "Rameswaram temple gopuram"],
+     "Rameswaram's sanctum holds two lingams, one Rama made from sand and one Hanuman brought from Kailash; Rama asked "
+     "that Hanuman's be worshipped first and it still is, its 22 theerthams stand for Rama's 22 arrows, and it has the "
+     "longest corridor of any Hindu temple in India")
+add2("suchindram_musical_pillars", "ta", "wonder", ["Thanumalayan Temple"],
+     ["Suchindram temple", "Thanumalayan Temple Suchindram", "Suchindram musical pillars"],
+     "at Suchindram four 18-foot pillars, each carved out of a single stone, sound different musical notes when struck; "
+     "the god's name Sthanumalayan holds all three gods, Stanu (Shiva), Mal (Vishnu) and Ayan (Brahma), and the "
+     "temple's biggest festival is in Margazhi")
+add2("kapaleeshwarar_peahen", "ta", "myth", ["Kapaleeshwarar Temple"],
+     ["Kapaleeshwarar Temple Mylapore", "Mylapore temple tank", "Peacock India"],
+     "Mylapore is named after a peahen: Parvati worshipped Shiva there in the form of a peahen, mayil, and in the same "
+     "temple the boy saint Sambandar is said to have brought back to life Angam Poompavai, a girl who had died of a "
+     "snakebite")
+add2("thazhambu_banned", "ta", "myth", ["Uthirakosamangai#As per Hindu legend, Vishnu and Brahma contested"],
+     ["Thazhambu flower", "Uthirakosamangai temple", "Lingodbhava Shiva"],
+     "when Brahma lied that he had found the top of Shiva's endless flame, the thazhambu flower backed his lie, so "
+     "Shiva banned it from his worship; Uthirakosamangai is one of the few Shiva temples where thazhambu is still offered")
+add2("nammalvar_nine_garudas", "ta", "saint", ["Nammalvar#The Garuda Sevai utsavam"],
+     ["Nava Tirupathi Garuda Sevai", "Alwarthirunagari temple", "Nammalvar"],
+     "every Vaikasi the festival images of nine Vishnu temples ride their Garuda mounts through the paddy fields to "
+     "Alwarthirunagari, because Nammalvar sang of all nine without moving from his tamarind tree; when his favourite "
+     "pair leave, the saint's image waits, saddened, until they turn back")
+add2("vaitheeswaran_doctor", "ta", "myth", ["Vaitheeswaran Koil"],
+     ["Vaitheeswaran Koil", "Vaitheeswaran temple gopuram", "Palm leaf manuscript"],
+     "at Vaitheeswaran Koil Shiva is the doctor: he is believed to have cured the planet Mars of leprosy, which makes it "
+     "the Navagraha temple for Mars, and the village is known for Naadi astrology, palm leaves said to hold everyone's "
+     "lives as foreseen by ancient sages")
+add2("darasuram_singing_steps", "ta", "wonder", ["Airavatesvara Temple"],
+     ["Airavatesvara Temple Darasuram", "Darasuram temple steps", "Airavatesvara temple chariot"],
+     "at Darasuram's Airavatesvara temple, built by the Cholas, the carved steps by the altar are made so that they "
+     "give out musical notes, and they are called the singing steps")
+add2("manu_needhi_cholan", "ta", "folk", ["Thyagaraja Temple, Tiruvarur"],
+     ["Manu Needhi Cholan Tiruvarur", "Thiruvarur temple", "Thiruvarur temple chariot"],
+     "Tiruvarur is remembered as the capital of the legendary Chola king Manu Needhi Cholan, who killed his own wicked "
+     "son to give justice to a cow, and a sculpture on the temple's north-eastern wall still shows the stone chariot, "
+     "the king, the cow and his son under the chariot")
+add2("mahamaham_nine_rivers", "ta", "folk", ["Mahamaham"],
+     ["Mahamaham tank Kumbakonam", "Mahamaham festival", "Kumbakonam temple"],
+     "once every twelve years, at Kumbakonam's Mahamaham, nine river goddesses from the Ganga to the Kaveri are believed "
+     "to meet in one tank to worship Shiva and wash their own waters clean, so one dip there counts as a bath in all of "
+     "them; the last was on 22 February 2016")
+# Any evening: Tamil Nadu's Saturn temple.
+add2("tirunallar_shani", "ta", "myth", ["Tirunallar Dharbaranyeswarar Temple"],
+     ["Tirunallar temple", "Thirunallar Saneeswaran temple", "Nala theertham"],
+     "people troubled by Saturn come to Tirunallar to bathe with oil in the Nala tank and wear black, because King "
+     "Nala, struck by Saturn on a day he skipped his cleansing, freed himself here and asked Shiva to protect every "
+     "devotee afflicted by Shani who comes to the temple")
+
+
 # Same-plot families (2026-12-04). Tamil got the tiger's-milk plot 3 times in 5 days under three keys
 # (ayyappa_tiger_milk 11-28: 1,248 views, ayyappan 11-29: 330, ayyappa_found_baby 12-02: 24), and Mahishi twice
 # (11-30, 12-03): these angles sit on the same episode of the same article and the writer drifts to it.
@@ -657,5 +846,6 @@ FAMILIES = {
                               "pandalam_pandya"],
     "mahishi": ["ayyappa_mahishi", "ayyappa_birth_boon", "malikappuram_wait"],
     "shabari_berries": ["tr_sabari_hill", "sabari_peedam"],
+    "periyalvar_prize": ["srivilliputhur_tower", "periyalvar_pallandu"],     # 2026-12-21: both tell his debate prize
 }
 FAMILY_DAYS = 14

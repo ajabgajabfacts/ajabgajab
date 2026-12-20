@@ -154,6 +154,9 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
     held = festivals.reserved(day or dt.date.today())        # saved for their festival's days
     done |= {(k, lang) for k in held}
     regional = [s for s in bank.S if s["lang"] == lang and (s["key"], lang) not in done]
+    if not regional and lang in NEIGHBOUR_STORIES and (day or dt.date.today()) >= festivals.TAMIL_ONLY:
+        # Tamil's own stories first (the channel's identity); then the neighbours' (see NEIGHBOUR_STORIES)
+        regional = [s for s in bank.S if s["key"] in NEIGHBOUR_STORIES[lang] and (s["key"], lang) not in done]
     # "all" means pan-Indian; English is a different channel with its own world stories.
     common = [s for s in bank.S if s["lang"] == "all" and (s["key"], lang) not in done] if lang != "en" else []
     if hi_devotional(lang, slot, day):            # Hindi devotional week: myths and saints only (see HI_DEV)
@@ -162,6 +165,10 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
     n = len([r for r in ledger() if r["lang"] == lang])
     # Regional first 2 of every 3 slots: their own place/saint/king is what this audience relates to.
     pool = regional if (regional and (n % 3 != 2 or not common)) else (common or regional)
+    if not pool and lang != "en":
+        # Last resort before a missed slot: any other region's untold story, told in this language.
+        pool = [s for s in bank.S if s["lang"] not in ("en", "all", lang) and (s["key"], lang) not in done]
+        print(f"[pick] {lang}: own, pan-Indian and neighbour stories all told; using another region's story. Add stories to bank.py")
     if not pool:
         raise SystemExit(f"bank exhausted for {lang}")
     # Story types that did well on our channel get picked more often (katha/insights.py); a kind
@@ -387,6 +394,31 @@ HI_OFF = dt.date(2026, 11, 1)
 # (myth/saint stories) every day of this window. A festival language still takes the evening slot on its day.
 # Judge ~12-01: Hindi slot-2 views vs its old median (44) and vs the other slots in the same week.
 HI_DEV = (dt.date(2026, 11, 23), dt.date(2026, 11, 30))
+# Tamil in every slot (festivals.TAMIL_ONLY, 2026-12-21) uses four stories a day, and a simulation of pick() showed
+# Tamil's own plus pan-Indian stories all told by 01-14, when pick() would stop with "bank exhausted". So, from that
+# date, these temple, devotee and wonder stories from the neighbouring southern states join Tamil's regional pool:
+# places Tamil viewers know and visit, Tirumala first among them. Left out on purpose: anything about the Kaveri
+# (a live Tamil Nadu-Karnataka water dispute: krs_dam, talakaveri, shivanasamudra, ranganathittu), statehood and
+# politics (rajyotsava_ekikarana, basavanna), film stars, Bengaluru civic landmarks, and plots Tamil already got
+# under another key (kannappa = tr_kannappa_eye, tr_ambalappuzha_chess = tr_wheat_chessboard,
+# sabarimala_pathinettam = pathinettampadi_meaning, tr_gokarna_atmalinga = gokarna_atmalinga, andal_garland = andal).
+NEIGHBOUR_STORIES = {"ta": {
+    # Andhra / Telangana
+    "venkateswara_loan", "tirupati_hair", "tr_hathiram_dice", "vengamamba", "annamacharya", "tyagaraja_nidhi",
+    "tr_kamakshi_sand_linga", "tr_tulasi_kalyanam", "ramadasu", "ahobilam", "simhachalam_chandanam", "yaganti",
+    "lepakshi", "mahanandi", "vontimitta", "srisailam_karthika", "annavaram", "kotappakonda", "ramappa",
+    "thousand_pillar", "belum_caves", "golconda_diamonds", "tenali_rama", "krishnadevaraya", "rudramadevi",
+    "tr_anasuya_trimurti", "tr_yudhishthira_dog", "tr_pippalada_vendetta",
+    # Kerala
+    "padmanabhaswamy", "guruvayurappan", "tr_chembai_guruvayur", "adi_shankara", "parashurama_kerala",
+    "mahabali_onam", "kodinhi", "neelakurinji", "vembanad_boat", "marthanda_varma",
+    # Karnataka
+    "gokarna_atmalinga", "tr_kanakana_kindi", "tr_kanaka_three_wishes", "chamundeshwari", "talakadu_curse",
+    "purandara_dasa", "bengaluru_karaga", "hampi", "belur_temple", "halebidu", "somanathapura", "gommateshwara",
+    "murudeshwar", "badami_caves", "pattadakal", "aihole", "gol_gumbaz", "st_marys_islands", "jog_falls",
+    "mysore_palace", "mysore_dasara", "mysore_pak", "channapatna_toys", "yakshagana", "shakuntala_devi",
+    "kittur_chennamma", "onake_obavva", "rani_abbakka", "pulakeshin",
+}}
 DEVOTIONAL_KINDS = ("myth", "saint")
 
 

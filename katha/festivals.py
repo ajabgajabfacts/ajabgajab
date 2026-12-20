@@ -73,32 +73,46 @@ EVENTS = [
     # only (EVENT_SLOTS below): it is the dawn month, and the evenings belong to the Ayyappa season until 01-09.
     ("Margazhi / Dhanurmasam", D(2026, 12, 16), D(2027, 1, 14), {
         "ta": ["kolam_ants", "tirumala_tiruppavai", "tiruppavai_thailand", "andal_parrot", "srivilliputhur_tower",
-               "andal_ramanuja_pots", "manikkavacakar_horses", "chidambara_rahasyam", "margazhi_gita"],
+               "andal_ramanuja_pots", "manikkavacakar_horses", "chidambara_rahasyam", "margazhi_gita",
+               # Tamil-only top-up 2026-12-21 (bank.py): best first, the tamarind-tree pair kept apart
+               "madhurakavi_light", "athi_varadar_40yrs", "mudhal_alvars_rain", "parthasarathy_moustache",
+               "tiruppan_shoulders", "sowriraja_hair", "tirumalisai_bed", "tirumangai_toe_ring", "oppiliappan_salt",
+               "thondaradippodi_wakeup", "andal_cloud_messenger", "kulasekhara_lanka", "tiruvasagam_signed",
+               "nathamuni_12000", "araiyar_sevai", "periyalvar_pallandu",
+               "srirangam_faces_south", "suchindram_musical_pillars", "rameswaram_two_lingams", "kapaleeshwarar_peahen",
+               "thazhambu_banned", "vaitheeswaran_doctor", "nammalvar_nine_garudas", "darasuram_singing_steps"],
         "te": ["tirumala_tiruppavai", "kolam_ants", "andal_garland", "tiruppavai_thailand", "andal_parrot",
                "andal_ramanuja_pots", "srivilliputhur_tower", "margazhi_gita"]}),
     # Arudra Darshan: Margazhi Thiruvathirai, 24 Dec 2026 (Thiruvathirai star from 04:53 that day; Chidambaram).
     ("Arudra Darshan", D(2026, 12, 23), D(2026, 12, 24), {
-        "ta": ["chidambaram_dance_contest", "chidambara_rahasyam"], "te": ["chidambaram_dance_contest"]}),
+        "ta": ["uthirakosamangai_emerald", "chidambaram_dance_contest", "chidambara_rahasyam"],
+        "te": ["chidambaram_dance_contest"]}),
     # ayyappa_swami_vow moved into the season (competitor scan 12-01: ta "why Ayyappa devotees wear black" 163k in
     # 48 h), so Mandala Pooja day tells the irumudi and the ghee poured on the idol instead.
     # PEAK DAY (2026-12-04): every slot plus the extra one (EVENT_SLOTS, PEAK_DAYS). The season's doors close
     # after Mandala Pooja, so the open-days story leads.
     ("Mandala Pooja", D(2026, 12, 26), D(2026, 12, 27), {
-        "ml": ["ayyappan"], "ta": ["sabarimala_open_days", "irumudi_ghee"], "te": ["sabarimala_open_days", "irumudi_ghee"]}),
+        "ml": ["ayyappan"], "ta": ["sabarimala_open_days", "aravana_name", "sabari_peedam", "irumudi_ghee"],
+        "te": ["sabarimala_open_days", "irumudi_ghee"]}),
     # Tamil Hanumath Jayanthi: Margazhi amavasya with Moolam star, 7 Jan 2027 (hindutone, bhaktibharat); Namakkal.
     ("Tamil Hanuman Jayanthi", D(2027, 1, 6), D(2027, 1, 7), {"ta": ["namakkal_anjaneyar"]}),
     # Bhogi 13 Jan, the last day of Margazhi, when Goda (Andal) Kalyanam is held. Listed before Makaravilakku so it
     # wins the shared 01-13 evening; te tells the Bhogi custom the evening before.
     ("Bhogi / Goda Kalyanam", D(2027, 1, 12), D(2027, 1, 13), {
-        "ta": ["andal_bride_srirangam"], "te": ["bhogi_pallu", "andal_bride_srirangam"]}),
+        "ta": ["andal_bride_srirangam", "bhogi_kappu"], "te": ["bhogi_pallu", "andal_bride_srirangam"]}),
     ("Lohri", D(2027, 1, 12), D(2027, 1, 13), {"pa": ["lohri_dulla_bhatti"]}),
     # before Sankranti: only two rotating slots, and Kerala's Makaravilakku outranks gu/mr Sankranti
     ("Thiruvabharanam procession", D(2027, 1, 10), D(2027, 1, 11), {
         "ta": ["thiruvabharanam_pandalam"], "te": ["thiruvabharanam_pandalam"]}),
     ("Makaravilakku", D(2027, 1, 13), D(2027, 1, 14), {
-        "ml": ["makaravilakku"], "ta": ["makaravilakku"], "te": ["makaravilakku"]}),
+        "ml": ["makaravilakku"], "ta": ["makaravilakku", "manimandapam_six_days"], "te": ["makaravilakku"]}),
     ("Sankranti / Pongal", D(2027, 1, 13), D(2027, 1, 15), {
         "ta": ["pongal"], "te": ["sankranti"], "kn": ["sankranti"], "gu": ["sankranti"], "mr": ["sankranti"]}),
+    # Thai, the month after Margazhi, is Murugan's month (2026-12-21, Tamil-only): his hill temples after Pongal, then
+    # Thaipusam on Friday 22 Jan 2027 (prokerala, nationaltoday; Singapore's sunrise-star calendar says the 23rd).
+    ("Thai month: Murugan", D(2027, 1, 16), D(2027, 1, 20), {
+        "ta": ["swamimalai_teacher", "tiruttani_365", "avvaiyar_naaval"]}),
+    ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {"ta": ["idumban_kavadi"]}),
 ]
 
 
@@ -113,6 +127,7 @@ def active(day):
 EVENING_SLOTS = (2, 3, -1, 6)
 ALL_SLOTS = (0, 1, 2, 3, -1, 6)
 EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1), "Devotee miracles": (0, 1, -1),
+               "Thai month: Murugan": (0, 1, 2, 3, -1),         # no other season left by then (2026-12-21)
                # the season's two peak days take every slot (2026-12-04)
                "Mandala Pooja": ALL_SLOTS, "Makaravilakku": ALL_SLOTS}
 # The two biggest days of the Ayyappa season, our Mysore-Dasara: the extra evening slot (6) opens on them too.
