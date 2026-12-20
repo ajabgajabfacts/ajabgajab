@@ -2046,5 +2046,53 @@
   "angle": "In the 1950s, a toy company sold children a home chemistry set containing real radioactive uranium ore.",
   "score": 9,
   "added": "2026-12-19"
+ },
+ {
+  "key": "xin_zhui",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Xin Zhui"
+  ],
+  "art": [
+   "Xin Zhui mummy",
+   "Mawangdui tomb silk painting",
+   "Xin Zhui"
+  ],
+  "angle": "A 2,100-year-old Chinese noblewoman was discovered with her skin still soft and blood still in her veins.",
+  "score": 9,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "dancing_mania",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Dancing mania"
+  ],
+  "art": [
+   "dancing mania medieval engraving",
+   "dancing plague Pieter Brueghel engraving",
+   "Dancing mania"
+  ],
+  "angle": "Across medieval Europe, thousands of people compulsively danced for weeks until collapsing from exhaustion or dying.",
+  "score": 9,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "united_states_navy_marine_mammal_program",
+  "lang": "en",
+  "kind": "animal",
+  "wiki": [
+   "United States Navy Marine Mammal Program"
+  ],
+  "art": [
+   "US Navy marine mammal dolphin mine detection",
+   "US Navy sea lion recovery program",
+   "United States Navy Marine Mammal Program"
+  ],
+  "angle": "The United States Navy trains dolphins and sea lions to locate underwater mines and guard harbor perimeters.",
+  "score": 8,
+  "added": "2026-12-20"
  }
 ]
