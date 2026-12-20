@@ -19,7 +19,10 @@ on:
     - cron: "35 12 * * *"
     - cron: "35 13 * * *"   # festival extra slot 6 (19:05 IST), only on days festivals.py opens it
     - cron: "5 15 * * *"
-    - cron: "50 */2 * * *"
+    # Backup every 15 min (was every 2 h until 2026-12-21). GitHub drops most of these under load (12-20: no run at all
+    # 01:28-08:36 UTC, so the dawn Margazhi slot posted at 14:09 IST), and the cron-job.org jobs were never created.
+    # A run with nothing due stops after checkout + due.py (~20 s; the repo is public, minutes are free).
+    - cron: "10,25,40,55 * * * *"
   workflow_dispatch:
     inputs:
       slot:
