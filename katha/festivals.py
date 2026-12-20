@@ -136,11 +136,18 @@ def keys_for(lang, day, slot=None):
 # English is the separate Wait, That's Real? channel. Events and trend stories in any other language are ignored.
 FOCUS = dt.date(2026, 11, 28)
 FOCUS_LANGS = ("te", "ta", "kn", "en")
+# From the 2026-12-20 UTC evening slot (owner, 12-21 Sydney: "make it tamil targetted only starting today") Ajab is a
+# TAMIL channel: since 11-28 Tamil Shorts had 71,336 views (median 133) against Telugu's 3,932 (median 44), and every
+# Ajab hit this season (57k Sabarimala, 8.9k Harivarasanam, 6.9k Andal) was Tamil. Every slot posts Tamil
+# (make.slot_lang); Telugu and Kannada events and trend stories are ignored. "en" is the separate WTR channel.
+TAMIL_ONLY = dt.date(2026, 12, 20)
 
 
 def in_focus(lang, day):
     if isinstance(day, str):
         day = dt.date.fromisoformat(day)
+    if day >= TAMIL_ONLY:
+        return lang in ("ta", "en")
     return day < FOCUS or lang in FOCUS_LANGS
 
 

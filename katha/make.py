@@ -417,6 +417,8 @@ def _focus_lang(slot, day):
 
 def slot_lang(slot, day=None):
     day = day or dt.date.today()
+    if day >= festivals.TAMIL_ONLY:              # Ajab is a Tamil channel (festivals.TAMIL_ONLY, owner 2026-12-21)
+        return "ta"
     if day < EPOCH2:
         d = (day - EPOCH).days
         return "hi" if slot in (0, 2) else REGIONAL[(2 * d + (slot == 3)) % len(REGIONAL)]
