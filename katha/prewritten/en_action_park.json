@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "Why Gene Mulvihill bought ambulances for his own park 😱",
+  "hook_text": "Gene Mulvihill bought town ambulances",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Gene Mulvihill bought ambulances for a town handling his park's victims.",
+   "In 1978, he opened Action Park across a New Jersey ski slope.",
+   "Gene despised passive rides, designing attractions where visitors controlled their own speed.",
+   "His 2,700-foot alpine slide hurled riders down concrete chutes on poorly maintained sleds.",
+   "Sleds flew off tracks so frequently that doctors nicknamed the place Traction Park.",
+   "A nearby emergency room treated up to ten victims on busy days.",
+   "Rather than redesign hazards, management simply funded the emergency fleet to keep up.",
+   "At least six deaths and endless lawsuits finally shuttered the park in 1996."
+  ],
+  "cta": "Share your thoughts",
+  "description": "Gene Mulvihill built America's most hazardous amusement park in New Jersey.\nDiscover how extreme rides earned the site the nickname Traction Park.",
+  "hashtags": [
+   "ActionPark",
+   "NewJersey",
+   "ThemeParkHistory",
+   "WeirdHistory",
+   "TrueStory"
+  ],
+  "visuals": [
+   "Action Park Vernon Valley New Jersey",
+   "Alpine slide Action Park New Jersey",
+   "Mountain Creek Waterpark Vernon New Jersey"
+  ],
+  "claims_en": [
+   "Gene Mulvihill bought ambulances for a township handling his park's victims.",
+   "In 1978, Gene Mulvihill opened Action Park on a New Jersey ski slope.",
+   "Gene Mulvihill designed attractions where visitors controlled their own speed.",
+   "The 2,700-foot alpine slide sent riders down concrete chutes on poorly maintained sleds.",
+   "Sleds frequently flew off the tracks, earning the park the nickname Traction Park.",
+   "A nearby emergency room treated up to ten victims from the park on busy days.",
+   "The park funded extra ambulances for the township to handle the volume of injured visitors.",
+   "At least six people died from mishaps at the park.",
+   "Lawsuits and financial troubles led to the park closing in 1996."
+  ],
+  "scenes": [
+   "Extreme close-up of park founder Gene Mulvihill's face with an ambitious and unyielding expression, wearing 1970s businessman attire against a bright outdoor mountain backdrop.",
+   "Wide shot of Action Park under early construction along the steep green slopes of a Vernon Township ski hill in the summer of 1978.",
+   "Medium shot of Gene Mulvihill reviewing ride blueprints and motorized track designs with confident gestures in a park office.",
+   "Dynamic tracking shot of a 2,700-foot concrete alpine chute winding down the New Jersey mountainside as a rider speeds on a small wheeled sled.",
+   "Medium shot of 1980s hospital doctors in scrubs looking overwhelmed by charts and paperwork in a busy reception area.",
+   "Interior view of a 1980s hospital emergency room hallway with gurneys and medical staff attending to patients.",
+   "Low angle exterior shot of vintage 1980s emergency ambulances parked near the tree-lined entrance of a bustling mountain amusement park.",
+   "Wide shot of a chained, locked metal gate outside an empty mountain water park in 1996 under an overcast autumn sky."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-20T09:24+00:00",
+ "for_slot": "2026-12-21 slot 5"
+}

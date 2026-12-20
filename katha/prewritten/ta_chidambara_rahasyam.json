@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "சிதம்பர தீட்சிதர் திரையை விலக்கியபோது அங்கே என்ன இருந்தது 🙏",
+  "hook_text": "சிதம்பர தீட்சிதர் மறைக்கும் அந்த ரகசியம்",
+  "kicker": "கோவில் ரகசியம்",
+  "sentences": [
+   "சிதம்பர தீட்சிதர் கருவறையின் ரகசியத் திரையை ஒருநாளைக்கு ஆறுமுறை மட்டுமே விலக்குகிறார்.",
+   "பக்தர்கள் கூடி நின்று காணத் துடிக்கும் அந்தச் சிதம்பர ரகசியத்தில் என்ன இருக்கிறது?",
+   "தங்க வில்வ இலைகளால் அலங்கரிக்கப்பட்ட ஒரு தெய்வீகச் சக்கரம் மட்டுமே அங்கே ஒளிந்திருக்கிறது.",
+   "குறிப்பிட்ட பூஜை நேரங்களைத் தவிர மற்ற பொழுதுகளில் அது யாருக்கும் தெரியாமல் மறைக்கப்படுகிறது.",
+   "பஞ்சபூதங்களில் ஒன்றான ஆகாயத்தின் பரந்த தன்மையையும் உருவமற்ற நிலையையும் இது உணர்த்துகிறது.",
+   "இந்த உருவமற்ற ஆகாயம்தான் தெய்வத்தின் உச்சகட்ட வடிவமாக அங்கே போற்றப்படுகிறது.",
+   "சிலையே இல்லாத வெறும் பரவெளியைத்தான் அங்கே பரம்பொருளாகக் காட்டுகிறார்கள்."
+  ],
+  "cta": "கருத்தைப் பகிருங்கள்",
+  "description": "சிதம்பரம் நடராஜர் கோவில் கருவறையில் இருக்கும் ரகசிய தரிசனம்.\nதங்க வில்வ இலை சக்கரமும் உருவமற்ற ஆகாய வழிபாடும்.",
+  "hashtags": [
+   "ChidambaramTemple",
+   "ChidambaraRahasyam",
+   "Nataraja",
+   "சிதம்பரம்",
+   "ஆன்மீகம்"
+  ],
+  "visuals": [
+   "Chidambaram Nataraja Temple sanctum",
+   "Chidambaram temple golden roof",
+   "Nataraja bronze Chidambaram",
+   "Chidambaram temple hall"
+  ],
+  "claims_en": [
+   "In Chidambaram Nataraja temple, the Dikshitar priest draws the sanctum curtain only six times a day during pooja.",
+   "The Chidambara Rahasya Darshan is offered to devotees during these six daily poojas.",
+   "Behind the curtain, a divine chakra adorned with golden bilva leaves is enclosed.",
+   "At other times, the chakra remains hidden from view.",
+   "The Rahasya emanates the vastness and formlessness of Akash, which is ether among the five elements.",
+   "This formless ether aspect is considered the highest form of supremacy.",
+   "The temple showcases the vast formless space itself as the divine presence."
+  ],
+  "scenes": [
+   "Extreme close-up of a traditional Chidambaram Dikshitar priest with a front hair tuft, his face illuminated by brass oil lamps as his hands grip the sanctum curtain with deep solemnity.",
+   "Devotees gathered inside the ancient stone hall of Chidambaram temple with hands folded in worship, gazing expectantly toward the sanctum.",
+   "Detailed shot inside the dark stone sanctum revealing a sacred metallic chakra delicately adorned with golden bilva leaves gleaming under warm lamp light.",
+   "The sanctum sanctorum with heavy ceremonial curtains completely drawn shut, framed by ancient stone carvings and flickering butter lamps.",
+   "Mystical visual representation of the element of Akash as deep cosmic expanse and formless ether radiating softly inside the inner sanctum.",
+   "Atmospheric wide view of the ancient golden-roofed temple shrine representing the vast formless supreme divinity beyond physical form.",
+   "A serene view into the open empty space of the sanctum, adorned with hanging golden bilva garlands, radiating quiet majesty without any idol."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-20T09:17+00:00",
+ "for_slot": "2026-12-21 slot 0"
+}
