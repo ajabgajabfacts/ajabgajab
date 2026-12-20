@@ -9,14 +9,14 @@ checker, image vet and renderer as the Shorts. The intro only teases the chapter
 titles - it may not introduce facts, because nothing checks it against a source.
 Description carries YouTube chapter timestamps (watch-time) and every credit.
 """
-import argparse, datetime as dt, json, os, random, subprocess, sys
+import argparse, datetime as dt, json, os, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import ai, aiart, bank, media, render, write
 from langs import LANGS
-from make import MUSIC, MUSIC_OK, upload
+from make import upload
 
 from longcollections import COLLECTIONS, FRAME, LEDGER, ORDER, ledger, pick_collection   # noqa: F401
 
@@ -25,17 +25,63 @@ def segment(L, sentences, shots, hook, kicker, work, name, cta=None, line_shots=
     """Narrate + render one landscape segment; returns (mp4, seconds, caption cues from 0)."""
     text = " ".join(sentences)
     voice = work / f"{name}.wav"
-    D = media.narrate(text, voice, edge_voice=L.get("edge"))
+    D = media.duration(voice) if voice.exists() else media.narrate(text, voice, edge_voice=L.get("edge"))
     asr = media.asr(voice, L["whisper"])
     wt = media.sentence_word_times(sentences, voice, D) or media.word_times(text.split(), asr, D)
-    music = MUSIC / random.Random(name).choice(MUSIC_OK)
+    # No per-segment music since 2026-12-21: score() lays one continuous bed under the whole film, so the cuts
+    # between chapters don't restart the music. (The library tracks this used to pick were never in the repo.)
     job = dict(L=L, sentences=sentences, word_times=wt, hook_text=hook, kicker=kicker, cta=cta,
-               shots=shots, line_shots=line_shots, voice=voice, music=music if music.exists() else None,
+               shots=shots, line_shots=line_shots, voice=voice, music=None,
                duration=D + 0.9, landscape=True)
     seg_dir = work / name; seg_dir.mkdir(exist_ok=True)
     out = render.render(job, work / f"{name}.mp4", seg_dir)
     import ytcaptions
     return out, media.duration(out), ytcaptions.sentence_cues(sentences, wt)
+
+
+def narrate_all(L, items, work):
+    """Voice every segment before rendering. If Gemini's free TTS runs out partway, re-voice ALL of them with
+    edge-tts: a film that switches narrator mid-way sounds broken (director's cut, 2026-12-21)."""
+    for name, sentences in items:
+        media.narrate(" ".join(sentences), work / f"{name}.wav", edge_voice=L.get("edge"))
+    if L.get("edge") and any((work / f"{name}.edge.mp3").exists() for name, _ in items) \
+            and not all((work / f"{name}.edge.mp3").exists() for name, _ in items):
+        print("[long] Gemini TTS ran out partway: re-voicing every segment with edge-tts for one consistent narrator")
+        for name, sentences in items:
+            media.narrate(" ".join(sentences), work / f"{name}.wav", edge_voice=L["edge"], force_edge=True)
+
+
+def score(final, seconds, work, seed):
+    """One continuous devotional bed under the whole film, ducked under the voice (genmusic, our own synthesis, no
+    copyright claims). Before 2026-12-21 long-forms had no music at all: the library tracks segment() looks for are
+    not in the repo, so CI rendered voice only. Any failure keeps the voice-only cut."""
+    try:
+        import genmusic
+        bed = genmusic.generate(work / "score.wav", seconds + 2, seed=seed, mood="devotional")
+        out = work / "long_scored.mp4"
+        fc = (f"[0:a]asplit=2[v1][v2];[1:a]aresample=48000,volume=0.20,afade=t=in:d=2.5,"
+              f"afade=t=out:st={max(0.0, seconds - 4):.2f}:d=4[m];"
+              f"[m][v2]sidechaincompress=threshold=0.025:ratio=7:attack=12:release=420[md];"
+              f"[v1][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(final), "-i", str(bed), "-filter_complex", fc,
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                        "-t", f"{seconds:.2f}", "-movflags", "+faststart", str(out)], check=True)
+        print("[long] continuous devotional score mixed under the film")
+        return out
+    except Exception as ex:
+        print(f"[long] score failed ({str(ex)[:100]}); voice-only cut")
+        return final
+
+
+def pick_shots(spec, chapters):
+    """Pictures chosen by the script for the cold open / outro: [[chapter number, sentence index], ...]."""
+    out = []
+    for ci, li in spec or []:
+        if 1 <= ci <= len(chapters):
+            sh = next((x for x in chapters[ci - 1][2] if li in (x.get("lines") or [])), None)
+            if sh is not None:
+                out.append(sh["img"])
+    return out
 
 
 def thumbnail(img, text, L, kicker, out):
@@ -81,7 +127,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", default="hi")
     ap.add_argument("--collection")
-    ap.add_argument("--chapters", type=int, default=7)
+    ap.add_argument("--chapters", type=int, default=None, help="default: the prewritten film's own count, else 7")
     ap.add_argument("--no-upload", action="store_true")
     ap.add_argument("--out", default=str(HERE / "out"))
     a = ap.parse_args()
@@ -97,6 +143,8 @@ def main():
     pre = json.loads(pre_p.read_text(encoding="utf-8")) if pre_p and not a.collection else None
     if pre:
         print(f"[long] using Claude-written {pre_p.name}: {len(pre['chapters'])} chapters, {pre['collection']}")
+    if a.chapters is None:
+        a.chapters = len(pre["chapters"]) if pre else 7
     cid = pre["collection"] if pre else pick_collection(a.lang, a.collection)
     col = COLLECTIONS[cid]
     used = {k for r in ledger() if r["lang"] == a.lang for k in r["keys"]}
@@ -110,12 +158,15 @@ def main():
         by_key = {x["key"]: x for x in bank.S}
         order = [by_key[c["key"]] for c in pre["chapters"] if c["key"] in by_key]
         scripts = {c["key"]: c["script"] for c in pre["chapters"]}
+        # A hand-made film may point a chapter at its own sources ("Title#phrase" passages) and art style.
+        own = {c["key"]: c for c in pre["chapters"]}
         cands = order + [x for x in cands if x["key"] not in scripts]      # spares if a chapter fails
     for e in cands:
         if len(chapters) >= a.chapters:
             break
         try:
-            sources = media.wiki(e["wiki"])
+            mine = (own.get(e["key"]) if pre else None) or {}
+            sources = media.wiki(mine.get("wiki") or e["wiki"])
             if not sources:
                 continue
             src = "\n\n".join(f"### {x['title']}\n{x['text']}" for x in sources)
@@ -140,7 +191,8 @@ def main():
             story_en = f"{e['key'].replace('_', ' ')} - " + "; ".join(s.get("claims_en", []))
             # Illustrated scenes first (aiart.py, owner 2026-11-23: "clickbait images for long form too"), one per two
             # lines; Wikimedia when AI art is off or fails.
-            shots = aiart.shots(s, e.get("kind"), a.lang, L["name"], story_en, every=2, wide=True) if aiart.enabled() else None
+            shots = aiart.shots(s, mine.get("kind") or e.get("kind"), a.lang, L["name"], story_en, every=2, wide=True) \
+                if aiart.enabled() else None
             if not shots:
                 shots = media.images(e, s.get("visuals"), story_en, need=8, lines=s["sentences"])
             if len(shots) < 4:
@@ -153,8 +205,9 @@ def main():
         raise SystemExit(f"only {len(chapters)} chapters passed")
 
     # The Claude frame teases its own chapter titles, so it only stands if every chapter is Claude's, in order.
-    if pre and pre.get("frame") and [c[0]["key"] for c in chapters] == [c["key"] for c in pre["chapters"]][:len(chapters)] \
-            and claude_n == len(chapters):
+    # A frame marked "stands_alone" names no chapter title, so it also survives a chapter Gemini had to rewrite.
+    same_order = pre and [c[0]["key"] for c in chapters] == [c["key"] for c in pre["chapters"]][:len(chapters)]
+    if pre and pre.get("frame") and same_order and (claude_n == len(chapters) or pre["frame"].get("stands_alone")):
         fr = pre["frame"]
     else:
         fr = ai.json_call(FRAME.format(lang_name=L["name"], audience=L["audience"], theme=col["theme"],
@@ -167,8 +220,11 @@ def main():
         firsts = [c[2][0] for c in chapters]
         best = firsts + [sh for sh in best if all(sh is not f for f in firsts)]
 
+    narrate_all(L, [("s00_intro", fr["intro"])] + [(f"s{i:02d}_{c[0]['key']}", c[1]["sentences"])
+                                                   for i, c in enumerate(chapters, 1)] + [("s99_outro", fr["outro"])], work)
     parts, marks, t = [], [], 0.0
-    intro, d, cc = segment(L, fr["intro"], [b["img"] for b in best[:4]], fr["thumb_text"], fr["kicker"], work, "s00_intro")
+    intro_imgs = pick_shots(fr.get("intro_shots"), chapters) or [b["img"] for b in best[:4]]
+    intro, d, cc = segment(L, fr["intro"], intro_imgs, fr["thumb_text"], fr["kicker"], work, "s00_intro")
     caps = list(cc)
     parts.append(intro); marks.append((0.0, fr.get("intro_label", "Intro"))); t += d
     for i, (e, s, shots, _) in enumerate(chapters, 1):
@@ -178,7 +234,8 @@ def main():
         caps += [(a + t, b + t, x) for a, b, x in cc]
         parts.append(mp4); marks.append((t, f"{i}. {s['title']}")); t += d
         print(f"[long] rendered chapter {i} ({d:.0f}s)")
-    outro, d, cc = segment(L, fr["outro"], [b["img"] for b in best[4:8]] or [best[0]["img"]], fr["thumb_text"],
+    outro_imgs = pick_shots(fr.get("outro_shots"), chapters) or [b["img"] for b in best[4:8]] or [best[0]["img"]]
+    outro, d, cc = segment(L, fr["outro"], outro_imgs, fr["thumb_text"],
                        fr["kicker"], work, "s99_outro", cta=fr.get("subscribe"))
     caps += [(a + t, b + t, x) for a, b, x in cc]
     parts.append(outro); marks.append((t, fr.get("outro_label", "Outro"))); t += d
@@ -188,10 +245,11 @@ def main():
     final = work / "long.mp4"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c", "copy", "-movflags", "+faststart", str(final)], check=True)
+    final = score(final, t, work, seed=sum(map(ord, cid)))
     # A picture made for the thumbnail (face right, room for the title left); else the best chapter picture.
     first = chapters[0]
-    t_img = aiart.thumbnail_image(first[2][0].get("scene") if first[2][0].get("ai") else None,
-                                  first[0].get("kind"), a.lang)
+    t_scene = fr.get("thumb_scene") or (first[2][0].get("scene") if first[2][0].get("ai") else None)
+    t_img = aiart.thumbnail_image(t_scene, "myth" if fr.get("thumb_scene") else first[0].get("kind"), a.lang)
     thumb = thumbnail(t_img or best[0]["img"], fr["thumb_text"], L, fr["kicker"], work / "thumb.jpg")
     print(f"[long] {final} {t / 60:.1f} min")
 

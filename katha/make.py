@@ -355,7 +355,8 @@ def captions_fit(meta):
     from zoneinfo import ZoneInfo
     import longplan
     day = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date()
-    if LONGFORM_ON and (longplan.LONG_DAYS.get(day.weekday()) or str(day) in dict(longplan.EXTRA)):
+    # A one-off film date in longplan.EXTRA counts even while the weekly long-forms are off (2026-12-21).
+    if (LONGFORM_ON and longplan.LONG_DAYS.get(day.weekday())) or str(day) in dict(longplan.EXTRA):
         print("[captions] skipped: long-form day on the Ajab quota")
         return False
     return True

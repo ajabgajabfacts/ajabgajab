@@ -31,8 +31,12 @@ LONG_DAYS = {6: "ta", 2: "te"}   # Sunday was Hindi until 2026-11-28; Ajab is Te
 # One-off runs outside that schedule, dispatched by hand: (date, lang). The Telugu script written for 10-30 (it
 # replaces the 10-28 slot GitHub never fired; the 10-29 Gemini-written retry ran out of quota after 6 chapters)
 # was never dispatched that day, so it was re-dated and run on 10-31.
-EXTRA = [("2026-10-31", "te")]
+# 2026-12-21: the hand-made Tamil Sabarimala film (prewritten_long/ta_2026-12-21.json, one-off cron in katha_long.yml).
+# Listing it here also makes make.captions_fit leave that day's Ajab upload quota to the film.
+EXTRA = [("2026-10-31", "te"), ("2026-12-21", "ta")]
 CHAPTERS = 7
+# A hand-made film (2026-12-21: the 14-chapter Tamil Sabarimala yatra) may run longer than the routine's 7.
+MAX_CHAPTERS = 16
 SCALE = 1.8                                  # write.write(chapter=True) scales the Short word range by this
 FRAME_KEYS = ["title", "intro", "outro", "thumb_text", "kicker", "chapter_word", "intro_label", "outro_label",
               "subscribe", "description", "hashtags"]
@@ -76,8 +80,8 @@ def validate():
                 probs.append("file name must be <lang>_<date>.json")
             if d.get("collection") not in COLLECTIONS:
                 probs.append(f"unknown collection {d.get('collection')}")
-            if not 3 <= len(d["chapters"]) <= CHAPTERS:
-                probs.append(f"{len(d['chapters'])} chapters, need 3-{CHAPTERS}")
+            if not 3 <= len(d["chapters"]) <= MAX_CHAPTERS:
+                probs.append(f"{len(d['chapters'])} chapters, need 3-{MAX_CHAPTERS}")
             for i, c in enumerate(d["chapters"], 1):
                 s = c["script"]
                 miss = [k for k in SCRIPT_KEYS if k not in s]

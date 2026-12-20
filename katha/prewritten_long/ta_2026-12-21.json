@@ -1,0 +1,880 @@
+{
+ "lang": "ta",
+ "date": "2026-12-21",
+ "collection": "sabarimala",
+ "by": "claude",
+ "written": "2026-12-21 director's cut: one film, arrow motif, pilgrimage order",
+ "chapters": [
+  {
+   "key": "ayyappa_tiger_milk",
+   "wiki": [
+    "Sabarimala Temple#Sage Suta told",
+    "Ayyappan#The king of Pandalam found a baby boy"
+   ],
+   "script": {
+    "title": "புலிப்பால் கேட்ட ராணி, புலிகளோட திரும்பிய மணிகண்டன் 🐅",
+    "hook_text": "புலிப்பால் சதி",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "ஒரு ராணி, தனக்கு புலிப்பால்தான் மருந்துன்னு பொய் சொன்னாங்க.",
+     "ஐயப்ப பக்தர்களோட நூலான பூதநாதோபாக்யானம் சொல்ற கதை இது.",
+     "பிரம்மா கொடுத்த வரத்தால, மகிஷிங்கற அரக்கியை யாராலும் வெல்ல முடியல.",
+     "சிவனுக்கும் விஷ்ணுவுக்கும் பிறக்கற ஒருத்தரால மட்டும்தான் அவளைக் கொல்ல முடியும்ங்கறதுதான் அந்த வரத்தோட நிபந்தனை.",
+     "சிவனுக்கும், மோகினியா வந்த விஷ்ணுவுக்கும் ஒரு மகன் பிறந்தான், அவன்தான் மணிகண்டன்.",
+     "அந்தக் குழந்தை பம்பை நதிக்கரையில விடப்பட்டிருந்துச்சு.",
+     "குழந்தை இல்லாத பந்தள ராஜா ராஜசேகரன், அவனைக் கண்டெடுத்து சொந்தப் பிள்ளையா வளர்த்தார்.",
+     "கொஞ்ச நாள்ல ராணிக்கும் ஒரு குழந்தை பிறந்துச்சு.",
+     "மணிகண்டனைப் பிடிக்காத மந்திரி, ராணியை உடம்பு சரியில்லாத மாதிரி நடிக்கச் சொன்னார்.",
+     "புலிப்பால் குடிச்சாதான் குணமாகும்னு சொல்லணும், அதுதான் அவரோட சதி.",
+     "பன்னிரண்டு வயசு மணிகண்டன், அம்மாவுக்காக புலிப்பால் தேடி காட்டுக்குள்ள போனான்.",
+     "அந்தப் பயணத்துலதான், அவன் மகிஷியை வதம் பண்ணான்.",
+     "தேவர்களே புலிகளா மாறி வர, அந்தப் புலிகளோட மணிகண்டன் அரண்மனைக்குத் திரும்பினான்.",
+     "உண்மை தெரிஞ்ச ராஜா மந்திரியைத் தண்டிக்கப் போனப்போ, மணிகண்டன் அவரைத் தடுத்தான்.",
+     "அப்புறம் வானத்தை நோக்கி ஒரு அம்பை எய்தான், அது போய் விழுந்த இடம் சபரிமலை உச்சி."
+    ],
+    "scenes": [
+     "Extreme close-up of the young queen of Pandalam on a carved rosewood bed at night, one hand pressed to her forehead faking illness, her eyes sly and calculating, gold Kerala temple jewellery, flickering brass oil lamps",
+     "An old sage reading a palm-leaf manuscript to seated disciples by lamplight in a Kerala temple hall",
+     "The demoness Mahishi with great curved buffalo horns and a proud cruel face standing on a dark mountain top under a storm sky, a fading golden ray of Lord Brahma's boon above her, fully clothed in dark armour",
+     "Mahishi laughing arrogantly on the mountain while frightened celestial gods hide behind dark clouds",
+     "A glowing newborn baby with a tiny golden bell tied on his neck, lying alone on a cloth on the misty bank of the Pamba river at dawn, soft divine light falling from the sky, forest ferns and smooth river stones",
+     "The newborn baby with the golden bell on the misty riverbank among smooth stones",
+     "The king of Pandalam in royal Kerala dress tenderly holding the glowing infant Manikandan with a tiny bell on his neck in a lamp-lit palace hall, tears of joy, the queen standing beside him",
+     "The queen of Pandalam holding her own newborn baby in the lamp-lit palace",
+     "A scheming prime minister with a cold thin smile whispering into the ear of the queen in a dark palace corridor of carved wooden pillars at night, one lamp between them",
+     "The queen lying in bed pretending to be sick while worried maids and a royal physician gather around her",
+     "young Manikandan (the boy Ayyappa, twelve years old, a small golden bell on his neck) with his bow drawn in a moonlit forest, the buffalo-horned demoness Mahishi looming before him in dark armour, divine light around the boy",
+     "young Manikandan (the boy Ayyappa, twelve years old, a small golden bell on his neck) with his bow drawn facing the buffalo-horned demoness Mahishi in a forest clearing, divine light around him",
+     "young Manikandan (the boy Ayyappa, twelve years old, a small golden bell on his neck) riding a huge Bengal tiger at the head of a procession of tigers toward the gates of the Pandalam palace, astonished townspeople and the king watching in awe",
+     "young Manikandan (the boy Ayyappa, twelve years old, a small golden bell on his neck) gently raising his hand to stop the angry king from punishing the kneeling prime minister in the palace courtyard",
+     "A golden arrow descending from the evening sky onto the forested summit of Sabarimala hill, ringed by misty hills, divine rays of light breaking through clouds"
+    ],
+    "visuals": [
+     "Ayyappan riding tiger",
+     "Ayyappa tiger painting",
+     "Sabarimala Ayyappan"
+    ],
+    "claims_en": [
+     "The story is told in the Bhutnathopakhyanam, a text for Ayyappan followers.",
+     "Brahma gave Mahishi a boon that made her invincible, with the condition that only a human born of Vishnu and Shiva could kill her.",
+     "The union of Shiva and Vishnu, who took the avatar of Mohini, produced a son named Manikandan.",
+     "Manikandan was abandoned on the banks of the Pampa River.",
+     "The childless king Rajashekhara of the Pandalam dynasty found the child and raised him as his own son.",
+     "In the meantime, the queen delivered a baby.",
+     "The prime minister disliked Manikandan and asked the queen to lie about her sickness, claiming only tiger's milk could treat her.",
+     "Twelve-year-old Manikandan went into the wilderness in search of tiger's milk for his adoptive mother.",
+     "On his journey through the forest, he killed Mahishi.",
+     "The gods transformed into tigers, which Manikandan used to return to the kingdom.",
+     "Rajashekhara found out the truth and went to punish the prime minister, but Manikandan stopped him.",
+     "Manikandan shot an arrow into the sky; it landed at the summit of the Sabarimala hill."
+    ]
+   }
+  },
+  {
+   "key": "ayyappa_vratham_41",
+   "wiki": [
+    "Sabarimala Temple#The duration of the pilgrimage"
+   ],
+   "script": {
+    "title": "41 நாள் விரதம், முடியும் நகமும் வெட்டாத ஐயப்ப பக்தர்கள் 🙏",
+    "hook_text": "41 நாள் விரதம்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "சபரிமலை உச்சிக்குப் போக, பக்தர்கள் நாப்பத்தொரு நாள் தங்களோட முடியையும் நகத்தையும் வெட்டாம அப்படியே வளர விடறாங்க.",
+     "அது, யாத்திரைக்கு முன்னாடி அவங்க எடுக்கற விரதத்தோட ஒரு பகுதி.",
+     "அந்த விரதம் தொடங்கறது, ஒரு விசேஷமான மாலையைக் கழுத்துல போடறதுல இருந்து.",
+     "பெரும்பாலும் அது ருத்ராட்சம் இல்லனா துளசி மணி மாலை.",
+     "அந்த நாட்கள்ல சைவ சாப்பாடு மட்டும், பிரம்மச்சரியம், மது கிடையாது.",
+     "கெட்ட வார்த்தை பேசக் கூடாது, கோபத்தை அடக்கணும்.",
+     "தினமும் ரெண்டு வேளை குளிக்கணும், பக்கத்துக் கோயில்களுக்குத் தவறாமப் போகணும்.",
+     "உடை, வெறும் கருப்பு இல்லனா நீல நிறத்துல மட்டும்.",
+     "மத்தவங்களுக்கு உதவணும், சுத்தி இருக்கற எல்லாத்தையும் ஐயப்பனாவே பார்க்கணும்.",
+     "யாத்திரையோட ஒவ்வொரு நிலையையும் ஒழுங்கா, வரிசைப்படி கடக்கணும்.",
+     "இந்த யாத்திரைக் காலம், மலையாள நாட்காட்டியோட விருச்சிக மாசத்து முதல் நாள் தொடங்கி, தனு மாசத்து பதினொன்னாம் நாள் முடியுது.",
+     "அந்த நாப்பத்தொரு நாள் காலத்துக்குத்தான் மண்டலம்னு பேரு, அது டிசம்பர், ஜனவரி மாசங்கள்ல வருது.",
+     "கால் மலையைத் தொடறதுக்கு முன்னாடியே, பக்தரோட யாத்திரை அவர் வீட்டுக்குள்ளேயே தொடங்கிடுது."
+    ],
+    "scenes": [
+     "Extreme close-up of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead, eyes closed in quiet resolve, his untrimmed beard and the rudraksha mala lit by a single brass oil lamp before dawn",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead sitting cross-legged before a small home altar with a picture of Lord Ayyappa at dawn",
+     "An old Guruswami placing a rudraksha mala around the neck of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead inside a small temple at first light, both with folded hands",
+     "Close-up of a rudraksha mala and a tulsi bead mala resting on the chest of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead eating a simple vegetarian meal of rice on a banana leaf, sitting on the floor of a modest village house",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead sitting calmly with folded hands while an angry neighbour shouts nearby, his face peaceful",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead pouring a bucket of cold well water over his head at dawn, mist rising, a small lamp-lit village temple behind him",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead walking to a small village temple at sunrise",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead handing a meal to an old man at a roadside, seeing him with reverence, soft morning light",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead walking along a village road at sunrise among other pilgrims in black",
+     "Groups of Ayyappa pilgrims in black and blue walking along a misty highway at dawn in the pilgrimage season, a roadside arch decorated with marigolds",
+     "Groups of Ayyappa pilgrims in black and blue walking on a misty highway in December",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead stepping out of his house door at dawn, looking toward distant blue mountains, a long road ahead"
+    ],
+    "visuals": [
+     "Sabarimala pilgrims",
+     "Ayyappa devotees black dress",
+     "Rudraksha mala"
+    ],
+    "claims_en": [
+     "Devotees are expected to follow a 41-day Vratham prior to the pilgrimage and allow hair and nails to grow without trimming.",
+     "The vratham begins with wearing a special mala, commonly of Rudraksha or Tulasi beads.",
+     "Devotees keep a lacto-vegetarian diet, celibacy and teetotalism, avoid profanity and control anger.",
+     "They bathe twice a day, visit local temples regularly and wear only plain black or blue attire.",
+     "They must try to help others and see everything around them as Ayyappa.",
+     "Pilgrims are required to undergo the stages of the pilgrimage in an orderly manner.",
+     "The pilgrimage starts on the first day of Vrischika month of the Malayalam calendar and ends on the 11th day of Dhanu month.",
+     "This 41-day duration is known as mandala and falls in December and January."
+    ]
+   }
+  },
+  {
+   "key": "ayyappa_swami_vow",
+   "wiki": [
+    "Ayyappan"
+   ],
+   "script": {
+    "title": "பணக்காரரும் ஏழையும் ஒருத்தரை ஒருத்தர் 'சாமி'ன்னு கூப்பிடறது ஏன் 🙏",
+    "hook_text": "எல்லாரும் சாமி",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "மாலை போட்ட நாள்ல இருந்து, பணக்காரரும் ஏழையும் ஒருத்தரை ஒருத்தர் 'சாமி'ன்னுதான் கூப்பிடறாங்க.",
+     "விரத வாரங்கள்ல, பக்தர்கள் எந்த விதமான சமூக, பொருளாதார பாகுபாடும் பார்க்கறதில்ல.",
+     "எல்லாரும் சமம்ங்கற ஒரு சகோதரத்துவமா மாறிடறாங்க.",
+     "சாமின்னா கடவுள்னு அர்த்தம்.",
+     "ஐயப்பன்ங்கற பேருக்குள்ளயே, ஒரு அழகான அர்த்தம் ஒளிஞ்சிருக்கு.",
+     "அது ஐயன், அப்பன்ங்கற ரெண்டு வார்த்தைகள் சேர்ந்தது.",
+     "தமிழ்ல ரெண்டுக்குமே அப்பான்னு அர்த்தம், ரெண்டும் மரியாதைப் பட்டங்களும் கூட.",
+     "அவருக்கு ஹரிஹரசுதன்னு இன்னொரு பேரு, ஹரியும் ஹரனும், அதாவது விஷ்ணுவும் சிவனும் சேர்ந்த மகன்.",
+     "அதனாலதான் அவரை சைவத்துக்கும் வைணவத்துக்கும் நடுவுல ஒரு பாலமா பார்க்கறாங்க.",
+     "கழுத்துல மணி அணிஞ்சவர்ங்கறதால, அவருக்கு மணிகண்டன்னும் பேரு.",
+     "சில இடங்கள்ல, தமிழ் நாட்டுப்புற தெய்வம் ஐயனாரும் ஐயப்பனும் ஒருவரேன்னு கருதப்படறாங்க.",
+     "பம்பை நதியில குளிச்சு, தலையில இருமுடியோட, வெறுங்காலோட எல்லாரும் ஒரே மாதிரி மலை ஏறறாங்க.",
+     "அப்பான்னு அர்த்தம் வர்ற பேருள்ள கடவுளைத் தேடிப் போற வழியில, ஒவ்வொரு பக்தரும் இன்னொருத்தருக்கு சாமி ஆகிடறார்."
+    ],
+    "scenes": [
+     "Extreme close-up of two Ayyappa pilgrims in black embracing with joy, one an elderly rich merchant with a gold watch, the other a young labourer with rough hands, both with rudraksha malas, morning light",
+     "A mixed group of Ayyappa pilgrims in black, rich and poor, sitting together on a temple floor sharing one meal",
+     "A circle of Ayyappa pilgrims in black with folded hands bowing to each other, a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead among them, soft morning light",
+     "Ayyappa pilgrims in black bowing to each other with folded hands",
+     "A warm painted portrait of Lord Ayyappa with a gentle fatherly smile, golden light",
+     "Lord Ayyappa with a gentle fatherly smile",
+     "A Tamil village father lifting his small son onto his shoulders in front of a temple tower, the boy pointing at a picture of Lord Ayyappa",
+     "Lord Shiva and Lord Vishnu standing together in divine light, their hands joined, a radiant child between them",
+     "Lord Shiva and Lord Vishnu with a radiant child between them",
+     "Close-up of the small golden bell on the neck of Lord Ayyappa",
+     "A long line of barefoot Ayyappa pilgrims in black with irumudi bundles on their heads walking past a tall terracotta Ayyanar horse at the edge of a Tamil paddy field at sunrise",
+     "A long line of barefoot Ayyappa pilgrims in black climbing a forest path, each carrying an irumudi bundle on the head, a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead among them",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead offering a hand to help an elderly pilgrim up a steep forest step, both smiling, golden light"
+    ],
+    "visuals": [
+     "Sabarimala pilgrims irumudi",
+     "Sabarimala pilgrims",
+     "Ayyappan painting"
+    ],
+    "claims_en": [
+     "During the vrutham, pilgrims refrain from any form of social or economic discrimination and form a fraternity treating each other as equals.",
+     "They call each other by the name swami, meaning 'god'.",
+     "The name Ayyappan combines ayyan and appan; in Tamil both mean 'father', and both are used as honorific titles.",
+     "He is also known as Hariharasuthan, the son of Harihara: Hari and Hara are Vishnu and Shiva.",
+     "He represents a bridge between Shaivism and Vaishnavism.",
+     "He is called Manikanda, the wearer of a bell on his neck.",
+     "In some regions, Ayyappan and the Tamil folk deity Ayyanar are considered to be the same.",
+     "Pilgrims bathe in the Pamba river and trek to the top of the hill barefoot carrying an irumudi on the head."
+    ]
+   }
+  },
+  {
+   "key": "irumudi_ghee",
+   "wiki": [
+    "Sabarimala Temple#The Sannidhanam (main temple)",
+    "Sabarimala Temple#This significant ritual involves pouring",
+    "Sabarimala Temple#The waste disposed by the devotees"
+   ],
+   "script": {
+    "title": "இருமுடி இல்லாம 18 படி ஏற முடியாது, அதுக்குள்ள என்ன இருக்கு 🙏",
+    "hook_text": "இருமுடியின் ரகசியம்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "சபரிமலையோட பதினெட்டு புனிதப் படிகள்ல, இருமுடி இல்லாத எந்த பக்தரும் ஏற முடியாது.",
+     "அப்படி அந்த இருமுடிக்குள்ள என்ன இருக்கு?",
+     "இருமுடிங்கறது, கையால நெய்த பருத்தித் துணியில, ரெண்டு அறைகள் வச்ச ஒரு பை.",
+     "அதுல ஐயப்பனுக்கான காணிக்கைகளை வச்சு, பக்தர்கள் தலையில சுமந்துட்டுப் போவாங்க.",
+     "அதுல ரொம்ப முக்கியமானது, பக்தர்கள் இருமுடிக்குள்ள சுமந்து வர்ற புனித நெய்.",
+     "சன்னிதானத்துல, அந்த நெய்யை ஐயப்பனோட விக்ரகத்து மேல ஊத்துவாங்க, அதுதான் நெய்யபிஷேகம்.",
+     "ஜீவாத்மா, பரமாத்மாவோட கலக்கறதுதான் அதோட அர்த்தம்.",
+     "நெய்த்தேங்காயோட ஒரு பகுதியை, ஆழின்னு சொல்ற பெரிய நெருப்புக் குண்டத்துல போடுவாங்க.",
+     "இருமுடி இல்லாம வர்றவங்களுக்காக, கோயிலோட வடக்கு வாசல் திறந்திருக்கு.",
+     "இப்போ இருமுடியில பிளாஸ்டிக் இருக்கக் கூடாதுன்னு, கேரள உயர் நீதிமன்றம் உத்தரவு போட்டிருக்கு.",
+     "மக்கக்கூடிய பொருட்களை வச்சு மட்டுமே இருமுடி கட்டணும்னு, புண்ணியம் பூங்காவனம் திட்டமும் கேட்டுக்குது.",
+     "தலையில இருக்கற அந்தச் சின்ன மூட்டைக்குள்ள, ஒரு பக்தரோட நாப்பத்தொரு நாள் விரதமும் சேர்ந்தே மலை ஏறுது."
+    ],
+    "scenes": [
+     "Extreme close-up of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead with a two-pouch handwoven cotton irumudi bundle balanced on his head, eyes shining with devotion, golden temple steps blurred behind him",
+     "Eighteen golden temple steps rising into lamp light, pilgrims with bundles on their heads waiting below",
+     "Close-up of hands tying a two-compartment bag of handwoven cotton cloth, offerings beside it on a temple floor",
+     "An old Guruswami lifting the finished irumudi bundle onto the head of kneeling a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead inside a small temple, camphor smoke, chanting devotees around",
+     "A coconut being filled with golden ghee through a small hole, held carefully in the hands of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead",
+     "Golden ghee pouring over a small radiant panchaloha idol of Lord Ayyappa in a gold-roofed sanctum, priests and lamps",
+     "A huge sacred fire pit beside a gold-roofed hill shrine at night, pilgrims offering coconut halves into the roaring flames, sparks rising toward the stars",
+     "Pilgrims throwing halves of coconuts into a huge roaring sacred fire pit beside a temple at night",
+     "A temple gateway on the northern side of a hill shrine with a few pilgrims walking through without bundles",
+     "A courtroom in Kerala with judges at a high bench, a cloth irumudi bundle on a table with plastic items struck aside",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead walking up a forest path at sunrise with a cloth irumudi bundle on his head, offerings wrapped in banana leaves, green hills ahead",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead walking out of the village at sunrise with the irumudi on his head and the rudraksha mala on his chest, a long road into green hills ahead"
+    ],
+    "visuals": [
+     "Sabarimala pilgrims irumudi",
+     "Irumudi",
+     "Sabarimala Sannidhanam"
+    ],
+    "claims_en": [
+     "As per the custom followed, no pilgrim without an Irumudikkettu can ascend the 18 sacred steps.",
+     "The irumudi is a two-compartment bag made of handwoven cotton for the offerings, carried on the head.",
+     "The sacred ghee brought by pilgrims is poured on the idol of Ayyappan; this is Neyyabhishekam.",
+     "It symbolically means the merging of Jeevatma with Paramatma.",
+     "Devotees offer part of the broken coconut (Neythenga) to the fireplace (Azhi).",
+     "The northern gate is open for those who do not carry an Irumudikkettu.",
+     "The High Court of Kerala has directed that the Irumudikkettu should not contain plastic materials.",
+     "The Punyam Poonkavanam project asks pilgrims to prepare the irumudikkettu with only bio-degradable materials."
+    ]
+   }
+  },
+  {
+   "key": "pettathullal_erumely",
+   "wiki": [
+    "Pettathullal",
+    "Sabarimala Trek"
+   ],
+   "script": {
+    "title": "முகத்துல கரி பூசி, மர அம்போட ஆடற கன்னி சாமிகள், ஏன் 🙏",
+    "hook_text": "எருமேலி பேட்டை துள்ளல்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "முதல் தடவை சபரிமலைக்குப் போற கன்னி ஐயப்பன்மார், கையில ஒரு மர அம்பைப் பிடிச்சுக்கிட்டு ஆடியே ஆகணும்.",
+     "அந்த ஆட்டத்தோட பேரு பேட்டை துள்ளல், நடக்கற இடம் எருமேலி.",
+     "காட்டுப் பாதை யாத்திரை தொடங்கறதே எருமேலியில இருந்துதான்.",
+     "மகிஷியை வதம் பண்ணப் போனப்போ, ஐயப்பன் இதே பாதையிலதான் போனார்னு நம்பிக்கை.",
+     "மகிஷி வதத்தைக் கொண்டாடற மக்களோட சந்தோஷம்தான் இந்த ஆட்டம்.",
+     "ஒவ்வொரு வருஷமும் தனு மாசம் இருபத்தேழாம் தேதி, ஆயிரக்கணக்கான பக்தர்களோட இது நடக்குது.",
+     "முகத்துல கலரும் கரியும் பூசி, கையில அம்பும் மரக் கதாயுதமுமா ஆடுவாங்க.",
+     "'ஐயப்ப திந்தகத்தோம், சாமி திந்தகத்தோம்'னு கோஷம், கூடவே செண்டை மேளம், நாதஸ்வரம்.",
+     "அம்பலப்புழா குழு ஆட ஆரம்பிக்கறதுக்கு முன்னாடி, வானத்துல ஒரு கிருஷ்ணப் பருந்து வட்டமிடும்.",
+     "அம்பலப்புழா கிருஷ்ணன் கோயில்ல இருந்து, விஷ்ணுவே கருடன் மேல ஏறி இதைப் பார்க்க வர்றதா நம்பிக்கை.",
+     "ஆலங்காடு குழு, சூரியன் மறையறதுக்கு முன்னாடி வானத்துல ஒரு நட்சத்திரம் மின்னக் காத்திருக்கும்.",
+     "ஆட்டம் முடிஞ்சதும், பக்தர்கள் பக்கத்துல இருக்கற வாவர் மசூதிக்குப் போறாங்க.",
+     "அந்த மர அம்பு, காடு முழுக்க கன்னி சாமியோட கையிலேயே பயணம் பண்ணும்."
+    ],
+    "scenes": [
+     "Extreme close-up of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead with his face smeared in bright colours and charcoal, laughing with joy, raising a simple wooden arrow, festival colour powder in the air",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead with a painted face dancing among a crowd of pilgrims in a temple street of Erumely, wooden arrows raised",
+     "The start of a jungle footpath at the edge of a small Kerala town, pilgrims in black stepping in, and far ahead in a shaft of light the faint silhouette of a young warrior with a bow",
+     "Lord Ayyappa as a young warrior with a bow walking into a dark jungle path, divine light ahead of him",
+     "A joyful crowd of pilgrims with painted faces dancing in a street, colour powder clouds, bright midday sun",
+     "Thousands of pilgrims dancing in a temple street of Erumely under a bright sky",
+     "Pilgrims with faces smeared in colours and charcoal dancing with wooden arrows and wooden maces, drums behind them",
+     "Kerala chenda drummers and a nadaswaram player leading dancing pilgrims, motion and joy",
+     "A large brahminy kite circling high in a bright blue sky above a crowd of dancing pilgrims who point upward in awe",
+     "Lord Vishnu riding the divine eagle Garuda across golden clouds above a Kerala temple town",
+     "Dancing pilgrims pausing at sunset, looking up as the first star twinkles in an orange sky",
+     "Pilgrims with painted faces walking toward a small white mosque with a green-trimmed doorway, welcomed warmly",
+     "Close-up of the wooden arrow held firmly in the hand of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead as he walks into a dark forest path, a small lamp glow ahead"
+    ],
+    "visuals": [
+     "Pettathullal Erumely",
+     "Erumely",
+     "Sabarimala pilgrims"
+    ],
+    "claims_en": [
+     "Pettathullal is held annually on the 27th of Dhanu at Erumely among thousands of devotees.",
+     "It depicts the joyfulness of people over the slaying of Mahishi by Ayyappa.",
+     "Kanni Ayyappas, the first-timers to Sabarimala, must participate in the thullal holding a wooden arrow.",
+     "Pilgrims smear their faces with colours and charcoal and carry arrows and wooden maces, chanting 'Ayyappa thinthakathom, Swamy thinthakathom'.",
+     "The thullal is accompanied by Chenda melam and Nagaswaram.",
+     "Before the Ambalappuzha thullal a Krishna parunth (sacred eagle) flies around in the sky; it is believed Vishnu arrives from Ambalappuzha Sree Krishna temple on Garuda to witness it.",
+     "The Aalangadu group expects a star to twinkle in the sky before sunset.",
+     "The pilgrims then proceed to the Vavar mosque.",
+     "Erumely is the starting point of the forest trek, which Ayyappa is believed to have used in his expedition to kill Mahishi.",
+     "First-time pilgrims arriving from Erumeli carry ritual arrows on the trek."
+    ]
+   }
+  },
+  {
+   "key": "vavar_swami",
+   "wiki": [
+    "Vavar",
+    "Pettathullal",
+    "Ayyappan#Ayyappan remains one of the few deities"
+   ],
+   "script": {
+    "title": "ஐயப்ப பக்தர்கள் ஏன் வாவர் மசூதியைச் சுத்தி வர்றாங்க 🙏",
+    "hook_text": "ஐயப்பனின் நண்பன் வாவர்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "சபரிமலைக்குப் போற வழியில, ஐயப்ப பக்தர்கள் ஒரு மசூதியைச் சுத்தி வந்து வணங்கறாங்க.",
+     "எருமேலியில, ஐயப்பன் கோயிலுக்கு நேர் எதிர்ல இருக்கற அந்த மசூதி, வாவருக்கானது.",
+     "ஒரு கதைப்படி, வாவரோட குடும்பம் கடல் கொள்ளையில இறங்கியிருந்துச்சு.",
+     "ஐயப்பன், வாவரையும் அவரோட கொள்ளைக்காரர்களையும் தோற்கடிச்சார்.",
+     "அந்த இளைஞனோட வீரத்தைப் பார்த்து அசந்துபோன வாவர், ஐயப்பனோட தூதுவனா மாறினார்.",
+     "மலைப் போர்கள்ல அவருக்குத் துணை நின்னு, கடைசியில தீவிர பக்தரா, வாவர்சாமியா ஆனார்.",
+     "இன்னொரு கதைப்படி, வாவரோட குடும்பம் மதுரைப் பக்கத்து பாண்டிய நாட்டுல இருந்து வந்ததாம்.",
+     "எருமேலியில வாவருக்கு மசூதி கட்டச் சொல்லி, பாண்டிய ராஜாகிட்ட ஐயப்பனே சொன்னதா நம்பிக்கை.",
+     "மசூதிச் சுவர்ல இருக்கற பழைய வாள், அவர் ஒரு பெரிய வீரர்ங்கறதுக்கு அடையாளம்.",
+     "பேட்டை துள்ளல் ஆடி வர்ற பக்தர்களை, மசூதியோட ஜமாஅத் குழுவினர் அன்போட வரவேற்கறாங்க.",
+     "சபரிமலை சன்னிதானத்துக்குப் பக்கத்துலயும் வாவர் நடைன்னு ஒரு சன்னதி இருக்கு, அங்க சிலை கிடையாது.",
+     "அங்க பிரசாதம், மிளகும் கல்கண்டும்.",
+     "வாவரோட இந்த நட்பாலதான், இன்னைக்கும் கேரளாவுல முஸ்லிம்களும் ஐயப்பனை மதிக்கறாங்க."
+    ],
+    "scenes": [
+     "Extreme close-up of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead with folded hands and a reverent smile, walking around the outside of a small white mosque with a green doorway, afternoon sun",
+     "A small white mosque facing a Kerala Hindu temple across a busy pilgrim street in Erumely, pilgrims in black between them",
+     "A bearded sea captain on the deck of an old wooden sailing ship off the Kerala coast under a stormy sky",
+     "Sailors lowering their swords on a riverbank before a young divine warrior with a bow",
+     "The bearded warrior Vavar and the young Lord Ayyappa clasping hands as friends in a forest clearing, mutual respect in their eyes, golden light",
+     "Vavar and the young Lord Ayyappa standing side by side on a misty mountain ridge as comrades",
+     "A Pandya king in Tamil royal dress overseeing the building of a small mosque in a Kerala village, workers carrying stones",
+     "A Pandya king in Tamil royal dress overseeing the building of a small mosque in a Kerala village",
+     "An old curved sword hanging on the whitewashed wall of a simple mosque interior beside a green silk cloth",
+     "Smiling elders in white caps at a mosque gate welcoming tired pilgrims with painted faces",
+     "A simple shrine without any idol: a carved stone slab, a green silk cloth on the wall and an old sword, lamp light",
+     "Close-up of black pepper and rock sugar prasadam in a small leaf cup held in a pilgrim's palm",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead and an elderly bearded man in a white cap smiling together at the mosque gate as the sun sets"
+    ],
+    "visuals": [
+     "Vavar mosque Erumely",
+     "Erumely",
+     "Vavar"
+    ],
+    "claims_en": [
+     "A mosque dedicated to Vavar is situated in Erumely, opposite an Ayyappan temple.",
+     "Pilgrims take a circuit around the Vavar mosque.",
+     "In one legend Vavar's family resorted to pirate activities; Ayyappan defeated Vavar and his pirates.",
+     "Impressed by the youth's valour, Vavar became Ayyappa's messenger and helped him in the wars in the mountainous region.",
+     "Vavar became an ardent devotee of Ayyappa and came to be known as Vavarswami.",
+     "In another variation, Vavar belonged to Pandya Desam near Madurai.",
+     "It is believed that Lord Ayyappa instructed the King of the Pandya dynasty to build a mosque for Vavar at Erumely.",
+     "The old sword on the wall of the Vavar mosque symbolises the eminence of Vavar as a great warrior.",
+     "Pilgrims are harmoniously welcomed by Mahallu Jamaat committee members.",
+     "Vavarnada is a shrine to Vavar next to the main temple at Sabarimala with no idol; its prasadam is black pepper and rock sugar.",
+     "Ayyappan is revered by Muslims in Kerala due to his association with Vavar."
+    ]
+   }
+  },
+  {
+   "key": "kallidamkunnu_pebble",
+   "wiki": [
+    "Sabarimala Trek"
+   ],
+   "script": {
+    "title": "அழுதா நதிக் கல்லை மலை உச்சியில போடறது ஏன் 🙏",
+    "hook_text": "அழுதா நதிக் கல்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "காட்டு வழியில ஒரு நதியில முங்கி எழுந்ததும், பக்தர்கள் ஒரு சின்னக் கல்லை எடுத்துக்கறாங்க.",
+     "எருமேலியில இருந்து தொடங்கற இந்தக் காட்டுப் பாதை, சுமார் நாப்பத்தாறு கிலோமீட்டர்.",
+     "காட்டு மிருகங்கள் நிறைஞ்ச இந்தப் பாதையில, தமிழ்நாட்டு பக்தர்களும் இன்னும் நடக்கறாங்க.",
+     "முதல் நிறுத்தம் பேரூர்த்தோடு, ஐயப்பன் ஓய்வெடுத்ததா சொல்லப்படற இடம்.",
+     "அடுத்து காளைகட்டி, மகிஷியை வென்ற ஐயப்பனுக்காக சிவனும் பார்வதியும் காத்திருந்த இடம்.",
+     "அங்க அஞ்சிலி மரத்துல நந்தியைக் கட்டி வச்சதால அந்தப் பேரு.",
+     "அப்புறம் அழுதா நதி, அந்தக் கல்லை எடுக்கறது இங்கதான்.",
+     "செங்குத்தான அழுதா மேடு ஏறி, உச்சியில இருக்கற கல்லிடும்குன்றுல அதைப் போட்டுடறாங்க.",
+     "மகிஷியோட உடல் அங்க வீசப்பட்டு, கற்களால மூடப்பட்டதா நம்பிக்கை.",
+     "இன்னொரு விளக்கம், அந்தக் கல்தான் பக்தரோட பழைய பாவங்கள்.",
+     "அடுத்தது யானைகள் நடமாடற கரிமலை, அதோட உச்சிக்கு எட்டு நிலைகள்.",
+     "காட்டு மிருகங்கள்கிட்டயும் குளிர்கிட்டயும் இருந்து தப்பிக்க, பக்தர்கள் அங்க நெருப்பு மூட்டுவாங்க.",
+     "அந்த மலையிலதான், சபரிமலைக் கோயிலுக்கு அடிக்கல் நாட்டின முதல் பூசாரின்னு நம்பப்படற கரிமலை அரையனோட சமாதி இருக்கு."
+    ],
+    "scenes": [
+     "Extreme close-up of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead rising out of a clear forest river, water streaming from his beard, holding up a small smooth pebble in his palm, shafts of morning sun through the canopy",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead with the irumudi on his head and the wooden arrow in hand walking a narrow footpath through giant rainforest trees",
+     "Barefoot pilgrims in black walking in single file along a jungle trail, a wild elephant's silhouette far in the mist",
+     "Pilgrims resting by a small forest stream where the young Ayyappa is said to have rested",
+     "Lord Shiva and Goddess Parvati waiting together beneath a great forest tree in divine light, the bull Nandi beside them",
+     "The bull Nandi tied to a great Anjili tree in a forest clearing",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead climbing a very steep jungle slope with a river pebble clenched in his fist, sweat on his face, pilgrims behind",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead climbing a very steep jungle slope with a pebble clenched in his fist, sweat on his face, other pilgrims behind",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead opening his hand to let a pebble fall onto a great mound of small river pebbles on a hilltop clearing at golden hour, eyes closed",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead opening his hand to let a pebble fall onto the mound, eyes closed, a look of release",
+     "Pilgrims in black around a crackling campfire on a cold forest hillside at night, a herd of wild elephants as dark silhouettes on the slope beyond, sparks rising",
+     "Pilgrims in black sitting around a crackling campfire on a cold forest hilltop at night, sparks rising into the dark",
+     "An ancient stone tomb of a forest priest under a giant tree on a hilltop at night, oil lamps and pilgrims bowing"
+    ],
+    "visuals": [
+     "Sabarimala Trek",
+     "Sabarimala forest path",
+     "Karimala"
+    ],
+    "claims_en": [
+     "The Sabarimala trek covers about 46 kilometres through mountainous terrain and thick forests inhabited by many wild animals; Erumely is its starting point.",
+     "Many pilgrims from Tamil Nadu and other states still use this route.",
+     "Peroorthodu is the first stop, where Lord Ayyappa is said to have rested.",
+     "Kalaketty is where Shiva and Parvati waited for Ayyappan after he defeated Mahishi; Nandi was tied to an Anjili tree there, giving the name.",
+     "Pilgrims take a dip in the Azhutha river and pick up a pebble.",
+     "The steep Azhutha medu ends at the summit Kallidamkunnu, where devotees drop the pebble to cover the remains of Mahishi.",
+     "The pebbles are also interpreted as the pilgrims' past sins left behind there.",
+     "Karimala is inhabited by many elephants; pilgrims cross eight levels to reach its summit and light fires to escape wild animals and cold.",
+     "The tomb of Karimala Arayan, believed to be the first priest of Sabarimala who laid its foundation stone, is there."
+    ]
+   }
+  },
+  {
+   "key": "sabari_peedam",
+   "wiki": [
+    "Shabari#Shabari was a woman from a village",
+    "Sabarimala Trek#Sabari Peedam is the spot",
+    "Sabarimala Temple"
+   ],
+   "script": {
+    "title": "சபரிமலைக்கு அந்தப் பேரு வந்தது ஒரு வயசான பக்தையால 🙏",
+    "hook_text": "சபரியின் மலை",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "மலை ஏறும் வழியில, ஒரு வயசான பெண்ணோட பேருல ஒரு இடம், சபரி பீடம்.",
+     "ஆனா அவங்க பேரு, இந்த ஒரு இடத்துக்கு மட்டும் சொந்தமில்ல.",
+     "ராமாயணக் கதைப்படி, சபரி ராமரோட தீவிர பக்தை.",
+     "ரிஷ்யமுக மலை அடிவாரத்துல, மதங்க முனிவரைச் சந்திச்சு, அவரையே குருவா ஏத்துக்கிட்டாங்க.",
+     "முனிவர் இறக்கற நேரத்துல, ராமர் உன்னைப் பார்க்க வருவார், காத்திருன்னு சொன்னார்.",
+     "அன்னையிலிருந்து, தினமும் ராமருக்காகப் பழம் பறிக்கப் போவாங்க.",
+     "ஒவ்வொண்ணையும் கடிச்சுப் பார்த்து, இனிப்பானதை மட்டும் கூடையில வைப்பாங்க.",
+     "சீதையைத் தேடி வந்த ராமர், சபரியோட ஆசிரமத்துக்கே வந்தார்.",
+     "எச்சில் பழம்னு லட்சுமணன் தயங்கினார், ஆனா சபரியோட பக்தியைப் பார்த்து ராமர் மகிழ்ந்தார்.",
+     "ராமர் சபரிக்கு மோட்சம் கொடுத்த இடம்தான் சபரி பீடம்னு நம்பிக்கை.",
+     "அங்க தவம் பண்ணிக்கிட்டு இருந்த ஒரு தெய்வீக உருவத்தைப் பார்த்து, ராமர் அது யாருன்னு கேட்டார்.",
+     "அது சாஸ்தா, அதாவது ஐயப்பன்னு சபரி சொன்னாங்க.",
+     "ராமருக்காகக் காத்திருந்த அந்த பக்தையோட பேருலதான், இன்னைக்கு ஐயப்பனோட மலையே சபரிமலைன்னு அழைக்கப்படுது."
+    ],
+    "scenes": [
+     "Extreme close-up of the aged forest devotee Shabari, deep wrinkles, white hair, eyes full of tearful hope, holding a single wild berry to her lips, warm golden-hour light",
+     "Shabari's small hut of leaves on a forested hill above a sea of misty hills at golden hour",
+     "Young Shabari kneeling before the aged sage Matanga at the foot of a rocky mountain, receiving his blessing, forest light",
+     "Young Shabari kneeling before the aged sage Matanga at the foot of a rocky mountain, receiving his blessing",
+     "The dying sage Matanga in lotus posture telling aged Shabari to wait, soft divine light",
+     "Aged Shabari walking with a stick through a forest each morning, plucking wild berries into a woven basket",
+     "Aged Shabari tasting wild berries into a woven basket at her forest hut as Lord Rama and Lakshmana arrive along the path",
+     "Lord Rama with bow and Lakshmana arriving at Shabari's humble forest hut, Shabari falling at his feet in joy",
+     "Lord Rama smiling as he eats berries from Shabari's leaf bowl while Lakshmana hesitates beside him",
+     "Lord Rama blessing the radiant aged Shabari on a hilltop as she dissolves into golden light",
+     "Lord Rama turning to look at a radiant young ascetic, Lord Ayyappa, seated in deep penance on a distant forest hill",
+     "Lord Ayyappa in deep penance on a hill, Lord Rama greeting him with folded hands",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead pausing on the path at golden hour, looking up at the hilltop with folded hands, thousands of pilgrims climbing behind him"
+    ],
+    "visuals": [
+     "Shabari Rama painting",
+     "Sabarimala",
+     "Shabari"
+    ],
+    "claims_en": [
+     "Shabari was a devotee of Rama mentioned in the Ramayana; Sabarimala literally translates to 'the hill of Sabari'.",
+     "Shabari met Sage Matanga near the foot of Mount Rishyamukha and he became her guru.",
+     "On his deathbed Matanga foretold that Rama would come and told her to wait for him.",
+     "Each day she gathered berries, tasting each and keeping only the sweet ones for Rama.",
+     "While searching for Sita, Rama visited Shabari at her ashram; Lakshmana raised the concern that she had tasted the fruits; Rama was pleased with her devotion.",
+     "The place in Sabarimala where it is believed Rama gave moksha to Sabari is called Sabari Peedam.",
+     "Rama saw a divine person doing penance and asked Shabari who it was; she said it was Shastha (Ayyappan)."
+    ]
+   }
+  },
+  {
+   "key": "malikappuram_wait",
+   "wiki": [
+    "Maalikapurathamma",
+    "Sabarimala Trek#It is believed that Lord Ayyappa and his forces discarded"
+   ],
+   "script": {
+    "title": "மாளிகைப்புரத்தம்மா இன்னும் யாருக்காகக் காத்திருக்காங்க 🙏",
+    "hook_text": "தீராத காத்திருப்பு",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "எருமேலியில இருந்து சுமந்து வந்த மர அம்பை, கன்னி சாமிகள் சரங்குத்தியில விட்டுட்டுப் போறாங்க.",
+     "உதயனோட படையைத் தோற்கடிச்ச பிறகு, ஐயப்பனும் அவரோட வீரர்களும் ஆயுதங்களைப் போட்ட இடம் இதுன்னு நம்பிக்கை.",
+     "ஆனா அந்த அம்புகளுக்கு இன்னொரு அர்த்தமும் இருக்கு, ஒரு காத்திருப்பு.",
+     "கதைப்படி, வதம் ஆனதும் மகிஷி பாவத்துல இருந்து விடுபட்டா.",
+     "தன்னைக் கல்யாணம் பண்ணிக்கச் சொல்லி அவ ஐயப்பன்கிட்ட கேட்டா.",
+     "நித்திய பிரம்மச்சரிய விரதத்தைச் சொல்லி ஐயப்பன் மறுத்துட்டார்.",
+     "அவ விடாம வற்புறுத்தினப்போ, ஐயப்பன் ஒரு நிபந்தனை வச்சார்.",
+     "கன்னி ஐயப்பன் ஒருத்தர் கூட சபரிமலைக்கு வராத வருஷம் வந்தா, அப்போ கல்யாணம்.",
+     "அவங்கதான் இன்னைக்கு மாளிகைப்புரத்தம்மாவா வணங்கப்படறாங்க.",
+     "ஒவ்வொரு மகரவிளக்கு திருவிழாவிலயும், அம்மாவோட எழுந்தருளல் ஊர்வலம் கடைசி நாள் சரங்குத்திக்கு வரும்.",
+     "அங்க கன்னி சாமிகள் குத்தி வச்ச அம்புகளைப் பார்த்ததும், அம்மா தன் சன்னதிக்கே திரும்பிடறாங்க.",
+     "அந்த அம்புக் குவியல்தான், அவங்களோட முடிவில்லாத காத்திருப்போட அடையாளம்.",
+     "அதனால ஒவ்வொரு கன்னி சாமியோட மர அம்பும், அம்மாவோட காத்திருப்பை இன்னொரு வருஷம் நீட்டுது."
+    ],
+    "scenes": [
+     "Extreme close-up of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead pushing his wooden arrow into the ground among thousands of other wooden arrows, his face lit orange by the setting sun, eyes moist",
+     "Lord Ayyappa and his warriors laying down bows, swords and arrows on a forest hilltop after victory, sunset",
+     "A vast field of thousands of wooden arrows standing in the ground on a hillside at sunset, long shadows",
+     "A freed radiant maiden rising from the fallen form of the demoness Mahishi in a forest clearing, golden light, her buffalo horns dissolving into light",
+     "The radiant maiden with folded hands asking the young Lord Ayyappa to marry her in a forest glade, soft light",
+     "Lord Ayyappa seated in yogic calm gently refusing with a raised palm, the maiden pleading",
+     "Lord Ayyappa pointing toward the distant hills as he speaks his condition to the maiden, both serious, misty dusk",
+     "A crowd of first-time pilgrims in black arriving at the hilltop with wooden arrows, the maiden watching from afar",
+     "The goddess Malikappurathamma in a small gold-roofed shrine on Sabarimala, holding a conch and discus, lamps glowing",
+     "A torch-lit temple procession with a decorated elephant carrying the goddess's image along a hill path at night, drums and lamps",
+     "The procession halting before the field of thousands of wooden arrows at night, torches lighting the arrows",
+     "The torch-lit procession turning back toward the shrine, the arrows standing in the dark behind it",
+     "Close-up of the wooden arrow of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead standing among thousands in the dusk, a single oil lamp flickering beside it"
+    ],
+    "visuals": [
+     "Malikappuram temple",
+     "Sabarimala",
+     "Saramkuthi"
+    ],
+    "claims_en": [
+     "At Saramkuthi, first-time pilgrims arriving from Erumeli symbolically abandon the ritual arrows they carry.",
+     "Ayyappa and his forces are believed to have discarded their weapons there after defeating the army of the bandit Udayanan.",
+     "After the slaying, Mahishi became free from sin and asked Ayyappa to marry her; he declined on the grounds of his vow of eternal celibacy.",
+     "When she insisted, he stipulated that the marriage could occur only if no Kanni Ayyappans arrived at Sabarimala.",
+     "She came to be worshipped as Malikapurathamma.",
+     "Every year during Makaravilakku, the Malikappurathamma ezhunnallathu procession reaches Saramkuthi on the concluding day.",
+     "After seeing the arrows of the Kanni Ayyappans, Malikapurathamma returns to her shrine.",
+     "The multitude of arrows left behind at Saramkuthi symbolizes her eternal wait."
+    ]
+   }
+  },
+  {
+   "key": "pathinettampadi_meaning",
+   "wiki": [
+    "Pathinettampadi"
+   ],
+   "script": {
+    "title": "18 முறை ஏறினவர் ஏன் தென்னங்கன்று நடணும் 🙏",
+    "hook_text": "பதினெட்டாம் படி ரகசியம்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "பதினெட்டு தடவை இந்தப் படிகள்ல ஏறினவர், சன்னிதானத்துல ஒரு தென்னங்கன்று நட்டு குருசாமி ஆகறார்.",
+     "இதுதான் பதினெட்டாம் படி, சபரிமலைக் கோயிலோட திருமுற்றத்துக்குப் போற பதினெட்டு புனிதப் படிகள்.",
+     "நாப்பத்தொரு நாள் விரதம் இருந்து, இருமுடி சுமந்தவர் மட்டும்தான் இதுல ஏற முடியும்.",
+     "ஒவ்வொரு படியும் அஞ்சடி நீளம், ஒன்பது அங்குல அகலம், ஒன்பது அங்குல உயரம்.",
+     "முன்னாடி கருங்கல் படிகள், 1985-ல பஞ்சலோகத்தால மூடினாங்க.",
+     "தங்கம், வெள்ளி, செம்பு, இரும்பு, வெள்ளீயம், இந்த அஞ்சு உலோகக் கலவைதான் பஞ்சலோகம்.",
+     "முதல் அஞ்சு படிகள், கண், காது, மூக்கு, தோல், வாய்ங்கற அஞ்சு புலன்கள்.",
+     "அடுத்த எட்டு, காமம், குரோதம், லோபம், மோகம், மதம், மாச்சரியம், அசூயை, டம்பம்.",
+     "அடுத்த மூணு, சத்வம், ரஜஸ், தமஸ்ங்கற மூணு குணங்கள்.",
+     "கடைசி ரெண்டு, வித்யை, அவித்யை, அதாவது ஞானமும் அறியாமையும்.",
+     "சபரிமலையைச் சுத்தி இருக்கற பதினெட்டு மலைகளையும் இந்தப் படிகள் குறிக்குது.",
+     "இதையெல்லாம் கடந்தவர்தான் சுத்தமாகி, ஐயப்பனைத் தரிசிக்கத் தகுதி அடையறார்னு நம்பிக்கை.",
+     "பதினெட்டு தடவை கடந்தவரோட யாத்திரை, கடைசியில ஒரு தென்னங்கன்றா மண்ணுல வேர் விடுது."
+    ],
+    "scenes": [
+     "Extreme close-up of an old grey-bearded Guruswami in black, tears in his eyes, pressing a young coconut sapling into the earth with both hands near a golden temple at dusk",
+     "Eighteen gleaming golden steps rising to a gold-roofed hill shrine at dusk, decorated with flowers and oil lamps",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead with the irumudi on his head placing his bare foot on the first golden step, eyes closed, lamps glowing",
+     "Close-up of the golden metal-covered sacred steps, each step edged with small flames",
+     "Old granite temple steps slowly covered in gleaming panchaloha metal, craftsmen at work by lamplight",
+     "Gold, silver, copper, iron and tin melting together in a craftsman's crucible, a glowing five-metal alloy",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead climbing the golden steps at dusk, each step glowing as he rises, shadows of desire, anger and pride falling away behind him",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead climbing the middle golden steps as shadows of desire, anger, greed and pride fall away behind him",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead reaching the top golden steps into a burst of warm golden light, the last shadows dissolving",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead reaching the top two golden steps into a burst of warm golden light",
+     "Eighteen forested hills ringing a small golden shrine at dusk, seen from high above, mist in the valleys",
+     "a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead at the top of the steps folding his hands before the glowing gold sanctum, his face transformed",
+     "A row of tall coconut palms around a golden hill temple at dusk, a single young sapling in the foreground"
+    ],
+    "visuals": [
+     "Pathinettampadi",
+     "Sabarimala eighteen steps",
+     "Sabarimala Sannidhanam"
+    ],
+    "claims_en": [
+     "Pilgrims who climbed the Pathinettampadi 18 times need to plant a young coconut tree at Sannidhanam and thereby become a Guruswami.",
+     "Pathinettampadi are the 18 divine steps to the Thirumuttam of Sabarimala temple.",
+     "One must carry an irumudikettu and undergo a 41-day vratam to mark his feet on these steps.",
+     "The steps are 5 feet long, 9 inches wide and 9 inches high.",
+     "They were granite and in 1985 were covered by Panchaloha, a composition of gold, silver, copper, iron and tin.",
+     "The first five steps represent the five senses (eye, ear, nose, skin, mouth).",
+     "The next eight represent the Ashtaragas: Kama, Krodha, Lobha, Moha, Madha, Matsarya, Asuya and Dhumb.",
+     "The next three represent the three gunas: Sathva, Rajas and Thamas.",
+     "The final two indicate Vidya (knowledge) and Avidya (ignorance).",
+     "The steps also symbolize the eighteen hills around Sabarimala; one who crosses them becomes purified and eligible for darshan."
+    ]
+   }
+  },
+  {
+   "key": "ayyappa_arrow_steps",
+   "wiki": [
+    "Sabarimala Temple"
+   ],
+   "script": {
+    "title": "ஐயப்பன் கால்களைத் துணியால கட்டிக்கிட்டு உட்கார்ந்திருக்கறது ஏன் 🙏",
+    "hook_text": "அம்பு விழுந்த இடம்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "பதினெட்டு படிகளுக்கு மேல, ஐயப்பன் ரெண்டு கால்களையும் ஒரு துணியால கட்டிக்கிட்டு உட்கார்ந்திருக்கார்.",
+     "அதைப் புரிஞ்சுக்க, அந்த அம்புகிட்ட திரும்பப் போகணும்.",
+     "கதைப்படி, மகிஷி வதத்துக்குப் பிறகு, தான் வாழ ஒரு கோயில் வேணும்னு மணிகண்டன் ராஜாகிட்ட கேட்டார்.",
+     "அவர் எய்த அம்பு, சபரிமலை உச்சியில போய் விழுந்துச்சு.",
+     "பதினெட்டு படி மட்டும் கட்டுங்கன்னு சொல்லிட்டு, அவர் விண்ணுலகம் போனார்.",
+     "அவ்வளவு உயரமான மலைக்குப் பதினெட்டு படி எப்படி சாத்தியம்னு ராஜா திகைச்சுப் போனார்.",
+     "அப்போ பரசுராமர் தோன்றி, கோயில் கட்ட உதவறேன்னு சொன்னார்.",
+     "கோயில் கட்டி முடிஞ்சதும், பரசுராமரே ஐயப்பனோட கல் விக்ரகத்தைப் பிரதிஷ்டை பண்ணார்.",
+     "அந்த விக்ரகம் யோக நிலையில இருக்கு, அது பிரம்மச்சரிய விரதத்தோட தூய்மையைக் குறிக்குது.",
+     "வலது கையில சின்முத்திரை, இடது கை தொடை மேல, கால்கள் துணியால கட்டப்பட்டிருக்கு.",
+     "அந்த அம்பு விழுந்த இடம்தான் மணிமண்டபம், அதைத்தான் ஐயப்பன் தன் இருப்பிடமா தேர்ந்தெடுத்தார்.",
+     "மகரவிளக்கு திருவிழாவுல வெறும் ஆறு நாள் மட்டும்தான் அது பக்தர்களுக்குத் திறக்கும்.",
+     "ஒரு அம்பு தேடிக் கொடுத்த அந்த வீட்டைத்தான், இன்னைக்கு வருஷத்துக்கு ஒரு கோடியில இருந்து ஒன்றரை கோடி பக்தர்கள் தேடி வர்றாங்க."
+    ],
+    "scenes": [
+     "Extreme close-up of the serene face of Lord Ayyappa seated in yogic posture with a cloth band around his raised knees, right hand in chinmudra, a bell on his neck, golden sanctum glow at night",
+     "A golden arrow suspended in a night sky above a forested hill, glowing",
+     "young Manikandan (the boy Ayyappa, twelve years old, a small golden bell on his neck), now radiant and divine, standing before the bowing king of Pandalam in the palace courtyard, asking for a temple",
+     "A golden arrow streaking across the evening sky and striking the summit of a forested hill",
+     "The young Lord Ayyappa ascending into the clouds in divine light above the hill as the king watches from below",
+     "The astonished king of Pandalam staring up at a towering forested hill, hand on his forehead",
+     "The sage Parashurama with his axe appearing in divine light before the kneeling king on the hillside",
+     "The sage Parashurama installing a stone idol of Lord Ayyappa in a newly built hill shrine, lamps and chanting priests",
+     "The idol of Lord Ayyappa seated in yogic posture on a pedestal, legs bound by a cloth band, radiating calm purity",
+     "Close-up of the hands of the idol of Lord Ayyappa: right hand in chinmudra, left hand resting on the left thigh, the cloth band around the knees",
+     "A small sacred pavilion on a hilltop at night glowing with oil lamps and marigold garlands, a golden arrow resting in the stone floor at its heart",
+     "Pilgrims gazing into the lamp-lit pavilion opened for the festival, marigold garlands",
+     "A gold-roofed hill shrine glowing at night, a river of pilgrims with lamps winding up the hill toward it"
+    ],
+    "visuals": [
+     "Sabarimala Ayyappan",
+     "Sabarimala Sannidhanam",
+     "Ayyappan painting"
+    ],
+    "claims_en": [
+     "The idol depicts Manikandan as Ayyappan seated in a yogic posture, symbolizing the purity of the vow of Brahmacharya.",
+     "His right hand shows the chinmudra, his left hand rests on his left thigh and his legs are bound by a cloth.",
+     "After Mahishi's death Manikandan said he needed a temple to live in and shot an arrow, which landed at the summit of Sabarimala.",
+     "He asked the king to build only 18 steps from the ground to the summit and then ascended to heaven.",
+     "The king thought 18 steps up a tall hill was impossible; Parashurama appeared and helped build the temple and installed a stone idol.",
+     "The Manimandapam is the place where the arrow shot by Lord Ayyappa landed, which he chose as his abode.",
+     "The Manimandapam is open to devotees for only six days during the Makara Vilakku festival.",
+     "Between 10 and 15 million devotees visit every year."
+    ]
+   }
+  },
+  {
+   "key": "harivarasanam",
+   "wiki": [
+    "Harivarasanam"
+   ],
+   "script": {
+    "title": "ஹரிவராசனம் எழுதினது யாரு? நூறு வருஷமா தீராத கேள்வி 🙏",
+    "hook_text": "ஹரிவராசனம்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "ஒவ்வொரு ராத்திரியும் சபரிமலை நடை சாத்தும்போது, ஐயப்பனைத் தூங்க வைக்க ஒரு தாலாட்டு பாடப்படுது.",
+     "அதுதான் ஹரிவராசனம், சமஸ்கிருதம் கலந்த மலையாளத்துல எழுதின ஒரு அஷ்டகம்.",
+     "ஆனா அதை எழுதினது யாருன்னு, இன்னைக்கும் உறுதியா சொல்ல முடியல.",
+     "ஒரு கூற்றுப்படி, எழுதினவர் கம்பங்குடி குளத்து ஐயர்.",
+     "இன்னொரு கூற்றுப்படி, கொன்னகத்து ஜானகி அம்மா.",
+     "அவங்க அதை காணிக்கையா எழுதி, அப்போ மேல்சாந்தியா இருந்த தன் அப்பா அனந்தகிருஷ்ண ஐயர்கிட்ட கொடுத்தாங்களாம்.",
+     "எழுதினவரோட கையெழுத்துக் குறிப்புகள் தங்கக்கிட்ட இருக்குன்னு அவங்க குடும்பம் சொல்லுது.",
+     "அந்தக் காலத்துல, கோயிலுக்குக் காணிக்கையா கொடுக்கற படைப்புல யாரும் பேர் எழுத மாட்டாங்களாம்.",
+     "இந்தப் பாட்டு எழுதப்பட்டது 1923-ல, 2023-ல அதோட நூற்றாண்டு விழாவே கொண்டாடினாங்க.",
+     "1950-களோட தொடக்கத்துல, சுவாமி விமோசனானந்தாதான் முதல் முறையா சபரிமலையில இதைப் பாடினதா நம்பப்படுது.",
+     "1975-ல வந்த சுவாமி ஐயப்பன் படத்துல இடம்பெற்ற பிறகு, தென்னிந்தியா முழுக்க இது பிரபலமாச்சு.",
+     "அந்தப் படத்துக்காக மத்யமாவதி ராகத்துல இசை அமைச்சவர் ஜி. தேவராஜன்.",
+     "பேரே போடாம காணிக்கையா கொடுத்த ஒரு தாலாட்டு, இன்னைக்கும் ஒவ்வொரு ராத்திரியும் ஐயப்பனைத் தூங்க வைக்குது."
+    ],
+    "scenes": [
+     "Extreme close-up of Lord Ayyappa with eyes gently closing in sleep inside a gold sanctum at night, a single oil lamp glowing, soft blue moonlight through the doors",
+     "Priests in white closing the golden doors of a hill shrine at night, the last lamps flickering",
+     "An old handwritten paper manuscript of a Malayalam hymn beside a brass oil lamp, unsigned, in a dim temple room",
+     "A question mark of lamp smoke rising above an old unsigned hymn on a temple floor",
+     "A gentle young woman in a 1920s Kerala cotton saree handing a handwritten hymn to her father, a temple priest in white, at a lamp-lit temple doorway",
+     "A gentle woman in a 1920s Kerala cotton saree writing a hymn by lamplight, devotion on her face",
+     "A young woman in a 1920s Kerala saree handing a handwritten hymn to her father, a temple priest in white, at a temple doorway",
+     "Yellowed handwritten notes of a hymn kept in an old wooden box, viewed by lamplight",
+     "A saffron-robed monk singing softly before a gold-roofed hill shrine at night, a few devotees listening, old-time feel",
+     "An old wall calendar page from 1923 beside a manuscript, and a centenary lamp lit a hundred years later",
+     "A saffron-robed monk singing softly before a hill shrine at night in the 1950s, a few devotees listening",
+     "A 1970s South Indian cinema hall at night with people in awe as a devotional song plays, warm projector light",
+     "Priests in white closing the golden doors of a hill shrine at night, the last oil lamp flickering inside, soft blue moonlight"
+    ],
+    "visuals": [
+     "Sabarimala temple night",
+     "Ayyappan painting",
+     "Sabarimala Sannidhanam"
+    ],
+    "claims_en": [
+     "Harivarasanam is a Sanskritised Malayalam ashtakam sung as a lullaby to Lord Ayyappan at Sabarimala during the daily temple closing, to put him to sleep.",
+     "The exact origin of the song is unclear and contested.",
+     "One claim names Kambankudi Kulathu Iyer as the composer.",
+     "Another claim names Konnakathu Janaki Amma, who submitted the work as an offering to her father Ananthakrishna Iyer, then the Sabarimala Melshanthi.",
+     "The family claims to possess the author's original handwritten notes.",
+     "Back then people would not write their name when submitting a creative work as an offering at the temple.",
+     "Harivarasanam was originally written in 1923; centenary celebrations were held in 2023.",
+     "It is believed Swami Vimochanananda was the first to recite it at Sabarimala in the early 1950s.",
+     "It became popular across southern India after it was included in the Malayalam film Swami Ayyappan in 1975.",
+     "It was composed for the film in the Madhyamavati raga by G. Devarajan."
+    ]
+   },
+   "kind": "myth"
+  },
+  {
+   "key": "thiruvabharanam_pandalam",
+   "wiki": [
+    "Pandalam#According to legend, Lord Ayyappan",
+    "Makaravilakku"
+   ],
+   "script": {
+    "title": "பந்தளம் அரண்மனையிலிருந்து மலை ஏறும் ஐயப்பனின் நகைகள் 🙏",
+    "hook_text": "திருவாபரணம்",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "ஐயப்பன் வளர்ந்த பந்தளம் அரண்மனையில இருந்து, ஒவ்வொரு வருஷமும் அவரோட நகைகள் மலைக்குக் கிளம்புது.",
+     "மகரவிளக்குக்கு மூணு நாள் முன்னாடி, திருவாபரணம்ங்கற அந்தப் புனித ஆபரணங்கள் ஊர்வலமா சபரிமலைக்குப் போகுது.",
+     "கதைப்படி, ஐயப்பன் மனுஷனா வாழ்ந்தது பந்தளத்துலதான், அந்த ராஜாவோட வளர்ப்பு மகனா.",
+     "அச்சன்கோவில் ஆத்தங்கரையில இருக்கு அந்த அரண்மனை.",
+     "யாத்திரைக் காலத்துல, அரண்மனைப் பக்கத்துல இருக்கற வலியகோயிக்கல் கோயிலுக்கு பக்தர்கள் பெரும் கூட்டமா வருவாங்க.",
+     "இதுல தமிழர்களுக்கு ஒரு ஆச்சரியம் இருக்கு.",
+     "பந்தள ராஜ குடும்பம், மதுரை பாண்டிய மன்னர்களோட வம்சம்னு நம்பப்படுது.",
+     "சோழர்கள் படையெடுத்தப்போ, பாண்டிய மன்னர்கள் பந்தளத்துக்குத் தப்பி வந்து, நிலம் வாங்கி அங்க குடியேறினதா சொல்லப்படுது.",
+     "அப்போ பாண்டிய நாட்டுக்கு, மேற்குத் தொடர்ச்சி மலையோட ரெண்டு பக்கமும் பகுதிகள் இருந்துச்சு.",
+     "பின்னாடி 1820-ல, பந்தளம் திருவிதாங்கூரோட சேர்க்கப்பட்டது.",
+     "அந்த ஆபரண ஊர்வலமும், மலை மேல கூடற பக்தர்களும் சேர்ந்ததுதான் மகரவிளக்கு திருவிழா.",
+     "மதுரையில இருந்து வந்த ஒரு ராஜ வம்சத்தோட அரண்மனையில இருந்துதான், இன்னைக்கும் ஐயப்பனோட நகைகள் மலை ஏறுது."
+    ],
+    "scenes": [
+     "Extreme close-up of gleaming ancient gold temple ornaments of Lord Ayyappa in an open wooden chest, lit by an oil lamp at dawn, marigold petals around them",
+     "Devotees carrying three ornament chests on their heads in a procession leaving a Kerala palace at dawn, conches and lamps",
+     "The old Pandalam palace of tiled roofs and wooden pillars beside the calm Achankovil river at dawn, mist on the water",
+     "The old Pandalam palace of tiled roofs and wooden pillars beside a calm river at dawn, mist on the water",
+     "Crowds of pilgrims in black at a temple beside the old palace, lamps and bells",
+     "A Tamil family in Madurai looking amazed at an old map that links Madurai and Kerala",
+     "A Pandya king of Madurai in Tamil royal dress with the fish emblem banner, the Meenakshi temple towers far behind",
+     "A Pandya royal caravan crossing the forested Western Ghats westward at sunrise, elephants and banners",
+     "A Pandya royal caravan with elephants and fish banners crossing the forested Western Ghats at sunrise",
+     "An old palace document with a royal seal being signed in a Travancore court hall in the 1800s",
+     "The ornament procession winding up a forest path toward a glowing hill shrine at dusk, pilgrims bowing as it passes",
+     "The ornament chests carried on the heads of devotees climbing toward the gold-roofed shrine, Pandya banner and Kerala lamps together, golden dusk"
+    ],
+    "visuals": [
+     "Pandalam Palace",
+     "Thiruvabharanam procession",
+     "Pandalam"
+    ],
+    "claims_en": [
+     "Three days prior to the Makaravilakku festival, the Thiruvabharanam (sacred ornaments) are taken in a procession from Pandalam Palace to Sabarimala.",
+     "According to legend, Ayyappan had his human sojourn at Pandalam as the adopted son of the King of Pandalam.",
+     "Pandalam Palace is on the banks of the Achankovil river.",
+     "During the pilgrimage season devotees come to Pandalam in large numbers to worship at Valiyakoikkal Temple near the palace.",
+     "The royal family is believed to have descended from the Pandya kings of Madurai.",
+     "It is believed the Pandya kings fled to Pandalam in the face of an attack by the Cholas and settled in land they bought.",
+     "The Pandya dynasty had provinces on either side of the Western Ghats.",
+     "Pandalam was added to Travancore in 1820.",
+     "The Makaravilakku festival includes the Thiruvabharanam procession and a congregation at the hill shrine of Sabarimala."
+    ]
+   }
+  },
+  {
+   "key": "makaravilakku",
+   "wiki": [
+    "Makaravilakku",
+    "Sabarimala Temple#Makara Jyothi is the name given",
+    "Sabarimala Temple#Sage Suta told"
+   ],
+   "script": {
+    "title": "மகர ஜோதியும் மகரவிளக்கும் ஒண்ணா? பொன்னம்பலமேட்டு ஒளியின் கதை 🙏",
+    "hook_text": "மகரவிளக்கு",
+    "kicker": "ஐயப்பன் கதை",
+    "sentences": [
+     "மகர ஜோதி நாள் சாயங்காலம், லட்சக்கணக்கான பக்தர்கள் ஒரு தூரத்து மலையையே பார்த்துக்கிட்டு இருப்பாங்க.",
+     "அந்த மலை பொன்னம்பலமேடு, அங்க தெரியற ஒளிதான் மகரவிளக்கு.",
+     "மகர ஜோதிங்கறது, வானத்துல தெரியற சிரியஸ் நட்சத்திரத்துக்கு வச்ச பேரு.",
+     "மகர சங்கராந்தி நேரத்துல அந்த நட்சத்திரம் தோன்றினதும், கோயில்ல ஆரத்தி நடக்கும்.",
+     "அதுக்கப்புறம், பொன்னம்பலமேட்டுல மகரவிளக்கு ஏத்தப்படும்.",
+     "விளக்குன்னா தீபம், மலை உச்சியில ஒரு பிரகாசமான தீபம் மூணு தடவை ஏத்தப்படறதாலதான் இந்தப் பேரு.",
+     "கோயில்ல தீபாராதனை நடக்கற நேரத்துல, கற்பூரத்தால அந்தத் தீபம் ஏத்தப்படுது.",
+     "இது, அந்தக் காட்டுல வாழ்ந்த மலையரையர் பழங்குடி மக்கள் பல நூறு வருஷமா கடைப்பிடிச்ச சடங்கு.",
+     "அவங்க, மலையமான் காரியோட வம்சாவளின்னு நம்பப்படறாங்க.",
+     "பின்னாடி அந்தச் சடங்கை திருவிதாங்கூர் தேவஸ்வம் போர்டு தொடர்ந்து நடத்திக்கிட்டு வருது.",
+     "மலை உச்சியில அந்தத் தீபம் எரியறதுதான், சுமார் ரெண்டு மாசம் நடக்கற யாத்திரைக் காலத்தோட நிறைவு.",
+     "ஒரு சின்னப் பையன் வானத்துல எய்த அம்புல தொடங்கின கதை, ஒரு மலை உச்சியில எரியற தீபத்துல வந்து நிறைவடையுது."
+    ],
+    "scenes": [
+     "Extreme close-up of a young first-time Ayyappa pilgrim in his twenties with a short untrimmed black beard, bare-chested, wearing a black mundu with a black cloth over one shoulder, a rudraksha mala on his chest and sandal paste on his forehead among a vast crowd at dusk, his face lit by the last orange light, eyes wide with wonder, staring at a distant hill, hands folded",
+     "A distant dark forested hill at dusk across a valley, a sea of pilgrims in the foreground gazing at it",
+     "The bright star Sirius shining alone in a deep blue twilight sky above dark forested hills",
+     "Priests performing aarti with large brass camphor lamps before a gold-roofed hill shrine at twilight",
+     "A small bright flame appearing on the summit of a distant dark hill at twilight, seen across the valley",
+     "A bright lamp flame glowing on a distant hilltop for the third time, the crowd raising folded hands",
+     "Men of a forest tribe in simple white cloth lighting a big camphor flame on a rocky hilltop at night, sparks against the dark forest",
+     "Men of a forest tribe in simple white cloth lighting a camphor flame on a rocky hilltop in the old days, night forest",
+     "A Sangam-era Tamil chieftain on a horse in ancient armour on a misty hill, an old forest kingdom behind him",
+     "Temple officials in white carrying a large brass lamp up a dark forest hill path at night",
+     "A distant hilltop flame burning in the night across the valley, high above it in the starry sky a faint golden arrow of light pointing down toward it, the crowd below holding up small lamps",
+     "A golden arrow of light and a distant hilltop flame joined across a starry night sky above Sabarimala"
+    ],
+    "visuals": [
+     "Makaravilakku",
+     "Ponnambalamedu",
+     "Sabarimala"
+    ],
+    "claims_en": [
+     "Makaravilakku is a deepam (fire glow) on the Makara Jyothi day seen at Ponnambalamedu.",
+     "An estimated half a million devotees flow to Sabarimala every year to view the fire.",
+     "Makara Jyothi is the name given to the celestial star Sirius; it appears at the moment of Makar Sankranti, after which the holy arti is performed and the lighting of the Makaravilakku at Ponnambalamedu begins.",
+     "The name refers to the lighting of a bright vilakku (lamp) three times atop Ponnambalamedu.",
+     "The flame is lit using camphor at the time of Deeparathana at the Sabarimala temple.",
+     "It is a ritual practised for hundreds of years by the Malayaraya tribe, believed to be descendants of Malayaman Kaari, in the forest of Ponnambalamedu.",
+     "It was later continued by the Travancore Devaswom Board.",
+     "The lighting of the flame marks the finale of the pilgrimage season, which lasts about two months.",
+     "Manikandan shot an arrow into the sky which landed at the summit of the Sabarimala hill."
+    ]
+   }
+  }
+ ],
+ "frame": {
+  "title": "சபரிமலை யாத்திரை முழு கதை 🙏 மாலை போடுவது முதல் மகர ஜோதி வரை | Sabarimala Story in Tamil",
+  "intro": [
+   "மகர ஜோதி நாள் சாயங்காலம், லட்சக்கணக்கான கண்கள் ஒரு தூரத்து மலையையே பார்த்துக்கிட்டு இருக்கும்.",
+   "அந்தக் கணத்துக்குப் பின்னால ஒரு அம்பு இருக்கு, ஒரு புலி இருக்கு, இன்னும் முடியாத ஒரு காத்திருப்பும் இருக்கு.",
+   "மாலை போடற முதல் நாள்ல இருந்து அந்த ஒளி வரைக்கும், சபரிமலை யாத்திரையோட முழு கதை இதோ."
+  ],
+  "outro": [
+   "இந்தக் கதைகள்ல உங்க மனசைத் தொட்டது எது, இந்த வருஷம் நீங்க மலைக்குப் போறீங்களான்னு கமெண்ட்ல சொல்லுங்க.",
+   "சுவாமியே சரணம் ஐயப்பா, இது மாதிரி கதைகளுக்கு சேனலை சப்ஸ்கிரைப் பண்ணுங்க."
+  ],
+  "thumb_text": "சபரிமலை முழு கதை",
+  "kicker": "ஐயப்பன் கதைகள்",
+  "chapter_word": "அத்தியாயம்",
+  "intro_label": "முன்னுரை",
+  "outro_label": "முடிவுரை",
+  "subscribe": "சப்ஸ்கிரைப் பண்ணுங்க",
+  "description": "மாலை போடும் முதல் நாளிலிருந்து மகரவிளக்கு வரை, சபரிமலை யாத்திரையின் ஒவ்வொரு சடங்கின் பின்னாலும் இருக்கும் கதை.\nபுலிப்பால், 41 நாள் விரதம், இருமுடி, எருமேலி பேட்டை துள்ளல், வாவர், அழுதா நதிக் கல், சபரி பீடம், சரங்குத்தி, பதினெட்டாம் படி, ஹரிவராசனம், திருவாபரணம், மகர ஜோதி.\nகன்னி சாமிகளும் குருசாமிகளும் குடும்பத்தோடு பார்க்க வேண்டிய முழு கதை. தகவல்கள் ஆங்கில விக்கிப்பீடியா கட்டுரைகளின் அடிப்படையில்.",
+  "hashtags": [
+   "சபரிமலை",
+   "ஐயப்பன்",
+   "SwamiyeSaranamAyyappa",
+   "Sabarimala",
+   "Ayyappan",
+   "TamilDevotional"
+  ],
+  "intro_shots": [
+   [
+    14,
+    0
+   ],
+   [
+    1,
+    14
+   ],
+   [
+    1,
+    12
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "outro_shots": [
+   [
+    10,
+    2
+   ],
+   [
+    11,
+    8
+   ]
+  ],
+  "stands_alone": true,
+  "thumb_scene": "Lord Ayyappa as a radiant young celibate yogi with a calm divine smile looking straight at the viewer, a small golden bell on his neck, right hand raised in chinmudra, gold sanctum and brass oil lamps glowing behind him"
+ }
+}

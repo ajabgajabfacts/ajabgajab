@@ -34,6 +34,13 @@ COLLECTIONS = {
     "wild": dict(theme="India's most incredible animals and natural wonders", pool=_by(kinds={"animal", "nature"})),
     "legends": dict(theme="real Indian legends - kings, queens, saints and sportspeople", pool=_by(kinds={"history", "saint", "sport", "people"})),
     "food": dict(theme="the surprising origins of India's favourite foods", pool=_by(kinds={"food"})),
+    # 2026-12-21: one film in pilgrimage order (prewritten_long/ta_2026-12-21.json), not part of the rotation (ORDER).
+    # Tamil long-form competitors with 2-6k subs reached 150k-850k views this season on single-topic Sabarimala
+    # stories ("18 steps secret", "Makara Jyothi at 6:30"); our own Tamil Ayyappa Shorts hit 57k and 8.9k.
+    "sabarimala": dict(theme="the whole Sabarimala pilgrimage, the story behind every ritual", pool=_by(keys={
+        "ayyappa_tiger_milk", "ayyappa_vratham_41", "ayyappa_swami_vow", "irumudi_ghee", "pettathullal_erumely",
+        "vavar_swami", "kallidamkunnu_pebble", "sabari_peedam", "malikappuram_wait", "pathinettampadi_meaning",
+        "ayyappa_arrow_steps", "harivarasanam", "thiruvabharanam_pandalam", "makaravilakku"})),
 }
 ORDER = ["mysteries", "gods", "marvels", "mahabharata", "wild", "devotion", "legends", "food"]
 

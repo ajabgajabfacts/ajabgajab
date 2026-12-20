@@ -382,10 +382,14 @@ def enhance(shots):
 
 
 # ── Narration ───────────────────────────────────────────────────────────────
-def narrate(text, out_wav, tempo=1.08, voice="Charon", edge_voice=None):
-    """Gemini TTS; when its free daily quota is spent, Microsoft edge-tts (free, no quota)."""
+def narrate(text, out_wav, tempo=1.08, voice="Charon", edge_voice=None, force_edge=False):
+    """Gemini TTS; when its free daily quota is spent, Microsoft edge-tts (free, no quota).
+    force_edge=True skips Gemini: a long film re-voices every segment with edge-tts when Gemini ran out midway,
+    so one video never switches narrator (longform.narrate_all, 2026-12-21)."""
     src = out_wav.with_suffix(".src.wav")
     try:
+        if force_edge:
+            raise RuntimeError("edge-tts forced for one consistent voice")
         src.write_bytes(ai.tts(text, voice=voice))
     except Exception as e:
         if not edge_voice:

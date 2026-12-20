@@ -17,6 +17,13 @@ on:
     # Claude-written now, so the long-form (the watch-hours route) gets the fresh quota.
     # - cron: "10 8 * * 0"
     # - cron: "10 8 * * 3"
+  # ONE-OFF 2026-12-21: the hand-made 14-chapter Tamil Sabarimala film (katha/prewritten_long/ta_2026-12-21.json),
+  # just after the Gemini quota resets at 08:00 UTC; the second cron is a backup in case GitHub drops the first.
+  # The gate job lets a scheduled run through only for that film, only 12-21..12-23 2026 and only once, so these
+  # lines do nothing in later years (delete them after the film is up).
+  schedule:
+    - cron: "15 8 21 12 *"
+    - cron: "45 10 21 12 *"
   workflow_dispatch:
     inputs:
       lang:
@@ -37,9 +44,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  long:
+  gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    outputs:
+      go: ${{ steps.g.outputs.go }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - id: g
+        run: |
+          # Manual runs always go. A scheduled run only makes the one-off film: never a Gemini-written fallback,
+          # never twice (the ledger shows a Tamil long-form from 12-21 on), never outside 12-21..12-23 2026.
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import datetime as dt, json, pathlib
+          today = dt.datetime.now(dt.timezone.utc).date()
+          led = json.loads(pathlib.Path("katha/longform_ledger.json").read_text(encoding="utf-8"))
+          done = any(r.get("lang") == "ta" and r.get("date", "") >= "2026-12-21" for r in led)
+          film = pathlib.Path("katha/prewritten_long/ta_2026-12-21.json").exists()
+          print("go=" + ("true" if film and not done and dt.date(2026, 12, 21) <= today <= dt.date(2026, 12, 23) else "false"))
+          PY
+          cat "$GITHUB_OUTPUT"
+
+  long:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    # 7-chapter films took 72-98 min; the 14-chapter film needs about twice that (GitHub's cap is 360).
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v7
         with:
@@ -71,6 +104,8 @@ jobs:
           # Telugu the strongest language) instead of the weekly regional rotation. Review after 2026-11-02.
           C="${{ inputs.collection }}"
           if [ -n "${{ inputs.lang }}" ]; then L="${{ inputs.lang }}"
+          # The one-off schedule (see on:) is the Tamil film; longform.py finds its script itself.
+          elif [ "${{ github.event_name }}" = "schedule" ]; then L=ta; C=""
           # From 2026-11-29 Sunday is Tamil (owner 2026-11-28: Ajab is a Telugu + Tamil channel, katha/festivals.py FOCUS).
           elif [ "$(date -u +%u)" = "7" ]; then L=ta; C="${C:-mysteries}"
           else L=te; C="${C:-devotion}"
