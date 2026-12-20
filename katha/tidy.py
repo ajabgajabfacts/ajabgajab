@@ -98,7 +98,10 @@ def budget(now=None):
 
 
 PROMO_N = 10                 # top season Shorts that get one comment linking the new film
-PROMO_EVENTS = ("Ayyappa Mandala season", "Devotee miracles", "Mandala Pooja", "Makaravilakku")
+# Film collection -> the seasons whose Shorts' viewers it is for. A Murugan film's link on an Ayyappa Short would read
+# as that Short's "full story" (2026-12-21).
+PROMO_EVENTS = {"sabarimala": ("Ayyappa Mandala season", "Devotee miracles", "Mandala Pooja", "Makaravilakku"),
+                "murugan": ("Thai month: Murugan", "Thaipusam")}
 
 
 def promo(yt, units, done, dry=False):
@@ -112,9 +115,12 @@ def promo(yt, units, done, dry=False):
     done_ids = done.setdefault("promo", {}).setdefault(film["video_id"], [])
     if len(done_ids) >= PROMO_N:
         return units
-    season = {k for name, *_rest, langs in festivals.EVENTS if name in PROMO_EVENTS for k in langs.get("ta", [])}
+    events = PROMO_EVENTS.get(film.get("collection"), ())
+    season = {k for name, *_rest, langs in festivals.EVENTS if name in events for k in langs.get("ta", [])}
     season |= set(film.get("keys") or [])
-    led = [r for r in _load(LEDGER, []) if r.get("lang") == "ta" and r.get("video_id") and r.get("key") in season]
+    # A Short from the film's day on already links it in its description and first comment (make.py).
+    led = [r for r in _load(LEDGER, []) if r.get("lang") == "ta" and r.get("video_id") and r.get("key") in season
+           and r.get("date", "") < film.get("date", "")]
     ids = [r["video_id"] for r in led]
     views = {}
     for i in range(0, len(ids), 50):

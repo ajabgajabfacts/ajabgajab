@@ -110,8 +110,11 @@ EVENTS = [
         "ta": ["pongal"], "te": ["sankranti"], "kn": ["sankranti"], "gu": ["sankranti"], "mr": ["sankranti"]}),
     # Thai, the month after Margazhi, is Murugan's month (2026-12-21, Tamil-only): his hill temples after Pongal, then
     # Thaipusam on Friday 22 Jan 2027 (prokerala, nationaltoday; Singapore's sunrise-star calendar says the 23rd).
+    # The Thaipusam film goes up on 01-15 (longplan.EXTRA), so these follow it in the film's chapter order and each
+    # links it (films.latest_film).
     ("Thai month: Murugan", D(2027, 1, 16), D(2027, 1, 20), {
-        "ta": ["swamimalai_teacher", "tiruttani_365", "avvaiyar_naaval"]}),
+        "ta": ["murugan_six_faces", "tiruchendur_peacock", "murugan_fruit", "swamimalai_teacher", "tiruttani_365",
+               "avvaiyar_naaval"]}),
     ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {"ta": ["idumban_kavadi"]}),
 ]
 
@@ -127,7 +130,8 @@ def active(day):
 EVENING_SLOTS = (2, 3, -1, 6)
 ALL_SLOTS = (0, 1, 2, 3, -1, 6)
 EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1), "Devotee miracles": (0, 1, -1),
-               "Thai month: Murugan": (0, 1, 2, 3, -1),         # no other season left by then (2026-12-21)
+               # two evenings a day, so the six run 01-16..18 instead of all on 01-16 (2026-12-21)
+               "Thai month: Murugan": (2, 3, -1),
                # the season's two peak days take every slot (2026-12-04)
                "Mandala Pooja": ALL_SLOTS, "Makaravilakku": ALL_SLOTS}
 # The two biggest days of the Ayyappa season, our Mysore-Dasara: the extra evening slot (6) opens on them too.

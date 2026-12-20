@@ -780,6 +780,17 @@ add2("idumban_kavadi", "ta", "folk", ["Idumban", "Kavadi Aattam"],
      "the kavadi Murugan devotees carry began with Idumban, who carried two hills for sage Agastya on a pole across "
      "his shoulders, set them down near Palani to rest, and could not lift them again because a youth, Murugan, "
      "claimed them as his own")
+# 2026-12-21: chapters 1-2 of the Thaipusam film (prewritten_long/ta_2027-01-15.json), then Shorts on 01-16..18.
+add2("murugan_six_faces", "ta", "myth", ["Kartikeya#According to the Skanda Purana, six divine sparks"],
+     ["Shanmukha painting", "Murugan six faces", "Saravana Poigai"],
+     "Murugan has six faces because, in the Kanda Puranam, he was born as six babies: a spark from each of Shiva's "
+     "heads was carried by Vayu, then Agni, into the Ganges and on to Saravana lake, where the six boys were raised by "
+     "the Krittikas and joined into one by Parvati, hence Arumukha, Saravanabhava and Kartikeya")
+add2("tiruchendur_peacock", "ta", "myth", ["Subramaniya Swamy Temple, Tiruchendur"],
+     ["Tiruchendur Murugan Temple", "Soorasamharam Tiruchendur", "Peacock India"],
+     "Murugan's peacock and rooster were once his enemy: in the last battle at Tiruchendur, Surapadman fled into the "
+     "sea as a mango tree spreading across the three worlds, and the vel split it into a peacock, his mount, and a "
+     "rooster, his banner; the victory is re-enacted there every year as Surasamharam")
 # More Tamil temple secrets (same check), for the Margazhi mornings and the general pool.
 add2("srirangam_faces_south", "ta", "myth", ["Ranganathaswamy Temple, Srirangam"],
      ["Srirangam Ranganathaswamy temple", "Srirangam vimana golden", "Ranganatha reclining"],

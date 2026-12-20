@@ -41,6 +41,12 @@ COLLECTIONS = {
         "ayyappa_tiger_milk", "ayyappa_vratham_41", "ayyappa_swami_vow", "irumudi_ghee", "pettathullal_erumely",
         "vavar_swami", "kallidamkunnu_pebble", "sabari_peedam", "malikappuram_wait", "pathinettampadi_meaning",
         "ayyappa_arrow_steps", "harivarasanam", "thiruvabharanam_pandalam", "makaravilakku"})),
+    # 2027-01-15: the Thaipusam film (prewritten_long/ta_2027-01-15.json), Murugan's life in seven "why"s. Not a
+    # six-abodes film: Thiruparankundram's article now carries the 2025-26 hilltop dispute (write.py: never touch
+    # disputed religious sites).
+    "murugan": dict(theme="Murugan's story, the why behind his six faces, peacock, hermit hill, elephant and kavadi",
+                    pool=_by(keys={"murugan_six_faces", "tiruchendur_peacock", "murugan_fruit", "swamimalai_teacher",
+                                   "tiruttani_365", "avvaiyar_naaval", "idumban_kavadi"})),
 }
 ORDER = ["mysteries", "gods", "marvels", "mahabharata", "wild", "devotion", "legends", "food"]
 
