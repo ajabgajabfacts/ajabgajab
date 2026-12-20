@@ -44,6 +44,10 @@ jobs:
           pip install --quiet gradio_client==2.7.2
       - name: Make tracks
         if: env.MUSIC_LEFT != '0'
+        env:
+          # Optional: a free Hugging Face account's read token. Anonymous runs got 1 track (12-21: "exceeded your
+          # ZeroGPU quota ... Authenticate with a Hugging Face token for more quota").
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: python katha/musiclib.py
       - name: Commit
         if: env.MUSIC_LEFT != '0'
