@@ -97,15 +97,66 @@ def budget(now=None):
     return max(0, left), why
 
 
+PROMO_N = 10                 # top season Shorts that get one comment linking the new film
+PROMO_EVENTS = ("Ayyappa Mandala season", "Devotee miracles", "Mandala Pooja", "Makaravilakku")
+
+
+def promo(yt, units, done, dry=False):
+    """Once per new Tamil film (films.FILM_FROM on): one comment linking it on the season's PROMO_N most-viewed public
+    Tamil Shorts, the viewers most likely to watch a long-form on the same story. 50 units a comment, from the same
+    spare quota as the cleanup, first. Returns the units left."""
+    import festivals, films
+    film = films.latest_film("ta")
+    if not film:
+        return units
+    done_ids = done.setdefault("promo", {}).setdefault(film["video_id"], [])
+    if len(done_ids) >= PROMO_N:
+        return units
+    season = {k for name, *_rest, langs in festivals.EVENTS if name in PROMO_EVENTS for k in langs.get("ta", [])}
+    season |= set(film.get("keys") or [])
+    led = [r for r in _load(LEDGER, []) if r.get("lang") == "ta" and r.get("video_id") and r.get("key") in season]
+    ids = [r["video_id"] for r in led]
+    views = {}
+    for i in range(0, len(ids), 50):
+        for it in yt.videos().list(part="statistics,status", id=",".join(ids[i:i + 50])).execute().get("items", []):
+            if it["status"]["privacyStatus"] == "public":
+                views[it["id"]] = int(it["statistics"].get("viewCount", 0))
+        units -= 1
+    top = [v for v in sorted(views, key=lambda v: -views[v]) if v not in done_ids][:PROMO_N - len(done_ids)]
+    text = f"🎬 {films.FILM_CALL['ta']}: {film['title']}\n▶ https://youtu.be/{film['video_id']}"
+    for v in top:
+        if units < 52:
+            break
+        if dry:
+            print(f"   would comment the film link on {v} ({views[v]} views)"); units -= 50; continue
+        try:
+            yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": v, "topLevelComment": {
+                "snippet": {"textOriginal": text}}}}).execute()
+        except Exception as e:
+            print(f"[promo] {v}: {str(e)[:140]}")
+            if "quota" in str(e).lower():
+                return 0
+            continue
+        done_ids.append(v); units -= 50
+        print(f"   film link commented on {v} ({views[v]} views)")
+    return units
+
+
 def run(dry=False):
     targets = _load(TARGETS, {}).get("videos", [])
     keep = _load(TARGETS, {}).get("keep_views", 1000)
     done = _load(DONE, {"changed": [], "skipped": []})
     seen = {x["id"] for x in done["changed"]} | {x["id"] for x in done["skipped"]}
     pending = [t for t in targets if t["id"] not in seen]
-    if not pending:
-        print(f"[tidy] all {len(targets)} targets handled; delete the tidy.yml cron"); return
     units, why = budget()
+    import films
+    if units > 60 and films.latest_film("ta"):
+        units = promo(_yt(), units, done, dry=dry)
+        if not dry:
+            DONE.write_text(json.dumps(done, ensure_ascii=False, indent=0), encoding="utf-8")
+    if not pending:
+        print(f"[tidy] all {len(targets)} targets handled; delete the tidy.yml cron when the film promos are done too")
+        return
     n = min(MAX_PER_DAY, (units - 2) // 50, len(pending))
     print(f"[tidy] {len(pending)} of {len(targets)} still to do. {why}. This run: {max(0, n)}")
     if n <= 0 or dry:

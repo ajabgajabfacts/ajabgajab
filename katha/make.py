@@ -371,6 +371,9 @@ def upload(mp4, meta, cfg_json, thumb=None):
 LONGFORM_ON = False     # Ajab long-forms stopped 2026-12-04 (owner): katha_long.yml has no schedule
 
 
+from films import FILM_CALL, latest_film   # Shorts -> film funnel (films.py)
+
+
 def captions_fit(meta):
     """Exact-script caption track (ytcaptions.py, 2026-11-01): 400 quota units on top of a 1600 upload.
     WTR (en) has its own Cloud project with room to spare. Ajab's project carries 4 Shorts a day, and on
@@ -707,9 +710,13 @@ def produce(a, L, e):
 
     tags = [h.lstrip("#").strip() for h in s.get("hashtags", [])]
     desc = s["description"] + "\n\n🔔 " + L["sub"] + "\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:5]) + "\n\n" + credits(sources, shots)
+    film = latest_film(a.lang)
+    film_line = f"🎬 {FILM_CALL.get(a.lang, 'Full story')}: {film['title']}\n▶ https://youtu.be/{film['video_id']}" if film else ""
+    if film_line:
+        desc = film_line + "\n\n" + desc
     meta = dict(title=s["title"], description=desc, tags=tags + ["shorts", L.get("channel", ("ajab gajab",))[0].lower(), L["name"]], lang=a.lang,
                 comment=(f"{season['label']} 🙏\n{SERIES[a.lang]['chant']}\n\n" if season else "")
-                        + s["sentences"][-1] + "\n\n🔔 " + L["sub"],
+                        + s["sentences"][-1] + ("\n\n" + film_line if film_line else "") + "\n\n🔔 " + L["sub"],
                 season=bool(season),
                 synthetic=any(c.get("ai") for c in shots))      # YouTube's altered/synthetic disclosure for AI art
     import ytcaptions
