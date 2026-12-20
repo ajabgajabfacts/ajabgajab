@@ -77,23 +77,23 @@ def budget(now=None):
         return 0, f"Pacific day {pday} is a peak or film day: standing down"
     start = dt.datetime.combine(pday, dt.time(0, 0), PACIFIC).astimezone(UTC)
     end = start + dt.timedelta(days=1)
+    import due
     led = [r for r in _load(LEDGER, []) if r.get("status") == "posted" and r.get("lang") != "en"]
-    used = sum(PER_SHORT for r in led if (t := _when(r)) and start <= t < now)
-    used += sum(PER_LONG for r in _load(LONG_LEDGER, []) if (t := _when(r)) and start <= t < now)
+    used, _n = due.quota_used(now, led, [r.get("date") for r in _load(LONG_LEDGER, [])])   # same count as the guard
     # Slots still due inside this quota day: their scheduled time is before the reset and they have not posted.
     # GitHub runs our crons up to ~6 h late, so any unposted slot from the previous 24 h is reserved too.
     posted = {(r.get("date"), r.get("slot")) for r in led}
-    due = []
+    due_slots = []
     for d in (start.date() - dt.timedelta(days=1), start.date(), start.date() + dt.timedelta(days=1)):
         for slot, (h, m) in SLOT_UTC.items():
             when = dt.datetime.combine(d, dt.time(h, m), UTC)
             if slot == 6 and d not in festivals.PEAK_DAYS:
                 continue
             if when < end and when > start - dt.timedelta(hours=24) and (str(d), slot) not in posted:
-                due.append((str(d), slot))
-    left = DAILY_QUOTA - used - PER_SHORT * len(due) - MARGIN
-    why = (f"Pacific day {pday}: spent ~{used} on {used // PER_SHORT} upload(s), {len(due)} slot(s) still due "
-           f"{due}, margin {MARGIN} -> {max(0, left)} units free")
+                due_slots.append((str(d), slot))
+    left = DAILY_QUOTA - used - PER_SHORT * len(due_slots) - MARGIN
+    why = (f"Pacific day {pday}: spent ~{used} on {_n} upload(s), {len(due_slots)} slot(s) still due "
+           f"{due_slots}, margin {MARGIN} -> {max(0, left)} units free")
     return max(0, left), why
 
 

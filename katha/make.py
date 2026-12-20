@@ -362,7 +362,8 @@ def upload(mp4, meta, cfg_json, thumb=None):
                 "snippet": {"textOriginal": meta["comment"]}}}}).execute()
         except Exception as e:
             print("[upload] comment failed:", str(e)[:120])
-    if meta.get("captions") and captions_fit(meta):
+    meta["captioned"] = bool(meta.get("captions")) and captions_fit(meta)   # the ledger records it (due.py quota count)
+    if meta["captioned"]:
         import ytcaptions
         ytcaptions.upload(yt, vid, meta["captions"], meta["lang"])
     return vid
@@ -383,6 +384,14 @@ def captions_fit(meta):
     quota day is Pacific time."""
     if meta["lang"] == "en" or meta.get("long"):
         return True
+    try:                                     # 2026-12-21: only the first due.CAPTIONED_PER_DAY Shorts of the quota day
+        import due
+        now = dt.datetime.now(dt.timezone.utc)
+        if due.shorts_in_quota_day(now, ledger()) >= due.CAPTIONED_PER_DAY:
+            print(f"[captions] skipped: {due.CAPTIONED_PER_DAY}+ Shorts already in this quota day (due.py quota guard)")
+            return False
+    except Exception as e:
+        print(f"[captions] quota count failed ({e}); captioning")
     if festivals.extra_slot_on(dt.date.today(), _done_before(dt.date.today())):
         print("[captions] skipped: extra festival Short today on the Ajab quota")
         return False
@@ -737,7 +746,8 @@ def produce(a, L, e):
     led = ledger()
     led.append(dict(key=e["key"], lang=a.lang, date=str(dt.date.today()), utc=dt.datetime.now(dt.timezone.utc).strftime("%H:%M"),
                     status="posted", video_id=vid, title=s["title"], seconds=round(total, 1),
-                    slot=a.slot if a.slot >= 0 else None, edit=job["edit"], depth=job["depth"]))
+                    slot=a.slot if a.slot >= 0 else None, edit=job["edit"], depth=job["depth"],
+                    captions=meta.get("captioned", False)))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

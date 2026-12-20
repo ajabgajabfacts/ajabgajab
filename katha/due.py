@@ -22,6 +22,69 @@ SLOT_UTC = {0: (2, 35), 1: (6, 35), 2: (12, 35), 3: (15, 5)}   # keep in sync wi
 LATEST_CATCHUP_H = 24
 
 
+# YouTube quota guard (2026-12-21). Ajab's Cloud project has 10,000 units per Pacific day (the reset is 08:00 UTC in
+# winter, 07:00 UTC in summer). A Short costs ~1,750 (upload 1,600 + playlist + first comment), 2,150 with its caption
+# track, and make.captions_fit gives the track only to the first CAPTIONED_PER_DAY Shorts of the quota day. Before
+# this, a slot that came due once the day's units were spent rendered in full and then failed at upload, at every
+# trigger until the reset; and one late morning slot pushed the next quota day over too, so the morning slots posted
+# 2-6 h late through December. Now a trigger with no room left stands down until the reset (stderr says so).
+QUOTA = 10_000
+PER_SHORT = 1_750
+PER_CAPTION = 400
+PER_FILM = 2_150
+CAPTIONED_PER_DAY = 2
+MARGIN = 300
+
+
+def quota_day(now):
+    """(Pacific date, UTC start) of the YouTube quota day containing `now` (aware UTC datetime)."""
+    from zoneinfo import ZoneInfo
+    la = now.astimezone(ZoneInfo("America/Los_Angeles"))
+    return la.date(), la.replace(hour=0, minute=0, second=0, microsecond=0).astimezone(dt.timezone.utc)
+
+
+def shorts_in_quota_day(now, led):
+    """Ajab Shorts (not WTR, which has its own project) uploaded in the quota day so far."""
+    _, start = quota_day(now)
+    n = 0
+    for r in led:
+        if r.get("status") != "posted" or r.get("lang") == "en" or not r.get("utc"):
+            continue
+        try:
+            h, m = map(int, r["utc"].split(":"))
+            t = dt.datetime.combine(dt.date.fromisoformat(r["date"]), dt.time(h, m), dt.timezone.utc)
+        except Exception:
+            continue
+        n += start <= t <= now
+    return n
+
+
+def quota_used(now, led, film_dates=()):
+    """(units used, Shorts uploaded) so far in the quota day containing `now`. A Short whose ledger entry predates the
+    "captions" field (2026-12-21) counts as captioned."""
+    pday, start = quota_day(now)
+    used = n = 0
+    for r in led:
+        if r.get("status") != "posted" or r.get("lang") == "en" or not r.get("utc"):
+            continue
+        try:
+            h, m = map(int, r["utc"].split(":"))
+            t = dt.datetime.combine(dt.date.fromisoformat(r["date"]), dt.time(h, m), dt.timezone.utc)
+        except Exception:
+            continue
+        if start <= t <= now:
+            n += 1
+            used += PER_SHORT + (PER_CAPTION if r.get("captions", True) else 0)
+    used += PER_FILM * sum(1 for d in film_dates if d == str(pday))
+    return used, n
+
+
+def quota_room(now, led, film_dates=()):
+    """(room for one more Short?, units used, Shorts so far) in the quota day containing `now`."""
+    used, n = quota_used(now, led, film_dates)
+    return QUOTA - MARGIN - used >= PER_SHORT, used, n
+
+
 def due(now=None, ledger_path=Path(__file__).parent / "ledger.json"):
     now = now or dt.datetime.now(dt.timezone.utc)
     if now.hour >= LATEST_CATCHUP_H:
@@ -38,6 +101,17 @@ def due(now=None, ledger_path=Path(__file__).parent / "ledger.json"):
         slots[festivals.EXTRA_SLOT] = (13, 35)
     for slot, (h, m) in sorted(slots.items(), key=lambda x: x[1]):
         if (now.hour, now.minute) >= (h, m) and slot not in done:
+            try:
+                long_path = ledger_path.parent / "longform_ledger.json"
+                films = [r.get("date") for r in json.loads(long_path.read_text(encoding="utf-8"))] if long_path.exists() else []
+                ok, used, n = quota_room(now, led, films)
+            except Exception as e:                   # never let the guard itself stop a post
+                print(f"quota guard skipped: {e}", file=sys.stderr)
+                return slot
+            if not ok:
+                print(f"slot {slot} is due but the YouTube quota day has ~{used} units used by {n} Shorts; "
+                      f"waiting for the reset at midnight Pacific", file=sys.stderr)
+                return None
             return slot
     return None
 
