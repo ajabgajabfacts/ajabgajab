@@ -48,5 +48,15 @@
   "space": "victor/ace-step-jam",
   "made": "2026-12-21",
   "approved": false
+ },
+ "ancient_temple_mystery": {
+  "mood": "mystery",
+  "prompt": "Instrumental mysterious ancient Indian temple ambience, low drones, distant bells, sparse veena plucks, soft frame drum, suspenseful and curious, 68 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -12.5,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-20",
+  "approved": false
  }
 }
