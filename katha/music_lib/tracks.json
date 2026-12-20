@@ -1,0 +1,52 @@
+{
+ "dawn_veena_mohanam": {
+  "mood": "devotional",
+  "prompt": "Instrumental South Indian Carnatic temple devotional music, veena lead melody in raga Mohanam, soft tanpura drone, gentle mridangam, distant temple bells, peaceful dawn, slow and meditative, warm, spacious, 72 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -11.7,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-21",
+  "approved": false
+ },
+ "margazhi_flute_hindolam": {
+  "mood": "devotional",
+  "prompt": "Instrumental Carnatic bamboo flute (venu) melody in raga Hindolam, tanpura drone, soft ghatam, serene Margazhi dawn in a temple courtyard, slow and devotional, 70 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -11.2,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-21",
+  "approved": false
+ },
+ "pilgrimage_epic_strings": {
+  "mood": "epic",
+  "prompt": "Instrumental cinematic Indian devotional score, deep warm strings and soft choir pads with veena and temple bells, mountain pilgrimage at dusk, emotional slow build to a majestic swell, 70 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -8.6,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-21",
+  "approved": false
+ },
+ "temple_festival_nadaswaram": {
+  "mood": "epic",
+  "prompt": "Instrumental South Indian temple festival music, nadaswaram lead melody with thavil drums and cymbals, majestic joyful procession, bright and celebratory, 96 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -10.6,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-21",
+  "approved": false
+ },
+ "night_lullaby_madhyamavati": {
+  "mood": "devotional",
+  "prompt": "Instrumental gentle South Indian lullaby, solo veena in raga Madhyamavati with soft tanpura, night temple, tender and calm, very slow, 60 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -13.4,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-21",
+  "approved": false
+ }
+}

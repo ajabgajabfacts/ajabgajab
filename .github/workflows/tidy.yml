@@ -1,0 +1,48 @@
+name: "Tidy — make Ajab's off-brand low-view uploads private"
+
+# katha/tidy.py (owner 2026-12-21: "remove low view shorts as well"). Ajab is Tamil-only from 12-20; the 137 non-Tamil
+# uploads under 1,000 views in tidy_targets.json go PRIVATE (not deleted; `python katha/tidy.py --restore` undoes it),
+# a batch a day from the Ajab project's spare YouTube quota. 07:20 UTC is 23:20 PST, the end of the quota day, after
+# that day's Shorts: tidy.py counts what the day spent from the ledger, keeps room for any slot still due, and stands
+# down on peak days and film days. When it prints "all 137 targets handled", delete this workflow.
+on:
+  schedule:
+    - cron: "20 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajabgajab-tidy
+  cancel-in-progress: false
+
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Python dependencies
+        run: pip install --quiet google-api-python-client==2.201.0 google-auth==2.62.0 google-auth-httplib2==0.4.4
+      - name: Make today's batch private
+        env:
+          CHANNEL_CONFIG: ${{ secrets.CHANNEL_CONFIG }}
+        run: python katha/tidy.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f katha/tidy_done.json 2>/dev/null || exit 0
+          git diff --staged --quiet && exit 0
+          git commit -m "tidy: low-view uploads made private [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "${{ github.ref_name }}" && git push origin "${{ github.ref_name }}" && exit 0
+            sleep 5
+          done
+          exit 1

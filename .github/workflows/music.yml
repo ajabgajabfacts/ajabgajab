@@ -1,0 +1,61 @@
+name: "Music library — ACE-Step devotional tracks"
+
+# katha/musiclib.py (owner 2026-12-21: "build music library"): up to 5 new 2-minute instrumentals a day from the
+# public ACE-Step 1.5 Space on Hugging Face's free ZeroGPU quota, until the 16 in PLAN exist. Nothing reaches a video
+# until the owner listens and sets approved=true in katha/music_lib/tracks.json. Once the library is complete this
+# exits in seconds; delete the cron then.
+on:
+  schedule:
+    - cron: "20 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajabgajab-music
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Dependencies
+        run: |
+          python - <<'PY'
+          import json; from pathlib import Path
+          import importlib.util as u
+          s = u.spec_from_file_location("m", "katha/musiclib.py"); m = u.module_from_spec(s); s.loader.exec_module(m)
+          left = [n for n in m.PLAN if not (m.LIB / f"{n}.mp3").exists()]
+          print("tracks still to make:", len(left))
+          open(__import__("os").environ["GITHUB_ENV"], "a").write(f"MUSIC_LEFT={len(left)}\n")
+          PY
+      - name: ffmpeg and gradio_client
+        if: env.MUSIC_LEFT != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --quiet gradio_client==2.7.2
+      - name: Make tracks
+        if: env.MUSIC_LEFT != '0'
+        run: python katha/musiclib.py
+      - name: Commit
+        if: env.MUSIC_LEFT != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add katha/music_lib
+          git add -f katha/music_lib/tracks.json
+          git diff --staged --quiet && exit 0
+          git commit -m "music library: new tracks to review [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "${{ github.ref_name }}" && git push origin "${{ github.ref_name }}" && exit 0
+            sleep 5
+          done
+          exit 1

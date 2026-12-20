@@ -56,8 +56,12 @@ def score(final, seconds, work, seed):
     copyright claims). Before 2026-12-21 long-forms had no music at all: the library tracks segment() looks for are
     not in the repo, so CI rendered voice only. Any failure keeps the voice-only cut."""
     try:
-        import genmusic
-        bed = genmusic.generate(work / "score.wav", seconds + 2, seed=seed, mood="devotional")
+        import genmusic, musiclib
+        bed = musiclib.bed(work / "score.wav", seconds, seed, moods=("devotional", "epic"))   # approved tracks only
+        if bed:
+            print("[long] score from the approved music library")
+        else:
+            bed = genmusic.generate(work / "score.wav", seconds + 2, seed=seed, mood="devotional")
         out = work / "long_scored.mp4"
         fc = (f"[0:a]asplit=2[v1][v2];[1:a]aresample=48000,volume=0.20,afade=t=in:d=2.5,"
               f"afade=t=out:st={max(0.0, seconds - 4):.2f}:d=4[m];"

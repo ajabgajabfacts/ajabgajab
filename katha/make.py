@@ -34,6 +34,15 @@ def story_music(e, seconds, work):
     try:
         import genmusic, zlib
         mood = MOOD_BY_KIND.get(e.get("kind"), "wonder")
+        try:                                     # the ACE-Step library, once the owner has approved tracks (musiclib.py)
+            import musiclib
+            lib = musiclib.approved(mood)
+            if lib:
+                m = lib[zlib.crc32(e["key"].encode()) % len(lib)]
+                print(f"[music] library {m.stem} ({mood})")
+                return m
+        except Exception as ex:
+            print(f"[music] library skipped ({str(ex)[:80]})")
         p = genmusic.generate(Path(work) / "music.wav", seconds + 1, seed=zlib.crc32(e["key"].encode()), mood=mood)
         print(f"[music] genmusic {mood}")
         return p
