@@ -9,7 +9,7 @@ every cut was dropped 2026-10-23: the owner heard it as a weird static hiss.)
 Layout keeps clear of the Shorts UI: nothing important above y=140, below
 y=1600, or right of x=960 between y=900 and 1700 (the action buttons).
 """
-import math, random, subprocess, unicodedata
+import math, random, subprocess, time, unicodedata
 from pathlib import Path
 import cv2
 import numpy as np
@@ -221,10 +221,19 @@ def v2_pace(seg, specs, scores, lines, plan):
     return out_seg, out
 
 
+# 2.5D parallax (depth.py; A/B from 2026-12-21, make.depth_on): with a depth map, near things travel further than far
+# things as the camera drifts, and grow a little faster on a push-in. Small on purpose: past ~6% of the width the
+# stretching at object edges starts to show.
+DEPTH_PX = 60          # near-vs-far travel across one shot, in output pixels (~5.5% of a 1080-wide frame)
+DEPTH_DOLLY = 0.035    # on a push-in the nearest things grow this much more than the farthest
+DEPTH_MARGIN = 1.03    # a touch of extra zoom so the warp never samples past the picture's edge
+_GRIDS = {}
+
+
 class Shot:
     """One image prepared for motion. mode 'cover' fills the screen; 'card' frames landscape art."""
 
-    def __init__(self, pil_img, seed, crop=None, fill=False):
+    def __init__(self, pil_img, seed, crop=None, fill=False, depth=False):
         rgb = grade(np.array(pil_img.convert("RGB")))
         if crop:
             rgb = crop_frame(rgb, crop)
@@ -266,21 +275,52 @@ class Shot:
         self.dx, self.dy = self.rng.uniform(-1, 1), self.rng.uniform(-1, 1)
         if self.pan:
             self.dx, self.dy = (1.0 if self.rng.random() < 0.5 else -1.0), 0.0
+        self.dmap = None
+        if depth:
+            try:
+                import depth as depth_model
+                self.dmap = depth_model.estimate(self.big)
+                n = math.hypot(self.dx, self.dy)       # parallax runs along the drift; a near-still shot slides sideways
+                self.px, self.py = (self.dx / n, self.dy / n) if n > 0.3 else ((1.0 if self.dx >= 0 else -1.0), 0.0)
+            except Exception as e:
+                print(f"[depth] flat move for this shot ({type(e).__name__}: {str(e)[:80]})")
+                self.dmap = None
 
     def _kb(self, src, ow, oh, p):
         # A slow, steady drift only. The punch-zoom at each cut and the floating embers were cut
         # 2026-10-23: the owner found them weird.
         z = (1.0 + 0.08 * p) if self.zin else (1.08 - 0.08 * p)
         sh, sw = src.shape[:2]
-        s = max(ow / sw, oh / sh) * z
+        s = max(ow / sw, oh / sh) * z * (DEPTH_MARGIN if self.dmap is not None else 1.0)
         ex, ey = sw * s - ow, sh * s - oh
         if self.pan:                                   # v2: a steady pan across a wide photo, not a jump
             tx = -ex / 2 + self.dx * min(ex * 0.8, PAN_PX) * (p - 0.5)
         else:
             tx = -ex / 2 + self.dx * ex / 2 * (p - 0.5)
         ty = -ey / 2 + self.dy * ey / 2 * (p - 0.5)
+        if self.dmap is not None:
+            return self._parallax(src, ow, oh, p, s, tx, ty)
         M = np.float32([[s, 0, tx], [0, s, ty]])
         return cv2.warpAffine(src, M, (ow, oh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+    def _parallax(self, src, ow, oh, p, s, tx, ty):
+        """The same zoom and drift as warpAffine, as a per-pixel map, plus depth: output (x, y) samples the source at
+        ((x - tx) / s, (y - ty) / s), shifted along the drift by how near that pixel is."""
+        g = _GRIDS.get((ow, oh))
+        if g is None:
+            g = _GRIDS[(ow, oh)] = np.meshgrid(np.arange(ow, dtype=np.float32), np.arange(oh, dtype=np.float32))
+        xs = (g[0] - np.float32(tx)) / np.float32(s)
+        ys = (g[1] - np.float32(ty)) / np.float32(s)
+        d = cv2.remap(self.dmap, xs, ys, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT) - np.float32(0.5)
+        q = np.float32((p - 0.5) * DEPTH_PX / s)
+        xs -= np.float32(self.px) * q * d
+        ys -= np.float32(self.py) * q * d
+        k = DEPTH_DOLLY * (p if self.zin else 1.0 - p)
+        if k > 0:
+            f = np.float32(k) * (d + np.float32(0.5))
+            xs -= (xs - np.float32((ow / 2 - tx) / s)) * f
+            ys -= (ys - np.float32((oh / 2 - ty) / s)) * f
+        return cv2.remap(src, xs, ys, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
     def draw(self, p):
         if self.mode == "cover":
@@ -426,7 +466,12 @@ def render(job, out_mp4, work):
     if v2:
         seg, specs = v2_pace(seg, specs, job.get("shot_scores") or [0] * len(imgs),
                              job.get("shot_lines") or [[] for _ in imgs], plan)
-    shots = [Shot(imgs[k], seed=i, crop=c, fill=v2) for i, (k, c, _) in enumerate(specs)]
+    t_shots = time.time()
+    shots = [Shot(imgs[k], seed=i, crop=c, fill=v2, depth=bool(job.get("depth")) and not LANDSCAPE)
+             for i, (k, c, _) in enumerate(specs)]
+    if job.get("depth"):
+        print(f"[depth] {sum(sh.dmap is not None for sh in shots)}/{len(shots)} shots with parallax "
+              f"({time.time() - t_shots:.0f}s)")
     hard = [h for _, _, h in specs]
 
     cap_size, cap_chars = L.get("cap", (84, 30))

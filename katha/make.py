@@ -85,6 +85,21 @@ def edit_variant(day=None):
         return v
     day = day or dt.date.today()
     return "v2" if EDIT_AB[0] <= day <= EDIT_AB[1] and day.day % 2 else "v1"
+
+
+# 2.5D depth parallax A/B (owner 2026-12-21, "build test depth"; depth.py, render.Shot): half the stories by a hash of
+# the key, so it splits independently of the odd/even-date edit A/B. The ledger records "depth". Verdict once ~40
+# Tamil Shorts of each arm have 7 days of views (~01-10): keep it if the depth arm's median views and average view
+# duration are not worse.
+DEPTH_AB_FROM = dt.date(2026, 12, 21)
+
+
+def depth_on(key, day=None):
+    v = os.environ.get("DEPTH", "")
+    if v in ("on", "off"):
+        return v == "on"
+    import zlib
+    return (day or dt.date.today()) >= DEPTH_AB_FROM and zlib.crc32(f"depth:{key}".encode()) % 2 == 1
 FEST_MIN_IMAGES = 6     # Rajyotsava had 4 usable images (25% of lines); the Mysore hits had plenty
 
 
@@ -683,9 +698,9 @@ def produce(a, L, e):
                line_shots=media.line_plan(shots, len(s["sentences"])) if any(c.get("lines") for c in shots) else None,
                music=story_music(e, total, work), duration=total,
                endcard="wtr" if a.lang == "en" else "ajab",     # like + subscribe sign-off (owner, 2026-10-28)
-               edit=edit_variant(), shot_scores=[c.get("score", 0) for c in shots],
+               edit=edit_variant(), depth=depth_on(e["key"]), shot_scores=[c.get("score", 0) for c in shots],
                shot_lines=[c.get("lines", []) for c in shots])
-    print(f"[render] edit {job['edit']}")
+    print(f"[render] edit {job['edit']}, depth {'on' if job['depth'] else 'off'}")
     t0 = time.time()
     mp4 = render.render(job, work / "short.mp4", work)
     print(f"[render] {mp4} in {time.time() - t0:.0f}s")
@@ -715,7 +730,7 @@ def produce(a, L, e):
     led = ledger()
     led.append(dict(key=e["key"], lang=a.lang, date=str(dt.date.today()), utc=dt.datetime.now(dt.timezone.utc).strftime("%H:%M"),
                     status="posted", video_id=vid, title=s["title"], seconds=round(total, 1),
-                    slot=a.slot if a.slot >= 0 else None, edit=job["edit"]))
+                    slot=a.slot if a.slot >= 0 else None, edit=job["edit"], depth=job["depth"]))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

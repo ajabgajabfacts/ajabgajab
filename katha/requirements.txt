@@ -12,3 +12,5 @@ opencv-python-headless==5.0.0.93
 # Fallback narration when Gemini TTS's free daily quota is spent (7.2.8 now gets 403 from Microsoft)
 # 7.4.2 taken 2026-12-12 after a stream test of en/te/ta voices (deps_check)
 edge-tts==7.4.2
+# 2.5D depth parallax (depth.py, A/B from 2026-12-21): Depth Anything V2 Small ONNX on CPU
+onnxruntime==1.32.0
