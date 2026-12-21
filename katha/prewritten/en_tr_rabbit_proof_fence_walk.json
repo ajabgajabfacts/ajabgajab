@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "Molly fled the camp after one night and followed a fence 😱",
+  "hook_text": "She followed a fence home",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "One night in the camp, and Molly Craig was already running.",
+   "In 1931 the government took her, half-sister Daisy and cousin Gracie 1,600 kilometres from home.",
+   "Molly's plan was simple: find the rabbit-proof fence and follow it north.",
+   "Her home, Jigalong, began as a store for the men building that fence.",
+   "Search parties hunted them, so they slept under bushes and in rabbit burrows.",
+   "Molly carried the younger two on her back, taking turns.",
+   "It took eight weeks.",
+   "Nine years later, Molly was sent back there with her daughters.",
+   "She escaped again, carrying her 18-month-old girl."
+  ],
+  "cta": "Comment below",
+  "description": "In 1931 three girls escaped the Moore River settlement in Western Australia.\nTheir only guide home was the rabbit-proof fence.",
+  "hashtags": [
+   "truestory",
+   "history",
+   "rabbitprooffence",
+   "australianhistory",
+   "survival"
+  ],
+  "visuals": [
+   "Rabbit-proof fence Western Australia",
+   "Moore River Native Settlement",
+   "Jigalong Western Australia"
+  ],
+  "claims_en": [
+   "Molly Craig escaped from the Moore River Native Settlement after staying only one night there.",
+   "In 1931 Molly, her half-sister Daisy Kadibil and her cousin Gracie were taken from their families by the Australian government and transported over 1,600 km to the Moore River Native Settlement.",
+   "The girls walked to find the rabbit-proof fence and followed it north back to Jigalong.",
+   "Jigalong was established in 1907 as a maintenance and rations store for workmen constructing the rabbit-proof fence.",
+   "The girls evaded search parties sent out by A. O. Neville and slept under bushes or in rabbit burrows.",
+   "Molly piggy-backed the younger girls in turn.",
+   "The trip took the girls 8 weeks.",
+   "In 1940 Molly was taken to the Moore River settlement again with her daughters.",
+   "In 1941 she ran away again, carrying her 18-month-old daughter Annabelle."
+  ],
+  "scenes": [
+   "Illustrated still, extreme close-up of a fourteen-year-old Aboriginal girl's face at night in 1931 Western Australia, eyes wide with fear and resolve, breath held, moonlight on her face, dark settlement buildings blurred behind her",
+   "Illustrated still, three Aboriginal girls aged about 8, 11 and 14 in plain 1930s cotton dresses sitting close together in the back of an old truck on a long dusty outback road, frightened faces, harsh midday light, wide shot",
+   "Illustrated still, the oldest girl kneeling in red outback dirt, gripping a long wire-and-post fence that stretches to the horizon, the two younger girls behind her, determined face, early morning light, low wide shot",
+   "Illustrated still, a small 1900s outback supply store of corrugated iron and timber, workmen unloading fence posts and wire from a camel cart, red desert and scrub around, warm afternoon light, wide shot",
+   "Illustrated still, three girls curled up asleep under a low scrubby bush beside the fence at dusk, the oldest awake and watching distant riders on the horizon, tense face, blue twilight, medium shot",
+   "Illustrated still, the fourteen-year-old girl carrying an eight-year-old on her back along the fence line, the third girl walking beside them, tired but steady faces, scorching sun over red earth, medium wide shot",
+   "Illustrated still, three small figures walking beside an endless fence across a vast red desert, seen from far above and behind, long shadows, golden evening light, extreme wide shot",
+   "Illustrated still, a grown Aboriginal woman in 1940s clothes holding a small daughter's hand, standing with jaw set at the gate of a bleak settlement, a stern official beside her, grey overcast light, medium shot",
+   "Illustrated still, the same woman walking alone through dry bush at dawn carrying a toddler on her hip, calm and fierce expression, first sunlight behind her, medium shot from the side"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-21T00:55Z",
+ "for_slot": "trend 2026-12-22"
+}

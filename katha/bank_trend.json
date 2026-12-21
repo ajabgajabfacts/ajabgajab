@@ -1869,5 +1869,30 @@
    "score": 7
   },
   "added": "2026-12-21"
+ },
+ {
+  "key": "tr_rabbit_proof_fence_walk",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Molly Craig",
+   "Daisy Kadibil"
+  ],
+  "art": [
+   "Rabbit-proof fence Western Australia",
+   "Moore River Native Settlement",
+   "Jigalong Western Australia"
+  ],
+  "angle": "in 1931 Molly Craig, about 14, escaped a settlement after one night with her half-sister and cousin and followed the rabbit-proof fence north for 8 weeks and 1,600 km, carrying the little ones in turn and sleeping in rabbit burrows; nine years later she was sent back and escaped again carrying her 18-month-old daughter",
+  "trend": {
+   "why": "a Shorts outlier about three girls walking 1,600 km home along a fence is being pushed hard to the English true-story feed this week; plain astonishing survival story, our best-performing WTR kind",
+   "signals": [
+    "competitor: Inside Oz 60,846 in 34 h, x44.5 ('3 Girls Walked 1,600 km Home With No Map - Only a Fence')",
+    "not yet told on WTR (ledger, bank)"
+   ],
+   "until": "2026-12-25",
+   "score": 8
+  },
+  "added": "2026-12-22"
  }
 ]
