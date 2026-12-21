@@ -124,6 +124,56 @@ def verify():
     return True
 
 
+def verify_long(days=3, now=None):
+    """Gemini's chapter CHECK on every Claude-written film due in the next few days, saved in the film as each
+    chapter's "gemini_check" {ok, sha, date}. On the day longform.py does not ask again (longform.check_sha ties a
+    verdict to the exact text). 2026-12-21: the 11-25, 11-29 and 12-03 films ran every text model on both keys dry on
+    their own day, and a second opinion at temperature 0.1 can fail a chapter that already passed.
+    Only before the film's quota day starts (Gemini resets at midnight Pacific, 07:00-08:00 UTC): that day is the film's.
+    A chapter that fails keeps no verdict, so the film's run checks it again (and rewrites it if it still fails)."""
+    import longform
+    now = now or dt.datetime.now(dt.timezone.utc)
+    for p in sorted((HERE / "prewritten_long").glob("*.json")):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+            start = dt.datetime.combine(dt.date.fromisoformat(d["date"]), dt.time(7, 0), tzinfo=dt.timezone.utc)
+        except Exception:
+            continue
+        if not now < start <= now + dt.timedelta(days=days):
+            continue
+        L = LANGS[d["lang"]]
+        w0, w1 = (int(x * 1.8) for x in L.get("words", (85, 110)))
+        changed = 0
+        for c in d.get("chapters", []):
+            sc = c["script"]; sha = longform.check_sha(sc)
+            pc = c.get("gemini_check") or {}
+            if pc.get("ok") and pc.get("sha") == sha:
+                continue
+            e = next((x for x in make.bank.S if x["key"] == c["key"]), None)
+            sources = media.wiki(c.get("wiki") or (e or {}).get("wiki") or [])
+            if not sources:
+                print(f"[verify-long] {p.name} {c['key']}: no source text, left for the day"); continue
+            src = "\n\n".join(f"### {x['title']}\n{x['text']}" for x in sources)
+            try:
+                r = ai.json_call(write.CHECK.format(lang_name=L["name"], w0=w0, w1=w1, source=src[:14000],
+                                                    script="\n".join(sc["sentences"]), **write.CHAPTER,
+                                                    claims="\n".join("- " + x for x in sc.get("claims_en", []))),
+                                 models=ai.CHECK_MODELS, temperature=0.1)
+            except Exception as err:
+                print(f"[verify-long] stopping, Gemini unavailable: {str(err)[:120]}")
+                break
+            if r.get("ok"):
+                c["gemini_check"] = dict(ok=True, problems=[], date=str(now.date()), by="prewrite.verify_long", sha=sha)
+                changed += 1
+                print(f"[verify-long] {p.name} {c['key']}: passed")
+            else:
+                print(f"[verify-long] {p.name} {c['key']}: FAILED, the film's own run checks it again: "
+                      f"{r.get('problems', [])[:2]}")
+        if changed:
+            p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            print(f"[verify-long] {p.name}: {changed} verdict(s) saved")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--plan", action="store_true")
@@ -141,7 +191,10 @@ def main():
             print(f"[prewrite] in stock: { {l: len(k) for l, k in stock().items()} }  "
                   f"to write: {[(t['day'], t['slot'], t['lang'], t['entry']['key']) for t in todo]}")
         return
-    if not verify() or a.verify_only:
+    ok = verify()
+    if ok:
+        verify_long()                 # films first: they are the watch-hours route to the Partner Program
+    if not ok or a.verify_only:
         return
 
     written = 0

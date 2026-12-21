@@ -61,6 +61,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           [ -d katha/prewritten ] && git add -A -f katha/prewritten
           [ -d katha/backup ] && git add -A -f katha/backup   # make.py moves a backup into prewritten on a Gemini-down day
+          [ -d katha/prewritten_long ] && git add -f katha/prewritten_long   # prewrite.verify_long's saved chapter verdicts
           [ -f katha/ledger.json ] && git add katha/ledger.json
           git diff --staged --quiet && exit 0
           git commit -m "katha: prewritten scripts [skip ci]"
