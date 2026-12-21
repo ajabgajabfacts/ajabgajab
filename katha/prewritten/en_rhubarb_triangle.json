@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "Why Yorkshire pickers harvest rhubarb by candlelight 🤯",
+  "hook_text": "Picking rhubarb by candlelight",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "In a pitch-black Yorkshire shed, pickers pull rhubarb by candlelight.",
+   "This is the Rhubarb Triangle, between Wakefield, Morley and Rothwell.",
+   "Each plant first grows two years in a field, storing energy in its roots.",
+   "In November the roots take a frost, then go into heated sheds kept completely dark.",
+   "There the stored carbohydrate turns to glucose, and crimson stalks grow around two feet long.",
+   "Before 1939, the Rhubarb Express carried up to 200 tons a day.",
+   "The candles are there because any strong light stops the growth.",
+   "By March's end the roots are so exhausted they become compost."
+  ],
+  "cta": "Comment below",
+  "description": "Yorkshire forced rhubarb grows in total darkness.\nThe pickers work by candlelight so the stalks keep growing.",
+  "hashtags": [
+   "RhubarbTriangle",
+   "Yorkshire",
+   "ForcedRhubarb",
+   "TrueStory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Rhubarb Triangle forcing shed",
+   "Forced rhubarb Yorkshire",
+   "Rhubarb Triangle Wakefield"
+  ],
+  "claims_en": [
+   "In the Rhubarb Triangle, forced rhubarb is grown in sheds kept in complete darkness.",
+   "Pickers traditionally pull the stalks by candlelight.",
+   "The Rhubarb Triangle is in West Yorkshire, delineated by Wakefield, Morley and Rothwell.",
+   "Plants spend two years in the fields, storing energy in their roots.",
+   "In November the roots are subjected to frost and moved into heated sheds.",
+   "In the sheds the stored carbohydrate is transformed into glucose.",
+   "The stalks measure around 2 feet and are crimson.",
+   "A special express train, the Rhubarb Express, carried rhubarb from Ardsley.",
+   "Up to 200 tons of rhubarb was carried daily at peak production before 1939.",
+   "Any exposure to strong light stops the growth.",
+   "By the end of March the harvest is complete and the exhausted root stock is used for compost."
+  ],
+  "scenes": [
+   "Extreme close-up of a Yorkshire rhubarb picker's face lit only by a single candle flame in deep darkness, eyes intent, breath visible in the cold air.",
+   "Wide view of long low brick forcing sheds among fields in West Yorkshire on a frosty winter morning, pale light.",
+   "A farmer in a flat cap looking over a field of large leafy rhubarb plants in summer, warm sunlight.",
+   "Farmers in work clothes lifting frosted rhubarb roots and carrying them into a long dark shed at dawn, cold blue light.",
+   "Rows of tall crimson rhubarb stalks with pale yellow-green leaves rising from the dark shed floor, faint warm glow.",
+   "A steam train at a small Yorkshire station at night, workers loading wooden crates of rhubarb, lantern light, early 20th century clothing.",
+   "A picker gently pulling a crimson stalk by the light of a candle held low, careful expression, surrounding darkness.",
+   "A tired farmer tipping spent rhubarb roots onto a compost heap in early spring, soft grey light."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-21T19:35+00:00",
+ "for_slot": "2026-12-22 slot 5"
+}
