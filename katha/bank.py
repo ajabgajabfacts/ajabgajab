@@ -743,6 +743,32 @@ add2("uthirakosamangai_emerald", "ta", "wonder", ["Uthirakosamangai"],
      "at Uthirakosamangai a six-foot Nataraja carved from emerald stays covered in sandal paste all year and is "
      "uncovered for devotees only for Arudra; no drums are played in worship there, because even small vibrations "
      "could damage the image")
+# 2026-12-21: the rest of the Chidambaram Nataraja film for Arudra (prewritten_long/ta_2026-12-23.json). Passages
+# ("Title#phrase") keep each fact inside write.py's 14,000-char source window.
+add2("thillai_vyaghrapada", "ta", "myth",
+     ["Nataraja Temple, Chidambaram#The Chidambaram temple legend is contained", "Vyaghrapada",
+      "Patanjali#The name Patanjali is formed"],
+     ["Vyaghrapada", "Patanjali statue", "Chidambaram temple"],
+     "two sages, one given a tiger's feet to pick flowers before the bees and one born half serpent into Anasuya's "
+     "cupped hands, waited in the Thillai mangrove forest to see Shiva dance again; his dance of bliss there is how "
+     "the Chidambaram temple began")
+add2("nataraja_apasmara", "ta", "myth", ["Apasmara", "Nataraja#He is surrounded by a ring of flames"],
+     ["Nataraja bronze", "Apasmara", "Dakshinamurti"],
+     "the dwarf under Nataraja's right foot is ignorance and ego, and Shiva never kills him: souls need that "
+     "forgetting to live each new life, so he is held down forever by the dance while the raised left foot "
+     "points to release")
+add2("nataraja_symbols", "ta", "myth",
+     ["Nataraja Temple, Chidambaram#The temple sanctum contains a silver sculpture", "Nataraja#His legs are bent",
+      "Nataraja#In 2004, a 2 meter statue"],
+     ["Nataraja bronze", "CERN Shiva statue", "Nataraja Chidambaram"],
+     "a two-metre dancing Shiva stands at CERN in Geneva; every part of the Nataraja form, the drum, the fire, the "
+     "hand that says do not fear, the arm hiding the heart, the ring of flames, carries a meaning")
+add2("arudra_darshan", "ta", "folk",
+     ["Nataraja Temple, Chidambaram#A whole year for men is said to be", "Thiruvathira"],
+     ["Arudra Darshan Chidambaram", "Chidambaram temple car", "Thiruvathirai kali"],
+     "a whole year of ours is one day of the gods, so Margazhi Thiruvathirai is their first puja; at Chidambaram "
+     "Nataraja is bathed from 3 AM, rides the chariot and dances back into the golden hall, and homes make "
+     "Thiruvathirai kali")
 # Mandala Pooja, the season's peak (26-27 Dec): held back for it.
 add2("aravana_name", "all", "food", ["Sabarimala Temple#The prasadam at Sabarimala"],
      ["Sabarimala Aravana", "Sabarimala temple", "Sabarimala prasadam"],

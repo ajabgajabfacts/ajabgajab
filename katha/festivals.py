@@ -85,7 +85,7 @@ EVENTS = [
                "andal_ramanuja_pots", "srivilliputhur_tower", "margazhi_gita"]}),
     # Arudra Darshan: Margazhi Thiruvathirai, 24 Dec 2026 (Thiruvathirai star from 04:53 that day; Chidambaram).
     ("Arudra Darshan", D(2026, 12, 23), D(2026, 12, 24), {
-        "ta": ["uthirakosamangai_emerald", "chidambaram_dance_contest", "chidambara_rahasyam"],
+        "ta": ["uthirakosamangai_emerald", "arudra_darshan", "chidambaram_dance_contest", "chidambara_rahasyam"],
         "te": ["chidambaram_dance_contest"]}),
     # ayyappa_swami_vow moved into the season (competitor scan 12-01: ta "why Ayyappa devotees wear black" 163k in
     # 48 h), so Mandala Pooja day tells the irumudi and the ghee poured on the idol instead.

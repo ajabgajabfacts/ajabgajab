@@ -33,7 +33,7 @@ LONG_DAYS = {6: "ta"}   # Tamil only from 2026-12-20 (festivals.TAMIL_ONLY); Wed
 # was never dispatched that day, so it was re-dated and run on 10-31.
 # 2026-12-21: the hand-made Tamil Sabarimala film (prewritten_long/ta_2026-12-21.json, one-off cron in katha_long.yml).
 # Listing it here also makes make.captions_fit leave that day's Ajab upload quota to the film.
-EXTRA = [("2026-10-31", "te"), ("2026-12-21", "ta"), ("2027-01-15", "ta")]
+EXTRA = [("2026-10-31", "te"), ("2026-12-21", "ta"), ("2026-12-22", "ta"), ("2026-12-23", "ta"), ("2027-01-15", "ta")]
 CHAPTERS = 7
 # A hand-made film (2026-12-21: the 14-chapter Tamil Sabarimala yatra) may run longer than the routine's 7.
 MAX_CHAPTERS = 16

@@ -98,26 +98,28 @@ def budget(now=None):
 
 
 PROMO_N = 10                 # top season Shorts that get one comment linking the new film
-# Film collection -> the seasons whose Shorts' viewers it is for. A Murugan film's link on an Ayyappa Short would read
-# as that Short's "full story" (2026-12-21).
-PROMO_EVENTS = {"sabarimala": ("Ayyappa Mandala season", "Devotee miracles", "Mandala Pooja", "Makaravilakku"),
-                "murugan": ("Thai month: Murugan", "Thaipusam")}
 
 
 def promo(yt, units, done, dry=False):
-    """Once per new Tamil film (films.FILM_FROM on): one comment linking it on the season's PROMO_N most-viewed public
-    Tamil Shorts, the viewers most likely to watch a long-form on the same story. 50 units a comment, from the same
+    """Once per Tamil film (films.FILM_FROM on, last FILM_DAYS): one comment linking it on the PROMO_N most-viewed public
+    Tamil Shorts whose story it tells (films.topic_keys: a Murugan film's link on an Ayyappa Short would read as that
+    Short's "full story"), the viewers most likely to watch a long-form on the same story. Every recent film, oldest
+    first, so a second film in a week does not cut the first one's promo short. 50 units a comment, from the same
     spare quota as the cleanup, first. Returns the units left."""
-    import festivals, films
-    film = films.latest_film("ta")
-    if not film:
-        return units
+    import films
+    for film in films.recent_films("ta"):
+        units = promo_one(yt, units, done, film, dry)
+        if units < 52:
+            break
+    return units
+
+
+def promo_one(yt, units, done, film, dry=False):
+    import films
     done_ids = done.setdefault("promo", {}).setdefault(film["video_id"], [])
     if len(done_ids) >= PROMO_N:
         return units
-    events = PROMO_EVENTS.get(film.get("collection"), ())
-    season = {k for name, *_rest, langs in festivals.EVENTS if name in events for k in langs.get("ta", [])}
-    season |= set(film.get("keys") or [])
+    season = films.topic_keys(film, "ta")
     # A Short from the film's day on already links it in its description and first comment (make.py).
     led = [r for r in _load(LEDGER, []) if r.get("lang") == "ta" and r.get("video_id") and r.get("key") in season
            and r.get("date", "") < film.get("date", "")]

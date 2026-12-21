@@ -1,0 +1,612 @@
+{
+ "lang": "ta",
+ "date": "2026-12-22",
+ "collection": "margazhi",
+ "by": "claude",
+ "written": "2026-12-21: Andal's life in eight chapters for Margazhi (Tamil Andal long-forms drew 20k views in 1 day and 81k in 7 days this month; our own Tiruppavai Short 6.7k in 3 days)",
+ "chapters": [
+  {
+   "key": "periyalvar_pallandu",
+   "kind": "saint",
+   "wiki": [
+    "Periyalvar"
+   ],
+   "script": {
+    "title": "கடவுளுக்கே பல்லாண்டு பாடிய பெரியாழ்வார், ஆண்டாளின் அப்பா கதை 🙏",
+    "hook_text": "பல்லாண்டு",
+    "kicker": "ஆண்டாள் கதை",
+    "sentences": [
+     "எல்லாரும் கடவுள்கிட்ட ஆயுள் கேப்பாங்க, ஒருத்தர் மட்டும் கடவுளுக்கே நீண்ட ஆயுள் வேண்டிப் பாடினார்.",
+     "அவர் பேரு விஷ்ணுசித்தர், ஸ்ரீவில்லிபுத்தூர் பெருமாளுக்குத் தினமும் பூமாலை கட்டுறதுதான் அவர் வேலை.",
+     "அப்போ பாண்டிய மன்னன், மோட்சத்துக்கு வழி எதுன்னு அறிஞர்களுக்குள்ள ஒரு போட்டி வச்சான்.",
+     "பரிசு, ஒரு பெரிய தூண்ல கட்டித் தொங்கவிட்ட ஒரு லட்சம் பொற்காசு மூட்டை.",
+     "கடவுள் ஏத்துக்கிற பதில் வந்தா மட்டும், மூட்டை தானா விழும்னு நம்பிக்கை.",
+     "எத்தனையோ அறிஞர்கள் பேசியும், மூட்டை அசையவே இல்ல.",
+     "படிப்பில்லன்னு தயங்கின விஷ்ணுசித்தரை, திருமாலே போட்டிக்கு அனுப்பினதா கதை சொல்லுது.",
+     "திருமால்தான் எல்லாருக்கும் இறுதிப் புகலிடம்னு அவர் வாதாடினதும், மூட்டை அவர் காலடியில விழுந்துச்சாம்.",
+     "மன்னன் அவரை யானை மேல ஏத்தி, மதுரை வீதிகள்ல ஊர்வலமா அழைச்சுட்டுப் போனான்.",
+     "அப்போ மதுரை வானம் முழுக்க திருமால் காட்சி கொடுத்ததா ஐதீகம்.",
+     "ஒரு அப்பா மாதிரி பாசத்தோட, யானை மேல இருந்தே கடவுளை வாழ்த்திப் பல்லாண்டு பாடினார்.",
+     "அந்தப் பாட்டு இன்னிக்கும் வைணவ வழிபாட்டுல முக்கியமான பிரார்த்தனை, அவருக்கு பெரியாழ்வார்ங்கிற பேர் கிடைச்சுது.",
+     "கிடைச்ச பொற்காசு எல்லாத்தையும் தானம் பண்ணிட்டு, மறுபடியும் தோட்ட வேலைக்கே திரும்பினார்.",
+     "ஆனா கடவுள் அவருக்குத் தர நினைச்ச உண்மையான பரிசு, அவரோட துளசித் தோட்டத்துலதான் காத்திருந்துச்சாம்."
+    ],
+    "scenes": [
+     "An elderly Tamil Vaishnava saint with a white namam mark on his forehead raising both hands in blessing towards a glowing divine figure in the sky, golden dawn light",
+     "The same elderly saint in a white dhoti weaving a long garland of tulasi and jasmine in a temple flower garden, a tall South Indian temple tower behind",
+     "An ancient Pandya king on a carved throne in a Madurai court, scholars in white seated on the floor debating, oil lamps",
+     "A heavy silk bag of gold coins tied high on a carved stone pillar in a royal hall, scholars looking up at it",
+     "Learned scholars speaking one after another in a royal court while the bag of gold on the pillar hangs still, the king frowning",
+     "A royal court at dusk, the bag of gold still hanging untouched on the pillar, tired scholars sitting in silence",
+     "Lord Vishnu with blue skin appearing in a soft glow before a humble gardener saint among tulasi plants, the saint bowing in surprise",
+     "A bag of gold falling from a stone pillar at the feet of a humble saint in a royal court, astonished scholars and a smiling king",
+     "The saint seated on a decorated royal elephant in a grand procession through the streets of ancient Madurai, crowds and banners",
+     "Lord Vishnu appearing across the sky above the ancient city of Madurai on his eagle Garuda, golden clouds, a crowd looking up",
+     "The saint on the elephant singing up to the divine vision with fatherly tenderness, hands raised as if to shield it, warm light",
+     "Priests chanting before a Vishnu shrine in a South Indian temple at dawn, oil lamps and flowers, a palm-leaf hymn book",
+     "The saint giving gold coins to poor villagers at a temple gate, then walking back towards his flower garden",
+     "A tulasi plant in a temple garden glowing softly at dawn, a faint golden light around its roots"
+    ],
+    "visuals": [
+     "Srivilliputhur Andal Temple",
+     "Periyalvar",
+     "Madurai temple elephant"
+    ],
+    "claims_en": [
+     "Periyalvar's original name was Vishnuchittar; he made garlands of flowers for the deity of the Vadapadrasayi temple in Srivilliputhur.",
+     "The Pandyan king held a competition between scholars to find out the path to liberation.",
+     "The prize was 1,00,000 gold coins tied to a large pillar, which would fall if God was convinced about the answer.",
+     "All tried, but the bag did not fall down.",
+     "According to tradition, Vishnu told Vishnuchitta to go, and he declined at first, stating that he had no education.",
+     "He put forward the points that Vishnu is the ultimate destiny to all, and the bag fell at his feet.",
+     "The king placed him on an elephant and took him in procession around the streets of Madurai.",
+     "Vishnu gave his appearance to all the sky of Madurai (tradition).",
+     "He wrote the Tirupallandu on the elephant; because he blessed Vishnu out of deep parental affection, as though he were an elder protecting the deity, he earned the title Periyalvar.",
+     "Pallandu (long live for many years) is a very important prayer in Srivaishnava liturgy today.",
+     "He gave away all the money to charity and started to do his job again.",
+     "In the tradition, Vishnu decided to give himself to his devotee, and Vishnuchitta then found a baby while watering the tulasi plants."
+    ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-21",
+    "by": "prewrite.verify_long",
+    "sha": "64201812dbcc2cc7"
+   }
+  },
+  {
+   "key": "andal",
+   "kind": "saint",
+   "wiki": [
+    "Andal#Andal (Tamil",
+    "Periyalvar#The king was very happy",
+    "Srivilliputhur Andal Temple#The temple has two divisions"
+   ],
+   "script": {
+    "title": "துளசிச் செடிக்கு அடியில் கிடைத்த குழந்தை, ஆண்டாள் பிறந்த கதை 🙏",
+    "hook_text": "கோதை",
+    "kicker": "ஆண்டாள் கதை",
+    "sentences": [
+     "ஸ்ரீவில்லிபுத்தூர் கோயில் தோட்டத்துல, ஒரு துளசிச் செடிக்கு அடியில, ஒரு பெண் குழந்தை அழுதுகிட்டு இருந்துச்சு.",
+     "அதைக் கண்டெடுத்தது, அங்க துளசிக்குத் தண்ணீர் ஊத்திக்கிட்டு இருந்த பெரியாழ்வார்.",
+     "குழந்தை இல்லாத அவர், ஒரு குழந்தை வேணும்னு திருமால்கிட்ட வேண்டிக்கிட்டு இருந்தவர்னு மரபு சொல்லுது.",
+     "ஊர் முழுக்க விசாரிச்சும், அது தங்க குழந்தைன்னு யாருமே சொல்லல.",
+     "அவளைத் தோள்ல தூக்கினப்போ, சொந்த மகள் மாதிரி ஒரு அளவில்லாத சந்தோஷம் அவருக்கு வந்துச்சாம்.",
+     "அவளுக்கு அவர் வச்ச பேரு கோதை.",
+     "வைணவ நம்பிக்கைப்படி, அந்தக் குழந்தை பூமாதேவியோட அவதாரம்.",
+     "பெரியாழ்வார், குழந்தைக் கண்ணனைப் பத்தி ஒரு அம்மா மாதிரி உருகி உருகிப் பாடுவார்.",
+     "அந்த அன்பான, பக்தியான சூழல்ல வளர்ந்த கோதை, கண்ணன் மேல ஆழ்ந்த பக்தியோட வளர்ந்தாள்.",
+     "அழகான இளம்பெண்ணா வளர வளர, அந்த பக்தி ஒரு உறுதியான முடிவா மாறுச்சு.",
+     "கல்யாணம்னு ஒண்ணு நடந்தா, அது திருமாலோட மட்டும்தான்னு அவள் தீர்மானிச்சாள்.",
+     "அவள் பிறந்த நாளான ஆடிப்பூரம்தான், இன்னிக்கும் ஸ்ரீவில்லிபுத்தூர் கோயிலோட மிக முக்கியமான திருவிழா.",
+     "அவள் பிறந்ததா நம்பப்படுற அந்தத் தோட்டம், இப்பவும் கோயிலோட கருங்கல் மதில் சுவருக்குள்ளதான் இருக்கு.",
+     "ஒரு தோட்டக்காரர் கண்டெடுத்த அந்தக் கோதைக்குத்தான், பின்னாடி ஆண்டாள், அதாவது ஆள்பவள்ங்கிற பேர் வந்துச்சு."
+    ],
+    "scenes": [
+     "A newborn baby girl lying under a tulasi plant in a temple garden at dawn, soft golden light, flowers around",
+     "An elderly Tamil saint with a white namam mark watering tulasi plants from a brass pot, turning in surprise towards a crying baby",
+     "The elderly saint praying with folded hands before a Vishnu shrine with a longing expression, oil lamps",
+     "The saint carrying a baby and asking villagers at their doorways in an old Tamil temple town street, villagers shaking their heads",
+     "The elderly saint lifting the baby girl onto his shoulder with tears of joy, tulasi garden, morning sunlight",
+     "The saint holding the baby girl before a temple lamp as if naming her, gentle smile",
+     "The earth goddess Bhudevi in a green sari rising softly from the earth in a golden glow, lotus and tulasi around her",
+     "The elderly saint singing to a small idol of baby Krishna like a loving mother, a little girl listening beside him",
+     "A little Tamil girl with her hair in a small side knot with jasmine praying before a small idol of baby Krishna, oil lamp",
+     "A young Tamil girl gazing at a temple tower at sunset with devotion, flowers in her hands",
+     "Andal as a young woman in a temple courtyard, hands folded towards the inner shrine, calm determined face",
+     "A grand temple chariot festival in a Tamil town, crowds pulling a decorated wooden chariot, festive colours",
+     "A walled temple garden with tulasi plants inside an old granite temple wall, a tall gopuram behind",
+     "Andal standing radiant in a temple garden at dawn, a soft halo, tulasi plants around her"
+    ],
+    "visuals": [
+     "Srivilliputhur Andal Temple gopuram",
+     "Andal",
+     "Tulsi plant temple"
+    ],
+    "claims_en": [
+     "Periyalvar found a girl under a tulasi plant in the garden inside Srivilliputhur Andal Temple; according to the Periyalvar article, he found a baby crying while offering water to the tulasi plants.",
+     "Childless, he prayed to Vishnu for a child (literary and religious tradition).",
+     "He enquired with everyone, but all said it was not their daughter.",
+     "He took her on his shoulder, felt a very unusual happiness and felt her to be his own daughter.",
+     "He named her Kodhai (Kotai).",
+     "She is considered an avatar of the earth goddess Bhumi; Sri Vaishnavism regards her as an incarnation of Bhudevi.",
+     "Periyalvar sang of the child Krishna with maternal love, like Yashoda's motherly love.",
+     "Kotai was brought up in an atmosphere of love and devotion and grew up as a devotee of Krishna.",
+     "As she grew into a beautiful maiden, her fervor grew until she decided to marry only Vishnu himself.",
+     "The Aadipooram festival, the birthday of Andal, celebrated in the Tamil month of Adi, is the most prominent festival of the Srivilliputhur temple.",
+     "A granite wall surrounds the temple, enclosing the garden where Andal is believed to have been born.",
+     "The name Andal literally means 'she who rules'."
+    ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-21",
+    "by": "prewrite.verify_long",
+    "sha": "a8457e8c2c0cf301"
+   }
+  },
+  {
+   "key": "andal_garland",
+   "kind": "myth",
+   "wiki": [
+    "Andal#Kotai is believed to have worn",
+    "Srivilliputhur Andal Temple#The temple is associated with the life",
+    "Nachiyar Tirumoli#Andal whilst admiring herself"
+   ],
+   "script": {
+    "title": "கடவுளுக்கான மாலையை முதலில் அணிந்த ஆண்டாள், சூடிக் கொடுத்த சுடர்க்கொடி 🙏",
+    "hook_text": "சூடிக் கொடுத்தவள்",
+    "kicker": "ஆண்டாள் கதை",
+    "sentences": [
+     "கடவுளுக்குச் சாத்த வேண்டிய பூமாலையை, முதல்ல தானே அணிஞ்சு பார்த்தாள் ஒரு இளம்பெண்.",
+     "மரபுப்படி அவள்தான் கோதை, அவள் அணிஞ்சது அப்பா பெரியாழ்வார் பெருமாளுக்காகக் கட்டின மாலை.",
+     "அந்த மாலையோட தன்னைத் தானே பார்த்து ரசிப்பாளாம் கோதை.",
+     "இதைக் கண்டுபிடிச்ச பெரியாழ்வார், ரொம்பவே மனம் வருந்தி மகளைக் கண்டிச்சார்.",
+     "அந்த வழக்கத்தையே நிறுத்திட்டு, புதுசா ஒரு மாலையைக் கட்டிப் பெருமாளுக்குச் சாத்தினார்.",
+     "ஆனா அன்னைக்கு ராத்திரி, திருமால் அவர் கனவுல வந்ததா கதை சொல்லுது.",
+     "கோதை அணிஞ்ச மாலை மட்டும்தான் எனக்கு வேணும்னு கேட்டாராம்.",
+     "புது மாலையைச் சாத்தினப்போ, அது சிலையில இருந்து கீழே விழுந்துடுச்சுன்னும் சொல்லுது அந்தக் கதை.",
+     "அன்னையில இருந்து அவளுக்குச் சூடிக் கொடுத்த சுடர்க்கொடின்னு பேர், அதாவது தான் அணிஞ்ச மாலையைக் கடவுளுக்குக் கொடுத்தவள்.",
+     "கோதைக்கு ஆண்டாள்ங்கிற பேர் நிலைச்சதும் அப்போதான்.",
+     "இன்னிக்கும் ஸ்ரீவில்லிபுத்தூர்ல, ஆண்டாள் அணிஞ்ச மாலையைத்தான் தினமும் பெருமாளுக்குச் சாத்துறாங்க.",
+     "புரட்டாசி மாசம் கருட சேவை அன்னைக்கு, ஆண்டாள் அணிஞ்ச மாலை திருப்பதி ஏழுமலையானுக்கே போகுது.",
+     "சித்ரா பௌர்ணமி அன்னைக்கு கள்ளழகர் வைகை ஆத்துல இறங்கும்போது, அவர் அணிஞ்சிருக்கிறதும் ஆண்டாள் அணிஞ்ச மாலைதான்.",
+     "ஒரு இளம்பெண் ஆசையா அணிஞ்சு பார்த்த மாலை, இன்னிக்கு ஏழுமலையானோட தோள்லயும் அழகரோட தோள்லயும் ஏறுது."
+    ],
+    "scenes": [
+     "Andal secretly wearing a large fresh flower garland meant for the temple deity, a shy smile, temple garden at dawn",
+     "An elderly Tamil saint weaving a long garland of jasmine and tulasi on a mat, a young woman watching from a doorway",
+     "Andal admiring her reflection in a polished bronze mirror while wearing a long flower garland, soft lamp light",
+     "The elderly saint finding a long garland in a young woman's hands, sad and shocked, the girl lowering her eyes",
+     "The saint placing a fresh new garland on a reclining Vishnu idol in a dark lamp-lit temple sanctum",
+     "The elderly saint asleep on a mat at night, a soft divine blue glow filling the room",
+     "Lord Vishnu appearing in a dream, holding out his hand for a garland, gentle smile, starry glow",
+     "A fresh garland slipping and falling from a temple idol in a lamp-lit sanctum",
+     "Andal offering the garland she wore to the deity with folded hands, golden light",
+     "Andal with a radiant face in a temple, devotees bowing, a garland around her neck",
+     "Priests placing a garland on the deity in the Srivilliputhur temple at dawn, oil lamps",
+     "Lord Venkateswara on a golden Garuda vehicle in a night procession at Tirumala, a huge garland on him, crowds",
+     "Lord Kallazhagar on a golden horse entering the Vaigai river at Madurai at dawn, a vast crowd, a flower garland",
+     "A long flower garland glowing softly between two distant temple towers at dawn"
+    ],
+    "visuals": [
+     "Andal garland",
+     "Srivilliputhur Andal",
+     "Kallazhagar Vaigai"
+    ],
+    "claims_en": [
+     "Kotai is believed to have worn a garland before dedicating it to the presiding god of the temple.",
+     "Andal admired herself wearing the garland which was meant for Vishnu.",
+     "Upon finding this out, Periyalvar was highly upset, reproached her and stopped the practice.",
+     "Vishnu appeared in his dream and asked him to dedicate only the garland worn by Andal to him.",
+     "When the new garland was put on Vishnu's idol, it fell down (tradition).",
+     "She was referred to as Chudikodutha Sudarkodi, the woman who wore and gave her garland to Vishnu, and was thus named Andal.",
+     "Vishnu asked that the garland worn by Andal be dedicated to him daily, a practice followed in modern times.",
+     "Andal's garland is sent to the Venkateswara Temple, Tirumala, for Garudotsavam in the Tamil month of Purattasi.",
+     "On Chitra Pournami, Lord Kallazhagar enters the river Vaigai with the garland worn by Goddess Andal."
+    ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-21",
+    "by": "prewrite.verify_long",
+    "sha": "31e2635780859718"
+   }
+  },
+  {
+   "key": "tirumala_tiruppavai",
+   "kind": "wonder",
+   "wiki": [
+    "Tiruppavai",
+    "Venkateswara Temple, Tirumala#During Dhanurmasam",
+    "Venkateswara Temple, Tirumala#Venkateswara Suprabhatam is the first"
+   ],
+   "script": {
+    "title": "ஆண்டாளுக்காக திருப்பதியில் சுப்ரபாதம் நிற்பது ஏன்? திருப்பாவையின் கதை 🙏",
+    "hook_text": "திருப்பாவை",
+    "kicker": "ஆண்டாள் கதை",
+    "sentences": [
+     "தினமும் அதிகாலையில, திருப்பதி ஏழுமலையானை சுப்ரபாதம் பாடித்தான் எழுப்புவாங்க.",
+     "ஆனா மார்கழி மாசம் வந்துட்டா, அந்த சுப்ரபாதம் ஒலிக்காது.",
+     "அதுக்குப் பதிலா ஒலிக்கிறது, ஒரு தமிழ்ப் பெண் எழுதின திருப்பாவை.",
+     "எழுதினது, பன்னிரண்டு ஆழ்வார்கள்ல ஒருத்தரான ஆண்டாள்.",
+     "திருப்பாவையில முப்பது பாசுரங்கள், மார்கழியோட ஒவ்வொரு நாளுக்கும் ஒரு பாசுரம்.",
+     "அதுல ஆண்டாள், தன்னை ஒரு ஆயர் குலப் பெண்ணா பாவிச்சுப் பாடுறாள்.",
+     "விடியறதுக்கு முன்னாடி வீடு வீடா போய்த் தோழிகளை எழுப்பி, குளத்துல நீராடக் கூட்டிட்டுப் போறாள்.",
+     "கடைசியில கோயிலுக்குப் போய், கடவுளை மெதுவா எழுப்ப ஒரு சுப்ரபாதமே பாடணும்னு ஆசைப்படுறாள் ஆண்டாள்.",
+     "திருப்பதியோட வெங்கடேச சுப்ரபாதம், பதிமூணாம் நூற்றாண்டுல இயற்றப்பட்ட எழுபது ஸ்லோகங்கள்.",
+     "அந்த எழுபது ஸ்லோகங்களும், மார்கழி முழுக்க ஒரு தமிழ்ப் பெண்ணோட முப்பது பாசுரங்களுக்கு வழிவிட்டு நிக்குது.",
+     "திருப்பாவையை, வேதம் அனைத்துக்கும் வித்தாகும், அதாவது எல்லா வேதங்களுக்கும் விதைன்னு போற்றுறாங்க.",
+     "தாய்லாந்துல 1935 வரைக்கும் நடந்த ஒரு ராட்சத ஊஞ்சல் விழாவுக்குப் பேரே த்ரியம்பாவை த்ரிபாவை.",
+     "அந்தப் பேர் வந்தது, திருவெம்பாவை, திருப்பாவைங்கிற ரெண்டு தமிழ்ப் பாடல்களோட பேர்ல இருந்து.",
+     "ஸ்ரீவில்லிபுத்தூர் பெண்ணோட முப்பது பாட்டு, இன்னிக்கு மார்கழி விடியல்ல ஏழுமலையானையே எழுப்புது."
+    ],
+    "scenes": [
+     "The Tirumala temple at dawn among misty hills, priests at a golden sanctum door, oil lamps",
+     "A quiet temple corridor at dawn in winter mist, a closed golden door, an empty singing space",
+     "Andal singing with eyes closed in a temple courtyard at dawn, a palm-leaf manuscript in her hands",
+     "Twelve Tamil saint statues in a row in a temple hall, one young woman among them, oil lamps",
+     "Thirty glowing palm-leaf manuscripts laid out like a calendar in a temple, soft light",
+     "Andal imagining herself as a cowherd girl in a pastoral village with cows and butter pots, morning mist",
+     "Young cowherd girls waking each other at their doorways before dawn and walking to a pond with lamps",
+     "Andal and her friends at a temple door at dawn singing softly to wake the deity, smiling guards",
+     "Old priests chanting Sanskrit verses at dawn before a golden temple door, palm-leaf books",
+     "A golden temple door opening at dawn to Tamil singing, soft rays of light pouring out",
+     "A palm-leaf manuscript glowing like a seed of light in an ancient temple",
+     "The Giant Swing, a tall red wooden arch in old Bangkok, a royal ceremony with Brahmin priests, vintage colours",
+     "Palm-leaf manuscripts of two Tamil hymns side by side under a lamp, Tamil script",
+     "The Tirumala hills at Margazhi dawn, golden light over the temple tower, mist and lamps"
+    ],
+    "visuals": [
+     "Tirumala Venkateswara Temple",
+     "Tiruppavai",
+     "Giant Swing Bangkok"
+    ],
+    "claims_en": [
+     "At Tirumala the deity is awakened every morning with the recitation of the Suprabhatam.",
+     "During Dhanurmasam, also known as Margazhi, the Suprabhatam is replaced with the Tiruppavai written by Andal, one of the twelve Alvars.",
+     "The Tiruppavai has thirty stanzas (pasurams); each pasuram is covered for each day.",
+     "Andal assumes the guise of a cowherd girl in these 30 verses.",
+     "She visits each household and awakens her friends to join her for a bath in a nearby pond.",
+     "She visits the temple and desires to render a suprabhatham gently to wake up the deity.",
+     "The Venkateswara Suprabhatam was composed in the 13th century and consists of 70 slokas.",
+     "The Tiruppavai is said to be 'Vedam Anaithukkum Vithagum', the seed of the Vedas.",
+     "In Thailand, an annual Giant Swing ceremony known as Triyampavai-Tripavai was held until 1935; its name derives from two Tamil chants, Thiruvempavai and Tiruppavai."
+    ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-21",
+    "by": "prewrite.verify_long",
+    "sha": "afa9c15f9b5eafd4"
+   }
+  },
+  {
+   "key": "andal_cloud_messenger",
+   "kind": "art",
+   "wiki": [
+    "Nachiyar Tirumoli"
+   ],
+   "script": {
+    "title": "மேகத்தைத் தூது அனுப்பிய ஆண்டாள், நாச்சியார் திருமொழியின் கதை 🙏",
+    "hook_text": "மேகத் தூது",
+    "kicker": "ஆண்டாள் கதை",
+    "sentences": [
+     "ஸ்ரீவில்லிபுத்தூர் மேகங்களைக் கூப்பிட்டு, திருப்பதியில இருக்கிற திருமாலுக்குத் தூது அனுப்பினாள் ஒரு பெண்.",
+     "அந்தப் பாசுரங்கள் இருப்பது, ஆண்டாள் பாடின நாச்சியார் திருமொழியில.",
+     "மொத்தம் 143 பாசுரங்கள், பதினாலு பகுதிகளா பிரிச்சிருக்காங்க.",
+     "முதல் பகுதியில, திருமாலையே கணவனா தரணும்னு காமதேவன்கிட்ட வேண்டுறாள்.",
+     "திருமாலைத் தவிர வேற யாரோடயாவது கல்யாணம்னா, உயிரையே விட்டுடுவேன்னும் சொல்றாள்.",
+     "அடுத்த பகுதியில, வைப்பாறு ஆத்தங்கரையில தான் கட்டின மணல் வீட்டை உடைச்சிடாதேன்னு கெஞ்சுறாள்.",
+     "இன்னொரு பகுதியில, ஒரு குயிலைக் கூப்பிட்டு, திருமாலைப் பாடி வரவழைக்கச் சொல்றாள்.",
+     "எட்டாவது பகுதியிலதான், மேகங்களைத் திருப்பதிக்குத் தூது அனுப்புறாள்.",
+     "இதுல ரொம்பப் பிரபலமானது, வாரணம் ஆயிரம்.",
+     "அதுல ஆண்டாள், திருமாலோட தனக்கு நடக்கிற கல்யாணத்தை ஒரு கனவா விவரிக்கிறாள்.",
+     "சடங்கு சடங்கா, அந்தக் கல்யாணம் அவள் கனவுல நடக்குது.",
+     "கடைசிப் பகுதியில, அவள் ஆசைப்பட்ட மாதிரியே திருமாலைக் கல்யாணம் பண்றதோட அந்த நூல் முடியுது.",
+     "இந்த 143 பாசுரங்களும், நாலாயிர திவ்ய பிரபந்தத்தோட ஒரு பகுதி.",
+     "மார்கழி மாசத்துல, திருப்பாவையோட சேர்ந்து இந்தப் பாசுரங்களும் வீடுகள்லயும் கோயில்கள்லயும் ஒலிக்குது.",
+     "மணல் வீடு, குயில், மேகம்னு ஒரு பெண்ணோட காதல் தூதுகள், ஆயிரம் வருஷத்துக்கும் மேல இன்னும் பாடப்படுது."
+    ],
+    "scenes": [
+     "Andal standing on a temple terrace calling to dark rain clouds, the wind lifting her sari, blue hills far away",
+     "Andal writing verses on palm leaves by a window, rain clouds outside",
+     "A stack of palm-leaf manuscripts tied with thread under a temple lamp",
+     "Andal praying before an image of Kamadeva with a sugarcane bow, a devoted pleading face",
+     "Andal with tears in her eyes holding a lamp before a Vishnu shrine, determined face",
+     "Andal building a sand castle on a river bank, a playful young Krishna nearby smiling",
+     "Andal speaking to a cuckoo on a mango tree branch at dawn",
+     "Dark monsoon clouds drifting from a temple town towards distant blue hills",
+     "A grand dream wedding procession with a thousand elephants and lamps, golden light",
+     "Andal dreaming peacefully, a golden dream of a divine wedding around her",
+     "A traditional Tamil wedding ritual in a golden dream, a bride and blue-skinned Vishnu walking around a sacred fire",
+     "Andal as a bride beside Lord Vishnu, golden light, flowers falling",
+     "A huge collection of palm-leaf manuscripts in a temple library, soft light",
+     "Women singing devotional verses in a Tamil home at dawn, a kolam at the doorway",
+     "A sand castle by a river at dawn with a cuckoo and clouds above it, soft golden light"
+    ],
+    "visuals": [
+     "Andal",
+     "Srivilliputhur",
+     "Tamil palm leaf manuscript"
+    ],
+    "claims_en": [
+     "In the eighth tirumoli (Vinneela Melappu), Andal tells the clouds in Srivilliputhur to go as her messenger to Vishnu in Tirupati.",
+     "Nachiyar Tirumoli is a work by Andal: 143 verses in fourteen decads.",
+     "The first decad prays to Kamadeva to get Vishnu as her husband; she will die if married to anyone other than Vishnu.",
+     "The second decad is her prayer to Vishnu not to destroy the sand castle she built on the Vaippar river.",
+     "In Kuyil Pattu (fifth decad) she tells a cuckoo to sing in praise of Vishnu and call him.",
+     "Vaaranam Aayiram is very well-known; it narrates her dream of marrying Vishnu according to the rituals.",
+     "In the fourteenth tirumoli she marries Vishnu.",
+     "The verses are part of the 4,000 hymns of the Naalayira Divya Prabandham.",
+     "The verses of the Tiruppavai and Nachiyar Tirumoli are sung in households and temples during Margali."
+    ]
+   }
+  },
+  {
+   "key": "andal_bride_srirangam",
+   "kind": "myth",
+   "wiki": [
+    "Andal#Kotai is believed to have worn",
+    "Srivilliputhur Andal Temple#It is also believed that Ranganatha",
+    "Andal#Thousands of people from the state"
+   ],
+   "script": {
+    "title": "பல்லக்கில் ஸ்ரீரங்கம் போன ஆண்டாள், கடவுளையே மணந்த கதை 🙏",
+    "hook_text": "ரங்கமன்னார்",
+    "kicker": "ஆண்டாள் கதை",
+    "sentences": [
+     "ஒரு இளம்பெண், ஸ்ரீவில்லிபுத்தூர்ல இருந்து பல்லக்குல ஏறி ஸ்ரீரங்கத்துக்குக் கல்யாணத்துக்குப் போனாள்.",
+     "அவள் மாப்பிள்ளை, ஸ்ரீரங்கத்துல ஆதிசேஷன் மேல பள்ளிகொண்டிருக்கிற ரங்கநாதர்.",
+     "காலம் போகப் போக, திருமாலைத்தான் கல்யாணம் பண்ணுவேன்ங்கிற ஆண்டாளோட உறுதி இன்னும் கூடுச்சு.",
+     "எப்பவும் அவள் நினைப்புல இருந்தது, ஸ்ரீரங்கத்து ரங்கநாதரைக் கல்யாணம் பண்றது மட்டும்தான்.",
+     "மரபுப்படி, பெரியாழ்வாரே மகளை ஸ்ரீரங்கம் கோயிலுக்குக் கூட்டிட்டுப் போனார்.",
+     "அங்கே ஆண்டாள், ரங்கநாதருக்கு மணப்பெண்ணா அவரோட ஒண்ணு சேர்ந்தாள்னு ஐதீகம்.",
+     "அந்தக் கல்யாணத்துக்குப் பிறகு, அவள் அந்தத் திருவுருவத்தோடவே கலந்துட்டதா நம்பப்படுது.",
+     "ராஜா மாதிரி வந்து அவளைக் கல்யாணம் பண்ணதால, ஸ்ரீவில்லிபுத்தூர் பெருமாளுக்கு ரங்கமன்னார்னு பேர்.",
+     "அந்தக் கோயில்லயே ரெண்டு பகுதி, ஒண்ணு ஆண்டாளுக்கு, இன்னொண்ணு வடபத்ரசாயி பெருமாளுக்கு.",
+     "ஆண்டாளோட கல்யாண நாளைப் பங்குனி உத்திரமா கொண்டாடுறாங்க.",
+     "ஒவ்வொரு வருஷமும், ஆண்டாள் கல்யாணத் திருவிழாவுக்கு, திருப்பதி ஏழுமலையானோட மாலை ஸ்ரீவில்லிபுத்தூருக்கு வருது.",
+     "ஆண்டாள் அணிஞ்ச மாலை கருட சேவைக்குத் திருப்பதிக்குப் போகுது, திருப்பதி மாலை ஆண்டாளுக்கு வருது.",
+     "ஆடிப்பூரத் திருவிழாவுல, ரங்கமன்னாரும் ஆண்டாளும் அலங்காரப் பல்லக்குல தேருக்கு எழுந்தருள்றாங்க.",
+     "தன் கல்யாணத்தைக் கனவு கண்டு பாடின அந்தப் பெண், இன்னிக்கும் ஸ்ரீவில்லிபுத்தூர் சன்னதியில ரங்கமன்னாரோட சேர்ந்தே காட்சி தர்றாள்."
+    ],
+    "scenes": [
+     "Andal as a bride in a decorated palanquin carried along a road towards giant temple towers, crowds with lamps",
+     "Ranganatha reclining on the coils of the serpent Adisesha in a lamp-lit sanctum, golden glow",
+     "Andal in prayer with steady eyes, a temple tower behind her, flowers in the wind",
+     "Andal gazing towards the horizon from a temple terrace at dusk, dreaming of a distant temple",
+     "An elderly Tamil saint walking beside a bridal palanquin through green paddy fields towards Srirangam",
+     "Andal entering a golden temple sanctum in a soft blinding light, priests bowing",
+     "A radiant light merging into a reclining deity's idol, flower petals in the air",
+     "Lord Vishnu as a king with a royal crown beside Andal as a bride in a temple, golden light",
+     "The twin temple towers of Srivilliputhur at sunset",
+     "A temple wedding festival with the deities of Andal and Ranganatha on a decorated swing, crowds",
+     "Priests carrying a large garland out of the Tirumala temple, golden light",
+     "Two flower garlands travelling in opposite directions between two temple towers on a winding road, dawn",
+     "Decorated palanquins carrying temple deities towards a huge wooden temple chariot, crowds",
+     "Andal standing beside Lord Vishnu as a royal bridegroom in a lamp-lit temple shrine, a golden Garuda nearby, golden light"
+    ],
+    "visuals": [
+     "Ranganathaswamy Temple Srirangam",
+     "Srirangam gopuram",
+     "Andal Rangamannar"
+    ],
+    "claims_en": [
+     "Andal was taken in a palanquin from Srivilliputhur to Srirangam before the marriage.",
+     "She thought constantly about marrying Ranganatha, the reclining form of Vishnu on Shesha, of Srirangam.",
+     "As time passed, her resolve to marry only Vishnu strengthened.",
+     "Periyalvar took Andal to the Ranganathaswamy Temple in Srirangam, where Andal was reunited with Vishnu as his bride.",
+     "It is believed that Ranganatha married Andal, who later merged with the idol.",
+     "Since Andal married Ranganatha, who came as a king (Raja), the presiding deity is called Rangamannar.",
+     "The temple has two divisions, one of Andal and one of Vatapatrasayi.",
+     "Her wedding day is celebrated as Panguni Uthiram.",
+     "Every year, Tirupati Venkateswara's garland is sent to Srivilliputtur Andal for her marriage festival; Andal's garlands are sent to Tirumala for the Garudaseva.",
+     "In the Adi Puram festival, Ranganatha and Andal are taken in decorated palanquins to the car.",
+     "The Andal shrine at Srivilliputhur houses the image of Andal and Rangamannar."
+    ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-21",
+    "by": "prewrite.verify_long",
+    "sha": "289201ad9a9ce143"
+   }
+  },
+  {
+   "key": "andal_ramanuja_pots",
+   "kind": "saint",
+   "wiki": [
+    "Andal#In Nachiyar Tirumoli, Andal wants to marry",
+    "Ranganathaswamy Temple, Srirangam#Many of the medieval Sri Vaishanava scholars",
+    "Tiruppavai#According to the religious hymns the symbolic"
+   ],
+   "script": {
+    "title": "ஆண்டாளின் வேண்டுதலை நூற்றாண்டுகள் கழித்து நிறைவேற்றிய ராமானுஜர் 🙏",
+    "hook_text": "அக்கார அடிசில்",
+    "kicker": "ஆண்டாள் கதை",
+    "sentences": [
+     "ஒரு பெண் கடவுளுக்குச் சொன்ன நேர்த்திக்கடனை, பல நூற்றாண்டுகள் கழிச்சு ஒரு ஞானி நிறைவேத்தினார்.",
+     "அந்தப் பெண் ஆண்டாள், அந்த வேண்டுதல் அவளோட நாச்சியார் திருமொழியில இருக்கு.",
+     "திருமால் என்னைக் கல்யாணம் பண்ணிக்கிட்டா, அவருக்குப் பானை பானையா அக்கார அடிசில் படைப்பேன்னு பாடினாள் அவள்.",
+     "அந்த வேண்டுதலை நிறைவேத்தினது, பன்னிரண்டாம் நூற்றாண்டுல வாழ்ந்த ராமானுஜர்.",
+     "ஸ்ரீவைஷ்ணவர்கள், தங்க மரபோட மிக முக்கியமான ஆசாரியர்கள்ல ஒருத்தரா அவரைப் போற்றுறாங்க.",
+     "குடும்ப வாழ்க்கையைத் துறந்துட்டு, ஸ்ரீரங்கத்துக்கு வந்து அங்கே தலைமைப் பொறுப்பை ஏத்துக்கிட்டார் அவர்.",
+     "அதுக்கப்புறம் ஸ்ரீரங்கம், அவருக்கும் அவர் சீடர்களுக்கும் ஒரு கோட்டையா மாறுச்சு.",
+     "விசிஷ்டாத்வைதத்தோட முக்கிய நூலான ஸ்ரீ பாஷ்யம் உருவானதும், அந்தக் கோயில் நகரத்துலதான்.",
+     "ஆண்டாள் மணந்ததா நம்பப்படுற அதே ரங்கநாதரோட ஊர்தான், அந்த ஸ்ரீரங்கம்.",
+     "திருப்பாவையோட இருபத்தேழாவது பாசுரத்துல, ஒரு ஆசாரியனோட வழிகாட்டல் எவ்வளவு அவசியம்னு மறைபொருளா சொல்றதா விளக்குவாங்க.",
+     "அந்த வரிகளை எழுதினவளோட வேண்டுதலை, கடைசியில நிறைவேத்தினதும் ஒரு ஆசாரியன்தான்.",
+     "பன்னிரண்டாம் நூற்றாண்டுக்குள்ள, தென்னிந்தியப் பெண்களுக்கு ஆண்டாள் ஒரு பெரிய உத்வேகமா ஆயிட்டாள்னு வரலாற்றுப் பதிவுகள் சொல்லுது.",
+     "ஒரு பெண் கடவுள்கிட்ட சொன்ன ஒரு வாக்கு, நூற்றாண்டுகள் காத்திருந்து, ஒரு ஞானியோட கையால நிறைவேறுச்சு."
+    ],
+    "scenes": [
+     "A medieval Vaishnava saint in saffron robes holding an ancient palm-leaf manuscript before a temple lamp",
+     "Andal singing her verses in a temple courtyard, palm leaves in her hands",
+     "Andal praying with joined hands before Lord Vishnu, many clay pots of sweet rice offering around her",
+     "Ramanuja, a medieval Vaishnava saint in saffron robes with a tall staff, walking towards a South Indian temple",
+     "Ramanuja seated in a teaching posture with disciples, palm-leaf books, warm lamp light",
+     "Ramanuja in saffron robes walking along the Kaveri river towards the towers of Srirangam",
+     "Disciples gathered around Ramanuja in a temple hall at Srirangam, lamps",
+     "Ramanuja writing on palm leaves by lamp light in a temple hall",
+     "The giant gopurams of Srirangam at dawn over the Kaveri river",
+     "A palm leaf with Tamil verse glowing, a teacher guiding a student",
+     "Ramanuja offering many clay pots of sweet rice before a Vishnu shrine, lamps, devotees",
+     "Women devotees singing in a medieval South Indian temple, Andal's image in the shrine",
+     "Steam rising from clay pots of sweet rice offering in a temple, golden light"
+    ],
+    "visuals": [
+     "Ramanuja",
+     "Srirangam Ramanuja",
+     "Ranganathaswamy Temple Srirangam"
+    ],
+    "claims_en": [
+     "In Nachiyar Tirumoli, Andal says she would offer Vishnu pots of akkaravadisal when he marries her.",
+     "This was later fulfilled by Ramanuja in the 12th century CE.",
+     "Sri Vaishnavas see Ramanuja as one of the most important teachers (acharyas) of their tradition.",
+     "Ramanuja renounced his family life and went to Srirangam to occupy the pontificate; Srirangam became the stronghold of him and his disciples.",
+     "Sri Bhashyam, of the Vishishtadvaita doctrine, was written and compiled by Ramanuja in this temple town.",
+     "In Nachiyar Tirumoli Andal marries Vishnu as Ranganatha; Srirangam is the temple town of Ranganatha.",
+     "There is a hidden meaning in the 27th pasuram of the Tiruppavai, where Andal explains the importance of an acharya.",
+     "Historical records suggest that by the 12th century CE she was a major inspiration to Hindu women in South India."
+    ]
+   }
+  },
+  {
+   "key": "andal_parrot",
+   "kind": "art",
+   "wiki": [
+    "Andal#Andal's hairstyle and ornamentation",
+    "Andal#During the month of Margali, discourses",
+    "Margazhi"
+   ],
+   "script": {
+    "title": "தினமும் புதிதாகச் செய்யப்படும் ஆண்டாளின் கிளி, மார்கழியின் அடையாளம் 🙏",
+    "hook_text": "ஆண்டாள் கிளி",
+    "kicker": "ஆண்டாள் கதை",
+    "sentences": [
+     "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் கையில இருக்கிற கிளி, ஒவ்வொரு நாளும் புதுசா பிறக்குது.",
+     "அது உயிருள்ள கிளி இல்ல, தினமும் பச்சை இலைகளால கையால செய்யப்படுற கிளி.",
+     "மூக்குக்கு மாதுளம் பூ, காலுக்கு மூங்கில் குச்சி, உடம்புக்கு வாழைப்பழம்.",
+     "இறக்கைக்கு அரளிப் பூ இதழ்கள், தலைக்கு நந்தியாவட்டைப் பூ.",
+     "இப்படிச் செஞ்ச கிளியை, ஆண்டாளோட இடது கையில வைக்கிறாங்க.",
+     "ஆண்டாளோட கொண்டையும் தனி அடையாளம், பக்கவாட்டுல முடிஞ்சு, மல்லிகைப் பூவாலயும் நகைகளாலயும் அலங்கரிச்சிருக்கும்.",
+     "இந்த அலங்காரம் பழங்காலத் தமிழ்ப் பண்பாட்டுக்கே உரியதுன்னு சொல்றாங்க.",
+     "மார்கழி மாசம் முழுக்க, பக்தர்கள் அதிகாலையில கோயிலுக்குப் போய் திருப்பாவை பாடுறாங்க.",
+     "அதே அதிகாலையில, பெண்கள் வாசல்ல கோலம் போடுறதும் இந்த மாசத்தோட அடையாளம்.",
+     "தமிழ், தெலுங்கு, கன்னடம், இந்தின்னு இந்தியா முழுக்க, மார்கழியில திருப்பாவை சொற்பொழிவுகள் நடக்குது.",
+     "1970ல ஆண்டாள் பேர்லயே தொடங்கின கோதா மண்டலி, அவள் பாட்டுகளை டிவியிலயும் ரேடியோவிலயும் பரப்புது.",
+     "நூற்றுக்கணக்கான நடனக் கலைஞர்கள், இன்னிக்கும் அவள் பாட்டுகளுக்கு நடனம் அமைச்சு ஆடுறாங்க.",
+     "தினமும் புதுசா செய்யப்படுற அந்தக் கிளி மாதிரியே, ஆண்டாளோட பாட்டும் ஒவ்வொரு மார்கழி விடியல்லயும் புதுசா பிறக்குது."
+    ],
+    "scenes": [
+     "Andal's temple idol with a green parrot made of leaves on her left hand, oil lamps",
+     "A temple artisan's hands crafting a parrot from fresh green leaves and flowers",
+     "A pomegranate flower, bamboo sticks and a banana arranged into the shape of a parrot",
+     "Pink oleander petals and a white pinwheel flower forming a parrot's wings and head",
+     "A finished leaf parrot placed on the raised left hand of Andal in a temple",
+     "Andal with her hair in a large side knot adorned with jasmine and gold jewellery, close portrait",
+     "An ancient Tamil temple sculpture of a woman with a side hair knot and jewellery",
+     "Devotees singing at a temple at a misty Margazhi dawn, oil lamps",
+     "Women drawing large white kolam patterns in front of homes on a misty Margazhi dawn street",
+     "A discourse hall with a speaker and a large devoted audience, warm light",
+     "Women singing devotional songs in a 1970s radio studio, microphones, warm tones",
+     "Classical Bharatanatyam dancers performing on a temple stage, lamps",
+     "A green leaf parrot on Andal's hand glowing at Margazhi dawn, kolam and lamps"
+    ],
+    "visuals": [
+     "Andal parrot",
+     "Kolam Margazhi",
+     "Srivilliputhur Andal Temple"
+    ],
+    "claims_en": [
+     "Srivilliputhur Andal's hand-crafted parrot is made with fresh green leaves every day and kept in her left hand.",
+     "A pomegranate flower for the beak, bamboo sticks for legs, a banana for the body, pink oleander petals for feathers and a pinwheel flower for the head.",
+     "Andal's hair tuft is bunned to the side and adorned with jasmine flowers and elaborate jewellery, unique to ancient Tamil culture.",
+     "In Margazhi devotees visit temples each morning and recite the Tiruppavai; women draw kolams early in the morning.",
+     "During Margali, discourses on the Tiruppavai in Tamil, Telugu, Kannada and Hindi take place all over India.",
+     "Godha Mandali, named after Andal, was formed in 1970 and spreads Andal songs through TV and radio programs.",
+     "Andal continues to inspire hundreds of classical dancers choreographing and dancing her songs."
+    ]
+   }
+  }
+ ],
+ "frame": {
+  "title": "பூமாதேவியின் அவதாரம் ஆண்டாள் 🙏 முழு வாழ்க்கை வரலாறு | Andal History in Tamil",
+  "intro": [
+   "மார்கழி மாசம் முழுக்க, திருப்பதியில ஏழுமலையானை எழுப்புற சுப்ரபாதம் ஒலிக்காது.",
+   "அதுக்குப் பதிலா ஒலிக்கிறது, ஒரு தமிழ்ப் பெண் பாடின முப்பது பாட்டு.",
+   "துளசிச் செடிக்கு அடியில கிடைச்ச அந்தக் குழந்தை, கடவுளோட மாலையை முதல்ல தானே அணிஞ்சு, கடவுளையே கல்யாணம் பண்ணின முழு கதை இதோ."
+  ],
+  "outro": [
+   "ஆண்டாளோட கதையில உங்களை உருக வச்சது எது, திருப்பாவையில உங்களுக்குப் பிடிச்ச பாசுரம் எதுன்னு கமெண்ட்ல சொல்லுங்க.",
+   "ஆண்டாள் திருவடிகளே சரணம், இது மாதிரி கதைகளுக்கு சேனலை சப்ஸ்கிரைப் பண்ணுங்க."
+  ],
+  "thumb_text": "கடவுளை மணந்த பெண்",
+  "kicker": "மார்கழி சிறப்பு",
+  "chapter_word": "அத்தியாயம்",
+  "intro_label": "முன்னுரை",
+  "outro_label": "முடிவுரை",
+  "subscribe": "சப்ஸ்கிரைப் பண்ணுங்க",
+  "description": "துளசிச் செடிக்கு அடியில் கிடைத்த குழந்தை முதல் ஸ்ரீரங்கம் ரங்கநாதரை மணந்த மணப்பெண் வரை, ஆண்டாளின் முழு கதை.\nபல்லாண்டு பாடிய பெரியாழ்வார், சூடிக் கொடுத்த மாலை, திருப்பதியில் சுப்ரபாதத்துக்குப் பதில் ஒலிக்கும் திருப்பாவை, மேகத்தைத் தூது அனுப்பிய நாச்சியார் திருமொழி, ராமானுஜர் நிறைவேற்றிய வேண்டுதல், தினமும் புதிதாகச் செய்யப்படும் கிளி.\nமார்கழியில் குடும்பத்தோடு பார்க்க வேண்டிய முழு கதை. தகவல்கள் ஆங்கில விக்கிப்பீடியா கட்டுரைகளின் அடிப்படையில்.",
+  "hashtags": [
+   "ஆண்டாள்",
+   "திருப்பாவை",
+   "மார்கழி",
+   "Andal",
+   "Thiruppavai",
+   "TamilDevotional"
+  ],
+  "intro_shots": [
+   [
+    4,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "outro_shots": [
+   [
+    8,
+    12
+   ],
+   [
+    6,
+    13
+   ]
+  ],
+  "stands_alone": true,
+  "thumbs": [
+   {
+    "text": "கடவுளை மணந்த பெண்",
+    "kind": "myth",
+    "scene": "Andal as a radiant young bride with a gentle knowing smile and luminous eyes looking straight at the viewer, jasmine in her side hair knot, a green parrot on her raised left hand, the tall temple towers of Srirangam glowing in golden dusk light behind her"
+   },
+   {
+    "text": "மாலையை ஏன் அணிந்தாள்?",
+    "kind": "myth",
+    "scene": "Young Andal wearing a huge fresh garland of tulasi and jasmine meant for the temple deity, a shy secret smile, looking straight at the viewer, an oil lamp and a tulasi plant beside her in a temple garden at dawn"
+   }
+  ],
+  "thumb_scene": "Andal as a radiant young bride with a gentle knowing smile and luminous eyes looking straight at the viewer, jasmine in her side hair knot, a green parrot on her raised left hand, the tall temple towers of Srirangam glowing in golden dusk light behind her"
+ }
+}

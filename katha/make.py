@@ -372,7 +372,7 @@ def upload(mp4, meta, cfg_json, thumb=None):
 LONGFORM_ON = False     # Ajab long-forms stopped 2026-12-04 (owner): katha_long.yml has no schedule
 
 
-from films import FILM_CALL, latest_film   # Shorts -> film funnel (films.py)
+from films import FILM_ALSO, FILM_CALL, film_for   # Shorts -> film funnel (films.py)
 
 
 def captions_fit(meta):
@@ -719,8 +719,9 @@ def produce(a, L, e):
 
     tags = [h.lstrip("#").strip() for h in s.get("hashtags", [])]
     desc = s["description"] + "\n\n🔔 " + L["sub"] + "\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:5]) + "\n\n" + credits(sources, shots)
-    film = latest_film(a.lang)
-    film_line = f"🎬 {FILM_CALL.get(a.lang, 'Full story')}: {film['title']}\n▶ https://youtu.be/{film['video_id']}" if film else ""
+    film, same_story = film_for(a.lang, e["key"])        # the film on this Short's own story first (films.py)
+    call = FILM_CALL.get(a.lang, "Full story") if same_story else FILM_ALSO.get(a.lang, "Watch next")
+    film_line = f"🎬 {call}: {film['title']}\n▶ https://youtu.be/{film['video_id']}" if film else ""
     if film_line:
         desc = film_line + "\n\n" + desc
     meta = dict(title=s["title"], description=desc, tags=tags + ["shorts", L.get("channel", ("ajab gajab",))[0].lower(), L["name"]], lang=a.lang,

@@ -89,6 +89,21 @@ ICONS = [
     (("Venkateswara", "Balaji", "Srinivasa"),
      "a dark-skinned god with a tall golden crown, a broad white tilak covering his eyes, four arms with conch and discus"),
     (("Vitthala", "Vithoba", "Pandurang"), "a dark-skinned god standing on a brick with his hands on his hips, tall crown"),
+    # 2026-12-21 (Andal film): her look from Wikipedia's Andal article, "Iconography"
+    (("Andal",), "a young goddess with her hair tied in a large knot swept to one side and adorned with jasmine, a green "
+                 "parrot perched on her raised left hand, silk sari and gold temple jewellery, gentle devoted face"),
+    (("Ranganatha", "Ranganathar"), "Vishnu reclining on the coils of a giant many-hooded serpent, dark skin, tall golden "
+                                    "crown, calm half-closed eyes, one hand resting near his head"),
+    # 2026-12-21 (Chidambaram film): from Wikipedia's Nataraja, Vyaghrapada, Patanjali and Manikkavacakar articles
+    (("Nataraja", "Natarajar"), "Shiva as the four-armed cosmic dancer inside a ring of flames, left leg raised and "
+                                "swung across, right foot pressing down a small dwarf, a small hourglass drum in the "
+                                "upper right hand and a flame in the upper left, matted hair flying out sideways with a "
+                                "crescent moon, a cobra on one forearm, dark bronze skin, gold ornaments"),
+    (("Patanjali",), "a serene sage whose upper body is human and lower body a serpent's coils, a hood of five cobras "
+                     "spread above his head, palms joined"),
+    (("Vyaghrapada",), "a sage with a human body and the legs, feet and tail of a tiger, rudraksha beads, palms joined"),
+    (("Manikkavacakar", "Manikkavasagar"), "a Tamil saint-poet with his hair in a knot tilted forward over the brow, "
+                                           "sacred ash on his forehead, white dhoti, a palm-leaf manuscript in hand"),
     (("Buddha",), "a meditating monk with curled hair, long earlobes and a serene face, saffron robe"),
     (("Arjuna",), "a warrior prince with the great Gandiva bow"),
     (("Karna",), "a warrior with golden armour and golden earrings fused to his body"),

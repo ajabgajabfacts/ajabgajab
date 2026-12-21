@@ -47,6 +47,20 @@ COLLECTIONS = {
     "murugan": dict(theme="Murugan's story, the why behind his six faces, peacock, hermit hill, elephant and kavadi",
                     pool=_by(keys={"murugan_six_faces", "tiruchendur_peacock", "murugan_fruit", "swamimalai_teacher",
                                    "tiruttani_365", "avvaiyar_naaval", "idumban_kavadi"})),
+    # 2026-12-22: the Margazhi film (prewritten_long/ta_2026-12-22.json), Andal's life in eight chapters. Tamil Andal
+    # long-forms drew 20k views in a day and 81k in a week this month (TubeAlfred search, 12-21); our Tiruppavai
+    # Short 6.7k in 3 days. Its Shorts funnel is films.FILM_KEYS["margazhi"] (the Margazhi pool also tells Shiva).
+    "margazhi": dict(theme="Andal's life, from the baby under the tulasi to the bride of Srirangam",
+                     pool=_by(keys={"periyalvar_pallandu", "andal", "andal_garland", "tirumala_tiruppavai",
+                                    "andal_cloud_messenger", "andal_bride_srirangam", "andal_ramanuja_pots",
+                                    "andal_parrot"})),
+    # 2026-12-23: the Arudra Darshan film (prewritten_long/ta_2026-12-23.json), the eve of 24 Dec: Nataraja from the
+    # tiger-footed sage to the festival. A Tamil Chidambaram full story drew 182k views in 3 weeks (TubeAlfred, 12-21).
+    # Its Shorts funnel is films.FILM_EVENTS["nataraja"] (the Arudra Darshan event pool).
+    "nataraja": dict(theme="Nataraja's story, from the tiger-footed sage of Thillai to Arudra Darshan",
+                     pool=_by(keys={"thillai_vyaghrapada", "chidambara_rahasyam", "chidambaram_dance_contest",
+                                    "nataraja_apasmara", "nataraja_symbols", "manikkavacakar_horses",
+                                    "uthirakosamangai_emerald", "arudra_darshan"})),
 }
 ORDER = ["mysteries", "gods", "marvels", "mahabharata", "wild", "devotion", "legends", "food"]
 
