@@ -172,6 +172,8 @@ def main():
     ap.add_argument("--collection")
     ap.add_argument("--chapters", type=int, default=None, help="default: the prewritten film's own count, else 7")
     ap.add_argument("--no-upload", action="store_true")
+    ap.add_argument("--strict", action="store_true",
+                    help="a prewritten film that would lose a chapter stops instead of uploading (an early run, a later cron retries)")
     ap.add_argument("--out", default=str(HERE / "out"))
     a = ap.parse_args()
     L = LANGS[a.lang]
@@ -254,6 +256,13 @@ def main():
             print(f"[long] chapter {len(chapters)}: {e['key']} ({len(' '.join(s['sentences']).split())} words)")
         except Exception as err:
             print(f"[long] skip {e['key']}: {str(err)[:150]}")
+    # 2026-12-22: an early run on the last hours of a quota day can find Gemini dry and drop chapters it could not
+    # check; uploading then wastes the film. --strict (katha_long.yml's early cron only) leaves it to the later crons.
+    if a.strict and pre:
+        got = {c[0]["key"] for c in chapters}
+        dropped = [c["key"] for c in pre["chapters"] if c["key"] not in got]
+        if dropped:
+            raise SystemExit(f"--strict: {len(dropped)} chapter(s) dropped ({dropped}); not uploading, a later run retries")
     if len(chapters) < min(3, a.chapters):
         raise SystemExit(f"only {len(chapters)} chapters passed")
 

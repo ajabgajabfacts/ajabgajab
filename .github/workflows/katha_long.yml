@@ -140,6 +140,8 @@ jobs:
         run: |
           ARGS="--lang ${{ steps.lang.outputs.l }}"
           [ -n "${{ steps.lang.outputs.c }}" ] && ARGS="$ARGS --collection ${{ steps.lang.outputs.c }}"
+          # The early 12-23 run (late in a Gemini quota day) uploads only the whole film; the 08:15/10:45 runs retry.
+          [ "${{ github.event.schedule }}" = "15 0 23 12 *" ] && ARGS="$ARGS --strict"
           python katha/longform.py $ARGS
       - name: Commit ledger
         if: always()
