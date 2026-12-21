@@ -3543,5 +3543,33 @@
   "seconds": 31.5,
   "slot": 3,
   "edit": "v1"
+ },
+ {
+  "key": "tr_just_nuisance_navy",
+  "lang": "en",
+  "date": "2026-12-21",
+  "status": "failed_check",
+  "why": "only 1 usable images"
+ },
+ {
+  "key": "action_park",
+  "lang": "en",
+  "date": "2026-12-21",
+  "status": "failed_check",
+  "why": "only 2 usable images"
+ },
+ {
+  "key": "coober_pedy",
+  "lang": "en",
+  "date": "2026-12-21",
+  "utc": "01:14",
+  "status": "posted",
+  "video_id": "oGFHlnINN8U",
+  "title": "Why Arvid Blumenthal Moved Deep Underground 😱",
+  "seconds": 32.3,
+  "slot": 4,
+  "edit": "v2",
+  "depth": false,
+  "captions": true
  }
 ]
