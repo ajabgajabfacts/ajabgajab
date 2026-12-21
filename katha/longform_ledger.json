@@ -125,5 +125,31 @@
   "minutes": 7.2,
   "by": "mixed",
   "claude_chapters": 4
+ },
+ {
+  "date": "2026-12-21",
+  "lang": "ta",
+  "collection": "sabarimala",
+  "keys": [
+   "ayyappa_tiger_milk",
+   "ayyappa_vratham_41",
+   "ayyappa_swami_vow",
+   "irumudi_ghee",
+   "pettathullal_erumely",
+   "vavar_swami",
+   "kallidamkunnu_pebble",
+   "sabari_peedam",
+   "malikappuram_wait",
+   "pathinettampadi_meaning",
+   "ayyappa_arrow_steps",
+   "harivarasanam",
+   "thiruvabharanam_pandalam",
+   "makaravilakku"
+  ],
+  "video_id": "TPS3GNTTTpU",
+  "title": "41 நாள் விரதம், இருமுடி, 18 படி… ஏன்? 🙏 சபரிமலை யாத்திரை முழு கதை | Sabarimala Story in Tamil",
+  "minutes": 13.7,
+  "by": "claude",
+  "claude_chapters": 14
  }
 ]
