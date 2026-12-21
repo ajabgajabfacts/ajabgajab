@@ -141,6 +141,8 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           [ -f katha/longform_ledger.json ] && git add katha/longform_ledger.json
           [ -f katha/playlists.json ] && git add katha/playlists.json
+          # Thumbnail variants for Studio's Test & Compare (longform.py keeps them; the owner uploads them by hand).
+          [ -d katha/thumbs ] && git add -f katha/thumbs
           git diff --staged --quiet && exit 0
           git commit -m "katha: update long-form ledger [skip ci]"
           for i in 1 2 3; do

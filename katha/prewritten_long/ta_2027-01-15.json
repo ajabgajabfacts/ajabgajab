@@ -476,6 +476,18 @@
    ]
   ],
   "stands_alone": true,
-  "thumb_scene": "Lord Murugan as a radiant young god with a calm divine smile looking straight at the viewer, holding his tall golden vel, a peacock with spread feathers behind him, a hilltop temple and glowing oil lamps"
+  "thumb_scene": "Lord Murugan as a radiant young god with a calm divine smile looking straight at the viewer, holding his tall golden vel, a peacock with spread feathers behind him, a hilltop temple and glowing oil lamps",
+  "thumbs": [
+   {
+    "text": "ஏன் ஆறு முகம்?",
+    "kind": "myth",
+    "scene": "Lord Murugan as a radiant young god with a calm divine smile looking straight at the viewer, holding his tall golden vel, a peacock with spread feathers behind him, a hilltop temple and glowing oil lamps"
+   },
+   {
+    "text": "மயில் யார்?",
+    "kind": "myth",
+    "scene": "Lord Murugan seated on a giant peacock with its feathers spread wide, holding his tall golden vel, golden crown, looking straight at the viewer with calm divine eyes, a stormy sea at dusk behind them and the dark shadow of a defeated demon fading into the waves"
+   }
+  ]
  }
 }

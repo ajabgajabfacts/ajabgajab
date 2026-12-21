@@ -68,6 +68,13 @@
      "Rajashekhara found out the truth and went to punish the prime minister, but Manikandan stopped him.",
      "Manikandan shot an arrow into the sky; it landed at the summit of the Sabarimala hill."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "da8db697be21f264"
    }
   },
   {
@@ -124,6 +131,13 @@
      "The pilgrimage starts on the first day of Vrischika month of the Malayalam calendar and ends on the 11th day of Dhanu month.",
      "This 41-day duration is known as mandala and falls in December and January."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "6b2e6a2fb766e00d"
    }
   },
   {
@@ -180,6 +194,13 @@
      "In some regions, Ayyappan and the Tamil folk deity Ayyanar are considered to be the same.",
      "Pilgrims bathe in the Pamba river and trek to the top of the hill barefoot carrying an irumudi on the head."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "d8689f61e6774e7c"
    }
   },
   {
@@ -236,6 +257,13 @@
      "The High Court of Kerala has directed that the Irumudikkettu should not contain plastic materials.",
      "The Punyam Poonkavanam project asks pilgrims to prepare the irumudikkettu with only bio-degradable materials."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "5c1d8577efd39e02"
    }
   },
   {
@@ -295,6 +323,13 @@
      "Erumely is the starting point of the forest trek, which Ayyappa is believed to have used in his expedition to kill Mahishi.",
      "First-time pilgrims arriving from Erumeli carry ritual arrows on the trek."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "ac5f9544eaf99d5a"
    }
   },
   {
@@ -356,6 +391,13 @@
      "Vavarnada is a shrine to Vavar next to the main temple at Sabarimala with no idol; its prasadam is black pepper and rock sugar.",
      "Ayyappan is revered by Muslims in Kerala due to his association with Vavar."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "402bd2d1a7729a11"
    }
   },
   {
@@ -413,6 +455,13 @@
      "Karimala is inhabited by many elephants; pilgrims cross eight levels to reach its summit and light fires to escape wild animals and cold.",
      "The tomb of Karimala Arayan, believed to be the first priest of Sabarimala who laid its foundation stone, is there."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "4a6c9cf95c783ec3"
    }
   },
   {
@@ -470,6 +519,13 @@
      "The place in Sabarimala where it is believed Rama gave moksha to Sabari is called Sabari Peedam.",
      "Rama saw a divine person doing penance and asked Shabari who it was; she said it was Shastha (Ayyappan)."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "9934717f96fba58f"
    }
   },
   {
@@ -527,6 +583,13 @@
      "After seeing the arrows of the Kanni Ayyappans, Malikapurathamma returns to her shrine.",
      "The multitude of arrows left behind at Saramkuthi symbolizes her eternal wait."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "e895d1df9950db91"
    }
   },
   {
@@ -585,6 +648,13 @@
      "The final two indicate Vidya (knowledge) and Avidya (ignorance).",
      "The steps also symbolize the eighteen hills around Sabarimala; one who crosses them becomes purified and eligible for darshan."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "b65a59bef92936c0"
    }
   },
   {
@@ -641,6 +711,13 @@
      "The Manimandapam is open to devotees for only six days during the Makara Vilakku festival.",
      "Between 10 and 15 million devotees visit every year."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "e5c31b478fb56c00"
    }
   },
   {
@@ -700,7 +777,14 @@
      "It was composed for the film in the Madhyamavati raga by G. Devarajan."
     ]
    },
-   "kind": "myth"
+   "kind": "myth",
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "4457aafaa6c5f0d4"
+   }
   },
   {
    "key": "thiruvabharanam_pandalam",
@@ -756,6 +840,13 @@
      "Pandalam was added to Travancore in 1820.",
      "The Makaravilakku festival includes the Thiruvabharanam procession and a congregation at the hill shrine of Sabarimala."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "770abfd538393bfb"
    }
   },
   {
@@ -813,6 +904,13 @@
      "The lighting of the flame marks the finale of the pilgrimage season, which lasts about two months.",
      "Manikandan shot an arrow into the sky which landed at the summit of the Sabarimala hill."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-20",
+    "by": "longform.py's own chapter CHECK (write.CHAPTER, CHECK_MODELS), run ahead on the local copy",
+    "sha": "f355a0e8c22f0341"
    }
   }
  ],
@@ -820,14 +918,14 @@
   "title": "41 நாள் விரதம், இருமுடி, 18 படி… ஏன்? 🙏 சபரிமலை யாத்திரை முழு கதை | Sabarimala Story in Tamil",
   "intro": [
    "மகர ஜோதி நாள் சாயங்காலம், லட்சக்கணக்கான கண்கள் ஒரு தூரத்து மலையையே பார்த்துக்கிட்டு இருக்கும்.",
-   "அந்தக் கணத்துக்குப் பின்னால ஒரு அம்பு இருக்கு, ஒரு புலி இருக்கு, இன்னும் முடியாத ஒரு காத்திருப்பும் இருக்கு.",
+   "அந்தக் கணத்துக்குப் பின்னால ஒரு அம்பு இருக்கு, ஒரு புலி இருக்கு, பதினெட்டு படியோட ரகசியம் இருக்கு, இன்னும் முடியாத ஒரு காத்திருப்பும் இருக்கு.",
    "மாலை போடற முதல் நாள்ல இருந்து அந்த ஒளி வரைக்கும், சபரிமலை யாத்திரையோட முழு கதை இதோ."
   ],
   "outro": [
    "இந்தக் கதைகள்ல உங்க மனசைத் தொட்டது எது, இந்த வருஷம் நீங்க மலைக்குப் போறீங்களான்னு கமெண்ட்ல சொல்லுங்க.",
    "சுவாமியே சரணம் ஐயப்பா, இது மாதிரி கதைகளுக்கு சேனலை சப்ஸ்கிரைப் பண்ணுங்க."
   ],
-  "thumb_text": "சபரிமலை முழு கதை",
+  "thumb_text": "18 படி ரகசியம்",
   "kicker": "ஐயப்பன் கதைகள்",
   "chapter_word": "அத்தியாயம்",
   "intro_label": "முன்னுரை",
@@ -875,6 +973,18 @@
    ]
   ],
   "stands_alone": true,
-  "thumb_scene": "Lord Ayyappa as a radiant young celibate yogi with a calm divine smile looking straight at the viewer, a small golden bell on his neck, right hand raised in chinmudra, gold sanctum and brass oil lamps glowing behind him"
+  "thumb_scene": "Lord Ayyappa as a radiant young celibate yogi, intense calm eyes looking straight at the viewer, golden crown, right hand in chinmudra, a tiger beside him, behind him the eighteen sacred golden steps of Sabarimala rising into the night, lined with hundreds of glowing brass oil lamps and camphor flames",
+  "thumbs": [
+   {
+    "text": "18 படி ரகசியம்",
+    "kind": "myth",
+    "scene": "Lord Ayyappa as a radiant young celibate yogi, intense calm eyes looking straight at the viewer, golden crown, right hand in chinmudra, a tiger beside him, behind him the eighteen sacred golden steps of Sabarimala rising into the night, lined with hundreds of glowing brass oil lamps and camphor flames"
+   },
+   {
+    "text": "புலிப்பால் ஏன்?",
+    "kind": "myth",
+    "scene": "Young Lord Ayyappa seated in yoga posture with a band around his knees on the back of a huge tiger, looking straight at the viewer with calm divine eyes, golden crown, a dark jungle at night behind him, a shaft of golden light falling on him, the tiger's eyes glowing"
+   }
+  ]
  }
 }

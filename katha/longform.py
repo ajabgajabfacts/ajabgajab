@@ -9,7 +9,7 @@ checker, image vet and renderer as the Shorts. The intro only teases the chapter
 titles - it may not introduce facts, because nothing checks it against a source.
 Description carries YouTube chapter timestamps (watch-time) and every credit.
 """
-import argparse, datetime as dt, json, os, subprocess, sys
+import argparse, datetime as dt, json, os, shutil, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -88,36 +88,75 @@ def pick_shots(spec, chapters):
     return out
 
 
+def check_sha(sc):
+    """Fingerprint of exactly what Gemini checked (the narration and its claims). A verdict saved ahead of time in a
+    prewritten film (chapter "gemini_check": {"ok", "sha", "date"}) stands only for that text: any edit re-checks."""
+    import hashlib
+    blob = json.dumps([sc["sentences"], sc.get("claims_en", [])], ensure_ascii=False)
+    return hashlib.sha256(blob.encode("utf-8")).hexdigest()[:16]
+
+
+def thumb_pictures(frame, lang, work):
+    """Draw the thumbnail pictures FIRST, while the day's free Cloudflare allowance is whole. Drawn last (before
+    2026-12-21) they came after ~50 chapter pictures: the 11-29 film's request got HTTP 429 and its thumbnail fell
+    back to a chapter picture. The thumbnail decides the click, so it goes first.
+    Concepts: frame["thumbs"] = [{"scene": English prompt, "text": thumbnail words}, ...], else the one thumb_scene.
+    One Gemini vision call vets them all (a deformed face or a deity without his look is rejected).
+    Returns [(concept, picture)] that passed, in the frame's order; [] when AI art is off or every one failed."""
+    concepts = [c for c in (frame.get("thumbs") or []) if isinstance(c, dict) and c.get("scene")]
+    if not concepts and frame.get("thumb_scene"):
+        concepts = [{"scene": frame["thumb_scene"], "text": frame.get("thumb_text", "")}]
+    if not (concepts and aiart.enabled()):
+        return []
+    drawn = []
+    for i, c in enumerate(concepts, 1):
+        im = aiart.thumbnail_image(c["scene"], c.get("kind") or "myth", lang)
+        if im is None:
+            print(f"[long] thumbnail concept {i}: no picture"); continue
+        im.save(work / f"thumb_pic_{i}.jpg", quality=92)
+        drawn.append((c, im))
+    bad = set(aiart.vet([im for _, im in drawn], [c["scene"] for c, _ in drawn])) if drawn else set()
+    good = [x for i, x in enumerate(drawn) if i not in bad]
+    print(f"[long] thumbnail pictures: {len(good)} of {len(concepts)} concepts drawn and passed the vet")
+    return good
+
+
 def thumbnail(img, text, L, kicker, out):
-    from PIL import Image, ImageDraw
+    """1280x720: the picture (face right), saturated and darkened on the left, where two big lines of words sit.
+    2026-12-21 (owner: "we need proper clickbaits for long form"): words 128 -> up to 176 px, at most 2 lines, white
+    then yellow with a heavy outline and a soft drop shadow, the block centred on the height; +30% saturation."""
+    from PIL import Image, ImageDraw, ImageFilter
     import numpy as np  # noqa
     W, H = 1280, 720
     im = img.convert("RGB")
     s = max(W / im.width, H / im.height); im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1))
     im = im.crop(((im.width - W) // 2, (im.height - H) // 2, (im.width - W) // 2 + W, (im.height - H) // 2 + H))
     a = np.array(im).astype(np.float32)
-    a = np.clip((a - 128) * 1.15 + 128, 0, 255)
-    grad = np.clip(1.0 - np.linspace(0, 1, W)[None, :, None] * 1.4, 0, 1) * 0.75
-    a = a * (1 - grad)
+    grey = a.mean(axis=2, keepdims=True)
+    a = grey + (a - grey) * 1.3                                   # thumbnails are seen small and fast
+    a = np.clip((a - 128) * 1.2 + 128, 0, 255)
+    a = a * (1 - np.clip(1.0 - np.linspace(0, 1, W)[None, :, None] * 1.6, 0, 1) * 0.8)   # dark left for the words
+    yy, xx = np.mgrid[0:H, 0:W]
+    vig = 1 - 0.35 * (((xx - W * 0.62) / (W * 0.75)) ** 2 + ((yy - H * 0.5) / (H * 0.8)) ** 2)
+    a = np.clip(a * np.clip(vig, 0.55, 1)[..., None], 0, 255)
     im = Image.fromarray(a.astype("uint8")).convert("RGBA")
-    f = render.font(L, 128)
-    words = text.split()
-    lines = render.wrap(words, f, 760)
-    while len(lines) > 3:
-        f = render.font(L, f.size - 12); lines = render.wrap(words, f, 760)
-    if len(lines) >= 2 and len(lines[-1]) == 1 and len(words) >= 3:   # no orphan word on the last line
-        half = (len(words) + 1) // 2
-        lines = [words[:half], words[half:]]
-        while max(f.getlength(" ".join(l)) for l in lines) > 1180:
-            f = render.font(L, f.size - 8)
-    d = ImageDraw.Draw(im)
-    y = 120
+    words = render.clean(text).split() or [" "]
+    f = render.font(L, 176)
+    lines = render.wrap(words, f, 700)
+    while f.size > 72 and (len(lines) > 2 or max(f.getlength(" ".join(l)) for l in lines) > 760):
+        f = render.font(L, f.size - 8); lines = render.wrap(words, f, 700)
+    lh = int(f.size * 1.22)
+    y = max(110, (H - lh * len(lines)) // 2 + 20)
+    shadow = Image.new("RGBA", im.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(shadow)
     for i, ln in enumerate(lines):
-        d.text((60, y), " ".join(ln), font=f, fill=(255, 176, 0, 255) if i == len(lines) - 1 else (255, 255, 255, 255),
-               stroke_width=10, stroke_fill=(0, 0, 0, 255))
-        y += int(f.size * 1.25)
-    p = render.pill(kicker, render.font(L, 44), render.SAFFRON)
-    im.alpha_composite(Image.fromarray(p), (60, 40))
+        sd.text((68, y + i * lh + 10), " ".join(ln), font=f, fill=(0, 0, 0, 200), stroke_width=14, stroke_fill=(0, 0, 0, 200))
+    im.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(9)))
+    d = ImageDraw.Draw(im)
+    for i, ln in enumerate(lines):
+        d.text((60, y + i * lh), " ".join(ln), font=f, fill=(255, 221, 0, 255) if i == len(lines) - 1 else (255, 255, 255, 255),
+               stroke_width=12, stroke_fill=(0, 0, 0, 255))
+    p = render.pill(kicker, render.font(L, 40), render.SAFFRON)
+    im.alpha_composite(Image.fromarray(p), (60, 36))
     im.convert("RGB").save(out, "JPEG", quality=90)
     return out
 
@@ -155,6 +194,7 @@ def main():
     cands = [s for s in col["pool"](a.lang) if s["key"] not in used] or col["pool"](a.lang)
     work = Path(a.out) / f"{dt.date.today()}_long_{a.lang}_{cid}"; work.mkdir(parents=True, exist_ok=True)
     print(f"[long] {a.lang} / {cid}: {len(cands)} candidates")
+    early = thumb_pictures(pre["frame"], a.lang, work) if pre and pre.get("frame") else []
 
     chapters = []                                    # (entry, script, shots, sources)
     claude_n = 0
@@ -179,10 +219,19 @@ def main():
                 # One Gemini CHECK instead of the writer's rounds; a failing chapter is rewritten as before.
                 w0, w1 = (int(x * 1.8) for x in L.get("words", (85, 110)))
                 sc = scripts[e["key"]]
-                c = ai.json_call(write.CHECK.format(lang_name=L["name"], w0=w0, w1=w1, source=src[:14000],
-                                                    script="\n".join(sc["sentences"]), **write.CHAPTER,
-                                                    claims="\n".join("- " + x for x in sc.get("claims_en", []))),
-                                 models=ai.CHECK_MODELS, temperature=0.1)
+                pc = mine.get("gemini_check") or {}
+                if pc.get("ok") and pc.get("sha") == check_sha(sc):
+                    # Gemini already passed this exact text (the same CHECK, run ahead of time, as prewrite.py does for
+                    # the Shorts). Not asking again keeps the day's quota for the pictures and the voice: the 11-25,
+                    # 11-29 and 12-03 films ran every text model on both keys dry. And it keeps the director's cut:
+                    # a second opinion at temperature 0.1 can fail a chapter that passed and have Gemini rewrite it.
+                    c = pc
+                    print(f"[long] Claude chapter {e['key']}: Gemini passed this exact text on {pc.get('date')}, not re-checked")
+                else:
+                    c = ai.json_call(write.CHECK.format(lang_name=L["name"], w0=w0, w1=w1, source=src[:14000],
+                                                        script="\n".join(sc["sentences"]), **write.CHAPTER,
+                                                        claims="\n".join("- " + x for x in sc.get("claims_en", []))),
+                                     models=ai.CHECK_MODELS, temperature=0.1)
                 if c.get("ok"):
                     s = sc; claude_n += 1
                     print(f"[long] Claude chapter {e['key']} passed the check")
@@ -216,6 +265,11 @@ def main():
     else:
         fr = ai.json_call(FRAME.format(lang_name=L["name"], audience=L["audience"], theme=col["theme"],
                                        chapters="\n".join(f"{i + 1}. {c[1]['title']}" for i, c in enumerate(chapters))))
+    # The early thumbnail pictures were drawn for the prewritten frame: they stand only if that frame does. The first
+    # concept that passed the vet is the upload; its words become the frame's thumb_text (the intro's hook says them).
+    early = early if pre and fr is pre.get("frame") else []
+    if early and early[0][0].get("text"):
+        fr["thumb_text"] = early[0][0]["text"]
     (work / "frame.json").write_text(json.dumps(fr, ensure_ascii=False, indent=1), encoding="utf-8")
     best = sorted([sh for c in chapters for sh in c[2]], key=lambda x: -x["score"])
     if any(sh.get("ai") for c in chapters for sh in c[2]):
@@ -228,6 +282,9 @@ def main():
                                                    for i, c in enumerate(chapters, 1)] + [("s99_outro", fr["outro"])], work)
     parts, marks, t = [], [], 0.0
     intro_imgs = pick_shots(fr.get("intro_shots"), chapters) or [b["img"] for b in best[:4]]
+    if early:
+        # The picture they clicked opens the film, under the same words: no "is this the video I chose?" moment.
+        intro_imgs = [early[0][1]] + intro_imgs
     intro, d, cc = segment(L, fr["intro"], intro_imgs, fr["thumb_text"], fr["kicker"], work, "s00_intro")
     caps = list(cc)
     parts.append(intro); marks.append((0.0, fr.get("intro_label", "Intro"))); t += d
@@ -251,10 +308,27 @@ def main():
                     "-c", "copy", "-movflags", "+faststart", str(final)], check=True)
     final = score(final, t, work, seed=sum(map(ord, cid)))
     # A picture made for the thumbnail (face right, room for the title left); else the best chapter picture.
-    first = chapters[0]
-    t_scene = fr.get("thumb_scene") or (first[2][0].get("scene") if first[2][0].get("ai") else None)
-    t_img = aiart.thumbnail_image(t_scene, "myth" if fr.get("thumb_scene") else first[0].get("kind"), a.lang)
+    if early:
+        t_img = early[0][1]
+    else:
+        first = chapters[0]
+        t_scene = fr.get("thumb_scene") or (first[2][0].get("scene") if first[2][0].get("ai") else None)
+        t_img = aiart.thumbnail_image(t_scene, "myth" if fr.get("thumb_scene") else first[0].get("kind"), a.lang)
     thumb = thumbnail(t_img or best[0]["img"], fr["thumb_text"], L, fr["kicker"], work / "thumb.jpg")
+    # The other concepts (and the best chapter picture) as finished thumbnails, kept in the repo for YouTube Studio's
+    # "Test & Compare" (up to 3 thumbnails per video; no Data API field, so the owner adds them by hand).
+    keep = HERE / "thumbs" / f"{dt.date.today()}_{a.lang}"
+    try:
+        keep.mkdir(parents=True, exist_ok=True)
+        shutil.copy(thumb, keep / "thumb_1.jpg")
+        n = 1
+        for c, im in early[1:]:
+            n += 1; thumbnail(im, c.get("text") or fr["thumb_text"], L, fr["kicker"], keep / f"thumb_{n}.jpg")
+        if t_img is not None:
+            n += 1; thumbnail(best[0]["img"], fr["thumb_text"], L, fr["kicker"], keep / f"thumb_{n}.jpg")
+        print(f"[long] {n} thumbnails kept in {keep.relative_to(HERE.parent)} for Studio's Test & Compare")
+    except Exception as err:
+        print(f"[long] thumbnail variants skipped: {str(err)[:120]}")
     print(f"[long] {final} {t / 60:.1f} min")
 
     credit = ["Sources (Wikipedia, CC BY-SA 4.0): " + ", ".join(sorted({x["title"] for c in chapters for x in c[3]})),
