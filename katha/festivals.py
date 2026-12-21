@@ -116,6 +116,11 @@ EVENTS = [
         "ta": ["murugan_six_faces", "tiruchendur_peacock", "murugan_fruit", "swamimalai_teacher", "tiruttani_365",
                "avvaiyar_naaval"]}),
     ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {"ta": ["idumban_kavadi"]}),
+    # Wait, That's Real? (en, slots 4/5 via EVENT_SLOTS), 2026-12-22: US-holiday stories on their days (bank.py). 12-23 is a
+    # Wednesday (one WTR slot), so the six cover 12-23..12-26 with NORAD on Christmas Eve, when the Santa tracker runs.
+    ("Christmas (WTR)", D(2026, 12, 23), D(2026, 12, 26), {"en": [
+        "gavle_goat", "norad_tracks_santa", "eggnog_riot", "jingle_bells_space", "rockefeller_tree", "trafalgar_tree"]}),
+    ("New Year (WTR)", D(2027, 1, 1), D(2027, 1, 1), {"en": ["rose_parade"]}),
 ]
 
 
@@ -133,7 +138,9 @@ EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1), "Devotee miracles": (0, 1, 
                # two evenings a day, so the six run 01-16..18 instead of all on 01-16 (2026-12-21)
                "Thai month: Murugan": (2, 3, -1),
                # the season's two peak days take every slot (2026-12-04)
-               "Mandala Pooja": ALL_SLOTS, "Makaravilakku": ALL_SLOTS}
+               "Mandala Pooja": ALL_SLOTS, "Makaravilakku": ALL_SLOTS,
+               # WTR's own slots (prewrite.EN_SLOT 4 evening, EN_SLOT2 5 midday)
+               "Christmas (WTR)": (4, 5, -1), "New Year (WTR)": (4, 5, -1)}
 # The two biggest days of the Ayyappa season, our Mysore-Dasara: the extra evening slot (6) opens on them too.
 PEAK_DAYS = {dt.date(2026, 12, 26), dt.date(2026, 12, 27), dt.date(2027, 1, 13), dt.date(2027, 1, 14)}
 

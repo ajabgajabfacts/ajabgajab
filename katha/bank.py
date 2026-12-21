@@ -431,6 +431,16 @@ add2("crown_jewels_blood", "en", "history", ["Thomas Blood"], ["Thomas Blood", "
 add2("roanoke", "en", "history", ["Roanoke Colony"], ["Roanoke Colony", "Croatoan"], "a whole colony vanished and left one word carved on a post")
 add2("gimli_glider", "en", "engineering", ["Gimli Glider"], ["Gimli Glider", "Air Canada Flight 143"], "a jet ran out of fuel at 41,000 feet and glided to a racetrack")
 add2("christmas_truce", "en", "history", ["Christmas truce"], ["Christmas truce 1914", "Christmas truce"], "enemy soldiers in World War I stopped fighting to play football")
+# 2026-12-22: holiday stories for Wait, That's Real? (festivals.py "Christmas (WTR)" / "New Year (WTR)"). Its 60-day
+# subscriber gainers were famous-place history mysteries, and Quizora's best converter was a Thanksgiving question (Macy's
+# parade, 5 subs): timing worked there as it did for Ajab. christmas_truce went out on 11-26, a month early.
+add2("gavle_goat", "en", "folk", ["Gävle goat"], ["Gävle goat", "Gävle Christmas goat", "Gavle goat burning"], "a Swedish town builds a giant straw Christmas goat every year, and it has been burned to the ground most years since 1966")
+add2("norad_tracks_santa", "en", "history", ["NORAD Tracks Santa"], ["NORAD Tracks Santa", "NORAD Tracks Santa volunteers", "Harry Shoup"], "a 1955 newspaper ad for a Santa phone line put children through to a US air-defense center, and the officer on duty played along")
+add2("eggnog_riot", "en", "history", ["Eggnog riot"], ["United States Military Academy 1820s", "West Point North Barracks", "Jefferson Davis portrait"], "West Point cadets smuggled whiskey in for their Christmas eggnog in 1826; the party became a riot and 20 were court-martialed")
+add2("jingle_bells_space", "en", "history", ["Jingle Bells"], ["Gemini 6", "Gemini 6A Stafford Schirra", "Jingle Bells sheet music"], "two astronauts pranked Mission Control with a Santa sighting and played Jingle Bells on a smuggled harmonica, one of the first songs broadcast from space")
+add2("rockefeller_tree", "en", "history", ["Rockefeller Center Christmas Tree"], ["Rockefeller Center Christmas Tree", "Rockefeller Center Christmas tree 1931", "Rockefeller Center"], "the famous Rockefeller Center tree began in 1931 with Depression-era construction workers decorating a small fir on the building site")
+add2("trafalgar_tree", "en", "history", ["Trafalgar Square Christmas tree"], ["Trafalgar Square Christmas tree", "Trafalgar Square Christmas", "Trafalgar Square"], "Oslo has sent London a giant Christmas tree every year since 1947 to thank Britain for its help in World War II")
+add2("rose_parade", "en", "history", ["Rose Parade"], ["Rose Parade", "Rose Parade float", "Tournament of Roses 1890s"], "the Rose Parade began in 1890 because new Californians wanted to show the snowed-in East their mild winter weather")
 # from quizora/narrative/story_bank.json
 add2("phineas_gage", "en", "history", ["Phineas Gage"], ["Phineas Gage", "Phineas Gage tamping iron"], "an iron rod went straight through his skull, and he walked to the doctor")
 add2("mike_chicken", "en", "folk", ["Mike the Headless Chicken"], ["Mike the Headless Chicken", "Fruita Colorado"], "a chicken lived for 18 months without a head and went on tour")
