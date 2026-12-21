@@ -27,6 +27,10 @@ on:
   schedule:
     - cron: "15 8 22 12 *"
     - cron: "45 10 22 12 *"
+    # 2026-12-22: GitHub fired the 12-21 film's 08:15 cron at 17:56 UTC (9 h 41 min late; 11-25, 11-29 and 12-03 were
+    # 8-10 h late too). 00:15 UTC on 12-23 is 05:45 IST on Arudra eve: on time it posts that morning, 10 h late it
+    # still posts on the eve. Cloudflare's picture quota resets at 00:00 UTC, so it does not share the Andal film's.
+    - cron: "15 0 23 12 *"
     - cron: "15 8 23 12 *"
     - cron: "45 10 23 12 *"
     - cron: "15 8 15 1 *"
