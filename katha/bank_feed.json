@@ -2094,5 +2094,37 @@
   "angle": "The United States Navy trains dolphins and sea lions to locate underwater mines and guard harbor perimeters.",
   "score": 8,
   "added": "2026-12-20"
+ },
+ {
+  "key": "hadji_ali",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Hadji Ali"
+  ],
+  "art": [
+   "Hadji Ali vaudeville",
+   "Hadji Ali performer",
+   "Hadji Ali"
+  ],
+  "angle": "Vaudeville star Hadji Ali swallowed gallons of water and kerosene to act as a human flamethrower and extinguisher.",
+  "score": 9,
+  "added": "2026-12-22"
+ },
+ {
+  "key": "dryococelus",
+  "lang": "en",
+  "kind": "animal",
+  "wiki": [
+   "Dryococelus"
+  ],
+  "art": [
+   "Dryococelus australis",
+   "Balls Pyramid Lord Howe",
+   "Dryococelus"
+  ],
+  "angle": "A giant stick insect presumed extinct for eighty years was found surviving on a single sheer sea stack.",
+  "score": 9,
+  "added": "2026-12-22"
  }
 ]
