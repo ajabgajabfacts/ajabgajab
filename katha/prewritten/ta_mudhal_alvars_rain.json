@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "இருட்டில் பொய்கையாழ்வார் அருகே புகுந்த நான்காவது ஆள் யார் 🙏",
+  "hook_text": "பொய்கையாழ்வார் அறையில் புகுந்த நான்காவது ஆள்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "புராணக் கதைப்படி, பொய்கையாழ்வார் ஒதுங்கிய அந்தச் சிறிய அறையில் ஒருவர் படுக்க மட்டுமே இடமிருந்தது.",
+   "திருக்கோவிலூரில் பலத்த மழை பெய்ததால் பூதத்தாழ்வாரும் பேயாழ்வாரும் வந்து சேர, மூன்று பேரும் நெருக்கியடித்துக் கொண்டு நின்றார்கள்.",
+   "திடீரென யாரோ ஒரு நான்காவது ஆள் உள்ளே புகுந்து அவர்களை மேலும் நெருக்குவதை உணர்ந்தார்கள்.",
+   "கும்மிருட்டில் அந்த உருவம் யார் என்று தெரியாமல் அவர்கள் தவித்தபோது திடீரென மின்னல் வெட்டியது.",
+   "அந்த வெளிச்சத்தில் பார்த்தால் அவர்கள் நடுவில் நின்றது சாட்சாத் விஷ்ணு பகவான் என்று கூறப்படுகிறது.",
+   "அவரைத் தொடர்ந்து பார்க்க, பொய்கையாழ்வார் பூமியையே அகலாகவும் சூரியனைச் சுடராகவும் கற்பனை செய்து நூறு பாடல்கள் பாடினார்.",
+   "அந்தப் பாடல்கள்தான் முதல் திருவந்தாதி."
+  ],
+  "cta": "கருத்தைக் கீழே சொல்லுங்கள்",
+  "description": "திருக்கோவிலூரில் மழையில் ஒதுங்கிய முதல் ஆழ்வார்கள் மூவருக்கு விஷ்ணு காட்சி அளித்ததாகக் கூறப்படும் புராணக் கதை.\nபொய்கையாழ்வார் பாடிய முதல் திருவந்தாதியின் பின்னணி இதுதான்.",
+  "hashtags": [
+   "பொய்கையாழ்வார்",
+   "முதலாழ்வார்கள்",
+   "திருக்கோவிலூர்",
+   "Alvars",
+   "TamilDevotional"
+  ],
+  "visuals": [
+   "Poigai Alvar idol Yathothkari Perumal Temple Kanchipuram",
+   "Thirukovilur Ulagalantha Perumal Temple",
+   "Mudal Alvars Poigai Bhoothath Peyalvar statues",
+   "Nalayira Divya Prabandham palm leaf manuscript"
+  ],
+  "claims_en": [
+   "According to Hindu legend, the small room at Thirukovilur where Poigai Alvar took shelter only had space for one person to lie down.",
+   "When heavy rain fell in Thirukovilur, Bhoothath Alvar and Peyalvar arrived at the shelter, and all three stood squeezed together.",
+   "They felt a fourth person force his way inside and crowd them further.",
+   "While they struggled in total darkness not knowing who the figure was, lightning flashed.",
+   "According to the legend, in the flash of lightning they saw Lord Vishnu standing among them.",
+   "To keep seeing him continuously, Poigai Alvar imagined the earth as an oil lamp and the sun as its wick and sang a hundred verses.",
+   "Those verses are known as Mutal Tiruvantati."
+  ],
+  "scenes": [
+   "Extreme close-up of Poigai Alvar's face in traditional South Indian Vaishnava saint attire with a sacred namam on his forehead, eyes wide with focused awe and rain droplets on his brow, peering from inside a dimly lit stone doorway during a storm, warm dim shadow and cool storm light, dramatic vertical framing, traditional Indian historical illustration style, no text.",
+   "Medium shot of three ancient South Indian Vaishnava poet-saints, Poigai Alvar, Bhoothath Alvar, and Peyalvar in simple traditional dhotis and sacred forehead marks, standing upright shoulder to shoulder inside a cramped stone porch shelter as heavy monsoon rain pours outside at Thirukovilur, dark overcast twilight light, vertical composition, detailed period illustration, no text.",
+   "Tight medium shot inside the pitch-dark stone enclosure showing the three Alvars pressed closely together, startled expressions on their faces as they sense an unseen fourth presence crowding into the narrow space beside them, deep shadows with faint blue ambient storm light, vertical framing, traditional Indian painting style, no text.",
+   "Wide-angle close interior view of the three Alvars looking around anxiously in near-total darkness inside the cramped shelter as a sudden bright jagged flash of lightning illuminates the open doorway behind them, stark high-contrast chiaroscuro lighting, dramatic tension, vertical illustration, no text.",
+   "Reverent medium shot illuminated by a golden-white lightning flash inside the small stone shelter, showing the three Alvars gazing in tearful wonder at Lord Vishnu standing calmly beside them in traditional dignified iconography, fully clothed in rich silk garments, crown, conch and discus, radiant divine glow, vertical framing, classical Indian devotional art style, no text.",
+   "Medium close-up of Poigai Alvar with eyes uplifted and hands folded in devotion, singing passionately as soft golden poetic light radiates around his face, an artistic celestial vision behind him subtly suggesting the curving earth as a glowing clay lamp and the sun as a bright flame, warm luminous lighting, vertical illustration, no text.",
+   "Serene wide shot of ancient palm-leaf manuscripts tied with sacred cord resting on a traditional wooden stand inside a South Indian Vaishnava temple mandapam illuminated by rows of glowing oil lamps, peaceful warm amber light, reverent atmosphere, vertical historical illustration, no text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-22T10:30+00:00",
+ "for_slot": "2026-12-22 slot 1"
+}
