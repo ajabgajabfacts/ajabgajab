@@ -58,5 +58,15 @@
   "space": "victor/ace-step-jam",
   "made": "2026-12-20",
   "approved": false
+ },
+ "shiva_damaru_rising": {
+  "mood": "epic",
+  "prompt": "Instrumental powerful Shiva devotional music, damaru and mridangam rhythms, deep drone, conch shell, rising intensity, ancient stone temple, 84 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -9.5,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-22",
+  "approved": false
  }
 }
