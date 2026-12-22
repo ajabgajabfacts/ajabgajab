@@ -112,6 +112,27 @@ def family_blocked(lang, day=None):
     return {k for fam in bank.FAMILIES.values() if recent & set(fam) for k in fam}
 
 
+# Emoji-first titles (owner 2026-12-22, competitor check): SRI MIRACLE, the Tamil devotional channel with a median
+# of 805k views a Short, opens every title with an emoji ("😱 ... 🙏"); ours ended with one. Both writers (write.py and
+# the Claude routine) still end the title with its emoji, so it is moved here, at upload, for Ajab only (WTR keeps its
+# style). The ledger's title_style marks which titles had it, for the before/after comparison.
+EMOJI_LEAD_FROM = dt.date(2026, 12, 22)
+_EMO = re.compile(r"[\u2600-\u27BF\U0001F300-\U0001FAFF]\uFE0F?")
+
+
+def emoji_lead(title):
+    """'<title> 🔥 | label' -> '🔥 <title> | label'; a devotional 🙏 or 🚩 stays at the end behind a leading 😱."""
+    head, sep, tail = title.partition(" | ")
+    head = head.strip()
+    if not head or _EMO.match(head):
+        return title
+    m = _EMO.search(head[-2:])
+    e = m.group(0) if m and head.endswith(m.group(0)) else ""
+    body = head[:len(head) - len(e)].rstrip() if e else head
+    new = f"😱 {body} {e}" if e in ("🙏", "🚩", "") else f"{e} {body}"
+    return (new.rstrip() + sep + tail)[:100]
+
+
 TREND_PER_DAY = 1        # trend-scout stories per channel per day (Ajab = every non-en language, WTR = en)
 
 
@@ -705,6 +726,8 @@ def produce(a, L, e):
     if season:                                       # Mandala vow series: same label everywhere, ledger included
         s = dict(s, kicker=season["kicker"], title=f"{s['title']} | {season['label']}"[:100])
         print(f"[season] {season['label']}")
+    if a.lang != "en" and dt.date.today() >= EMOJI_LEAD_FROM:
+        s = dict(s, title=emoji_lead(s["title"]))
     job = dict(L=L, sentences=s["sentences"], word_times=wt, hook_text=s["hook_text"], kicker=s["kicker"],
                cta=s.get("cta"), subscribe=L["sub"], shots=[c["img"] for c in shots], voice=voice,
                line_shots=media.line_plan(shots, len(s["sentences"])) if any(c.get("lines") for c in shots) else None,
@@ -748,7 +771,8 @@ def produce(a, L, e):
     led.append(dict(key=e["key"], lang=a.lang, date=str(dt.date.today()), utc=dt.datetime.now(dt.timezone.utc).strftime("%H:%M"),
                     status="posted", video_id=vid, title=s["title"], seconds=round(total, 1),
                     slot=a.slot if a.slot >= 0 else None, edit=job["edit"], depth=job["depth"],
-                    captions=meta.get("captioned", False)))
+                    captions=meta.get("captioned", False),
+                    title_style="emoji_lead" if s["title"][:1] and _EMO.match(s["title"]) else "emoji_end"))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

@@ -883,6 +883,35 @@ add2("tirunallar_shani", "ta", "myth", ["Tirunallar Dharbaranyeswarar Temple"],
      "Nala, struck by Saturn on a day he skipped his cleansing, freed himself here and asked Shiva to protect every "
      "devotee afflicted by Shani who comes to the temple")
 
+# Pilgrim's guides (owner 2026-12-22, "yes, go ahead"): the competitor check found SRI MIRACLE (513k subs, median 805k
+# views a Short) mixing "what you must know before you go to <temple>" pieces in with its legends (Tiruchendur 198k).
+# Each tells ONE custom pilgrims follow at a Tamil temple and the source's reason for it, so it is still a story with
+# a reveal; the title opens with who it is for. festivals.py "Pilgrim guides" posts one an evening; judge their
+# views against the evening Shorts around them (analyst, ~01-05).
+GUIDE_TITLE = ("TITLE for this one (a pilgrim's guide): open with who it is for and keep the specific custom, in the "
+               "style of '<place> போறவங்க கட்டாயம் தெரிஞ்சுக்க வேண்டியது'; every word still true to the source")
+add2("girivalam_full_moon", "ta", "wonder", ["Girivalam", "Arunachalesvara Temple"],
+     ["Arunachala hill Tiruvannamalai", "Girivalam Tiruvannamalai", "Arunachalesvara Temple gopuram"],
+     "what everyone walking girivalam at Tiruvannamalai should know: on full-moon nights pilgrims walk the 14 km path "
+     "around the Annamalai hill barefoot and clockwise, always keeping the hill on their right, and the legend the "
+     "source gives says the walk atones for sins and fulfils wishes. " + GUIDE_TITLE)
+add2("tiruchendur_sea_well", "ta", "wonder", ["Subramaniya Swamy Temple, Tiruchendur"],
+     ["Tiruchendur temple seashore", "Tiruchendur Murugan temple", "Tiruchendur beach devotees"],
+     "what every devotee going to Tiruchendur should know: they bathe in the sea first and then cleanse again with water "
+     "from Nali Kinaru, a sacred well fed by a freshwater spring 100 m from the temple on the seashore; the temple "
+     "stands where, by the Kanda Puranam, Murugan fought Surapadman, who fled into the sea as a mango tree. Lead with "
+     "the fresh water beside the salt sea. " + GUIDE_TITLE)
+add2("palani_tonsure", "ta", "myth", ["Palani Murugan Temple"],
+     ["Palani hill temple", "Palani Murugan temple steps", "Palani Dandayudhapani"],
+     "why so many devotees shave their heads at Palani: they keep a vow and give up their hair in imitation of the form "
+     "Murugan took when he gave up everything and came to Palani, as the source's legend tells it; the temple's "
+     "Panchamritam of five ingredients is a listed Geographical Indication. " + GUIDE_TITLE)
+add2("meenakshi_first", "ta", "myth", ["Meenakshi Temple"],
+     ["Meenakshi Amman Temple Madurai", "Meenakshi Temple gopuram", "Meenakshi Sundareswarar wedding painting"],
+     "what devotees in Madurai do that visitors often miss: most worship at Meenakshi's shrine before Shiva's, because "
+     "by tradition she was born in Madurai and Shiva came to her city as an outsider, the groom; tell it through "
+     "Meenakshi, the princess of Madurai. " + GUIDE_TITLE)
+
 
 # Same-plot families (2026-12-04). Tamil got the tiger's-milk plot 3 times in 5 days under three keys
 # (ayyappa_tiger_milk 11-28: 1,248 views, ayyappan 11-29: 330, ayyappa_found_baby 12-02: 24), and Mahishi twice
@@ -894,5 +923,7 @@ FAMILIES = {
     "mahishi": ["ayyappa_mahishi", "ayyappa_birth_boon", "malikappuram_wait"],
     "shabari_berries": ["tr_sabari_hill", "sabari_peedam"],
     "periyalvar_prize": ["srivilliputhur_tower", "periyalvar_pallandu"],     # 2026-12-21: both tell his debate prize
+    "murugan_gives_up_all": ["palani_tonsure", "murugan_fruit"],     # 2026-12-22: both turn on the fruit contest
+    "meenakshi_born": ["meenakshi", "meenakshi_first"],
 }
 FAMILY_DAYS = 14

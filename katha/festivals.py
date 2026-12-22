@@ -87,6 +87,12 @@ EVENTS = [
     ("Arudra Darshan", D(2026, 12, 23), D(2026, 12, 24), {
         "ta": ["uthirakosamangai_emerald", "arudra_darshan", "chidambaram_dance_contest", "chidambara_rahasyam"],
         "te": ["chidambaram_dance_contest"]}),
+    # Pilgrim's guides (owner 2026-12-22, competitor check; bank.py "Pilgrim's guides"): one custom pilgrims follow at a
+    # Tamil temple, one an evening (slot 2, 18:05 IST) once the Ayyappa season's own stories have run out. Girivalam
+    # goes up on the day of the 24 Dec full moon (Margazhi pournami, from the night of the 23rd IST).
+    ("Pournami girivalam", D(2026, 12, 23), D(2026, 12, 23), {"ta": ["girivalam_full_moon"]}),
+    ("Pilgrim guides", D(2026, 12, 25), D(2027, 1, 9), {
+        "ta": ["tiruchendur_sea_well", "palani_tonsure", "meenakshi_first", "tirunallar_shani"]}),
     # ayyappa_swami_vow moved into the season (competitor scan 12-01: ta "why Ayyappa devotees wear black" 163k in
     # 48 h), so Mandala Pooja day tells the irumudi and the ghee poured on the idol instead.
     # PEAK DAY (2026-12-04): every slot plus the extra one (EVENT_SLOTS, PEAK_DAYS). The season's doors close
@@ -140,7 +146,9 @@ EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1), "Devotee miracles": (0, 1, 
                # the season's two peak days take every slot (2026-12-04)
                "Mandala Pooja": ALL_SLOTS, "Makaravilakku": ALL_SLOTS,
                # WTR's own slots (prewrite.EN_SLOT 4 evening, EN_SLOT2 5 midday)
-               "Christmas (WTR)": (4, 5, -1), "New Year (WTR)": (4, 5, -1)}
+               "Christmas (WTR)": (4, 5, -1), "New Year (WTR)": (4, 5, -1),
+               # one guide an evening, so they sit among the other evening Shorts they are judged against
+               "Pournami girivalam": (2, -1), "Pilgrim guides": (2, -1)}
 # The two biggest days of the Ayyappa season, our Mysore-Dasara: the extra evening slot (6) opens on them too.
 PEAK_DAYS = {dt.date(2026, 12, 26), dt.date(2026, 12, 27), dt.date(2027, 1, 13), dt.date(2027, 1, 14)}
 
