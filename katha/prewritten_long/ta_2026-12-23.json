@@ -122,6 +122,13 @@
      "The Chidambaram Rahasya is the formless representation of Shiva, explained as akasha linga, the divine being that is everywhere, in everything.",
      "Pancha Bhuta Sthalam: five Shiva temples for earth, water, fire, air and ether: Kanchipuram (earth), Jambukesvaram (water), Tiruvannamalai (fire), Kalahasti (air) and Chidambaram (ether)."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-22",
+    "by": "prewrite.verify_long",
+    "sha": "a47adcd90dec213c"
    }
   },
   {
@@ -181,6 +188,13 @@
      "The Nritta Sabha is traditionally considered the place where Shiva and Kali entered into a dance competition.",
      "The Nritta Sabha platform's base is carved as a chariot, with horses and wheels; its pillars show dancers in Natya Shastra mudras."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-22",
+    "by": "prewrite.verify_long",
+    "sha": "1b2bf8150f73c234"
    }
   },
   {
@@ -240,6 +254,13 @@
      "Dakshinamurti, Shiva as a guru, is also shown with Apasmara subdued under his right foot.",
      "In his novel Island, English writer Aldous Huxley noted that Nataraja points not at the trampling foot but at the left foot he is raising from the ground, the symbol of release, moksha, liberation."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-22",
+    "by": "prewrite.verify_long",
+    "sha": "5415aeb03cb7f610"
    }
   },
   {
@@ -359,6 +380,13 @@
      "Finally he settled in Chidambaram; his Tiruvasakam is placed near the murti of Shiva there, and several verses are engraved on the walls of the Chidambaram temple.",
      "After singing the Accho Patikam he attained Mukti at Thillai Natarajar's feet (tradition)."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-22",
+    "by": "prewrite.verify_long",
+    "sha": "0dda4aeff1535ab3"
    }
   },
   {
@@ -415,6 +443,13 @@
      "Manickavasagar revered Mangalanathar and the temple in his verses in Thiruvasakam.",
      "The temple has a history dating back 3,000 years (as the source states)."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-22",
+    "by": "prewrite.verify_long",
+    "sha": "36c6a967c80aff60"
    }
   },
   {
@@ -478,6 +513,13 @@
      "Thiruvathirai Kali is made with rice, jaggery, moong dal, coconut, cardamom and ghee; Ezhu Curry Koottu has seven vegetables.",
      "Stone inscriptions indicate the festival has been celebrated for over 1,500 years."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-22",
+    "by": "prewrite.verify_long",
+    "sha": "b1bc7e0f777fccce"
    }
   }
  ],

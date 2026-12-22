@@ -345,6 +345,13 @@
      "The verses are part of the 4,000 hymns of the Naalayira Divya Prabandham.",
      "The verses of the Tiruppavai and Nachiyar Tirumoli are sung in households and temples during Margali."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-22",
+    "by": "prewrite.verify_long",
+    "sha": "c5b2f68b2b1fd88e"
    }
   },
   {
@@ -475,6 +482,13 @@
      "There is a hidden meaning in the 27th pasuram of the Tiruppavai, where Andal explains the importance of an acharya.",
      "Historical records suggest that by the 12th century CE she was a major inspiration to Hindu women in South India."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-22",
+    "by": "prewrite.verify_long",
+    "sha": "0539d11c286dbb74"
    }
   },
   {
