@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "திருவண்ணாமலை கிரிவலம் போறவங்க தெரிஞ்சுக்க வேண்டியது 🙏",
+  "hook_text": "அம்பாள் சுத்தி வந்த அருணாசல மலை",
+  "kicker": "கிரிவல மரபு",
+  "sentences": [
+   "முக்தி வேண்டி, கிருத்திகை ராத்திரி அருணாசல மலையைச் சுத்தி நடந்தாங்க அம்பாள்.",
+   "இந்து புராணப்படி, அவங்க தவம் செஞ்சதும் இந்த மலையில தான்.",
+   "திருவண்ணாமலையில அந்தப் பாதை சுமார் 14 கிலோமீட்டர், பௌர்ணமிக்கும் கார்த்திகை தீபத்துக்கும் மக்கள் நடக்கறாங்க.",
+   "செருப்பு இல்லாம நடக்கணும்.",
+   "மலை எப்பவும் உங்க வலது பக்கம் இருக்கற மாதிரி, கடிகாரச் சுத்துல போகணும்.",
+   "மௌனமாவோ ஜபம் பண்ணிக்கிட்டோ கடவுளையே நினைச்சு நடக்கணும்னு அருணாசல புராணம் சொல்றதா ரமண மகரிஷி சொல்றார்.",
+   "நடை எப்படி இருக்கணும் தெரியுமா, ஒன்பது மாசக் கர்ப்பிணிப் பெண் மாதிரி மெதுவா.",
+   "ஒரு அடிக்கு இந்த உலகத்துல சந்தோஷம், மூணு அடிக்கு சத்யலோகம்னு அதே புராணம் சொல்லுது."
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "அம்பாள் சுத்தி வந்த அருணாசல மலை, கிரிவலம் போறவங்களுக்கு.\nவெறுங்காலுல, வலது பக்கம் மலை, மெதுவான நடை.",
+  "hashtags": [
+   "கிரிவலம்",
+   "திருவண்ணாமலை",
+   "அருணாசலம்",
+   "Girivalam",
+   "Tiruvannamalai"
+  ],
+  "visuals": [
+   "Arunachala hill Tiruvannamalai",
+   "Girivalam Tiruvannamalai",
+   "Arunachalesvara Temple gopuram"
+  ],
+  "claims_en": [
+   "According to Hindu mythology, Amba circumambulated the hill on the day of the Krittika nakshatra during the first quarter of the night to attain salvation.",
+   "According to Hindu mythology, Amba did tapas at the hill (Arunachala, Tiruvannamalai).",
+   "The girivalam path is approximately 14 km around the hill; people walk it on purnima (full moon) days and on festivals like Karthika Deepam.",
+   "The circumambulation is done barefoot.",
+   "It is done clockwise with the hill always to one's right side.",
+   "According to Ramana Maharshi, the Arunachala Puranam says one should go round in silence, meditation, japa or bhajan, thinking of God all the time.",
+   "One should walk slowly like a woman in the ninth month of pregnancy.",
+   "Per Ramana Maharshi, the Arunachala Puranam says one step gives happiness in this world and three steps the bliss of Satyaloka."
+  ],
+  "scenes": [
+   "Extreme close-up of the goddess Amba (Parvati) in traditional iconography, crowned and adorned, eyes half-closed in deep resolve, moonlight on her face, Arunachala hill silhouette behind, serene and intense",
+   "The goddess Parvati seated in tapas on the slopes of Arunachala hill, hands in meditation, dignified, soft night glow, wide shot",
+   "Thousands of pilgrims walking the girivalam path at night under a full moon, Arunachala hill rising beside them, oil lamps and street glow, wide aerial view",
+   "Close-up of bare feet of pilgrims walking on a stone road at night, flower petals scattered, warm lamp light",
+   "Pilgrims walking clockwise with the dark hill on their right side, the Arunachalesvara temple gopuram lit in the distance, moonlight, side tracking shot",
+   "An elderly pilgrim walking with eyes closed, lips moving in silent prayer, holding prayer beads, moonlit road, medium close-up",
+   "A line of pilgrims walking very slowly and calmly, an elderly woman leading with gentle steps, serene faces, full moon above Arunachala, medium shot",
+   "Pilgrims at dawn completing the walk unhurriedly, peaceful smiles, Arunachala hill glowing in first light, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-22T19:59Z",
+ "for_slot": "2026-12-23 slot 2"
+}

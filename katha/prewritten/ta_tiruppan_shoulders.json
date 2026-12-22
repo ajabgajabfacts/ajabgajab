@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "கல் எறிஞ்ச முனிவரே திருப்பாணரைத் தோளில் சுமந்தது ஏன் 🙏",
+  "hook_text": "முனிவர் எறிஞ்ச கல், திருப்பாணர் நெத்தியில",
+  "kicker": "ஊர் மரபுக் கதை",
+  "sentences": [
+   "லோக சாரங்க முனிவர் எறிஞ்ச கல், திருப்பாணர் நெத்தியில பட்டுச்சு.",
+   "ஊர் மரபுக் கதைப்படி, ஸ்ரீரங்கம் கோயிலுக்கு தண்ணி எடுக்க வந்த முனிவர், காவேரிக் கரையில வழி விடச் சொன்னார்.",
+   "பக்தியில மூழ்கியிருந்தவர் காதுல விழல, எழுப்பப் போட்ட கல் தவறுதலா பட்டுடுச்சு.",
+   "திருப்பாணர் ஒண்ணும் பேசாம விலகிப் போனார்.",
+   "கோயில்ல முனிவர் ஆடிப்போயிட்டார், ரங்கநாதர் சிலை நெத்தியிலயும் அடிபட்ட அடையாளம்.",
+   "அன்னைக்கு ராத்திரி கனவுல வந்த விஷ்ணு, அவரை உன் தோள்ல தூக்கிட்டு வான்னு கட்டளையிட்டார்.",
+   "தன் பிறப்பைச் சொல்லி திருப்பாணர் மறுத்தப்போ, முனிவரே அவரைத் தோள்ல சுமந்து போனார்.",
+   "கருவறையில திருவடியிலிருந்து திருமுகம் வரை பத்து பாட்டு பாடினார், அதுதான் அமலனாதிபிரான்."
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "கல் எறிஞ்ச லோக சாரங்க முனிவர், திருப்பாணரைத் தோளில் சுமந்த ஊர் மரபுக் கதை.\nஸ்ரீரங்கம் ரங்கநாதரும் அமலனாதிபிரான் பாசுரமும்.",
+  "hashtags": [
+   "திருப்பாணாழ்வார்",
+   "ஸ்ரீரங்கம்",
+   "ரங்கநாதர்",
+   "TiruppanAlvar",
+   "Srirangam"
+  ],
+  "visuals": [
+   "Srirangam Ranganathaswamy temple",
+   "Tiruppan Alvar",
+   "Kaveri river Srirangam"
+  ],
+  "claims_en": [
+   "According to regional legend, the sage Loka Saranga's stone hit Tiruppan on the forehead.",
+   "The sage came to the Kaveri to draw water for the temple (Srirangam) and called for Tiruppan to make way.",
+   "Tiruppan, in deep devotion, did not hear; the stone thrown to wake him accidentally hit him.",
+   "Tiruppan quietly retired.",
+   "Back in the temple the sage was taken aback to see the image of Ranganatha injured at the forehead (source: blood oozing from the forehead of the image).",
+   "That night Vishnu appeared in the sage's dream and commanded him to fetch Tiruppan to the temple on his shoulders.",
+   "Tiruppan, referring to his lowly birth, declined to enter; the sage carried him on his shoulders to the sanctum.",
+   "In the sanctum Tiruppan composed the Amalanadhipiraan, ten verses describing the Lord of Srirangam from the divine feet to the face."
+  ],
+  "scenes": [
+   "Extreme close-up of Tiruppan Alvar, a young Tamil devotee singer with closed eyes and a serene, startled face as a small pebble touches his forehead, soft golden morning light by the river, shallow depth of field",
+   "Sage Loka Saranga, an elderly Vaishnava sage with white namam on his forehead and a brass water pot, standing on the Kaveri riverbank at dawn calling out, Srirangam temple tower in the distance, wide shot",
+   "Tiruppan Alvar seated on the river steps lost in devotion, eyes closed, hands folded, unaware of the sage behind him, misty river light, medium shot, a small pebble landing near him, no injury shown",
+   "Tiruppan Alvar quietly rising and walking away along the riverbank with a calm, humble face, his back half turned, soft light, medium wide shot",
+   "Inside a dim oil-lamp-lit sanctum, the sage frozen in shock before the reclining Ranganatha image adorned with flowers, wide eyes, warm flickering light, over-the-shoulder shot, no blood",
+   "The sage asleep on a mat at night as Vishnu appears in a dream glow, four-armed, crowned, blue-skinned, dignified, pointing gently, moonlit hut interior",
+   "The elderly sage carrying Tiruppan Alvar on his shoulders through the temple corridors, Tiruppan's face tearful and overwhelmed, temple pillars and lamps around them, low angle",
+   "Tiruppan Alvar in the sanctum singing with folded hands, gaze rising from the lotus feet to the face of reclining Ranganatha, golden lamp light, devotional mood, medium close-up"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-22T19:59Z",
+ "for_slot": "2026-12-23 slot 0"
+}

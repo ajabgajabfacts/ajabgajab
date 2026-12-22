@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "வருஷம் முழுக்க சந்தனத்துக்குள்ள மறைஞ்சிருக்கும் நடராஜர் 🤯",
+  "hook_text": "சந்தனத்துக்குள்ள மறைஞ்ச நடராஜர்",
+  "kicker": "அதிசய உண்மை",
+  "sentences": [
+   "உத்தரகோசமங்கை நடராஜர், வருஷம் முழுக்க சந்தனக் காப்புக்குள்ள மறைஞ்சிருக்கார்.",
+   "ராமநாதபுரம் பக்கத்துல இருக்கற மங்களநாதர் கோயில்ல அவர் ஆறடி உயரம்.",
+   "இது மாதிரி வேற ஒரு சிலை கிடையாதுன்னு சொல்றாங்க.",
+   "இந்தக் கோயில்ல பூஜையில மேளம் மாதிரி அடிக்கற வாத்தியமே கிடையாது.",
+   "சின்ன அதிர்வு கூட சிலைக்குக் கேடு பண்ணும்னு நம்பிக்கை.",
+   "ஏன்னா இந்த நடராஜர் முழுக்க மரகதக் கல்லுல செதுக்கப்பட்டவர்.",
+   "ஆருத்ரா தரிசனத்துக்கு முந்தின நாள் தான் சந்தனத்தை எடுத்து, மக்களுக்குக் காட்டறாங்க.",
+   "மத்த நாள்ல போனா, சந்தனக் காப்பு மட்டும் தான் கண்ணுல படும்."
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "உத்தரகோசமங்கையில் ஆறடி மரகத நடராஜர்.\nஆருத்ரா தரிசனத்துக்கு முன்னாடி தான் சந்தனக் காப்பு எடுக்கறாங்க.",
+  "hashtags": [
+   "உத்தரகோசமங்கை",
+   "மரகதநடராஜர்",
+   "ஆருத்ராதரிசனம்",
+   "Uthirakosamangai",
+   "Nataraja"
+  ],
+  "visuals": [
+   "Uthirakosamangai temple",
+   "Mangalanathar temple Uthirakosamangai",
+   "Nataraja bronze"
+  ],
+  "claims_en": [
+   "The Nataraja idol at Uthirakosamangai is kept covered in sandal paste throughout the year.",
+   "The Mangalanathar (Mangalanatha Swamy) temple is near Ramanathapuram and the idol is 6 ft tall.",
+   "The idol is one of its kind.",
+   "No percussion instruments are used during worship at the temple.",
+   "It is believed that even small vibrations can damage the image.",
+   "The Nataraja idol is carved out of emerald (maragatha).",
+   "On the day before Arudra day the paste is removed and the idol is revealed to the public.",
+   "On other days the idol is anointed with sandal paste."
+  ],
+  "scenes": [
+   "Extreme close-up of a Nataraja idol's serene face covered in thick pale sandal paste, only a hint of deep green emerald showing at the edge, flickering oil-lamp light, mysterious and reverent",
+   "The Mangalanathar temple at Uthirakosamangai with its seven-tiered gopuram at dusk, devotees entering, wide establishing shot",
+   "A tall six-foot Nataraja in dancing pose fully coated in sandal paste inside a dim stone shrine, a priest standing beside for scale, low-angle shot",
+   "Temple musicians playing only the long nagaswaram pipe in a stone hall, drums notably resting unused against a pillar, warm light, medium shot",
+   "A priest gently placing a hand near the idol with great care, calm worried expression, silent shrine, soft lamp glow, close-up",
+   "A glowing deep-green emerald Nataraja in cosmic dance pose, ring of fire around him, dignified traditional iconography, radiant light, full figure",
+   "Priests carefully removing sandal paste from the emerald Nataraja before dawn on Arudra eve, devotees with folded hands watching, lamp light, medium wide shot",
+   "Devotees on an ordinary day bowing before the sandal-covered Nataraja, peaceful faces, quiet shrine, soft evening light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-22T19:59Z",
+ "for_slot": "2026-12-23 slot 3"
+}
