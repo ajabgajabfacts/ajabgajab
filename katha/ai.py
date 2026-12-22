@@ -42,6 +42,7 @@ TIMEOUT_MS = {"text": 90_000, "vision": 45_000, "tts": 180_000}
 _clients = {}
 _spent = set()                                   # (key index, model) whose daily quota is gone
 _last_call = [0.0]
+_slow = {}                                       # model -> timeouts so far in this process
 MIN_GAP_S = 4.0                                  # stay under the per-minute limits too
 
 
@@ -65,7 +66,9 @@ def _call(models, contents, config, kind="text"):
       through every model in seconds and skipped 48 stories).
     - timeout: next model. 5xx: brief backoff and retry."""
     last = None
-    for m in models:
+    # A model that has already timed out twice goes to the back of the queue: on 12-21 and 12-22 the 10:00 prewrite
+    # paid 90 s per call on a stuck model until the job was killed at 45 min, holding up the Shorts queue.
+    for m in sorted(models, key=lambda m: _slow.get(m, 0) >= 2):
         for ki in range(len(KEYS)):
             if (ki, m) in _spent:
                 continue
@@ -80,7 +83,7 @@ def _call(models, contents, config, kind="text"):
                             _spent.add((ki, m)); print(f"[ai] {m} key{ki + 1}: daily quota spent"); break
                         print(f"[ai] {m} key{ki + 1}: per-minute limit, waiting 35s"); time.sleep(35); continue
                     if "imeout" in s or "timed out" in s:
-                        print(f"[ai] {m}: timeout"); break
+                        _slow[m] = _slow.get(m, 0) + 1; print(f"[ai] {m}: timeout"); break
                     if "503" in s or "500" in s:
                         time.sleep(6 * attempt); continue
                     break                                # 404/400: not usable, next

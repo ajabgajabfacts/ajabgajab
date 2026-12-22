@@ -1,5 +1,5 @@
 """Source text, images, narration and word timings."""
-import io, json, os, re, subprocess, sys, wave
+import io, json, os, re, subprocess, sys, time, wave
 from pathlib import Path
 import requests
 from PIL import Image
@@ -398,9 +398,19 @@ def narrate(text, out_wav, tempo=1.08, voice="Charon", edge_voice=None, force_ed
         mp3 = out_wav.with_suffix(".edge.mp3")
         # The Multilingual voices (newer generation, 2026-10-27) read ~8% slower than the old ones at
         # the same rate, so they get +12% to keep the +4% pacing.
-        rate = "+12%" if "Multilingual" in edge_voice else "+4%"
-        subprocess.run([sys.executable, "-m", "edge_tts", "--voice", edge_voice, "--rate", rate,
-                        "--text", text, "--write-media", str(mp3)], check=True)
+        # A voice can fail on Microsoft's side (AndrewMultilingual dropped a third of requests on 2026-12-22): three
+        # tries, then the same speaker's older voice where there is one.
+        tries = [edge_voice] * 3 + ([edge_voice.replace("Multilingual", "")] * 2 if "Multilingual" in edge_voice else [])
+        for n, v in enumerate(tries):
+            rate = "+12%" if "Multilingual" in v else "+4%"
+            r = subprocess.run([sys.executable, "-m", "edge_tts", "--voice", v, "--rate", rate,
+                                "--text", text, "--write-media", str(mp3)])
+            if r.returncode == 0 and mp3.exists() and mp3.stat().st_size:
+                break
+            print(f"[voice] {v} failed, try {n + 1} of {len(tries)}")
+            if n + 1 == len(tries):
+                raise RuntimeError(f"edge-tts failed for {edge_voice}")
+            time.sleep(3)
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(mp3), "-ac", "1", str(src)], check=True)
     # Trim edge silence, speed up a touch (to-the-point pacing), 48 kHz for the mix.
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-af",

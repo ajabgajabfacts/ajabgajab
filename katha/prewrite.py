@@ -15,7 +15,7 @@ make.py posts verified scripts first and only falls back to an unverified one on
     python katha/prewrite.py --verify-only
     python katha/prewrite.py --plan [--json] # what is still needed (the routine reads --json)
 """
-import argparse, datetime as dt, json, sys
+import argparse, datetime as dt, json, sys, time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -90,6 +90,17 @@ def plan():
     return out
 
 
+T0 = time.time()
+BUDGET_S = 25 * 60                   # stop starting new work after this; the run shares a queue with the Shorts
+
+
+def out_of_time(what):
+    if time.time() - T0 > BUDGET_S:
+        print(f"[{what}] {BUDGET_S // 60} min used, stopping here; the next run carries on")
+        return True
+    return False
+
+
 def source_text(e):
     sources = media.wiki(e["wiki"])
     return "\n\n".join(f"### {s['title']}\n{s['text']}" for s in sources) if sources else ""
@@ -101,6 +112,8 @@ def verify():
         d = json.loads(p.read_text(encoding="utf-8"))
         if d.get("verified", True):
             continue
+        if out_of_time("verify"):
+            return False
         lang, key = p.stem.split("_", 1)
         e = next((x for x in make.bank.S if x["key"] == key), None)
         src = source_text(e) if e else ""
@@ -151,6 +164,8 @@ def verify_long(days=3, now=None):
             pc = c.get("gemini_check") or {}
             if pc.get("ok") and pc.get("sha") == sha:
                 continue
+            if out_of_time("verify-long"):
+                break
             e = next((x for x in make.bank.S if x["key"] == c["key"]), None)
             sources = media.wiki(c.get("wiki") or (e or {}).get("wiki") or [])
             if not sources:
@@ -204,7 +219,7 @@ def main():
 
     written = 0
     for t in plan():
-        if written >= MAX_WRITES:
+        if written >= MAX_WRITES or out_of_time("prewrite"):
             break
         lang, e = t["lang"], t["entry"]
         src = source_text(e)
