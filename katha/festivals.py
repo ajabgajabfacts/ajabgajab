@@ -109,7 +109,7 @@ EVENTS = [
         "te": ["sabarimala_open_days", "irumudi_ghee"]}),
     # Tamil Hanumath Jayanthi: Margazhi amavasya with Moolam star, 7 Jan 2027 (hindutone, bhaktibharat); Namakkal.
     ("Tamil Hanuman Jayanthi", D(2027, 1, 6), D(2027, 1, 7), {
-        "ta": ["suchindram_hanuman", "namakkal_anjaneyar", "hanuman_sun"]}),
+        "ta": ["suchindram_hanuman", "namakkal_anjaneyar", "hanuman_sun", "hanuman_sindoor"]}),
     # Bhogi, the last day of Margazhi, when Goda (Andal) Kalyanam is held: 14 Jan 2027 in Tamil Nadu (Drik Panchang via
     # prokerala; the Sankranti moment is 21:14 IST on the 14th, after sunset, so Thai Pongal is Friday the 15th).
     # Was 12-13 Jan until 2026-12-22. Listed before Makaravilakku so it wins the shared 01-14 evening.
@@ -121,9 +121,10 @@ EVENTS = [
         "ta": ["thiruvabharanam_pandalam"], "te": ["thiruvabharanam_pandalam"]}),
     ("Makaravilakku", D(2027, 1, 13), D(2027, 1, 14), {
         "ml": ["makaravilakku"], "ta": ["manimandapam_six_days", "makaravilakku"], "te": ["makaravilakku"]}),
-    # Thai Pongal Friday 15 Jan 2027 (every slot, MAIN_DAYS), Mattu Pongal the 16th.
+    # Thai Pongal Friday 15 Jan 2027 (every slot, MAIN_DAYS), Mattu Pongal the 16th: five stories, so the 15th fills its
+    # four slots and mattu_pongal, listed last, goes up on Mattu Pongal itself.
     ("Sankranti / Pongal", D(2027, 1, 14), D(2027, 1, 16), {
-        "ta": ["pongal", "mattu_pongal"], "te": ["sankranti"], "kn": ["sankranti"], "gu": ["sankranti"], "mr": ["sankranti"]}),
+        "ta": ["pongal", "pongal_chola_inscription", "sankranti", "kanu_pidi", "mattu_pongal"], "te": ["sankranti"], "kn": ["sankranti"], "gu": ["sankranti"], "mr": ["sankranti"]}),
     # Thai, the month after Margazhi, is Murugan's month (2026-12-21, Tamil-only): his hill temples after Pongal, then
     # Thaipusam on Friday 22 Jan 2027 (prokerala, nationaltoday; Singapore's sunrise-star calendar says the 23rd).
     # The Thaipusam film goes up on 01-15 (longplan.EXTRA), so these follow it in the film's chapter order and each
@@ -131,7 +132,8 @@ EVENTS = [
     ("Thai month: Murugan", D(2027, 1, 16), D(2027, 1, 20), {
         "ta": ["murugan_six_faces", "tiruchendur_peacock", "murugan_fruit", "swamimalai_teacher", "tiruttani_365",
                "avvaiyar_naaval"]}),
-    ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {"ta": ["thaipusam_vel", "idumban_kavadi"]}),
+    ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {
+        "ta": ["thaipusam_vel", "batu_caves_vel", "idumban_kavadi", "thaipusam_world"]}),
     # Wait, That's Real? (en, slots 4/5 via EVENT_SLOTS), 2026-12-22: US-holiday stories on their days (bank.py). 12-23 is a
     # Wednesday (one WTR slot), so the six cover 12-23..12-26 with NORAD on Christmas Eve, when the Santa tracker runs.
     ("Christmas (WTR)", D(2026, 12, 23), D(2026, 12, 26), {"en": [

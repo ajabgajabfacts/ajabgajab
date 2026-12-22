@@ -814,6 +814,36 @@ add2("thaipusam_vel", "ta", "myth", ["Thaipusam"],
      ["Thaipusam Palani", "Murugan vel", "Kavadi Thaipusam"],
      "Thaipusam marks Murugan's victory over the demon Surapadman with the vel, the divine spear his mother Parvati "
      "gave him; devotees fast and keep clean beforehand, then carry the kavadi and pots of milk as offerings")
+# Gap fill, same day: Pongal, Thaipusam and Hanuman Jayanthi had fewer stories than slots. Each angle checked against
+# its Wikipedia text on 2026-12-22. Nanganallur's Hanuman left out: its article is mostly a management dispute.
+add2("hanuman_sindoor", "ta", "myth", ["Hanuman Jayanti#Hanuman is worshipped as a deity"],
+     ["Hanuman sindoor", "Hanuman idol vermilion", "Hanuman painting"],
+     "why Hanuman's idol is covered in sindoor: he saw Sita putting vermilion on her forehead and asked why; she said "
+     "it would ensure a long life for her husband Rama, so Hanuman smeared his whole body with it to make Rama "
+     "immortal, and devotees still take the vermilion from his idol for their own foreheads")
+add2("pongal_chola_inscription", "ta", "history", ["Pongal (festival)#The festival is mentioned in an inscription"],
+     ["Pongal festival Tamil Nadu", "Chola inscription temple", "Pongal pot boiling"],
+     "Pongal is written in stone: an inscription at the Veeraraghava Swamy temple, credited to the Chola king "
+     "Kulottunga I (1070-1122 CE), grants the temple land to pay for its yearly Pongal festivities, Chola and "
+     "Vijayanagara temple inscriptions record pongal recipes close to today's, and the ninth-century Tiruvempavai "
+     "of Manikkavacakar describes the festival")
+add2("kanu_pidi", "ta", "folk", ["Pongal (festival)#Kanu Pidi is a tradition"],
+     ["Pongal festival Tamil Nadu", "Turmeric plant", "House crow India"],
+     "Kanu Pidi on Mattu Pongal: women and young girls lay a turmeric leaf outside the house, feed pongal and other "
+     "food to the birds, above all the crows, and pray for their brothers' well-being, and brothers give gifts to "
+     "their married sisters as a sign of their love")
+add2("batu_caves_vel", "ta", "wonder", ["Batu Caves"],
+     ["Batu Caves", "Batu Caves Murugan statue", "Batu Caves Thaipusam"],
+     "a Tamil trader, K. Thamboosamy, saw that a cave entrance near Kuala Lumpur looked like Murugan's vel and built "
+     "a temple inside it, finished in 1891; Thaipusam has been held at Batu Caves since 1892, pilgrims climb 272 "
+     "concrete steps built in 1940, and a 42.7-metre gold-painted Murugan unveiled in January 2006 stands beside "
+     "them, the tallest statue in Malaysia")
+add2("thaipusam_world", "ta", "wonder", ["Thaipusam#While the festival originated in India"],
+     ["Thaipusam Singapore", "Thaipusam Mauritius", "Thaipusam Malaysia"],
+     "Thaipusam began in Tamil Nadu but is kept on a much larger scale in some countries abroad: it is a national "
+     "holiday in Mauritius and a holiday in seven parts of Malaysia, Singapore's devotees carry milk pots from "
+     "Sri Srinivasa Perumal Temple to Sri Thendayuthapani Temple, and in Medan, Indonesia, thousands follow a "
+     "hundred-year-old chariot")
 # Mandala Pooja, the season's peak (26-27 Dec): held back for it.
 add2("aravana_name", "all", "food", ["Sabarimala Temple#The prasadam at Sabarimala"],
      ["Sabarimala Aravana", "Sabarimala temple", "Sabarimala prasadam"],
