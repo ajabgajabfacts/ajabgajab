@@ -3675,5 +3675,29 @@
   "title_style": "emoji_lead",
   "festival": null,
   "long": null
+ },
+ {
+  "key": "madhurakavi_light",
+  "lang": "ta",
+  "date": "2026-12-22",
+  "status": "failed_check",
+  "why": "festival story with only 3 usable images (need 6)"
+ },
+ {
+  "key": "athi_varadar_40yrs",
+  "lang": "ta",
+  "date": "2026-12-22",
+  "utc": "14:36",
+  "status": "posted",
+  "video_id": "PPBQGGw44_4",
+  "title": "😱 அத்தி வரதர் ஏன் 40 வருஷம் தண்ணிக்குள்ள இருக்கார் 🙏",
+  "seconds": 30.4,
+  "slot": 1,
+  "edit": "v1",
+  "depth": false,
+  "captions": false,
+  "title_style": "emoji_lead",
+  "festival": null,
+  "long": null
  }
 ]
