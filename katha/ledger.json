@@ -3747,5 +3747,29 @@
   "title_style": "emoji_lead",
   "festival": null,
   "long": null
+ },
+ {
+  "key": "rhubarb_triangle",
+  "lang": "en",
+  "date": "2026-12-22",
+  "status": "failed_check",
+  "why": "only 1 usable images"
+ },
+ {
+  "key": "gavle_goat",
+  "lang": "en",
+  "date": "2026-12-22",
+  "utc": "21:05",
+  "status": "posted",
+  "video_id": "ZqULxOwH05Y",
+  "title": "Stig Gavlén built a giant straw goat. Then the fires began 🔥",
+  "seconds": 35.7,
+  "slot": 5,
+  "edit": "v1",
+  "depth": true,
+  "captions": true,
+  "title_style": "emoji_end",
+  "festival": null,
+  "long": null
  }
 ]
