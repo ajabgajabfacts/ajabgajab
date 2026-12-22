@@ -2126,5 +2126,53 @@
   "angle": "A giant stick insect presumed extinct for eighty years was found surviving on a single sheer sea stack.",
   "score": 9,
   "added": "2026-12-22"
+ },
+ {
+  "key": "vinicunca",
+  "lang": "en",
+  "kind": "wonder",
+  "wiki": [
+   "Vinicunca"
+  ],
+  "art": [
+   "Vinicunca Peru",
+   "Rainbow Mountain Cusco",
+   "Vinicunca"
+  ],
+  "angle": "This Peruvian mountain features seven distinct colors caused by mineral deposits exposed by melting glaciers.",
+  "score": 9,
+  "added": "2026-12-22"
+ },
+ {
+  "key": "william_utermohlen",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "William Utermohlen"
+  ],
+  "art": [
+   "William Utermohlen self-portrait",
+   "Alzheimer's brain scan",
+   "William Utermohlen"
+  ],
+  "angle": "Artist William Utermohlen documented his own mental decline through a series of self-portraits after his Alzheimer's diagnosis.",
+  "score": 9,
+  "added": "2026-12-22"
+ },
+ {
+  "key": "igor_and_grichka_bogdanoff",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Igor and Grichka Bogdanoff"
+  ],
+  "art": [
+   "Igor and Grichka Bogdanoff",
+   "Bogdanoff brothers",
+   "Igor and Grichka Bogdanoff"
+  ],
+  "angle": "Identical twin TV stars underwent extreme physical transformations while claiming to be world-class theoretical physicists.",
+  "score": 8,
+  "added": "2026-12-22"
  }
 ]
