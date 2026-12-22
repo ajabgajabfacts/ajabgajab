@@ -487,6 +487,17 @@ def render(job, out_mp4, work):
                      line_colors=[(255, 255, 255), SAFFRON, (255, 255, 255)])
     # text_rgba pads stroke+30 px on every side; the visible top must clear the brand pill (~35 px below BRAND_Y)
     hook_y = max(HOOK_Y, BRAND_Y + 60 - 42 + hook.shape[0] / 2)
+    # Festival day (make.py fest_title, 2026-12-22): the festival's name, poster-size in gold, heads the opening frame
+    # and the hook moves under it. The Tamil Vaikunta Ekadashi breakouts (255k on 16.6k subs) opened on the festival's
+    # name in huge text. One line: the size steps down until it fits.
+    fest = None
+    if job.get("festival"):
+        fw, fs = job["festival"].split(), 150
+        while fs > 80 and len(wrap(fw, font(L, fs), HOOK_W)) > 1:
+            fs -= 10
+        fest = text_rgba(fw, font(L, fs), HOOK_W + 60, color=(255, 214, 64), stroke=14, glow=(255, 70, 0))
+        fest_y = BRAND_Y + 60 - 44 + fest.shape[0] / 2
+        hook_y = max(hook_y, fest_y + fest.shape[0] / 2 - 44 - 42 + 6 + hook.shape[0] / 2)
     cta = pill(job["cta"], f_cta, (255, 255, 255), fg=(10, 10, 10)) if job.get("cta") else None
     sub = None
     if job.get("subscribe"):
@@ -546,8 +557,13 @@ def render(job, out_mp4, work):
         fr = (fr.astype(np.float32) * vig).astype(np.uint8)
 
         blit(fr, brand, BRAND_X + brand.shape[1] / 2 - 10, BRAND_Y)
-        blit(fr, kicker, BRAND_X + brand.shape[1] + kicker.shape[1] / 2, BRAND_Y)
+        if fest is None or t >= hook_end + 0.25:      # the banner says it while it is up
+            blit(fr, kicker, BRAND_X + brand.shape[1] + kicker.shape[1] / 2, BRAND_Y)
 
+        if fest is not None and t < hook_end + 0.25:
+            # Frame 0 is already the full poster (the feed's still); then a slow breath, and out with the hook.
+            sc = 1.0 + 0.02 * math.sin(t * 4)
+            blit(fr, fest, W / 2, fest_y, alpha=1 - max(0.0, (t - hook_end) / 0.25), scale=sc)
         if t < hook_end + 0.25:
             p = t / 0.22
             sc = 1.35 - 0.35 * min(1, p) if p < 1 else 1.0 + 0.012 * math.sin(t * 9)

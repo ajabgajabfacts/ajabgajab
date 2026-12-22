@@ -85,7 +85,11 @@ EVENTS = [
                "andal_ramanuja_pots", "srivilliputhur_tower", "margazhi_gita"]}),
     # Arudra Darshan: Margazhi Thiruvathirai, 24 Dec 2026 (Thiruvathirai star from 04:53 that day; Chidambaram).
     ("Arudra Darshan", D(2026, 12, 23), D(2026, 12, 24), {
-        "ta": ["uthirakosamangai_emerald", "arudra_darshan", "chidambaram_dance_contest", "chidambara_rahasyam"],
+        # 2026-12-22 (owner "go ahead with all", festival-day push): the eve keeps the evening, the day itself (24th)
+        # takes every slot (MAIN_DAYS) in this order: the emerald Nataraja on the eve, the kali sweet at breakfast,
+        # then the dance contest, the long Chidambaram story in the evening (LONG_KEYS), the five halls last.
+        "ta": ["uthirakosamangai_emerald", "thiruvathirai_kali", "chidambaram_dance_contest", "arudra_darshan",
+               "pancha_sabhai", "chidambara_rahasyam", "nataraja_symbols", "thillai_vyaghrapada", "nataraja_apasmara"],
         "te": ["chidambaram_dance_contest"]}),
     # Pilgrim's guides (owner 2026-12-22, competitor check; bank.py "Pilgrim's guides"): one custom pilgrims follow at a
     # Tamil temple, one an evening (slot 2, 18:05 IST) once the Ayyappa season's own stories have run out. Girivalam
@@ -98,22 +102,28 @@ EVENTS = [
     # PEAK DAY (2026-12-04): every slot plus the extra one (EVENT_SLOTS, PEAK_DAYS). The season's doors close
     # after Mandala Pooja, so the open-days story leads.
     ("Mandala Pooja", D(2026, 12, 26), D(2026, 12, 27), {
-        "ml": ["ayyappan"], "ta": ["sabarimala_open_days", "aravana_name", "sabari_peedam", "irumudi_ghee"],
+        # 2026-12-22: six Sabarimala stories so both peak days open on Ayyappa (the golden robe arrives first, the
+        # long open-days story at 18:05 IST); the season's last unposted story joins them.
+        "ml": ["ayyappan"], "ta": ["thanka_anki", "aravana_name", "sabarimala_open_days", "neyyabhishekam",
+                                   "sabari_peedam", "irumudi_ghee", "ayyappa_forgave_minister"],
         "te": ["sabarimala_open_days", "irumudi_ghee"]}),
     # Tamil Hanumath Jayanthi: Margazhi amavasya with Moolam star, 7 Jan 2027 (hindutone, bhaktibharat); Namakkal.
-    ("Tamil Hanuman Jayanthi", D(2027, 1, 6), D(2027, 1, 7), {"ta": ["namakkal_anjaneyar"]}),
-    # Bhogi 13 Jan, the last day of Margazhi, when Goda (Andal) Kalyanam is held. Listed before Makaravilakku so it
-    # wins the shared 01-13 evening; te tells the Bhogi custom the evening before.
-    ("Bhogi / Goda Kalyanam", D(2027, 1, 12), D(2027, 1, 13), {
+    ("Tamil Hanuman Jayanthi", D(2027, 1, 6), D(2027, 1, 7), {
+        "ta": ["suchindram_hanuman", "namakkal_anjaneyar", "hanuman_sun"]}),
+    # Bhogi, the last day of Margazhi, when Goda (Andal) Kalyanam is held: 14 Jan 2027 in Tamil Nadu (Drik Panchang via
+    # prokerala; the Sankranti moment is 21:14 IST on the 14th, after sunset, so Thai Pongal is Friday the 15th).
+    # Was 12-13 Jan until 2026-12-22. Listed before Makaravilakku so it wins the shared 01-14 evening.
+    ("Bhogi / Goda Kalyanam", D(2027, 1, 13), D(2027, 1, 14), {
         "ta": ["andal_bride_srirangam", "bhogi_kappu"], "te": ["bhogi_pallu", "andal_bride_srirangam"]}),
     ("Lohri", D(2027, 1, 12), D(2027, 1, 13), {"pa": ["lohri_dulla_bhatti"]}),
     # before Sankranti: only two rotating slots, and Kerala's Makaravilakku outranks gu/mr Sankranti
     ("Thiruvabharanam procession", D(2027, 1, 10), D(2027, 1, 11), {
         "ta": ["thiruvabharanam_pandalam"], "te": ["thiruvabharanam_pandalam"]}),
     ("Makaravilakku", D(2027, 1, 13), D(2027, 1, 14), {
-        "ml": ["makaravilakku"], "ta": ["makaravilakku", "manimandapam_six_days"], "te": ["makaravilakku"]}),
-    ("Sankranti / Pongal", D(2027, 1, 13), D(2027, 1, 15), {
-        "ta": ["pongal"], "te": ["sankranti"], "kn": ["sankranti"], "gu": ["sankranti"], "mr": ["sankranti"]}),
+        "ml": ["makaravilakku"], "ta": ["manimandapam_six_days", "makaravilakku"], "te": ["makaravilakku"]}),
+    # Thai Pongal Friday 15 Jan 2027 (every slot, MAIN_DAYS), Mattu Pongal the 16th.
+    ("Sankranti / Pongal", D(2027, 1, 14), D(2027, 1, 16), {
+        "ta": ["pongal", "mattu_pongal"], "te": ["sankranti"], "kn": ["sankranti"], "gu": ["sankranti"], "mr": ["sankranti"]}),
     # Thai, the month after Margazhi, is Murugan's month (2026-12-21, Tamil-only): his hill temples after Pongal, then
     # Thaipusam on Friday 22 Jan 2027 (prokerala, nationaltoday; Singapore's sunrise-star calendar says the 23rd).
     # The Thaipusam film goes up on 01-15 (longplan.EXTRA), so these follow it in the film's chapter order and each
@@ -121,7 +131,7 @@ EVENTS = [
     ("Thai month: Murugan", D(2027, 1, 16), D(2027, 1, 20), {
         "ta": ["murugan_six_faces", "tiruchendur_peacock", "murugan_fruit", "swamimalai_teacher", "tiruttani_365",
                "avvaiyar_naaval"]}),
-    ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {"ta": ["idumban_kavadi"]}),
+    ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {"ta": ["thaipusam_vel", "idumban_kavadi"]}),
     # Wait, That's Real? (en, slots 4/5 via EVENT_SLOTS), 2026-12-22: US-holiday stories on their days (bank.py). 12-23 is a
     # Wednesday (one WTR slot), so the six cover 12-23..12-26 with NORAD on Christmas Eve, when the Santa tracker runs.
     ("Christmas (WTR)", D(2026, 12, 23), D(2026, 12, 26), {"en": [
@@ -153,14 +163,67 @@ EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1), "Devotee miracles": (0, 1, 
 PEAK_DAYS = {dt.date(2026, 12, 26), dt.date(2026, 12, 27), dt.date(2027, 1, 13), dt.date(2027, 1, 14)}
 
 
+# Festival days take EVERY slot (owner 2026-12-22, "go ahead with all", competitor check): the small Tamil channels
+# that broke out that week (641k on 2,160 subs, 255k, 590k) all posted ON Vaikunta Ekadashi, with the festival's name
+# first; our one Vaikunta Short (43 views) never named it. The eve stays in the evening slots.
+MAIN_DAYS = {"Arudra Darshan": dt.date(2026, 12, 24), "Tamil Hanuman Jayanthi": dt.date(2027, 1, 7),
+             "Sankranti / Pongal": dt.date(2027, 1, 15), "Thaipusam": dt.date(2027, 1, 22)}
+
+
+# The eve only gets a teaser: windows open the day before, so without this the eve's evening slots used up the
+# day's stories (Bhogi's two would have gone up on the 13th). Before the day, an event offers its first EVE_KEYS keys.
+DAY_OF = dict(MAIN_DAYS, **{"Bhogi / Goda Kalyanam": dt.date(2027, 1, 14), "Makaravilakku": dt.date(2027, 1, 14)})
+EVE_KEYS = {"Arudra Darshan": 1, "Makaravilakku": 1}
+
+
+def slots_for(name, day):
+    """The Shorts slots event `name` may fill on `day`."""
+    if MAIN_DAYS.get(name) == day:
+        return ALL_SLOTS
+    return EVENT_SLOTS.get(name, EVENING_SLOTS)
+
+
+# The festival's Tamil name leads the title and fills the opening frame (make.py, render.py) for these day festivals,
+# never for the month-long seasons. Emoji first, as in emoji_lead.
+TA_NAMES = {"Vaikunta Ekadashi": ("வைகுண்ட ஏகாதசி", "🙏"), "Arudra Darshan": ("ஆருத்ரா தரிசனம்", "🔱"),
+            "Pournami girivalam": ("பௌர்ணமி கிரிவலம்", "🌕"), "Mandala Pooja": ("மண்டல பூஜை", "🪔"),
+            "Tamil Hanuman Jayanthi": ("அனுமன் ஜெயந்தி", "🚩"), "Thiruvabharanam procession": ("திருவாபரணம்", "✨"),
+            "Bhogi / Goda Kalyanam": ("போகி", "🔥"), "Makaravilakku": ("மகரவிளக்கு", "🌟"),
+            "Sankranti / Pongal": ("தைப்பொங்கல்", "🌾"), "Thaipusam": ("தைப்பூசம்", "🦚")}
+
+
+def festival_of(key, lang, day):
+    """{'event', 'name', 'emoji'} of the day festival that has `key` today (shortest window first), else None."""
+    if lang != "ta":
+        return None
+    for name, _, _, by_lang in active(day):
+        if name in TA_NAMES and key in by_lang.get(lang, []):
+            n, emo = TA_NAMES[name]
+            return dict(event=name, name=n, emoji=emo)
+    return None
+
+
+# One longer story on each big day (owner 2026-12-22): ~60-75 s instead of ~35 s, written 1.9x the usual words.
+# The week's biggest small-channel Tamil Shorts ran 78-166 s; ours have all been ~35 s since 10-23. Ledger: long=True.
+LONG_KEYS = {"arudra_darshan", "sabarimala_open_days", "namakkal_anjaneyar", "makaravilakku", "pongal", "idumban_kavadi"}
+LONG_SCALE = 1.9
+
+
+def is_long(key, lang):
+    return lang == "ta" and key in LONG_KEYS
+
+
 def keys_for(lang, day, slot=None):
     """Story keys active events want told in `lang` on `day`, in priority order. With `slot`, only events that
-    post in that slot (EVENT_SLOTS); without it, every active event (planning, image checks)."""
+    post in that slot (slots_for); without it, every active event (planning, image checks)."""
     out = []
     for name, _, _, by_lang in active(day):
-        if slot is not None and slot not in EVENT_SLOTS.get(name, EVENING_SLOTS):
+        if slot is not None and slot not in slots_for(name, day):
             continue
-        out += [k for k in by_lang.get(lang, []) if k not in out]
+        ks = by_lang.get(lang, [])
+        if DAY_OF.get(name) and day < DAY_OF[name]:
+            ks = ks[:EVE_KEYS.get(name, 0)]
+        out += [k for k in ks if k not in out]
     return out
 
 

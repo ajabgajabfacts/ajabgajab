@@ -16,7 +16,7 @@ import requests
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import bank
+import bank, festivals
 from langs import LANGS
 
 DIR = HERE / "backup"
@@ -94,10 +94,13 @@ def validate():
         try:
             d = json.loads(p.read_text(encoding="utf-8")); s = d["script"]
             missing = [k for k in KEYS if k not in s]
-            w0, w1 = LANGS[lang].get("words", (85, 110))
+            # A festival day's long story (festivals.LONG_KEYS, 2026-12-22): 1.9x the words, 13-17 sentences.
+            long_ = festivals.is_long(key, lang) and p.parent.name == "prewritten"
+            w0, w1 = (int(x * (festivals.LONG_SCALE if long_ else 1)) for x in LANGS[lang].get("words", (85, 110)))
+            s0, s1 = (13, 17) if long_ else (7, 9)
             n = len(" ".join(s["sentences"]).split())
             probs = ([f"missing {missing}"] if missing else []) + ([f"{n} words, need {w0}-{w1}"] if not w0 <= n <= w1 else []) \
-                + ([] if 7 <= len(s["sentences"]) <= 9 else [f"{len(s['sentences'])} sentences, need 7-9"]) \
+                + ([] if s0 <= len(s["sentences"]) <= s1 else [f"{len(s['sentences'])} sentences, need {s0}-{s1}"]) \
                 + ([] if any(x["key"] == key for x in bank.S) else ["key not in bank.py"]) \
                 + ([] if d.get("check", {}).get("ok") else ["check.ok is not true"])
         except Exception as ex:

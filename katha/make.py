@@ -33,7 +33,9 @@ MOOD_BY_KIND = {"myth": "devotional", "saint": "devotional", "history": "epic", 
 def story_music(e, seconds, work):
     try:
         import genmusic, zlib
-        mood = MOOD_BY_KIND.get(e.get("kind"), "wonder")
+        # A festival-day story always gets the devotional bed, whatever its kind (2026-12-22: kali, Pongal, Thanka Anki
+        # would otherwise get "wonder", the irumudi "mystery").
+        mood = "devotional" if e.get("festival") else MOOD_BY_KIND.get(e.get("kind"), "wonder")
         try:                                     # the ACE-Step library, once the owner has approved tracks (musiclib.py)
             import musiclib
             lib = musiclib.approved(mood)
@@ -118,6 +120,19 @@ def family_blocked(lang, day=None):
 # style). The ledger's title_style marks which titles had it, for the before/after comparison.
 EMOJI_LEAD_FROM = dt.date(2026, 12, 22)
 _EMO = re.compile(r"[\u2600-\u27BF\U0001F300-\U0001FAFF]\uFE0F?")
+
+
+def fest_title(title, fest):
+    """'<title> 🙏' -> '🔱 ஆருத்ரா தரிசனம் | <title> 🙏' (festival-day Shorts, 2026-12-22). The small Tamil channels that broke
+    out on Vaikunta Ekadashi put the festival's name first ('வைகுண்ட ஏகாதசி சொர்க்கவாசல் ரகசியம்! | ...', 641k on
+    2,160 subs); ours never named it. A title that already names the festival keeps its wording: just the emoji."""
+    if fest["name"] in title:
+        return f"{fest['emoji']} {title.strip()}"[:100]
+    head = title.strip()
+    lead = f"{fest['emoji']} {fest['name']} | "
+    if len(lead) + len(head) > 100:                  # cut at a word, never mid-word
+        head = head[:100 - len(lead)].rsplit(" ", 1)[0]
+    return lead + head
 
 
 def emoji_lead(title):
@@ -651,6 +666,12 @@ def produce(a, L, e):
     # Our best titles in this language so far, as style examples for the writer (katha/insights.py).
     ch = insights.load().get("channels", {}).get("en" if a.lang == "en" else "ajab", {}) or {}
     e = dict(e, proven=(ch.get("proven_titles") or {}).get(a.lang, []))
+    # Festival day (festivals.festival_of, 2026-12-22): the name leads the title and fills the opening frame, and one
+    # story a big day is written long (festivals.LONG_KEYS).
+    fest = festivals.festival_of(e["key"], a.lang, dt.date.today())
+    e = dict(e, festival=fest["event"] if fest else None, long=festivals.is_long(e["key"], a.lang))
+    if e["long"]:
+        print(f"[katha] long story ({festivals.LONG_SCALE}x words)")
 
     sources = media.wiki(e["wiki"])
     if not sources:
@@ -723,10 +744,13 @@ def produce(a, L, e):
     wt = media.sentence_word_times(s["sentences"], voice, D) or media.word_times(words, asr, D)
     total = D + 0.8
     season = season_label(e["key"], a.lang)
-    if season:                                       # Mandala vow series: same label everywhere, ledger included
+    if season and not fest:                          # Mandala vow series: same label everywhere, ledger included
         s = dict(s, kicker=season["kicker"], title=f"{s['title']} | {season['label']}"[:100])
         print(f"[season] {season['label']}")
-    if a.lang != "en" and dt.date.today() >= EMOJI_LEAD_FROM:
+    if fest:
+        s = dict(s, kicker=fest["name"], title=fest_title(s["title"], fest))
+        print(f"[festival] title {s['title']}")
+    elif a.lang != "en" and dt.date.today() >= EMOJI_LEAD_FROM:
         s = dict(s, title=emoji_lead(s["title"]))
     job = dict(L=L, sentences=s["sentences"], word_times=wt, hook_text=s["hook_text"], kicker=s["kicker"],
                cta=s.get("cta"), subscribe=L["sub"], shots=[c["img"] for c in shots], voice=voice,
@@ -734,6 +758,7 @@ def produce(a, L, e):
                music=story_music(e, total, work), duration=total,
                endcard="wtr" if a.lang == "en" else "ajab",     # like + subscribe sign-off (owner, 2026-10-28)
                edit=edit_variant(), depth=depth_on(e["key"]), shot_scores=[c.get("score", 0) for c in shots],
+               festival=fest["name"] if fest else None,
                shot_lines=[c.get("lines", []) for c in shots])
     print(f"[render] edit {job['edit']}, depth {'on' if job['depth'] else 'off'}")
     t0 = time.time()
@@ -772,7 +797,9 @@ def produce(a, L, e):
                     status="posted", video_id=vid, title=s["title"], seconds=round(total, 1),
                     slot=a.slot if a.slot >= 0 else None, edit=job["edit"], depth=job["depth"],
                     captions=meta.get("captioned", False),
-                    title_style="emoji_lead" if s["title"][:1] and _EMO.match(s["title"]) else "emoji_end"))
+                    title_style=("fest_lead" if fest else
+                                 "emoji_lead" if s["title"][:1] and _EMO.match(s["title"]) else "emoji_end"),
+                    festival=fest["event"] if fest else None, long=e["long"] or None))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

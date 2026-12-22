@@ -85,7 +85,8 @@ def plan():
         taken.setdefault(lang, []).append(e["key"])
         ch = make.insights.load().get("channels", {}).get("en" if lang == "en" else "ajab", {}) or {}
         out.append(dict(day=str(day), slot=slot, lang=lang,
-                        entry=dict(e, proven=(ch.get("proven_titles") or {}).get(lang, []))))
+                        entry=dict(e, proven=(ch.get("proven_titles") or {}).get(lang, []),
+                                   long=make.festivals.is_long(e["key"], lang))))
     return out
 
 
@@ -106,11 +107,12 @@ def verify():
         if not src:
             p.unlink(); print(f"[verify] {p.name}: no bank entry / source, removed"); continue
         L = LANGS[lang]; s = d["script"]
-        w0, w1 = L.get("words", (85, 110))
+        long_ = make.festivals.is_long(key, lang)                 # festival-day long story: 1.9x the words
+        w0, w1 = (int(x * (write.LONG_SCALE if long_ else 1)) for x in L.get("words", (85, 110)))
         try:
             c = ai.json_call(write.CHECK.format(
                 lang_name=L["name"], w0=w0, w1=w1, source=src[:14000], script="\n".join(s["sentences"]),
-                claims="\n".join("- " + x for x in s.get("claims_en", [])), **write.SHORT),
+                claims="\n".join("- " + x for x in s.get("claims_en", [])), **(write.LONG if long_ else write.SHORT)),
                 models=ai.CHECK_MODELS, temperature=0.1)
         except Exception as err:
             print(f"[verify] stopping, Gemini unavailable: {str(err)[:120]}"); return False
@@ -184,7 +186,10 @@ def main():
     if a.plan:
         todo = plan()
         if a.json:
-            print(json.dumps([dict(t, words=list(LANGS[t["lang"]].get("words", (85, 110))),
+            # A long festival story (entry.long) gets 1.9x the words and 13-17 sentences (write.LONG).
+            print(json.dumps([dict(t, words=[int(x * (write.LONG_SCALE if t["entry"].get("long") else 1))
+                                             for x in LANGS[t["lang"]].get("words", (85, 110))],
+                                   sentences=(write.LONG if t["entry"].get("long") else write.SHORT)["nsent"],
                                    lang_name=LANGS[t["lang"]]["name"], audience=LANGS[t["lang"]].get("audience"))
                               for t in todo], ensure_ascii=False, indent=1))
         else:

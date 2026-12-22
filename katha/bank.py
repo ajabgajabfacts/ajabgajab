@@ -777,8 +777,43 @@ add2("arudra_darshan", "ta", "folk",
      ["Nataraja Temple, Chidambaram#A whole year for men is said to be", "Thiruvathira"],
      ["Arudra Darshan Chidambaram", "Chidambaram temple car", "Thiruvathirai kali"],
      "a whole year of ours is one day of the gods, so Margazhi Thiruvathirai is their first puja; at Chidambaram "
-     "Nataraja is bathed from 3 AM, rides the chariot and dances back into the golden hall, and homes make "
-     "Thiruvathirai kali")
+     "Nataraja is bathed from 3 AM, rides the chariot and dances back into the golden hall")
+# Festival-day push (owner 2026-12-22, "go ahead with all"): enough sourced stories for every slot of the big days
+# (festivals.MAIN_DAYS). Each angle checked against its Wikipedia text the same day; Pancha Sabhai leaves the copper
+# hall's town out because its two sources disagree (Chepparai / Tirunelveli).
+add2("thiruvathirai_kali", "ta", "food", ["Thiruvathira"],
+     ["Thiruvathirai kali", "Arudra Darshan Chidambaram", "Nataraja bronze"],
+     "why Tamil homes cook kali on Thiruvathirai: a sweet of rice, jaggery, moong dal, coconut, cardamom and ghee, "
+     "offered to Nataraja as naivedyam on the day that celebrates his cosmic dance, believed to appear as a "
+     "golden-red flame, Arudhra")
+add2("pancha_sabhai", "ta", "myth", ["Pancha Sabhai", "Thiruvathira"],
+     ["Nataraja Chidambaram", "Kanaka Sabha Chidambaram", "Meenakshi temple Madurai"],
+     "Nataraja is believed to have danced in five halls, all in Tamil Nadu, each a different dance: the Ananda "
+     "Tandava in the golden hall at Chidambaram, the Sandhya Tandava in the silver hall at Madurai Meenakshi, the "
+     "Kali Tandava in the ruby hall at Tiruvalangadu, the Tripura Tandava in the hall of paintings at Courtallam, "
+     "and the Muni Tandava in a copper hall")
+add2("thanka_anki", "ta", "wonder", ["Aranmula Parthasarathy Temple"],
+     ["Aranmula Parthasarathy Temple", "Sabarimala temple", "Ayyappan"],
+     "Thanka Anki, the golden attire of Ayyappa given by the king of Travancore, is kept all year in the Aranmula "
+     "Parthasarathy temple and carried to Sabarimala for the Mandala season in late December; Aranmula is also a "
+     "stop on the procession of Ayyappa's jewels")
+add2("neyyabhishekam", "ta", "folk", ["Sabarimala Temple#Ayyappan's half-brother Kannimoola"],
+     ["Sabarimala temple", "Sabarimala pilgrims irumudi", "Sabarimala pilgrims"],
+     "what the Neyyabhishekam means: the ghee each pilgrim carries to Sabarimala on the head is poured over "
+     "Ayyappa's idol as the merging of the soul (jeevatma) with the divine (paramatma), and part of the broken "
+     "coconut goes into the temple's fire, the Azhi")
+add2("suchindram_hanuman", "ta", "wonder", ["Thanumalayan Temple"],
+     ["Suchindram Hanuman", "Thanumalayan Temple Suchindram", "Suchindram temple gopuram"],
+     "at Suchindram's Thanumalayan temple a 22-foot Hanuman carved from a single granite block was buried in 1740 "
+     "and forgotten, then rediscovered in 1930 and restored so devotees could see him again")
+add2("mattu_pongal", "ta", "folk", ["Mattu Pongal"],
+     ["Mattu Pongal cattle", "Pongal festival Tamil Nadu", "Tamil Nadu bullock"],
+     "Mattu means bull: the day after Thai Pongal honours the cattle, above all the bulls that plough the fields, and "
+     "landlord and labourer, rich and poor, old and young eat together, sharing the harvest even with animals and birds")
+add2("thaipusam_vel", "ta", "myth", ["Thaipusam"],
+     ["Thaipusam Palani", "Murugan vel", "Kavadi Thaipusam"],
+     "Thaipusam marks Murugan's victory over the demon Surapadman with the vel, the divine spear his mother Parvati "
+     "gave him; devotees fast and keep clean beforehand, then carry the kavadi and pots of milk as offerings")
 # Mandala Pooja, the season's peak (26-27 Dec): held back for it.
 add2("aravana_name", "all", "food", ["Sabarimala Temple#The prasadam at Sabarimala"],
      ["Sabarimala Aravana", "Sabarimala temple", "Sabarimala prasadam"],

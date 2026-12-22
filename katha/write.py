@@ -108,6 +108,9 @@ and the problems are small wording issues: the corrected full sentence list, els
 SHORT = dict(fmt="Shorts", nsent="7-9", ending_struct="ENDING (last sentence): a short question only THIS story could prompt, or a dry closing line that lands the reveal.",
              ending_rule='Last sentence = either a question only this story could prompt (never generic: no "Would you...?", "Had you heard?", "What do you think?") or one dry, specific closing line. Pick whichever is stronger.',
              ending_check="ends with a story-specific question or a dry closing line (never a generic question)", ending_name="ending")
+# One longer festival-day Short (festivals.LONG_KEYS, 2026-12-22): ~60-75 s, the same Shorts ending.
+LONG = dict(SHORT, fmt="longer Shorts (60-75 seconds)", nsent="13-17")
+LONG_SCALE = 1.9                     # festivals.LONG_SCALE (write.py stays free of the festival calendar)
 # A chapter of a long video: deeper, and it lands instead of asking (one question at the very end of the video).
 CHAPTER = dict(fmt="long-video chapter", nsent="12-16", ending_struct="LANDING (last sentence): one line that lands the chapter with a sense of wonder - no question, no 'comment'.",
                ending_rule="Last sentence lands the chapter with a sense of wonder. No question, no call to comment or subscribe.",
@@ -133,8 +136,8 @@ def ai_tells(sentences):
 def write(entry, lang, L, source, max_rounds=4, chapter=False):
     """Return (script dict, check dict) or raise if no version passes."""
     feedback = ""
-    mode = CHAPTER if chapter else SHORT
-    scale = 1.8 if chapter else 1.0
+    mode = CHAPTER if chapter else LONG if entry.get("long") else SHORT
+    scale = 1.8 if chapter else LONG_SCALE if entry.get("long") else 1.0
     hint = entry["key"].replace("_", " ")
     for rnd in range(max_rounds):
         w0, w1 = (int(x * scale) for x in L.get("words", (85, 110)))
