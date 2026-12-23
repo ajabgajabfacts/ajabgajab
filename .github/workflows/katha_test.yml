@@ -2,6 +2,8 @@ name: Ajab Gajab — test render (never posts)
 
 # Renders one story and keeps the video and its pictures as a download for 3 days. It has no CHANNEL_CONFIG or Facebook
 # key, so it cannot post, and it commits nothing. Uses the day's Gemini and Cloudflare allowance: ~700 neurons a drawn Short.
+# NOT counted in katha/art_usage_*.json: never run drawn tests in the 24 h before a film. On 2026-12-23 eleven of these used
+# up the pictures and the Nataraja film came out with none, while its log said 4,160 of 10,000 were used.
 on:
   workflow_dispatch:
     inputs:

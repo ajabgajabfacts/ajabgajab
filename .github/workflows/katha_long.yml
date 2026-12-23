@@ -19,20 +19,10 @@ on:
     # - cron: "10 8 * * 3"
   # ONE-OFF films (longplan.EXTRA), just after the Gemini quota resets at 08:00 UTC; each second cron is a backup in
   # case GitHub drops the first:
-  #   2026-12-22  the 8-chapter Tamil Andal film for Margazhi (katha/prewritten_long/ta_2026-12-22.json)
-  #   2026-12-23  the 8-chapter Tamil Nataraja film, the eve of Arudra Darshan (katha/prewritten_long/ta_2026-12-23.json)
   #   2027-01-15  the 7-chapter Tamil Murugan film for Thaipusam on 01-22 (katha/prewritten_long/ta_2027-01-15.json)
   # The gate job lets a scheduled run through only for a film whose script exists, only on its day or the 2 after,
   # and only once, so these lines do nothing in later years (delete each pair after its film is up).
   schedule:
-    - cron: "15 8 22 12 *"
-    - cron: "45 10 22 12 *"
-    # 2026-12-22: GitHub fired the 12-21 film's 08:15 cron at 17:56 UTC (9 h 41 min late; 11-25, 11-29 and 12-03 were
-    # 8-10 h late too). 00:15 UTC on 12-23 is 05:45 IST on Arudra eve: on time it posts that morning, 10 h late it
-    # still posts on the eve. Cloudflare's picture quota resets at 00:00 UTC, so it does not share the Andal film's.
-    - cron: "15 0 23 12 *"
-    - cron: "15 8 23 12 *"
-    - cron: "45 10 23 12 *"
     - cron: "15 8 15 1 *"
     - cron: "45 10 15 1 *"
   workflow_dispatch:
@@ -77,7 +67,7 @@ jobs:
           today = dt.datetime.now(dt.timezone.utc).date()
           led = json.loads(pathlib.Path("katha/longform_ledger.json").read_text(encoding="utf-8"))
           go = False
-          for day in (dt.date(2026, 12, 22), dt.date(2026, 12, 23), dt.date(2027, 1, 15)):
+          for day in (dt.date(2027, 1, 15),):
               done = any(r.get("lang") == "ta" and r.get("date", "") >= str(day) for r in led)
               film = pathlib.Path(f"katha/prewritten_long/ta_{day}.json").exists()
               go = go or (film and not done and day <= today <= day + dt.timedelta(days=2))
@@ -145,8 +135,6 @@ jobs:
         run: |
           ARGS="--lang ${{ steps.lang.outputs.l }}"
           [ -n "${{ steps.lang.outputs.c }}" ] && ARGS="$ARGS --collection ${{ steps.lang.outputs.c }}"
-          # The early 12-23 run (late in a Gemini quota day) uploads only the whole film; the 08:15/10:45 runs retry.
-          [ "${{ github.event.schedule }}" = "15 0 23 12 *" ] && ARGS="$ARGS --strict"
           python katha/longform.py $ARGS
       - name: Commit ledger
         if: always()

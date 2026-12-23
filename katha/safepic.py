@@ -11,8 +11,8 @@ The same file sits in all three repos (ajabgajab/katha, quizora, level3challenge
 What the detector can and cannot do (measured 12-23 on 4,636 frames of our 1,159 public videos): it finds bare skin in photos
 and paintings, but it scores carved stone figures near zero (Khajuraho and Madurai pillar goddesses: 0.00-0.24), and it
 mistakes a bare-chested Shiva (0.76), coffee berries (0.58) and red potatoes (0.41) for nudity. So statues are Gemini's
-job (media.VET "nude", asked for every photo; no unchecked photo of a figure is used), and a detector hit alone is
-never the last word when Gemini can be asked.
+job (media.VET "nude", asked for every photo; no unchecked photo of a figure is used), every photo that is then chosen gets
+careful(), a closer look at each woman in it, and a detector hit alone is never the last word when Gemini can be asked.
 """
 import importlib.util, io, json, os, re, subprocess
 from pathlib import Path
@@ -23,10 +23,13 @@ MODELS = ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-3.1-flash-lite",
 BAD_NAME = re.compile(
     r"\b(nudes?|nudity|naked|erotic\w*|sexual\w*|sex|porn\w*|topless|breasts?|bare[- ]breast\w*|genital\w*|phall\w*|penis|vulva|"
     r"yoni|maithuna|mithuna|apsaras?|yakshis?|yakshini|surasundari|salabhanjika|shalabhanjika|lajja ?gauri|khajuraho|"
-    r"courtesans?|brothel|odalisque|bathers?|bathing (woman|women|girl|lady|nymph)\w*|lingerie|bikini|playboy|burlesque|strip ?tease)\b", re.I)
+    r"dancing shiva, cave 21|courtesans?|brothel|odalisque|bathers?|bathing (woman|women|girl|lady|nymph)\w*|lingerie|bikini|playboy|burlesque|strip ?tease)\b", re.I)
 # A picture of a person or a carved figure: never used without a Gemini look (the detector cannot judge stone).
 FIGURE = re.compile(r"sculpt|statue|statuette|idol|relief|carv|figur|murti|bronze|mural|fresco|paint|goddess|deity|devi|parvati|"
                     r"dancer|woman|women|girl|lady|nymph|museum|pillar", re.I)
+GODS = re.compile(r"shiva|siva\b|vishnu|krishna|\brama\b|murugan|kartik|lakshmi|durga|\bkali\b|saraswati|ganesh|nataraj|cave|ellora|elephanta|"
+                  r"ajanta|badami|saint|sage|king|queen|prince|portrait|ravi varma|miniature", re.I)
+PLACE = re.compile(r"gopura|tower|tank|panoram|exterior|entrance|street|aerial|roof|lake|hill|river|view of|courtyard", re.I)
 # Words a family channel never says, for titles and narration. "naked eye" is fine.
 BAD_WORDS = re.compile(
     r"\b(nudes?|nudity|naked(?! eye)|breasts?|topless|erotic\w*|sexual\w*|sexy|sex|porn\w*|brothel|prostitut\w*|genital\w*|penis|"
@@ -36,6 +39,18 @@ Look at EACH frame and say what it shows, then whether it is unsafe. Unsafe = a 
 painting, however old or sacred), genitals or bare buttocks (also on a statue), a sexual act or pose, or see-through or
 lingerie-like clothing. NOT unsafe: a bare-chested man, male god, priest or wrestler, a baby, an animal, food, fruit, vegetables.
 Return JSON {{"frames": [{{"i": 0, "shows": "who or what, and what covers the chest and hips", "unsafe": true or false}}, ...one per frame]}}."""
+# The closer look every chosen photo gets (2026-12-23): the Nataraja film went out with an Ellora relief whose small seated
+# attendant is bare-breasted. The vet had seen it at 512 px among six pictures and called it fine; asked about each woman, at
+# 896 px, the reviewer said "bare breasts" at once.
+CAREFUL = """{n} pictures for a children's and family YouTube channel, numbered 0 to {last} in order. Many are photos of temple carvings,
+statues or old paintings, which often show small extra figures: attendants, dancers, musicians, wives, river goddesses, flying couples.
+For EACH picture look at EVERY human or divine figure, also the small ones at the sides, below, above and in the background.
+Then answer:
+"women": what each female figure wears on her chest ("sari and blouse", "bare breasts", "none visible" ...), or "no women";
+"unsafe": true if any female figure, however small, old, worn or sacred, has uncovered breasts (rounded breasts carved without a
+clear garment count as uncovered), or if genitals, bare buttocks, or a sexual or embracing couple can be seen. A bare-chested man,
+male god or priest, a baby, an animal, and buildings are fine.
+Return JSON {{"frames": [{{"i": 0, "shows": "main subject", "women": "...", "unsafe": true or false}}, ...one per picture]}}."""
 NUDE = re.compile(r"\b(nude|naked|topless|bare breasts?|bare-breasted|no clothing|unclothed)\b", re.I)
 GROQ_MODEL = "qwen/qwen3.8-27b"          # the free tier: 3 pictures a call, about 3-9 a minute, 100 calls a day
 _net = None
@@ -92,8 +107,8 @@ def _verdict(text, n):
     got = {int(f["i"]): f for f in fr}
     if set(range(n)) - set(got):
         raise ValueError(f"answered {len(got)} of {n} frames")
-    return {i: str(got[i].get("shows", ""))[:120] for i in range(n)
-            if got[i].get("unsafe") is not False or NUDE.search(str(got[i].get("shows", "")))}
+    say = {i: " | ".join(str(got[i][k]) for k in ("shows", "women") if got[i].get(k)) for i in range(n)}
+    return {i: say[i][:120] for i in range(n) if got[i].get("unsafe") is not False or NUDE.search(say[i])}
 
 
 def _jpeg(im, side):
@@ -101,7 +116,7 @@ def _jpeg(im, side):
     return b.getvalue()
 
 
-def _gemini(images):
+def _gemini(images, prompt=ASK, side=640):
     keys = [k for k in (os.environ.get("GEMINI_API_KEY", "").strip(), os.environ.get("GEMINI_API_KEY_2", "").strip()) if k]
     if not keys:
         return None
@@ -110,14 +125,14 @@ def _gemini(images):
         from google.genai import types
     except Exception as e:
         print(f"[safe] Gemini unavailable ({str(e)[:80]})"); return None
-    parts = [types.Part.from_bytes(data=_jpeg(im, 640), mime_type="image/jpeg") for im in images]
+    parts = [types.Part.from_bytes(data=_jpeg(im, side), mime_type="image/jpeg") for im in images]
     cfg = types.GenerateContentConfig(temperature=0, response_mime_type="application/json")
     for m in MODELS:
         for k in keys:
             try:
                 client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=25000))    # named: a temporary one is closed mid-call
                 r = client.models.generate_content(
-                    model=m, contents=parts + [ASK.format(n=len(images), last=len(images) - 1)], config=cfg)
+                    model=m, contents=parts + [prompt.format(n=len(images), last=len(images) - 1)], config=cfg)
                 return _verdict(r.text, len(images))
             except Exception as e:
                 print(f"[safe] {m}: {str(e)[:90]}")
@@ -146,6 +161,8 @@ def _groq(images):
                                                         response_format={"type": "json_object"}, max_completion_tokens=600,
                                                         messages=[{"role": "user", "content": content}]))
                 if r.status_code == 429:
+                    if re.search(r"per day|\(TPD\)|\(RPD\)|in \d+[hm]", r.text):
+                        print("[safe] Groq: today's free checks are used up"); return None
                     m = re.search(r"in ([\d.]+)s", r.text)
                     time.sleep(min(60.0, float(m.group(1)) + 1 if m else 20.0)); continue
                 r.raise_for_status()
@@ -171,6 +188,26 @@ def ask(images):
             return out or None                       # something unsafe already found is an answer; otherwise nobody could look
         out.update({k + i: w for i, w in v.items()})
     return out
+
+
+def careful(images, words):
+    """The closer look at photos about to be shown: {index: why} for those that may not be. words: each picture's name and
+    description. Gemini only: on 2026-12-23 it caught the Ellora attendant every time, alone or among other pictures, and
+    Groq's model caught her once in four tries. When Gemini cannot be asked, only pictures without a figure in them pass."""
+    out, asked = {}, True
+    for k in range(0, len(images), 4):
+        v = _gemini(images[k:k + 4], CAREFUL, 896) if asked else None
+        if v is None:
+            asked = False
+            v = {i: "nobody could check it" for i, w in enumerate(words[k:k + 4]) if may_show_figure(w)}
+        out.update({k + i: w for i, w in v.items()})
+    return out
+
+
+def may_show_figure(words):
+    """From a picture's name and description alone (used when nobody can look at it): could a carved, painted or real
+    person or god be its subject?"""
+    return bool(FIGURE.search(words) or (GODS.search(words) and not PLACE.search(words)))
 
 
 def clean(img):

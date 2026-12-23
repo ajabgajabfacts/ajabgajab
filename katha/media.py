@@ -142,6 +142,7 @@ def photos_by_line(rows):
             if bad:
                 print(f"[safe] chosen photo dropped: {f[:80]}"); continue
             out.append(dict(c, img=im, score=10 - 0.1 * j, lines=[k], fx=fx.get(f), what=f, where=c.get("desc") or f))
+    out = _closer_look(out)
     print(f"[img] {len(out)}/{len(flat)} chosen photos, on {len({c['lines'][0] for c in out})} of {len(rows)} lines")
     return enhance(out)
 
@@ -321,6 +322,20 @@ def _dedupe(picked):
     return out
 
 
+def _closer_look(shots):
+    """The shots that may be shown (safepic.careful, 2026-12-23); the others are marked nude. With no reviewer to ask, only
+    pictures without a figure in them stay."""
+    new = [c for c in shots if not c.get("careful")]
+    bad = safepic.careful([c["img"] for c in new],
+                          [" ".join(str(c.get(k) or "") for k in ("file", "desc", "what", "where")) for c in new])
+    for i, c in enumerate(new):
+        c["careful"], c["nude"] = i not in bad, i in bad
+        if i in bad:
+            print(f"[safe] photo dropped at the closer look ({bad[i]}): {c['file'][5:70]}")
+    print(f"[safe] closer look at {len(new)} photos: {len(bad)} dropped")
+    return [c for c in shots if not c.get("nude")]
+
+
 def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archive=False):
     """archive=True (English): more searches and candidates, EN_NOTE, no picture twice. archive="ta" (a Tamil story told in
     photos, make.pics_arm): the same wide search, with the strict place rules and TA_NOTE."""
@@ -434,10 +449,25 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
                    for c in pool if c.get("hand") and not c.get("nude") and not any(p["file"] == c["file"] for p in picked)]     # vet call failed
         picked = _dedupe(picked)
     picked.sort(key=lambda c: -c["score"])
-    if not lines:
-        return enhance(picked[:need])
-    if picked:
+    if picked and lines:
         _match_text(picked, lines)
+    for _ in range(4):                               # a photo that fails the closer look makes room for the next best
+        out = _choose(picked, need, lines)
+        ok = _closer_look(out)
+        picked = [c for c in picked if not c.get("nude")]
+        if len(ok) == len(out):
+            break
+    out = ok
+    if not lines:
+        return enhance(out)
+    out.sort(key=lambda c: -c["score"])
+    print(f"[img] {len(out)} images cover {_coverage(out, len(lines)):.0%} of {len(lines)} lines")
+    return enhance(out)
+
+
+def _choose(picked, need, lines):
+    if not lines:
+        return picked[:need]
     # Best image for every line that has one, then the highest scores; a few over `need` is fine when
     # each extra image is the only one that shows some line.
     out = []
@@ -454,9 +484,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
     out += (strong or rest)[:max(0, need - len(out))]
     if len(out) < 3:
         out += [c for c in rest if c not in out][:3 - len(out)]
-    out.sort(key=lambda c: -c["score"])
-    print(f"[img] {len(out)} images cover {_coverage(out, len(lines)):.0%} of {len(lines)} lines")
-    return enhance(out)
+    return out
 
 
 MATCH = """A narrated video shows one picture per line. Match the pictures to the lines.
