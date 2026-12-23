@@ -3750,5 +3750,23 @@
   "title_style": "emoji_end",
   "festival": null,
   "long": null
+ },
+ {
+  "key": "eiffel_sold",
+  "lang": "en",
+  "date": "2026-12-23",
+  "utc": "02:17",
+  "status": "posted",
+  "video_id": "ZPtQJv-zV64",
+  "title": "The Con Man Who Sold the Eiffel Tower for Scrap",
+  "seconds": 33.9,
+  "slot": 4,
+  "edit": "v2",
+  "depth": true,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null
  }
 ]
