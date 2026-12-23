@@ -31,7 +31,7 @@ LANGS = {
     "bn": dict(cap=(100, 19), sub="আরও গল্পের জন্য সাবস্ক্রাইব করুন", name="Bengali", edge='bn-IN-BashkarNeural', words=(85, 110), whisper="bn", font="NotoSansBengali.ttf", wght=800,
                brand="আজব গজব", audience="Bengali speakers in West Bengal, Tripura and Assam's Barak valley; everyday spoken Bengali"),
     "ta": dict(sub="சப்ஸ்கிரைப் பண்ணுங்க", name="Tamil", edge='ta-IN-ValluvarNeural', words=(55, 75), whisper="ta", font="NotoSansTamil.ttf", wght=800,
-               brand="அஜப் கஜப்", audience="Tamil speakers in Tamil Nadu; everyday spoken Tamil, not literary"),
+               brand="கதை சொல்லும் கோபுரம்", audience="Tamil speakers in Tamil Nadu; everyday spoken Tamil, not literary"),
     "te": dict(cap=(100, 19), sub="మరిన్ని కథలకు సబ్‌స్క్రైబ్ చేయండి", name="Telugu", edge='te-IN-MohanNeural', words=(55, 75), whisper="te", font="NotoSansTelugu.ttf", wght=800,
                brand="అజబ్ గజబ్", audience="Telugu speakers in Andhra Pradesh and Telangana; everyday spoken Telugu"),
     "kn": dict(cap=(100, 19), sub="ಹೆಚ್ಚಿನ ಕಥೆಗಳಿಗೆ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ", name="Kannada", edge='kn-IN-GaganNeural', words=(55, 75), whisper="kn", font="NotoSansKannada.ttf", wght=800,

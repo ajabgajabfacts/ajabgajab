@@ -135,6 +135,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           [ -f katha/ledger.json ] && git add katha/ledger.json
+          [ -f katha/art_usage_short.json ] && git add -f katha/art_usage_short.json   # aiart.py's picture allowance
           [ -f katha/playlists.json ] && git add katha/playlists.json
           [ -d katha/prewritten ] && git add -A -f katha/prewritten   # a used prewritten script is deleted
           [ -d katha/backup ] && git add -A -f katha/backup   # make.py moves a backup into prewritten on a Gemini-down day

@@ -3677,13 +3677,6 @@
   "long": null
  },
  {
-  "key": "madhurakavi_light",
-  "lang": "ta",
-  "date": "2026-12-22",
-  "status": "failed_check",
-  "why": "festival story with only 3 usable images (need 6)"
- },
- {
   "key": "athi_varadar_40yrs",
   "lang": "ta",
   "date": "2026-12-22",
@@ -3699,20 +3692,6 @@
   "title_style": "emoji_lead",
   "festival": null,
   "long": null
- },
- {
-  "key": "mudhal_alvars_rain",
-  "lang": "ta",
-  "date": "2026-12-22",
-  "status": "failed_check",
-  "why": "festival story with only 3 usable images (need 6)"
- },
- {
-  "key": "pamban_bridge",
-  "lang": "ta",
-  "date": "2026-12-22",
-  "status": "failed_check",
-  "why": "only 2 usable images"
  },
  {
   "key": "parthasarathy_moustache",

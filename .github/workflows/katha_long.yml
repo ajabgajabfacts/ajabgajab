@@ -149,6 +149,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           [ -f katha/longform_ledger.json ] && git add katha/longform_ledger.json
+          [ -f katha/art_usage_long.json ] && git add -f katha/art_usage_long.json   # aiart.py's picture allowance
           [ -f katha/playlists.json ] && git add katha/playlists.json
           # Thumbnail variants for Studio's Test & Compare (longform.py keeps them; the owner uploads them by hand).
           [ -d katha/thumbs ] && git add -f katha/thumbs

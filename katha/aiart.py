@@ -77,6 +77,10 @@ ICONS = [
     (("Lakshmi",), "a goddess in a red sari seated on a pink lotus, four arms, gold coins flowing from one hand"),
     (("Saraswati",), "a goddess in a white sari playing a veena, seated on a white lotus, a swan beside her"),
     (("Parvati",), "a goddess in a red sari with a crown and a gentle face"),
+    # 2026-12-23: her look at Madurai (Wikipedia, Meenakshi Temple / Meenakshi): emerald-green skin, a parrot, silk
+    (("Meenakshi", "Thadathagai", "Tadatakai", "Tadaatagai"),
+     "a young Tamil warrior queen-goddess with emerald-green skin, large fish-shaped eyes, black hair under a tall gold "
+     "Pandya crown, silk sari, gold temple jewellery, a green parrot on her hand"),
     (("Brahma",), "FOUR bearded faces, four arms holding the Vedas, seated on a lotus"),
     (("Narasimha",), "a LION head and mane on a man's body, fierce"),
     (("Murugan", "Kartikeya", "Subramanya", "Skanda"), "a youthful god holding a tall vel spear, a peacock beside him, crown"),
@@ -170,6 +174,7 @@ Reject a picture ONLY for a real defect:
 - blood, gore or nudity
 - a named deity or epic figure drawn WITHOUT the defining look written above (e.g. Hanuman with a human face instead
   of a monkey face, Ganesha without an elephant head, Ravana without ten heads), or shown undignified or comic
+- people who look European in an Indian story, or wear Roman or medieval European armour or clothes
 - something clearly different from what the line describes
 Return JSON {{"bad": [indices of rejected pictures], "why": ["one short reason per rejected index"]}}."""
 
@@ -184,10 +189,30 @@ def style(kind, lang):
     return STYLES["devotional"] if kind in DEVOTIONAL else STYLES["india"]
 
 
+PEOPLE = {
+    "south": (" Every human is South Indian (Tamil): warm brown to dark skin, dark eyes, black hair, South Indian features. "
+              "Clothes are silk or cotton saris, dhotis and South Indian gold temple jewellery; warriors wear Chola or "
+              "Pandya dress, never European faces, Roman or medieval European armour, trousers or boots. Buildings are "
+              "Dravidian: carved granite halls and gopuram towers."),
+    "india": (" Every human is Indian: brown skin, dark eyes, black hair, Indian features, Indian clothes of the period; "
+              "never European faces or European armour."),
+}
+SOUTH = {"ta", "te", "kn", "ml"}
+
+
+def people(scene, lang):
+    if lang == "en" or re.search(r"\b(British|English|European|Portuguese|Dutch|French|Danish|German|American|Thai|Thailand|"
+                                 r"Burmese|Chinese|Japanese|Greek|Roman|Arab|Persian|Mughal)\b", scene or "", re.I):
+        return ""                                    # the scene names foreigners: leave its own words alone
+    return PEOPLE["south" if lang in SOUTH else "india"]
+
+
 def compose(scene, kind, lang, framing=""):
     """The full prompt: scene + the look of any named figure + style + framing + no-text."""
     extra = DEITY_FRAMING if (kind in DEVOTIONAL and lang != "en") or icons_in(scene) else ""
-    return f"{iconify(scene.rstrip('. ') + '.')} {style(kind, lang)}.{extra}{framing}{NO_TEXT}"
+    # NO_TEXT stays last and inside the 2,000 characters _run sends
+    body = f"{iconify(scene.rstrip('. ') + '.')}{people(scene, lang)} {style(kind, lang)}.{extra}{framing}"
+    return body[:2000 - len(NO_TEXT)] + NO_TEXT
 
 
 # "dark, empty" came back as a hard black block (11-23); a soft continuation of the scene reads as one picture.
@@ -203,6 +228,46 @@ def thumbnail_image(scene, kind, lang):
     return generate(compose(scene + ". Extreme close-up at the peak of emotion", kind, lang, THUMB), THUMB_SIZE)
 
 
+# ── the free allowance (2026-12-23) ─────────────────────────────────────────────
+# Cloudflare gives 10,000 free neurons a day. On 12-22 two films had been drawn inside 24 h and every Tamil Short from
+# 09:23 to 15:56 UTC got HTTP 429: three went out on a few temple photos and three good stories were retired for "too
+# few images". Pictures worked again at 20:12 the same day, so the window behaves like a rolling 24 h, not a midnight
+# reset. Each run therefore logs what it drew, and a film leaves RESERVE neurons for the day's Shorts.
+# One log per workflow (the Shorts and the film run at the same time and would conflict on one file).
+DAILY, TILE = 10_000, 26                 # neurons a day; neurons per 512x512 output tile of klein-4b
+SHORT_COST = 700                         # one Short: 8 + 8 x 2 tiles, plus a redraw or two
+RESERVE = [0]                            # longform.py sets this to the day's Shorts
+EXHAUSTED = [False]                      # this run was refused (allowance gone): no more calls, no more waiting
+USAGE = {"short": Path(__file__).parent / "art_usage_short.json", "long": Path(__file__).parent / "art_usage_long.json"}
+LOG = ["short"]
+
+
+def _usage(which):
+    try:
+        return json.loads(USAGE[which].read_text(encoding="utf-8"))
+    except Exception:
+        return []
+
+
+def spent(now=None):
+    """Neurons drawn in the last 24 h, both workflows together."""
+    since = (now or time.time()) - 24 * 3600
+    return sum(n for w in USAGE for t, n in _usage(w) if t >= since)
+
+
+def _record(n):
+    try:
+        now = time.time()
+        rows = [r for r in _usage(LOG[0]) if r[0] >= now - 48 * 3600]
+        if rows and now - rows[-1][0] < 1800:
+            rows[-1][1] += n                                  # one row per half hour is plenty
+        else:
+            rows.append([int(now), n])
+        USAGE[LOG[0]].write_text(json.dumps(rows), encoding="utf-8")
+    except Exception as e:
+        print(f"[aiart] usage not logged: {str(e)[:80]}")
+
+
 def _run(model, prompt, size):
     """(image or None, retryable). klein takes multipart form data with a size; schnell takes JSON, square only."""
     acct, tok = os.environ.get("CF_ACCOUNT_ID", ""), os.environ.get("CF_API_TOKEN", "")
@@ -213,6 +278,10 @@ def _run(model, prompt, size):
             "prompt": (None, prompt[:2000]), "width": (None, str(size[0])), "height": (None, str(size[1]))})
     else:
         r = requests.post(url, headers=hdr, timeout=TIMEOUT, json={"prompt": prompt[:2000], "steps": 4})
+    if r.status_code == 429 and "daily free allocation" in r.text:
+        EXHAUSTED[0] = True
+        print("[aiart] today's free picture allowance is used up")
+        return None, False
     if r.status_code == 429 or r.status_code >= 500:
         print(f"[aiart] {model.split('/')[-1]} HTTP {r.status_code}: {r.text[:120]}")
         return None, True
@@ -230,11 +299,18 @@ def _run(model, prompt, size):
 
 def generate(prompt, size=LINE_SIZE):
     """One picture as a PIL image, or None. klein-4b first, schnell as the fallback. Never raises."""
+    cost = TILE * -(-size[0] // 512) * -(-size[1] // 512)
+    if RESERVE[0] and spent() + cost > DAILY - RESERVE[0]:
+        print(f"[aiart] keeping {RESERVE[0]} neurons for the day's Shorts: no more pictures for this film")
+        return None
     for model in (KLEIN, SCHNELL):
         for attempt in range(2):
+            if EXHAUSTED[0]:
+                return None
             try:
                 im, retry = _run(model, prompt, size)
                 if im is not None:
+                    _record(cost)
                     return im
                 if not retry:
                     break

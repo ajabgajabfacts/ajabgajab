@@ -196,6 +196,9 @@ def main():
     cands = [s for s in col["pool"](a.lang) if s["key"] not in used] or col["pool"](a.lang)
     work = Path(a.out) / f"{dt.date.today()}_long_{a.lang}_{cid}"; work.mkdir(parents=True, exist_ok=True)
     print(f"[long] {a.lang} / {cid}: {len(cands)} candidates")
+    # A film may not draw the pictures the day's Shorts need (12-22: two films within 24 h left three Tamil Shorts on photos).
+    aiart.LOG[0], aiart.RESERVE[0] = "long", 5 * aiart.SHORT_COST
+    print(f"[aiart] {aiart.spent():.0f} of {aiart.DAILY} neurons used in the last 24 h; {aiart.RESERVE[0]} kept for Shorts")
     early = thumb_pictures(pre["frame"], a.lang, work) if pre and pre.get("frame") else []
 
     chapters = []                                    # (entry, script, shots, sources)

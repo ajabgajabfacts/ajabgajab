@@ -268,6 +268,26 @@ TA_NAMES = {"Vaikunta Ekadashi": ("வைகுண்ட ஏகாதசி", "�
             "Chithirai festival, Madurai": ("சித்திரைத் திருவிழா", "🐎")}
 
 
+TA_MONTHS = ("ஜனவரி", "பிப்ரவரி", "மார்ச்", "ஏப்ரல்", "மே", "ஜூன்", "ஜூலை", "ஆகஸ்ட்", "செப்டம்பர்", "அக்டோபர்", "நவம்பர்", "டிசம்பர்")
+TA_DAILY = "தினமும் புதிய கோயில் கதைகள்"          # "new temple stories every day"
+
+
+def coming_up(day, within=14):
+    """The sign-off card's line for Tamil (viewer review, 2026-12-23): what is coming, a reason to come back that "please
+    subscribe" never gave. 'டிசம்பர் 27: மண்டல பூஜை கதைகள்' = "December 27: Mandala Pooja stories". A date, not
+    "tomorrow", because Shorts are watched for days after they go up. TA_DAILY when nothing big is near."""
+    nxt = []
+    for name, _, last, by_lang in EVENTS:
+        if name in TA_NAMES and name not in ("Republic Day", "Pournami girivalam") and by_lang.get("ta"):
+            d = DAY_OF.get(name, last)
+            if 0 < (d - day).days <= within:
+                nxt.append((d, TA_NAMES[name][0]))
+    if not nxt:
+        return TA_DAILY
+    d, name = min(nxt, key=lambda x: x[0])
+    return f"{TA_MONTHS[d.month - 1]} {d.day}: {name} கதைகள்"
+
+
 def festival_of(key, lang, day):
     """{'event', 'name', 'emoji'} of the day festival that has `key` today (shortest window first), else None."""
     if lang != "ta":

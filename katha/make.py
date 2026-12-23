@@ -102,6 +102,7 @@ def depth_on(key, day=None):
         return v == "on"
     import zlib
     return (day or dt.date.today()) >= DEPTH_AB_FROM and zlib.crc32(f"depth:{key}".encode()) % 2 == 1
+MIN_PHOTOS = 6          # a Tamil Short without artwork (ArtOut)
 FEST_MIN_IMAGES = 6     # Rajyotsava had 4 usable images (25% of lines); the Mysore hits had plenty
 
 
@@ -219,6 +220,12 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
         regional = [s for s in bank.S if s["key"] in NEIGHBOUR_STORIES[lang] and (s["key"], lang) not in done]
     # "all" means pan-Indian; English is a different channel with its own world stories.
     common = [s for s in bank.S if s["lang"] == "all" and (s["key"], lang) not in done] if lang != "en" else []
+    if lang == "ta" and (day or dt.date.today()) >= festivals.TAMIL_ONLY:
+        near = [s for s in bank.S if s["key"] in NEIGHBOUR_STORIES[lang] and (s["key"], lang) not in done]
+        r2 = [s for s in regional if ta_theme(s)] or [s for s in near if ta_theme(s)]
+        c2 = [s for s in common if ta_theme(s)]
+        if r2 or c2:
+            regional, common = r2, c2
     if hi_devotional(lang, slot, day):            # Hindi devotional week: myths and saints only (see HI_DEV)
         regional = [s for s in regional if s["kind"] in DEVOTIONAL_KINDS]
         common = [s for s in common if s["kind"] in DEVOTIONAL_KINDS]
@@ -273,6 +280,38 @@ SERIES = {
 }
 
 
+# Numbered shows for the other Tamil stories (viewer review 2026-12-23: "why would I subscribe?"). The one numbered series
+# we had won 4.7 subscribers per 1,000 views against the channel's 1.8. The number sits on the on-screen tag and in the
+# comment, not in the title, and each show has its playlist. event -> (tag, playlist title, playlist text, comment ask).
+MARGAZHI_DAY1 = dt.date(2026, 12, 16)              # Margazhi 1; Thai 1 is 15 Jan 2027, so 30 days
+SHOWS = {
+    "Margazhi / Dhanurmasam": ("மார்கழி {n}/30", "மார்கழி 30 நாள் கதைகள்", "Temple and Alvar stories for the 30 days of Margazhi.",
+                               "உங்க ஊர்ல மார்கழி எப்படி இருக்கும்? கமெண்ட்ல சொல்லுங்க"),
+    "Epic whys": ("புராணக் கேள்வி {n}", "புராணக் கேள்விகள் | ஏன் தெரியுமா?", "One question from the Ramayana, Mahabharata and Puranas at a time.",
+                  "அடுத்து எந்தக் கேள்விக்குப் பதில் வேணும்? கமெண்ட்ல கேளுங்க"),
+    "Pilgrim guides": ("கோயில் வழிகாட்டி {n}", "கோயில் வழிகாட்டி", "What pilgrims do at Tamil Nadu's great temples, and why.",
+                       "அடுத்து எந்தக் கோயில் வேணும்? கமெண்ட்ல சொல்லுங்க"),
+}
+
+
+def show_label(key, lang, day=None):
+    """The numbered show a Tamil story belongs to: {'kicker', 'label', 'chant', 'playlist', 'in_title': False}, else None."""
+    day = day or dt.date.today()
+    if lang != "ta":
+        return None
+    for name, _, _, by in festivals.active(day):
+        keys = by.get(lang, [])
+        if name not in SHOWS or key not in keys:
+            continue
+        tag, pl, text, ask = SHOWS[name]
+        n = ((day - MARGAZHI_DAY1).days + 1 if name.startswith("Margazhi") else
+             1 + len({r["key"] for r in ledger() if r.get("lang") == lang and r.get("status") == "posted" and r["key"] in keys}))
+        label = tag.format(n=n)
+        return dict(label=label, kicker=label, chant=ask, in_title=False,
+                    playlist=(f"{lang}_show_{name.split()[0].lower()}", pl, text + " In Tamil. Fact-checked against Wikipedia."))
+    return None
+
+
 def season_label(key, lang, day=None):
     """{'label', 'kicker'} for an Ayyappa-season story in a language with a series, else None."""
     day = day or dt.date.today()
@@ -302,7 +341,7 @@ def _playlist(yt, cache, cache_key, title, description, lang):
     return pid
 
 
-def add_to_playlist(yt, vid, lang, season=False):
+def add_to_playlist(yt, vid, lang, season=False, show=None):
     """One playlist per language, so a viewer who likes one Tamil story can binge the rest; Ayyappa-season Shorts
     also go into that language's season playlist (2026-12-04). IDs are cached in playlists.json (tracked) so CI
     never mints duplicates."""
@@ -315,6 +354,8 @@ def add_to_playlist(yt, vid, lang, season=False):
     if season and lang in SERIES:
         want.insert(0, (f"{lang}_ayyappa", SERIES[lang]["playlist"],
                         f"Ayyappa stories for the 41-day Mandala vow, one a day, in {L['name']}. Fact-checked against Wikipedia."))
+    if show:
+        want.insert(0, tuple(show))                  # a numbered show's playlist (show_label)
     for cache_key, title, description in want:
         try:
             pid = _playlist(yt, cache, cache_key, title, description, lang)
@@ -391,7 +432,7 @@ def upload(mp4, meta, cfg_json, thumb=None):
             yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
         except Exception as e:
             print("[upload] thumbnail failed:", str(e)[:150])
-    add_to_playlist(yt, vid, meta["lang"], season=bool(meta.get("season")))
+    add_to_playlist(yt, vid, meta["lang"], season=bool(meta.get("season")), show=meta.get("show"))
     if meta.get("comment"):
         try:
             yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
@@ -514,6 +555,19 @@ NEIGHBOUR_STORIES = {"ta": {
     "kittur_chennamma", "onake_obavva", "rani_abbakka", "pulakeshin",
 }}
 DEVOTIONAL_KINDS = ("myth", "saint")
+# The Tamil channel is "the tower that tells stories": gods, saints and temples. A viewer who subscribed for that got
+# toys, rainfall records and a food history in the open slots (viewer review, 2026-12-23). So those wait: myths, saints
+# and these temple stories go first, and the rest of the bank is only the last resort before a missed slot.
+TA_TEMPLES = {"ramappa", "padmanabhaswamy", "lepakshi", "belur_temple", "halebidu", "somanathapura", "pattadakal",
+              "murudeshwar", "simhachalam_chandanam", "yaganti", "vontimitta", "srisailam_karthika", "thousand_pillar",
+              "mahanandi", "kotappakonda", "bengaluru_karaga", "manu_needhi_cholan", "mysore_dasara", "hampi",
+              "tr_chembai_guruvayur"}
+
+
+def ta_theme(s):
+    return s["kind"] in DEVOTIONAL_KINDS or s["key"] in TA_TEMPLES
+
+
 
 
 def hi_devotional(lang, slot, day=None):
@@ -630,6 +684,10 @@ def _verified(p):
         return False
 
 
+class ArtOut(Exception):
+    """The day's free artwork is used up and this story has too few photos: tell another story now, keep this one."""
+
+
 class GeminiDown(Exception):
     """The writer could not reach a model (quota, outage) - not the story's fault, so never retire it."""
 
@@ -653,10 +711,16 @@ def main():
             r.get("date") == today and r.get("slot") == a.slot and r.get("status") == "posted" for r in ledger()):
         print(f"[katha] slot {a.slot} already posted today - nothing to do"); return
     L = LANGS[a.lang]
-    for attempt in range(3):                     # a story that fails its checks is retired; try the next one
-        e = pick(a.lang, a.key, slot=a.slot)
+    waiting = []                                 # stories kept for a day with artwork (ArtOut)
+    for attempt in range(6):                     # a story that fails its checks is retired; try the next one
+        e = pick(a.lang, a.key, exclude=waiting, slot=a.slot)
         try:
-            return produce(a, L, e)
+            return produce(a, L, e, last=attempt >= 4)
+        except ArtOut as err:
+            print(f"[katha] {e['key']}/{a.lang} waits for a day with artwork: {err}")
+            if a.key:
+                raise SystemExit(1)
+            waiting.append(e["key"])
         except GeminiDown as err:
             if a.key:
                 raise
@@ -679,10 +743,10 @@ def main():
                 raise SystemExit(1)
             led = ledger(); led.append(dict(key=e["key"], lang=a.lang, date=today, status="failed_check", why=str(err)[:200]))
             LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
-    raise SystemExit("three stories in a row failed - see log")
+    raise SystemExit("six stories in a row failed - see log")
 
 
-def produce(a, L, e):
+def produce(a, L, e, last=False):
     print(f"[katha] {a.lang} / {e['key']} ({e['kind']})")
     work = Path(a.out) / f"{dt.date.today()}_{a.lang}_{e['key']}"; work.mkdir(parents=True, exist_ok=True)
     # Our best titles in this language so far, as style examples for the writer (katha/insights.py).
@@ -724,6 +788,7 @@ def produce(a, L, e):
 
     story_en = f"{e['key'].replace('_', ' ')} - " + "; ".join(s.get("claims_en", []))
     from PIL import Image
+    import aiart
     sh = work / "shots.json"
     if a.reuse and sh.exists():
         shots = json.loads(sh.read_text(encoding="utf-8"))
@@ -735,7 +800,6 @@ def produce(a, L, e):
         # each (median ~20), while its real-photo Shorts that month ran 300-3,000 (median ~700; the one photo
         # fallback in that week got 1,124). AI drawings of real people (Lincoln, Galileo) read as fake to that
         # audience. Ajab's te/ta AI Shorts held their photo-era range, so Indian languages keep the illustrations.
-        import aiart
         use_ai = aiart.enabled() and a.lang != "en"
         shots = aiart.shots(s, e.get("kind"), a.lang, L["name"], story_en) if use_ai else None
         if not shots:
@@ -743,6 +807,10 @@ def produce(a, L, e):
         for i, c in enumerate(shots):
             c["img"].save(work / f"img_{i}.jpg", quality=92)
         sh.write_text(json.dumps([{k: v for k, v in c.items() if k != "img"} for c in shots], ensure_ascii=False, indent=1), encoding="utf-8")
+    # Artwork gone for the day (12-22: the moustache Short ran 32 s on three photos). A story needs MIN_PHOTOS different
+    # photos to go out without it, unless it is the last try for this slot.
+    if a.lang != "en" and not any(c.get("ai") for c in shots) and aiart.EXHAUSTED[0] and len(shots) < (3 if last else MIN_PHOTOS):
+        raise ArtOut(f"no artwork left today and only {len(shots)} photos")
     if len(shots) < 3:
         raise StoryFailed(f"only {len(shots)} usable images")
     if e["key"] in festivals.keys_for(a.lang, dt.date.today()) and len(shots) < FEST_MIN_IMAGES:
@@ -769,16 +837,22 @@ def produce(a, L, e):
     if season and not fest:                          # Mandala vow series: same label everywhere, ledger included
         s = dict(s, kicker=season["kicker"], title=f"{s['title']} | {season['label']}"[:100])
         print(f"[season] {season['label']}")
+    show = None if season or fest else show_label(e["key"], a.lang)
+    if show:
+        s = dict(s, kicker=show["kicker"])
+        print(f"[show] {show['label']}")
     if fest:
         s = dict(s, kicker=fest["name"], title=fest_title(s["title"], fest))
         print(f"[festival] title {s['title']}")
     elif a.lang != "en" and dt.date.today() >= EMOJI_LEAD_FROM:
         s = dict(s, title=emoji_lead(s["title"]))
     job = dict(L=L, sentences=s["sentences"], word_times=wt, hook_text=s["hook_text"], kicker=s["kicker"],
-               cta=s.get("cta"), subscribe=L["sub"], shots=[c["img"] for c in shots], voice=voice,
+               # "Comment below" under a line that asks nothing is noise (viewer review, 2026-12-23)
+               cta=s.get("cta") if "?" in s["sentences"][-1] else None, subscribe=L["sub"], shots=[c["img"] for c in shots], voice=voice,
                line_shots=media.line_plan(shots, len(s["sentences"])) if any(c.get("lines") for c in shots) else None,
                music=story_music(e, total, work), duration=total,
                endcard="wtr" if a.lang == "en" else "ajab",     # like + subscribe sign-off (owner, 2026-10-28)
+               endcard_tag=festivals.coming_up(dt.date.today()) if a.lang == "ta" else None,
                edit=edit_variant(), depth=depth_on(e["key"]), shot_scores=[c.get("score", 0) for c in shots],
                festival=fest["name"] if fest else None,
                cover=work / "cover.jpg",                        # shortcover.py, 2026-12-23
@@ -795,10 +869,11 @@ def produce(a, L, e):
     film_line = f"🎬 {call}: {film['title']}\n▶ https://youtu.be/{film['video_id']}" if film else ""
     if film_line:
         desc = film_line + "\n\n" + desc
-    meta = dict(title=s["title"], description=desc, tags=tags + ["shorts", L.get("channel", ("ajab gajab",))[0].lower(), L["name"]], lang=a.lang,
-                comment=(f"{season['label']} 🙏\n{SERIES[a.lang]['chant']}\n\n" if season else "")
+    meta = dict(title=s["title"], description=desc, tags=tags + ["shorts", L.get("channel", (L["brand"] if a.lang == "ta" else "ajab gajab",))[0].lower(), L["name"]], lang=a.lang,
+                comment=(f"{season['label']} 🙏\n{SERIES[a.lang]['chant']}\n\n" if season else
+                         f"{show['label']} 🙏\n{show['chant']}\n\n" if show else "")
                         + s["sentences"][-1] + ("\n\n" + film_line if film_line else "") + "\n\n🔔 " + L["sub"],
-                season=bool(season),
+                season=bool(season), show=show["playlist"] if show else None,
                 synthetic=any(c.get("ai") for c in shots))      # YouTube's altered/synthetic disclosure for AI art
     import ytcaptions
     meta["captions"] = ytcaptions.sentence_cues(s["sentences"], wt)

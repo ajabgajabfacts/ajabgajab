@@ -28,7 +28,9 @@ TAP = 1.2
 # Avatars are the live channel icons; name/tagline are what the card prints.
 CHANNELS = {
     "quizora": dict(name="Quizora", tag="A new quiz every day", accent=(46, 230, 192), avatar="brand/avatar_quizora.png"),
-    "ajab":    dict(name="अजब गजब", tag=None, accent=(255, 170, 40), avatar="brand/avatar_ajab.png"),
+    # 2026-12-23: the channel has been "கதை சொல்லும் கோபுரம்" since the Tamil switch, but every video still showed the old
+    # Ajab Gajab name and purple head. render.py passes the name from langs.py; the picture is the live channel icon.
+    "ajab":    dict(name="கதை சொல்லும் கோபுரம்", tag=None, accent=(255, 170, 40), avatar="brand/avatar_gopuram.png"),
     "wtr":     dict(name="Wait, That's Real?", tag="A new true story every day", accent=(255, 176, 0), avatar="brand/strange_avatar.png"),
     "l3c":     dict(name="Level 3 Challenge", tag="A new puzzle every day", accent=(40, 200, 170), avatar="brand/avatar_l3c.png"),
 }

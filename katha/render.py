@@ -434,9 +434,15 @@ def render(job, out_mp4, work):
     ec = job.get("endcard") if not LANDSCAPE else None
     if ec:
         import endcard
-        ec_frames = endcard.frames(ec, W, H, tag=L["sub"] if ec == "ajab" else None,
-                                   tag_font=font(L, 34) if ec == "ajab" else None,
-                                   name=L["brand"] if ec == "ajab" else None, name_font=font(L, 60) if ec == "ajab" else None)
+        if ec == "ajab":
+            def fitted(text, size, room=590):       # the card has ~600 px beside the picture; the new name is long
+                while size > 26 and font(L, size).getlength(text) > room:
+                    size -= 2
+                return font(L, size)
+            tag = job.get("endcard_tag") or L["sub"]
+            ec_frames = endcard.frames(ec, W, H, tag=tag, tag_font=fitted(tag, 34), name=L["brand"], name_font=fitted(L["brand"], 60))
+        else:
+            ec_frames = endcard.frames(ec, W, H, tag=job.get("endcard_tag"))
         job = dict(job, subscribe=None)          # the card asks for the subscribe; no second pill
     words = [w for s in job["sentences"] for w in s.split()]
     wt = job["word_times"]
@@ -515,6 +521,11 @@ def render(job, out_mp4, work):
     f_cap = font(L, 70 if LANDSCAPE else int(cap_size * CAP_SCALE))
     brand = text_rgba([L["brand"]], f_brand, 900, color=(255, 236, 200), stroke=5)
     kicker = pill(job["kicker"], f_kick, SAFFRON)
+    bs = 40                                      # name + tag share one row and must both stay on screen
+    while not LANDSCAPE and BRAND_X + brand.shape[1] + kicker.shape[1] > W - 40 and bs > 28:
+        bs -= 2
+        brand = text_rgba([L["brand"]], font(L, bs), 900, color=(255, 236, 200), stroke=5)
+        kicker = pill(job["kicker"], font(L, bs), SAFFRON)
     hw = job["hook_text"].split()
     hs = 100
     while hs > 60 and len(wrap(hw, f_hook, HOOK_W)) > 2:     # the hook gets two lines, never three
@@ -544,10 +555,20 @@ def render(job, out_mp4, work):
     caps = chunks(job["sentences"], maxn=9 if LANDSCAPE else CAP_MAXN,
                   maxc=48 if LANDSCAPE else max(12, int(cap_chars * CAP_CHARS)))
 
+    cap_fonts = {}
+
+    def cap_font(ws):
+        """The caption font, stepped down until this caption's longest word fits. wrap() breaks between words, so one
+        long Tamil word (உட்கார்ந்திருக்காரு) ran off both edges of the phone (viewer review, 2026-12-23)."""
+        size = f_cap.size
+        while size > 56 and max(cap_fonts.setdefault(size, font(L, size)).getlength(clean(w)) for w in ws) > CAP_W:
+            size -= 4
+        return cap_fonts.setdefault(size, font(L, size))
+
     def cap_img(ws, hi=None):
         if LANDSCAPE:
             return text_rgba(ws, f_cap, CAP_W, hi=hi)
-        return text_rgba(ws, f_cap, CAP_W, hi=hi, hi_color=YELLOW, stroke=13, glow=(0, 0, 0))
+        return text_rgba(ws, cap_font(ws), CAP_W, hi=hi, hi_color=YELLOW, stroke=13, glow=(0, 0, 0))
     cap_of_word = {}
     for ci, c in enumerate(caps):
         for wi in c:
