@@ -3769,5 +3769,25 @@
   "festival": null,
   "long": null,
   "note": "a cron from 12-22 delivered at 02:06 UTC; logged as the unused Wednesday midday slot so the 12-23 evening post still runs"
+ },
+ {
+  "key": "norad_tracks_santa",
+  "lang": "en",
+  "date": "2026-12-23",
+  "utc": "03:33",
+  "status": "posted",
+  "video_id": "PaxQkaCgnow",
+  "title": "How a Girl's Wrong Number Got the Military Tracking Santa",
+  "seconds": 31.5,
+  "slot": 4,
+  "edit": "v3",
+  "depth": false,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "ODD TRADITION",
+  "photos": 12
  }
 ]
