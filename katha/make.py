@@ -193,9 +193,21 @@ def _trends_today(lang, day):
                and (r.get("lang") == "en") == (lang == "en") and (r.get("key"), r.get("lang")) in picks)
 
 
+def corrections(lang):
+    """Keys to post again before anything else: a Short taken down for a mistake (ledger row status "redo", first true,
+    replaces = the old video). Open until the ledger holds a later post of the same story (2026-12-23, Meenakshi)."""
+    led = ledger()
+    return [r["key"] for i, r in enumerate(led) if r.get("status") == "redo" and r.get("first") and r.get("lang") == lang
+            and not any(q.get("key") == r["key"] and q.get("lang") == lang and q.get("status") == "posted" for q in led[i + 1:])]
+
+
 def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
     if force_key:
         return next(s for s in bank.S if s["key"] == force_key)
+    for k in corrections(lang):
+        if k not in exclude and (PREWRITTEN / f"{lang}_{k}.json").exists():
+            print(f"[correction] {lang}: {k}")
+            return next(s for s in bank.S if s["key"] == k)
     done = {(r["key"], r["lang"]) for r in ledger() if r.get("status") in ("posted", "failed_check")}
     done |= {(k, lang) for k in exclude}
     done |= {(k, lang) for k in family_blocked(lang, day)}     # same plot as a recent Short (bank.FAMILIES)
@@ -848,10 +860,13 @@ def produce(a, L, e, last=False):
     from PIL import Image
     import aiart
     sh = work / "shots.json"
-    if a.reuse and sh.exists():
-        shots = json.loads(sh.read_text(encoding="utf-8"))
+    ready = HERE / "ready" / f"{a.lang}_{e['key']}"          # pictures already looked at and approved (2026-12-23)
+    if a.reuse and sh.exists() or (ready / "shots.json").exists():
+        d = work if a.reuse and sh.exists() else ready
+        shots = json.loads((d / "shots.json").read_text(encoding="utf-8"))
         for i, c in enumerate(shots):
-            c["img"] = Image.open(work / f"img_{i}.jpg")
+            c["img"] = Image.open(d / f"img_{i}.jpg").convert("RGB")
+        print(f"[katha] {len(shots)} pictures from {d.name}")
     else:
         # Illustrated character scenes first (aiart.py, owner 2026-11-23); Wikimedia when it is off or fails.
         # NOT for English (Wait, That's Real?), from 2026-11-28: its AI-illustrated Shorts 11-24..11-28 got 2-63 views
