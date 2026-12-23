@@ -3760,13 +3760,14 @@
   "video_id": "ZPtQJv-zV64",
   "title": "The Con Man Who Sold the Eiffel Tower for Scrap",
   "seconds": 33.9,
-  "slot": 4,
+  "slot": 5,
   "edit": "v2",
   "depth": true,
   "captions": true,
   "cover": true,
   "title_style": "plain",
   "festival": null,
-  "long": null
+  "long": null,
+  "note": "a cron from 12-22 delivered at 02:06 UTC; logged as the unused Wednesday midday slot so the 12-23 evening post still runs"
  }
 ]
