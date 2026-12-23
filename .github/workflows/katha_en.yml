@@ -8,8 +8,9 @@ name: "Wait, That's Real? — English story Shorts"
 #           3 pm UK, backup 16:35. Not on Sunday or Wednesday: the Ajab long-form runs at 15:35 on those
 #           days and needs the Gemini free quota (~50 calls).
 # Each slot's crons are on the same UTC date, so the ledger guard turns a backup into a no-op.
-# From 2026-12-01 cron-job.org is the on-time trigger (workflow_dispatch, slot 4 at 22:05, slot 5 at 15:05 on
-# the days listed below). GitHub delivered these crons 5-11 h late in late Nov; a run that slid past UTC midnight
+# From 2026-12-23 cron-job.org is the on-time trigger (workflow_dispatch, slot 4 at 22:05, slot 5 at 15:35 on
+# the days listed below; 15:35 and not 15:05, because Ajab's 15:05 run shares the concurrency group and GitHub
+# keeps only one waiting run). GitHub delivered these crons 5-11 h late in late Nov; a run that slid past UTC midnight
 # posted the NEXT day's slot in the small hours and lost a slot. Such a run now stands down while cron-job.org
 # is working (any dispatch in the last 26 h) and still posts if cron-job.org has gone quiet.
 on:

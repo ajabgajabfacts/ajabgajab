@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 SLOT_UTC = {0: (2, 35), 1: (6, 35), 2: (12, 35), 3: (15, 5)}   # keep in sync with katha.yml
 # Was 20 (01:30 IST, "dead hours"). Raised to 24 = no cutoff within the UTC day (05:29 IST at the latest),
-# 2026-12-12, owner "do all": GitHub delivers these crons 4-11 h late and the cron-job.org jobs don't exist yet,
+# 2026-12-12, owner "do all": GitHub delivers these crons 4-11 h late and the cron-job.org jobs did not exist until 2026-12-23,
 # so the 20:00 cutoff was what lost the evening Shorts. On 12-09 the runs at 21:34 and 21:45 UTC both found
 # "none" and slots 2 and 3 never posted; Ajab made 22 of 28 slots in the week to 12-11. A Short posted in the
 # small hours still reaches the feed in the morning; a Short never posted reaches no one.

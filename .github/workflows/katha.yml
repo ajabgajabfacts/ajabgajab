@@ -9,7 +9,7 @@ name: "Ajab Gajab — Story Shorts (all Indian languages)"
 # GitHub delays and DROPS scheduled runs (the 06:35 slot never fired on day one), so every
 # scheduled trigger posts the earliest DUE slot (katha/due.py), and a 2-hourly backup cron
 # makes up anything dropped. due.py runs before setup, so an idle check costs seconds.
-# From 2026-12-01 cron-job.org is the on-time trigger (GitHub ran these crons 4-11 h late in late Nov):
+# From 2026-12-23 cron-job.org is the on-time trigger (GitHub ran these crons 4-11 h late in late Nov):
 # it POSTs workflow_dispatch with slot "auto" at 02:35, 06:35, 12:35, 13:35 and 15:05 UTC, which takes the
 # same due.py path. The GitHub crons stay as the backup.
 on:
@@ -20,7 +20,7 @@ on:
     - cron: "35 13 * * *"   # festival extra slot 6 (19:05 IST), only on days festivals.py opens it
     - cron: "5 15 * * *"
     # Backup every 15 min (was every 2 h until 2026-12-21). GitHub drops most of these under load (12-20: no run at all
-    # 01:28-08:36 UTC, so the dawn Margazhi slot posted at 14:09 IST), and the cron-job.org jobs were never created.
+    # 01:28-08:36 UTC, so the dawn Margazhi slot posted at 14:09 IST). Since 2026-12-23 cron-job.org fires on time.
     # A run with nothing due stops after checkout + due.py (~20 s; the repo is public, minutes are free).
     - cron: "10,25,40,55 * * * *"
   workflow_dispatch:
