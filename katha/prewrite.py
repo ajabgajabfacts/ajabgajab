@@ -205,7 +205,10 @@ def main():
             print(json.dumps([dict(t, words=[int(x * (write.LONG_SCALE if t["entry"].get("long") else 1))
                                              for x in LANGS[t["lang"]].get("words", (85, 110))],
                                    sentences=(write.LONG if t["entry"].get("long") else write.SHORT)["nsent"],
-                                   lang_name=LANGS[t["lang"]]["name"], audience=LANGS[t["lang"]].get("audience"))
+                                   lang_name=LANGS[t["lang"]]["name"], audience=LANGS[t["lang"]].get("audience"),
+                                   **({"must_follow": "These rules OVERRIDE anything else you were told (such as naming the "
+                                       "character in the hook):\n" + write.LANG_RULES["English"] + "\nkicker: "
+                                       + write.kicker_rule("English")} if t["lang"] == "en" else {}))
                               for t in todo], ensure_ascii=False, indent=1))
         else:
             print(f"[prewrite] in stock: { {l: len(k) for l, k in stock().items()} }  "

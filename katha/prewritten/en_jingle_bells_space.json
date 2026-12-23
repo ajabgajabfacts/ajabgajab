@@ -1,0 +1,90 @@
+{
+ "script": {
+  "title": "Two Astronauts Smuggled a Harmonica Into Space for a Prank",
+  "hook_text": "Something strange was flying low",
+  "kicker": "GOT AWAY WITH IT",
+  "sentences": [
+   "Two astronauts radioed Mission Control about something strange flying very low.",
+   "It was December 16, 1965, the day Gemini 6 was due home.",
+   "It looked like a satellite, they said, heading south, maybe about to fall.",
+   "Then one of them offered to try to pick it up.",
+   "What came through the radio was Jingle Bells, on a harmonica and a handful of bells.",
+   "They had smuggled both aboard.",
+   "The harmonica was about an inch long.",
+   "Mission Control told them, you're too much.",
+   "The Smithsonian keeps both on display, and calls them the first instruments played in space."
+  ],
+  "cta": "Comment below",
+  "description": "December 1965: the first musical instruments in space were smuggled aboard for a joke.\nMission Control's answer is on the record.",
+  "hashtags": [
+   "NASA",
+   "Gemini6",
+   "Christmas",
+   "SpaceHistory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Gemini 6A astronauts ride the special van from the LC-16 suiting trailer to LC-1",
+   "Cap Blanc and Levrier Bay on the coast of Spanish Sahara and Mauritania, as seen",
+   "Insertion of Gemini 6A astronauts into spacecraft prior to launch on December 15",
+   "S65-63150",
+   "GEMINI-6 - EARTH-SKY - ETHIOPIA - OUTER SPACE (s65-63162)",
+   "Cockpit of the Gemini spacecraft",
+   "Manned Spacecraft Center's Mission Control Center during Gemini-7 spaceflight",
+   "Alan Shepard Mission Control"
+  ],
+  "claims_en": [
+   "On December 16, 1965, Gemini 6 astronauts Wally Schirra and Tom Stafford reported an object, like a satellite, going from north to south, very low, that might be going to reenter soon.",
+   "The prank came the day after launch, before reentry, on the day they landed.",
+   "They said: you might just let me try to pick up that thing.",
+   "Jingle Bells was then heard, played on a small Hohner harmonica and a handful of small bells.",
+   "The harmonica and bells were smuggled aboard.",
+   "The harmonica was approximately one inch long.",
+   "Mission Control replied: You're too much, VI.",
+   "The Smithsonian claims these were the first musical instruments played in space and keeps them on display."
+  ],
+  "scenes": [],
+  "photos": [
+   [
+    "Gemini 6A astronauts ride the special van from the LC-16 suiting trailer to LC-19 at Cape Kennedy.jpg",
+    "Cap Blanc and Levrier Bay on the coast of Spanish Sahara and Mauritania, as seen from the Gemini-6 spacecraft.jpg"
+   ],
+   [
+    "Insertion of Gemini 6A astronauts into spacecraft prior to launch on December 15, 1965.jpg"
+   ],
+   [
+    "S65-63150.jpg",
+    "GEMINI-6 - EARTH-SKY - ETHIOPIA - OUTER SPACE (s65-63162).jpg"
+   ],
+   [
+    "Cockpit of the Gemini spacecraft.jpg"
+   ],
+   [
+    "Manned Spacecraft Center's Mission Control Center during Gemini-7 spaceflight.jpg",
+    "Alan Shepard Mission Control.jpg"
+   ],
+   [
+    "Gemini 6 astronauts awaiting insertion into their spacecraft.jpg"
+   ],
+   [
+    "Hohner harmonica ad, 1966.png"
+   ],
+   [
+    "Discussing the successful and historic rendezvous in space of the NASA's Gemini-6 and 7 spacecrafts.jpg@0.45"
+   ],
+   [
+    "Gemini 6 prime crew.jpg@0.6",
+    "Crewmen of the aircraft carrier USS Wasp (CVS 18) gather on deck to watch the recovery of the Gemini-6 spacecraft and astronauts - 1965 - S65-59990 (26090019523).jpg"
+   ]
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-session",
+ "written": "2026-12-23T02:20+00:00",
+ "for_slot": "2026-12-24 slot 4"
+}

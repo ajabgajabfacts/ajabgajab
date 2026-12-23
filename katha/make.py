@@ -103,6 +103,7 @@ def depth_on(key, day=None):
     import zlib
     return (day or dt.date.today()) >= DEPTH_AB_FROM and zlib.crc32(f"depth:{key}".encode()) % 2 == 1
 MIN_PHOTOS = 6          # a Tamil Short without artwork (ArtOut)
+MIN_PHOTOS_EN = 6       # Wait, That's Real?: different photos a story needs (2026-12-23)
 FEST_MIN_IMAGES = 6     # Rajyotsava had 4 usable images (25% of lines); the Mysore hits had plenty
 
 
@@ -294,9 +295,35 @@ SHOWS = {
 }
 
 
-def show_label(key, lang, day=None):
+# Wait, That's Real?: seven numbered shows instead of a "TRUE STORY" tag on everything (2026-12-23), so a viewer who
+# liked one has a playlist of more like it. The writer picks one (write.SHOWS_EN); the ledger's "show" keeps the count.
+ASK_EN = {
+    "SURVIVED IT": "Would you have made it? More survivors in the playlist on our channel.",
+    "BIG MISTAKE": "Know a bigger mistake? Tell us, we might tell that story next.",
+    "GOT AWAY WITH IT": "Clever or lucky? More like this in the playlist on our channel.",
+    "ANIMAL LEGENDS": "Got an animal with a better story? Tell us below.",
+    "STRANGE PLACE": "Would you go there? Tell us the strangest place near you.",
+    "BUILT ANYWAY": "What should we tell next: a bridge, a tunnel or a tower?",
+    "ODD TRADITION": "What is the oddest tradition where you live?",
+}
+
+
+def _show_en(kicker):
+    import write
+    k = " ".join((kicker or "").upper().split())
+    if k not in write.SHOWS_EN:
+        return None
+    n = 1 + sum(1 for r in ledger() if r.get("lang") == "en" and r.get("status") == "posted" and r.get("show") == k)
+    return dict(label=f"{k} #{n}", kicker=f"{k} #{n}", chant=ASK_EN[k], in_title=False, name=k,
+                playlist=("en_show_" + k.lower().replace(" ", "_"), f"{k.title()} | Wait, That's Real?",
+                          f"True stories: {write.SHOWS_EN[k]}. Fact-checked against Wikipedia, told with real photos."))
+
+
+def show_label(key, lang, day=None, kicker=None):
     """The numbered show a Tamil story belongs to: {'kicker', 'label', 'chant', 'playlist', 'in_title': False}, else None."""
     day = day or dt.date.today()
+    if lang == "en":
+        return _show_en(kicker)
     if lang != "ta":
         return None
     for name, _, _, by in festivals.active(day):
@@ -803,7 +830,10 @@ def produce(a, L, e, last=False):
         use_ai = aiart.enabled() and a.lang != "en"
         shots = aiart.shots(s, e.get("kind"), a.lang, L["name"], story_en) if use_ai else None
         if not shots:
-            shots = media.images(e, s.get("visuals"), story_en, need=8, lines=s["sentences"])
+            en = a.lang == "en"
+            shots = media.photos_by_line(s["photos"]) if en and s.get("photos") else []
+            if len(shots) < MIN_PHOTOS_EN:
+                shots = media.images(e, s.get("visuals"), story_en, need=13 if en else 8, lines=s["sentences"], archive=en)
         for i, c in enumerate(shots):
             c["img"].save(work / f"img_{i}.jpg", quality=92)
         sh.write_text(json.dumps([{k: v for k, v in c.items() if k != "img"} for c in shots], ensure_ascii=False, indent=1), encoding="utf-8")
@@ -813,6 +843,10 @@ def produce(a, L, e, last=False):
         raise ArtOut(f"no artwork left today and only {len(shots)} photos")
     if len(shots) < 3:
         raise StoryFailed(f"only {len(shots)} usable images")
+    # English shows a new photo at every cut (render.fresh_cuts): with fewer than MIN_PHOTOS_EN it is a slideshow of the
+    # same picture. Wikimedia being busy is not the story's fault, so then it waits.
+    if a.lang == "en" and len(shots) < (4 if last else MIN_PHOTOS_EN):
+        raise (ArtOut if media.BUSY_BUDGET[0] <= 0 else StoryFailed)(f"only {len(shots)} different photos")
     if e["key"] in festivals.keys_for(a.lang, dt.date.today()) and len(shots) < FEST_MIN_IMAGES:
         raise StoryFailed(f"festival story with only {len(shots)} usable images (need {FEST_MIN_IMAGES})")
 
@@ -837,7 +871,9 @@ def produce(a, L, e, last=False):
     if season and not fest:                          # Mandala vow series: same label everywhere, ledger included
         s = dict(s, kicker=season["kicker"], title=f"{s['title']} | {season['label']}"[:100])
         print(f"[season] {season['label']}")
-    show = None if season or fest else show_label(e["key"], a.lang)
+    show = None if season or fest else show_label(e["key"], a.lang, kicker=s.get("kicker"))
+    if a.lang == "en":
+        s = dict(s, title=" ".join(_EMO.sub("", s["title"]).split()))      # English titles carry no emoji (write.TITLE_RULES)
     if show:
         s = dict(s, kicker=show["kicker"])
         print(f"[show] {show['label']}")
@@ -846,6 +882,8 @@ def produce(a, L, e, last=False):
         print(f"[festival] title {s['title']}")
     elif a.lang != "en" and dt.date.today() >= EMOJI_LEAD_FROM:
         s = dict(s, title=emoji_lead(s["title"]))
+    counts = [len(x.split()) for x in s["sentences"]]
+    starts = [0.0] + [wt[sum(counts[:k])][0] for k in range(1, len(counts))]
     job = dict(L=L, sentences=s["sentences"], word_times=wt, hook_text=s["hook_text"], kicker=s["kicker"],
                # "Comment below" under a line that asks nothing is noise (viewer review, 2026-12-23)
                cta=s.get("cta") if "?" in s["sentences"][-1] else None, subscribe=L["sub"], shots=[c["img"] for c in shots], voice=voice,
@@ -853,10 +891,13 @@ def produce(a, L, e, last=False):
                music=story_music(e, total, work), duration=total,
                endcard="wtr" if a.lang == "en" else "ajab",     # like + subscribe sign-off (owner, 2026-10-28)
                endcard_tag=festivals.coming_up(dt.date.today()) if a.lang == "ta" else None,
-               edit=edit_variant(), depth=depth_on(e["key"]), shot_scores=[c.get("score", 0) for c in shots],
+               edit="v3" if a.lang == "en" else edit_variant(),     # v3 = never the same photo twice (2026-12-23)
+               photo_plan=media.fresh_plan(shots, [y - x for x, y in zip(starts, starts[1:] + [total])]) if a.lang == "en" else None,
+               depth=depth_on(e["key"]), shot_scores=[c.get("score", 0) for c in shots],
                festival=fest["name"] if fest else None,
                cover=work / "cover.jpg",                        # shortcover.py, 2026-12-23
-               shot_lines=[c.get("lines", []) for c in shots])
+               shot_lines=[c.get("lines", []) for c in shots], shot_fx=[c.get("fx") for c in shots],
+               hook_low=a.lang == "en")
     print(f"[render] edit {job['edit']}, depth {'on' if job['depth'] else 'off'}")
     t0 = time.time()
     mp4 = render.render(job, work / "short.mp4", work)
@@ -871,7 +912,7 @@ def produce(a, L, e, last=False):
         desc = film_line + "\n\n" + desc
     meta = dict(title=s["title"], description=desc, tags=tags + ["shorts", L.get("channel", (L["brand"] if a.lang == "ta" else "ajab gajab",))[0].lower(), L["name"]], lang=a.lang,
                 comment=(f"{season['label']} 🙏\n{SERIES[a.lang]['chant']}\n\n" if season else
-                         f"{show['label']} 🙏\n{show['chant']}\n\n" if show else "")
+                         f"{show['label']}{' 🙏' if a.lang == 'ta' else ''}\n{'' if a.lang == 'en' and '?' in s['sentences'][-1] else show['chant']}".rstrip() + "\n\n" if show else "")
                         + s["sentences"][-1] + ("\n\n" + film_line if film_line else "") + "\n\n🔔 " + L["sub"],
                 season=bool(season), show=show["playlist"] if show else None,
                 synthetic=any(c.get("ai") for c in shots))      # YouTube's altered/synthetic disclosure for AI art
@@ -900,7 +941,8 @@ def produce(a, L, e, last=False):
                     title_style=("fest_lead" if fest else
                                  "emoji_lead" if s["title"][:1] and _EMO.match(s["title"]) else
                                  "emoji_end" if _EMO.search(s["title"]) else "plain"),
-                    festival=fest["event"] if fest else None, long=e["long"] or None))
+                    festival=fest["event"] if fest else None, long=e["long"] or None,
+                    show=(show or {}).get("name"), photos=len(shots) if a.lang == "en" else None))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

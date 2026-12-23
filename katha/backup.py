@@ -86,6 +86,22 @@ def source(key):
         print(f"### {p['title']}\n{txt[:14000]}\n")
 
 
+def english_problems(s):
+    """Wait, That's Real? rules a script can break without the fact check noticing (2026-12-23)."""
+    import write
+    out = []
+    if " ".join(s["kicker"].upper().split()) not in {*write.SHOWS_EN, "TRUE STORY"}:
+        out.append(f"kicker {s['kicker']!r} must be one of {', '.join(write.SHOWS_EN)} or TRUE STORY")
+    if len(s.get("visuals") or []) < 8 and not s.get("photos"):
+        out.append(f"{len(s.get('visuals') or [])} visuals, need 8-10 (one photo search per line, the hook first)")
+    if re.search(r"[\u2600-\u27BF\U0001F300-\U0001FAFF]", s["title"]):
+        out.append("English titles carry no emoji")
+    names = [m for m in re.findall(r"(?<=[a-z,] )(?:[A-Z][a-zé'-]+ ){1,2}[A-Z][a-zé'-]+", s["sentences"][0])]
+    if names:
+        print(f"NOTE: hook names {names}. If every American does not know it, say the ROLE instead (write.LANG_RULES)")
+    return out
+
+
 def validate():
     """Every Claude-written file in backup/ and prewritten/ (the routine runs this before committing)."""
     bad = 0
@@ -103,6 +119,8 @@ def validate():
                 + ([] if s0 <= len(s["sentences"]) <= s1 else [f"{len(s['sentences'])} sentences, need {s0}-{s1}"]) \
                 + ([] if any(x["key"] == key for x in bank.S) else ["key not in bank.py"]) \
                 + ([] if d.get("check", {}).get("ok") else ["check.ok is not true"])
+            if lang == "en" and str(d.get("written", "")) >= "2026-12-23T03":
+                probs += english_problems(s)
         except Exception as ex:
             probs = [f"unreadable: {ex}"]
         print(f"{'OK ' if not probs else 'BAD'} {p.name} {probs}")

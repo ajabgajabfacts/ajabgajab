@@ -181,7 +181,7 @@ def focal(rgb):
     return float(x) / ww, float(y) / hh
 
 
-def crop_frame(rgb, kind):
+def crop_frame(rgb, kind, fx=None):
     """A screen-shaped (W:H) crop of `rgb` around its focal point; `kind` picks the tightness (CROPS)."""
     frac = CROPS[kind]
     ih, iw = rgb.shape[:2]
@@ -189,6 +189,7 @@ def crop_frame(rgb, kind):
     if cw > iw * frac:
         cw = iw * frac; ch = cw * H / W
     cx, cy = focal(rgb)
+    cx = cx if fx is None else fx
     x0 = int(min(max(cx * iw - cw / 2, 0), iw - cw)); y0 = int(min(max(cy * ih - ch / 2, 0), ih - ch))
     return rgb[y0:y0 + int(ch), x0:x0 + int(cw)]
 
@@ -221,6 +222,37 @@ def v2_pace(seg, specs, scores, lines, plan):
     return out_seg, out
 
 
+FRESH_EVERY = 2.6
+
+
+def fresh_cuts(bounds, plan):
+    """English (2026-12-23): straight cuts, a photo the viewer has not seen yet at each one while a line has any (plan =
+    media.fresh_plan); a line with none, or a long one, moves to a close-up of the photo on screen instead of going back
+    to an old one. bounds: line starts plus the end. Returns (seg, specs) like v2_pace."""
+    seg, specs, last, zoom = [], [], None, 0
+    for k, (a, b) in enumerate(zip(bounds, bounds[1:])):
+        pics = list(plan[k])
+        starts = [a]
+        if k == 0 and b - a >= HOOK_CUT + 1.0:         # the hook moves in the first second and a bit
+            starts.append(a + HOOK_CUT)
+        rest = max(1, round((b - starts[-1]) / FRESH_EVERY))
+        while rest + len(starts) - 1 < len(pics) and (b - starts[-1]) / (rest + 1) >= 1.5:
+            rest += 1
+        s0 = starts[-1]
+        starts += [s0 + (b - s0) * q / rest for q in range(1, rest)]
+        n = len(starts)
+        for q, t0 in enumerate(starts):
+            want = pics[min(len(pics) - 1, q * len(pics) // n)] if pics else last
+            if want != last:
+                last, zoom = want, 0
+                specs.append((want, None, True))
+            else:
+                zoom += 1
+                specs.append((want, ("detail", "medium", None)[(zoom - 1) % 3], True))
+            seg.append((t0, starts[q + 1] if q + 1 < n else b))
+    return seg, specs
+
+
 # 2.5D parallax (depth.py; A/B from 2026-12-21, make.depth_on): with a depth map, near things travel further than far
 # things as the camera drifts, and grow a little faster on a push-in. Small on purpose: past ~6% of the width the
 # stretching at object edges starts to show.
@@ -233,10 +265,12 @@ _GRIDS = {}
 class Shot:
     """One image prepared for motion. mode 'cover' fills the screen; 'card' frames landscape art."""
 
-    def __init__(self, pil_img, seed, crop=None, fill=False, depth=False):
+    def __init__(self, pil_img, seed, crop=None, fill=False, depth=False, fx=None):
+        """fx: where the subject is across the picture (0 left, 1 right), for a wide photo that fills a tall screen."""
         rgb = grade(np.array(pil_img.convert("RGB")))
+        self.fx = None if crop else fx
         if crop:
-            rgb = crop_frame(rgb, crop)
+            rgb = crop_frame(rgb, crop, fx)
         ih, iw = rgb.shape[:2]
         self.rng = random.Random(seed)
         self.pan = False
@@ -294,7 +328,10 @@ class Shot:
         s = max(ow / sw, oh / sh) * z * (DEPTH_MARGIN if self.dmap is not None else 1.0)
         ex, ey = sw * s - ow, sh * s - oh
         if self.pan:                                   # v2: a steady pan across a wide photo, not a jump
-            tx = -ex / 2 + self.dx * min(ex * 0.8, PAN_PX) * (p - 0.5)
+            travel = min(ex * 0.8, PAN_PX if self.fx is None else PAN_PX * 0.5)
+            mid = -ex / 2 if self.fx is None else ow / 2 - self.fx * sw * s
+            mid = min(-travel / 2, max(-ex + travel / 2, mid))
+            tx = mid + self.dx * travel * (p - 0.5)
         else:
             tx = -ex / 2 + self.dx * ex / 2 * (p - 0.5)
         ty = -ey / 2 + self.dy * ey / 2 * (p - 0.5)
@@ -499,12 +536,16 @@ def render(job, out_mp4, work):
         idx = [i % len(imgs) for i in range(len(cuts))]
     seg = list(zip(cuts, cuts[1:] + [D]))
     specs = [(k, None, False) for k in idx]
-    v2 = job.get("edit") == "v2" and not LANDSCAPE
-    if v2:
+    v2 = job.get("edit") in ("v2", "v3") and not LANDSCAPE
+    if job.get("photo_plan") and not LANDSCAPE:
+        seg, specs = fresh_cuts([0.0] + s_start[1:] + [D], job["photo_plan"])
+        print(f"[render] {len(seg)} cuts, {len({k for k, _, _ in specs})} different photos")
+    elif v2:
         seg, specs = v2_pace(seg, specs, job.get("shot_scores") or [0] * len(imgs),
                              job.get("shot_lines") or [[] for _ in imgs], plan)
     t_shots = time.time()
-    shots = [Shot(imgs[k], seed=i, crop=c, fill=v2, depth=bool(job.get("depth")) and not LANDSCAPE)
+    fxs = job.get("shot_fx") or [None] * len(imgs)
+    shots = [Shot(imgs[k], seed=i, crop=c, fill=v2, depth=bool(job.get("depth")) and not LANDSCAPE, fx=fxs[k])
              for i, (k, c, _) in enumerate(specs)]
     if job.get("depth"):
         print(f"[depth] {sum(sh.dmap is not None for sh in shots)}/{len(shots)} shots with parallax "
@@ -534,6 +575,8 @@ def render(job, out_mp4, work):
                      line_colors=[(255, 255, 255), SAFFRON, (255, 255, 255)])
     # text_rgba pads stroke+30 px on every side; the visible top must clear the brand pill (~35 px below BRAND_Y)
     hook_y = max(HOOK_Y, BRAND_Y + 60 - 42 + hook.shape[0] / 2)
+    if job.get("hook_low") and not LANDSCAPE:     # English photos have the face up there; the cover's words sit low too
+        hook_y = CAP_Y - 30
     # Festival day (make.py fest_title, 2026-12-22): the festival's name, poster-size in gold, heads the opening frame
     # and the hook moves under it. The Tamil Vaikunta Ekadashi breakouts (255k on 16.6k subs) opened on the festival's
     # name in huge text. One line: the size steps down until it fits.

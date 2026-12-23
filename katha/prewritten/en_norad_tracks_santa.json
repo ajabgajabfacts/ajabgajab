@@ -1,0 +1,85 @@
+{
+ "script": {
+  "title": "How a Girl's Wrong Number Got the Military Tracking Santa",
+  "hook_text": "She called Santa. The military answered.",
+  "kicker": "ODD TRADITION",
+  "sentences": [
+   "A little girl called Santa and reached a military command center.",
+   "It was 1955, and a Sears store in Colorado had printed Santa's number in the paper.",
+   "She was one digit off.",
+   "Colonel Harry Shoup picked up, took it for a prank and answered gruffly.",
+   "Then he realized she meant it, and asked for her mother.",
+   "On Christmas Eve, someone stuck Santa's picture on the board for unidentified aircraft.",
+   "So the command announced it was guarding the sleigh from people who don't believe in Christmas.",
+   "It was never meant to happen twice. This Christmas Eve, the phones will ring again."
+  ],
+  "cta": "Comment below",
+  "description": "A wrong number in 1955 started the strangest job in the US military.\nThey still answer the phones every Christmas Eve.",
+  "hashtags": [
+   "NORADSanta",
+   "Christmas",
+   "ColdWar",
+   "TrueStory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Santa Claus reviews his flight plan for his Dec. 25 trek across the globe in the",
+   "80-G-700265 (24937406400)",
+   "Rotary Dial Telephone Chartres Street New Orleans",
+   "2019 Macy's Parade - Santa Claus close up",
+   "Antiques Reference 014",
+   "The Santa Colonel, US Air Force Colonel Harry Shoup",
+   "NORAD Tracks Santa 2013 131224-F-UN972-013",
+   "NEADS - NORAD - Xmas - 2008-12-21"
+  ],
+  "claims_en": [
+   "In 1955 a Sears store placed an ad in a Colorado Springs newspaper telling children they could call Santa Claus, with a phone number.",
+   "The printed number was one digit away from the number of the Continental Air Defense Command center; the child misdialed.",
+   "Colonel Harry Shoup answered, first thought the call was a practical joke and responded gruffly.",
+   "On realizing the child was serious he softened and asked to speak to her mother.",
+   "On Christmas Eve a member of Shoup's staff placed a picture of Santa on a board used to track unidentified aircraft.",
+   "The press release said CONAD would track and guard Santa against possible attack from those who do not believe in Christmas.",
+   "Shoup did not intend to repeat it in 1956.",
+   "The program has been held annually since 1955 and children phone in on Christmas Eve."
+  ],
+  "scenes": [],
+  "photos": [
+   [
+    "Santa Claus reviews his flight plan for his Dec. 25 trek across the globe in the North American Aerospace Defense Command and U.S. Northern Command Current Operations Center Thursday, Sept. 26, 2013.JPG@0.3",
+    "80-G-700265 (24937406400).jpg@0.35"
+   ],
+   [
+    "Rotary Dial Telephone Chartres Street New Orleans.jpg@0.68",
+    "2019 Macy's Parade - Santa Claus close up.jpg@0.45"
+   ],
+   [
+    "Antiques Reference 014.jpg"
+   ],
+   [
+    "The Santa Colonel, US Air Force Colonel Harry Shoup.jpg"
+   ],
+   [],
+   [
+    "NORAD Tracks Santa 2013 131224-F-UN972-013.jpg",
+    "NEADS - NORAD - Xmas - 2008-12-21.jpg"
+   ],
+   [
+    "NTS logo 2002.jpg",
+    "NTS Santa Trackers Wanted - 2006.jpg"
+   ],
+   [
+    "NORAD tracks Santa DVIDS234576.jpg",
+    "NORAD tracks Santa DVIDS234567.jpg@0.42"
+   ]
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-session",
+ "written": "2026-12-23T02:20+00:00",
+ "for_slot": "2026-12-23 slot 4"
+}

@@ -49,5 +49,5 @@ LANGS = {
                font="Mukta-ExtraBold.ttf", wght=None, brand="Wait, That's Real?",
                channel=("Wait, That's Real?", "week_test/files/CHANNEL_Money_Sorted_AU_CONFIG.json"),
                voice="Plain, vivid conversational English, like a friend telling the best story they know. No filler, no 'did you know'.",
-               audience="English speakers in the US, UK, Canada and Australia who like history and famous places"),
+               audience="adults in the US (most of our viewers, mostly men over 35), UK, Canada and Australia who like strange true stories"),
 }

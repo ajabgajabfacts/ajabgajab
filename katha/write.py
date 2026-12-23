@@ -20,8 +20,8 @@ CHARACTER FIRST (owner, 2026-11-23: the story channels with 500k+ median views i
 through ONE character the viewer can picture - a deity, saint, king, queen, builder, rebel, child or animal - who
 wants something and runs into resistance: a clash, a dare, a test, a refusal, a bargain, a curse, a gamble. The
 place or object is the setting, never the hero; a temple or monument story is told through the person who built,
-defied, found, guarded or lost it. Name that character in the hook and keep the camera on them.
-
+defied, found, guarded or lost it. {hook_who}
+{lang_rules}
 HARD RULES
 - {w0}-{w1} words total. {nsent} short spoken sentences. Every sentence must earn its place.
 - STRUCTURE (an open loop, the answer withheld until it pays off):
@@ -61,7 +61,7 @@ HARD RULES
 Return JSON:
 {{"title": "{title_rule}",
  "hook_text": "on-screen hook, max 6 words, {lang_name}: the character and the shocking act, the punchiest words in the script",
- "kicker": "1-2 word label in {lang_name}, e.g. the equivalent of MYSTERY / TRUE STORY / LEGEND",
+ "kicker": "{kicker_rule}",
  "sentences": ["..."],
  "cta": "max 3 words in {lang_name} meaning 'comment below'",
  "description": "2 short lines in {lang_name}",
@@ -99,6 +99,43 @@ def title_rule(lang_name):
     return TITLE_RULES.get(lang_name, TITLE_RULES["Tamil"].replace("everyone in Tamil Nadu knows", "every {lang_name} "
                            "speaker knows").replace(" (ஏன், யார், எது தெரியுமா, என்ன ஆச்சு). Spoken Tamil", ". Spoken "
                            "{lang_name}")).replace("{lang_name}", lang_name)
+
+
+# English = Wait, That's Real?, for American adults who have never heard of the story (viewer review, 2026-12-23: "would I
+# subscribe?" No: the videos opened on names nobody knows ("The Tuttle family...", "Stig Gavlen...") and showed the same
+# three photos again and again). The other languages tell gods, saints and kings their audience does know.
+HOOK_WHO = {"English": "In the hook call them by what they ARE, never by an unknown name (see ENGLISH below)."}
+SHOWS_EN = {
+    "SURVIVED IT": "someone lived through what should have killed them",
+    "BIG MISTAKE": "one error, order or bright idea with absurd consequences",
+    "GOT AWAY WITH IT": "a con, prank, heist, hoax, bluff or escape",
+    "ANIMAL LEGENDS": "an animal that did a human's job, or outsmarted people",
+    "STRANGE PLACE": "a place that should not exist, or a town with an impossible rule",
+    "BUILT ANYWAY": "something everybody said could not be built, moved or fixed",
+    "ODD TRADITION": "a custom that sounds made up and is still kept",
+}
+LANG_RULES = {"English": """ENGLISH (Wait, That's Real?; American adults, mostly men 35-65, who have never heard of this story):
+  - HOOK: the impossible-sounding fact itself, so plain that a stranger can picture it and wants to argue with it. Say who by
+    ROLE: "two astronauts", "a math teacher", "a Navy pilot", "a bear". A person's or a small town's name in the hook is a
+    mistake unless every American knows it. Models: "Two astronauts told Mission Control they could see Santa." "A
+    little girl called Santa and reached a military command center." "The Air Force dropped live beavers out of a plane."
+  - Give at most TWO names in the whole script, each once, after the hook, and only if the story needs them.
+  - Sentence 2 answers "when and where was this" in passing, and the story is already moving.
+  - One line in the middle must raise the stakes or turn the story ("Then the phone rang again.").
+  - LAST LINE: the detail people repeat to a friend, or a question with two honest answers. Not a summary.
+  - American units (feet, miles, pounds) when the source gives them, and everyday words a 12-year-old knows.
+  - PHOTOS decide whether this Short looks real: it is told entirely with real archive photos, a new one every 2-3
+    seconds. Every line must name something that can be SEEN in a photo. "visuals" for English: 8-10 short searches (2-4
+    words each), in story order, the first one showing the hook itself, then the people, the place, the objects and the
+    period ("Gemini 6 launch", "Walter Schirra", "Mission Control 1965").
+"""}
+
+
+def kicker_rule(lang_name):
+    if lang_name == "English":
+        return ("the show this story belongs to, EXACTLY one of: " + "; ".join(f"{k} ({v})" for k, v in SHOWS_EN.items())
+                + "; or TRUE STORY if none fits").replace('"', "'")
+    return f"1-2 word label in {lang_name}, e.g. the equivalent of MYSTERY / TRUE STORY / LEGEND"
 
 
 CHECK = """You are a strict fact-checker and native {lang_name} editor.
@@ -174,6 +211,8 @@ def write(entry, lang, L, source, max_rounds=4, chapter=False):
         voice = L.get("voice") or (f"Natural spoken {L['name']}, like a gripping storyteller at a chai stall. No English "
                                    f"words unless they are everyday in spoken {L['name']}.")
         s = ai.json_call(WRITE.format(audience=L["audience"], lang_name=L["name"], title_rule=title_rule(L["name"]), source=source[:14000], voice=voice,
+                                      hook_who=HOOK_WHO.get(L["name"], "Name that character in the hook and keep the camera on them."),
+                                      lang_rules=LANG_RULES.get(L["name"], ""), kicker_rule=kicker_rule(L["name"]),
                                       topic_hint=hint, w0=w0, w1=w1, feedback=feedback, **mode,
                                       angle_line=(f"ANGLE (this IS the spine; tell this moment, not the source's better-known episodes): "
                                                   f"{entry['angle']}") if entry.get("angle") else "",

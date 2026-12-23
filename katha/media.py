@@ -1,6 +1,7 @@
 """Source text, images, narration and word timings."""
 import io, json, os, re, subprocess, sys, time, wave
 from pathlib import Path
+import numpy as np
 import requests
 from PIL import Image
 import ai
@@ -88,6 +89,88 @@ def commons(query, limit=14):
         action="query", format="json", generator="search", gsrnamespace=6, gsrsearch=query, gsrlimit=limit,
         prop="imageinfo", iiprop="url|size|extmetadata|mime", iiurlwidth=1600))
     return _files(r)
+
+
+def category(name, limit=50):
+    """The photos in one Commons category. Reads the database, not the search engine, so it still answers when photo
+    search is "too busy" (12-22 and 12-23), and a story's own category is on topic by construction."""
+    try:
+        r = _get_json("https://commons.wikimedia.org/w/api.php", dict(
+            action="query", format="json", generator="categorymembers", gcmtitle="Category:" + name, gcmtype="file",
+            gcmlimit=limit, prop="imageinfo", iiprop="url|size|extmetadata|mime", iiurlwidth=1600))
+        return _files(r)
+    except Exception as e:
+        print("[img] category failed", name, str(e)[:80])
+        return []
+
+
+def fetch_image(url, tries=4):
+    """A picture, or None. Wikimedia turns away downloads that come too fast (HTTP 429 with a web page in place of the
+    picture); that used to count as "photo unusable" and stories were dropped for having too few (found 2026-12-23)."""
+    for i in range(tries):
+        try:
+            r = requests.get(url, headers=UA, timeout=60)
+            if r.status_code == 200:
+                return Image.open(io.BytesIO(r.content)).convert("RGB")
+            if r.status_code not in (429, 500, 502, 503):
+                return None
+        except Exception:
+            pass
+        time.sleep(2.5 * (i + 1))
+    print(f"[img] download refused: {url.rsplit('/', 1)[-1][:70]}")
+    return None
+
+
+def photos_by_line(rows):
+    """rows: one list of Commons file names per narration line, chosen by eye (script["photos"], 2026-12-23). Returns
+    shots like images(), each tied to its line, without spending a vision call."""
+    def split(f):                                    # "photo.jpg@0.3": the subject stands 30% from the left
+        m = re.fullmatch(r"(.+)@(0?\.\d+)", f)
+        return (m.group(1), float(m.group(2))) if m else (f, None)
+    fx = dict(split(f) for r in rows for f in r)
+    rows = [[split(f)[0] for f in r] for r in rows]
+    flat = [f for r in rows for f in r]
+    by = {c["file"][5:].replace("_", " "): c for k in range(0, len(flat), 20) for c in hand_picked(flat[k:k + 20])}
+    out = []
+    for k, row in enumerate(rows):
+        for j, f in enumerate(row):
+            c = by.get(f.replace("_", " "))
+            im = fetch_image(c["url"]) if c else None
+            if im is None:
+                print(f"[img] chosen photo missing: {f[:80]}"); continue
+            out.append(dict(c, img=im, score=10 - 0.1 * j, lines=[k], fx=fx.get(f), what=f, where=c.get("desc") or f))
+    print(f"[img] {len(out)}/{len(flat)} chosen photos, on {len({c['lines'][0] for c in out})} of {len(rows)} lines")
+    return enhance(out)
+
+
+def categories(names):
+    """Which of these names are Commons categories with photos in them (one call for up to 50 names), in order."""
+    names = list(dict.fromkeys(n.strip() for n in names if n and len(n) < 90))[:50]
+    if not names:
+        return []
+    try:
+        r = _get_json("https://commons.wikimedia.org/w/api.php", dict(
+            action="query", format="json", prop="categoryinfo", titles="|".join("Category:" + n for n in names)))
+    except Exception as e:
+        print("[img] category lookup failed", str(e)[:80])
+        return []
+    back = {n["to"]: n["from"] for n in r.get("query", {}).get("normalized", [])}
+    have = {back.get(p["title"], p["title"])[9:] for p in (r.get("query", {}).get("pages", {}) or {}).values()
+            if (p.get("categoryinfo") or {}).get("files", 0) >= 1}
+    return [n for n in names if n in have]
+
+
+def hand_picked(files):
+    """The exact Commons photos a bank entry names in "photos" (2026-12-23), in that order. Someone looked at them."""
+    if not files:
+        return []
+    r = _get_json("https://commons.wikimedia.org/w/api.php", dict(
+        action="query", format="json", titles="|".join("File:" + f for f in files[:20]),
+        prop="imageinfo", iiprop="url|size|extmetadata|mime", iiurlwidth=1600))
+    by = {c["file"][5:].replace("_", " "): c for c in _files(r)}
+    out = [dict(by[f.replace("_", " ")], hand=True, article=True) for f in files if f.replace("_", " ") in by]
+    print(f"[img] {len(out)}/{len(files)} hand-picked photos")
+    return out
 
 
 def article_images(titles, limit=30):
@@ -195,9 +278,45 @@ def _paint_queries(entry):
     return [f"{nm} {v}" for nm in names for v in ("painting", "miniature", "mural", "art")]
 
 
-def images(entry, extra_queries, story_en, need=6, cache=None, lines=None):
+# English is told with real photos only, so an honest photo of the thing, place or period a line talks about is worth more
+# than a third look at the same portrait (12-20..12-22: five of eight stories had 1-4 pictures for 32 seconds).
+EN_NOTE = """
+This channel tells true stories with archive photos. For it, these replace the rules above:
+- Old photographs of the story's people are right: posed portraits, uniforms and group photos are fine. But a portrait
+  must be of a person this story names. A portrait or statue of anyone else is match=false, however well it fits.
+- The very newspaper page, advert, letter, patent, poster or map the story is about is use=true: it is the evidence.
+- A CONTEXT photo is match=true, use=true when it honestly shows the object, the kind of place or the period that one of
+  the narration lines talks about (a radar room of the 1950s for a line about one). Name what it is in "where". A wrong
+  period, a wrong country or a mere mood picture is match=false.
+- A modern photo with visitors in it is fine if the place itself is the subject and nobody poses for the camera."""
+
+
+def _dhash(img):
+    g = np.asarray(img.convert("L").resize((17, 16)), dtype=np.int16)
+    return (g[:, 1:] > g[:, :-1]).ravel()
+
+
+def _dedupe(picked):
+    """Commons holds many photos twice (a scan and its restoration, two uploads of one print): keep the better one."""
+    out, hs = [], []
+    for c in sorted(picked, key=lambda c: (-bool(c.get("hand")), -c["score"])):
+        h = _dhash(c["img"])
+        twin = next((o for o, k in zip(out, hs) if int((h != k).sum()) <= 44), None)
+        if twin is not None:
+            twin["lines"] = sorted(set(twin.get("lines", [])) | set(c.get("lines", [])))
+            print(f"[img] same picture twice, dropped {c['file'][5:60]}")
+            continue
+        out.append(c); hs.append(h)
+    return out
+
+
+def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archive=False):
+    """archive=True (English): more searches and candidates, EN_NOTE, no picture twice."""
     kws = _keywords(entry)
     seen, cands = set(), []
+    max_cands, max_vet = (60, 36) if archive else (36, 24)
+    for c in hand_picked(entry.get("photos")):
+        seen.add(c["file"]); cands.append(c)
     # The script's own phrases name what its lines show, so they go right after the story's first search
     # instead of after every bank phrase (the 30 cap used to cut them off), and no one phrase takes it all.
     paint = entry.get("kind") in PAINT_KINDS
@@ -206,31 +325,43 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None):
     for c in article_images(entry["wiki"])[:12]:
         if c["file"] not in seen:
             seen.add(c["file"]); c["article"] = True; cands.append(c)
+    if archive:                                      # the story's own categories, before any search (2026-12-23)
+        cats = categories([split_title(x)[0].split(" (")[0] for x in entry["wiki"]] + [split_title(x)[0] for x in entry["wiki"]]
+                          + list(extra_queries or []) + entry["art"])[:6]
+        for ci, name in enumerate(cats):
+            fs = [c for c in category(name) if c["file"] not in seen]
+            keep = 10 if ci < 2 else 5
+            for c in fs[::max(1, len(fs) // keep)][:keep]:
+                seen.add(c["file"]); c["qi"] = -1 - ci; c["cat"] = name; cands.append(c)
+        if cats:
+            print(f"[img] categories: {', '.join(cats)}")
     for qi, q in enumerate(qs):
         if qi < n_paint and len(cands) >= 20:
             continue                                 # paintings take at most 20, the story's own searches still run
         n = 0
         for c in commons(q):
-            if c["file"] not in seen and n < 8:
-                seen.add(c["file"]); cands.append(c); n += 1
-        if len(cands) >= 36:
+            if c["file"] not in seen and n < (6 if archive else 8):
+                seen.add(c["file"]); c["qi"] = qi; cands.append(c); n += 1
+        if len(cands) >= max_cands:
             break
     junk = ("stereo", "collage", "montage", "comparison", "composite", "anaglyph", "diagram", "map of", "logo")
     cands = [c for c in cands if not any(j in c["file"].lower() for j in junk)]
     # A file whose name shares no word with the story is usually a different place ("Mystery Lake,
     # New Zealand" for Roopkund). Keep those only if too few named files exist.
     named = [c for c in cands if c.get("article") or any(k in c["file"].lower() for k in kws)]
-    cands = named + ([c for c in cands if c not in named] if len(named) < need else [])
+    others = [c for c in cands if c not in named]
+    if archive:                                      # context photos: a few from every search, not all from the first
+        others = [c for r in range(6) for q in dict.fromkeys(c["qi"] for c in others)
+                  for c in [x for x in others if x["qi"] == q][r:r + 1]]
+        named = named[:20]
+    cands = named + (others if len(named) < need or archive else [])
     picked = []
     pool = []
     vet_failed = 0
-    for c in cands[:24]:
-        try:
-            raw = requests.get(c["url"], headers=UA, timeout=60).content
-            c["img"] = Image.open(io.BytesIO(raw)).convert("RGB")
-            pool.append(c)
-        except Exception:
-            continue
+    for c in cands[:max_vet]:
+        im = fetch_image(c["url"])
+        if im is not None:
+            c["img"] = im; pool.append(c)
     for i in range(0, len(pool), BATCH):
         group = pool[i:i + BATCH]
         parts = []
@@ -239,7 +370,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None):
             parts.append(ai.image_part(b.getvalue()))
         try:
             note = LINES_NOTE.format(lines="\n".join(f"{k}: {x}" for k, x in enumerate(lines))) if lines else ""
-            note += PAINT_NOTE if paint else ""
+            note += (PAINT_NOTE if paint else "") + (EN_NOTE if archive else "")
             v = ai.json_call(VET.format(story=story_en, n=len(group), last=len(group) - 1, lines_note=note,
                                         names="\n".join(f"{j}: {c['file'][5:]}" + (f" | {c['desc']}" if c.get("desc") else "")
                                                         for j, c in enumerate(group))),
@@ -253,7 +384,9 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None):
             # 2026-10-26: the Surdas Short used "Soor bei Eupen" (a Belgian stream, scored 8) because
             # the vet judged mood, not subject. Now it must name the place first, and a file whose name
             # shares no word with the story needs a higher bar.
-            bar = 5 if any(k in c["file"].lower() for k in kws) else 7   # articles show related temples too
+            bar = 5 if any(k in c["file"].lower() for k in kws) else 6 if archive else 7   # articles show related temples too
+            if c.get("hand"):                        # chosen by eye: the vision model only says which lines it fits
+                r = dict(r, use=True, match=True, score=max(8, r.get("score") or 0))
             if r.get("use") and r.get("match") is not False and (r.get("score") or 0) >= bar:
                 c["score"] = r["score"]
                 c["lines"] = sorted({int(x) for x in (r.get("lines") or []) if str(x).isdigit() and int(x) < len(lines or [])})
@@ -273,6 +406,10 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None):
             c.update(score=6, lines=[], what=c["file"][5:], where=c["file"][5:])
             picked.append(c)
         print(f"[img] vision vet unavailable ({vet_failed} batch(es)): {len(spare)} article image(s) used unvetted")
+    if archive:
+        picked += [dict(c, score=8, lines=[], what=c["file"][5:], where=c.get("desc") or c["file"][5:])
+                   for c in pool if c.get("hand") and not any(p["file"] == c["file"] for p in picked)]     # vet call failed
+        picked = _dedupe(picked)
     picked.sort(key=lambda c: -c["score"])
     if not lines:
         return enhance(picked[:need])
@@ -364,6 +501,52 @@ def line_plan(shots, n):
             if pick == prev and len(general) > 1:
                 pick = general[g % len(general)]; g += 1
             plan[k] = [pick]
+    return plan
+
+
+def fresh_plan(shots, secs, every=2.6):
+    """English (2026-12-23): which photos each line shows so that NO photo comes back later in the Short.
+
+    secs = seconds per line. Returns a list per line of shot indices used by that line alone, in viewing order; an empty
+    list means "stay on the photo before it" (render.fresh_cuts then moves to a close-up of it). The opener is the most
+    striking photo of the first line, i.e. of the impossible fact. Each photo goes to a line it really shows; photos
+    that fit no line in particular fill the longest gaps."""
+    n = len(secs)
+    room = [max(1, round(s / every)) for s in secs]
+    room[0] = max(2, room[0])
+    fits = {i: [k for k in c.get("lines", []) if k < n] for i, c in enumerate(shots)}
+    sc = lambda i: shots[i]["score"]
+    plan = [[] for _ in range(n)]
+    first = [i for i in fits if 0 in fits[i]] or [i for i in fits if not fits[i]] or list(fits)
+    opener = max(first, key=sc)
+    plan[0].append(opener)
+    owner = {opener: 0}
+    # one photo for as many lines as possible (augmenting paths), the pickiest photos first
+    line_of = {}
+
+    def seat(i, tried):
+        for k in sorted(fits[i], key=lambda k: len(plan[k])):
+            if k in tried or k == 0:
+                continue
+            tried.add(k)
+            if k not in line_of or seat(line_of[k], tried):
+                line_of[k] = i
+                return True
+        return False
+    for i in sorted((i for i in fits if i != opener and fits[i]), key=lambda i: (len(fits[i]), -sc(i))):
+        seat(i, set())
+    for k, i in line_of.items():
+        plan[k].append(i); owner[i] = k
+    for i in sorted((i for i in fits if i not in owner), key=lambda i: -sc(i)):
+        ks = [k for k in fits[i] if len(plan[k]) < room[k]]
+        if ks:
+            k = min(ks, key=lambda k: len(plan[k]) / room[k]); plan[k].append(i); owner[i] = k
+    for i in sorted((i for i in fits if i not in owner), key=lambda i: (len(fits[i]), -sc(i))):
+        ks = [k for k in range(n) if len(plan[k]) < room[k]]
+        if not ks:
+            break
+        k = max(ks, key=lambda k: (not plan[k], secs[k] / (len(plan[k]) + 1)))
+        plan[k].append(i); owner[i] = k
     return plan
 
 

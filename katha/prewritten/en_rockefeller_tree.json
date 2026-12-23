@@ -1,0 +1,84 @@
+{
+ "script": {
+  "title": "Why the First Rockefeller Center Tree Wore Tin Cans",
+  "hook_text": "The first one wore tin cans",
+  "kicker": "ODD TRADITION",
+  "sentences": [
+   "The first Rockefeller Center Christmas tree was decorated with tin cans.",
+   "It was Christmas Eve 1931, in the Depression, and the place was a building site.",
+   "The men building it pooled their money for a 20-foot fir.",
+   "Their families made garlands, and up went paper, cranberries and a few tin cans.",
+   "It had no lights at all.",
+   "Two years later the Center put up an official one, 50 feet tall, with lights.",
+   "Today's wears about 50,000 lights and a star with three million crystals.",
+   "The star alone weighs 900 pounds. The first tree had a few cans."
+  ],
+  "cta": "Comment below",
+  "description": "Christmas Eve 1931: a few construction workers, one small fir and some tin cans.\nThat is how the most famous tree in America started.",
+  "hashtags": [
+   "RockefellerCenter",
+   "ChristmasTree",
+   "NewYork",
+   "GreatDepression",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Rockefeller Christmas Tree",
+   "Lunch atop a Skyscraper - Charles Clyde Ebbets",
+   "Bank of the United States failure NYWTS",
+   "Unemployed men queued outside a depression soup kitchen opened in Chicago by Al ",
+   "Drinking his Lunch atop a Skyscraper - Charles Clyde Ebbets (cropped)",
+   "Cranberrys beim Ernten",
+   "Rockefeller Center, New York City. LOC ppmsca.05849",
+   "Rockefeller Center, December 1933"
+  ],
+  "claims_en": [
+   "The first Christmas tree at Rockefeller Center was put up in 1931 during the Depression-era construction of the Center.",
+   "Workers decorated a 20-foot balsam fir with strings of cranberries, garlands of paper and a few tin cans on Christmas Eve.",
+   "Workers pooled their money for that unlit tree, and workers' families made the garlands.",
+   "The first official tree, 50 feet tall, was lit in 1933.",
+   "The tree now has about 50,000 LED lights.",
+   "The star made in 2018 has three million crystals and weighs 900 pounds."
+  ],
+  "scenes": [],
+  "photos": [
+   [
+    "Rockefeller Christmas Tree.jpg",
+    "Rockefeller Center christmas tree.jpg"
+   ],
+   [
+    "Bank of the United States failure NYWTS.jpg",
+    "Unemployed men queued outside a depression soup kitchen opened in Chicago by Al Capone, 02-1931 - NARA - 541927 (cropped).jpg"
+   ],
+   [
+    "Lunch atop a Skyscraper - Charles Clyde Ebbets.jpg"
+   ],
+   [
+    "Cranberrys beim Ernten.jpeg"
+   ],
+   [
+    "Rockefeller Center, New York City. LOC ppmsca.05849.jpg"
+   ],
+   [
+    "Rockefeller Center, December 1933.jpg"
+   ],
+   [
+    "Rockefeller Center Christmas Tree 2018.jpg",
+    "Rockefeller Center Christmas Tree 2021 (51771336835).jpg"
+   ],
+   [
+    "Rockefeller Christmas Tree Close-Up 2018.jpg",
+    "Rockefeller Center- Angels - Christmas Tree (4887934861).jpg"
+   ]
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-session",
+ "written": "2026-12-23T02:20+00:00",
+ "for_slot": "2026-12-25 slot 5"
+}

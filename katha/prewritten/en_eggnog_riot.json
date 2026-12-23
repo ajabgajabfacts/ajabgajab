@@ -1,0 +1,92 @@
+{
+ "script": {
+  "title": "Why West Point Cadets Rioted Over Eggnog 200 Years Ago",
+  "hook_text": "They rioted. Over eggnog.",
+  "kicker": "BIG MISTAKE",
+  "sentences": [
+   "Two hundred years ago this Christmas, West Point cadets rioted over eggnog.",
+   "The academy had banned the whiskey in it.",
+   "So three of them crossed the Hudson and smuggled two gallons back.",
+   "Another brought a gallon of rum.",
+   "At four on Christmas morning, a captain found six drunk cadets in one room.",
+   "He gave them a lecture and went to bed.",
+   "They attacked his door, and one fired a pistol into the room.",
+   "More than a third of the cadets joined in, smashing windows and banisters.",
+   "Twenty were court-martialed. One who wasn't later led the Confederacy. Jefferson Davis."
+  ],
+  "cta": "Comment below",
+  "description": "West Point took the whiskey out of the Christmas eggnog in 1826.\nIt did not go well.",
+  "hashtags": [
+   "WestPoint",
+   "Eggnog",
+   "Christmas",
+   "USHistory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Glass of eggnog with cinnamon 11",
+   "John Hill, after George Catlin, United States Military Academy, Looking South, 1",
+   "Portrait of Sylvanus Thayer by Robert Walter Weir, 1834",
+   "Homes of the New World - Hudson Highlands from West Point",
+   "49 William England - West Point on the Hudson River",
+   "Benny Havens (page 54 crop)",
+   "Gen Ethan Allen Hitchcock",
+   "Eastm1831 Pg377 WEST POINT MILITARY ACADEMY"
+  ],
+  "claims_en": [
+   "The eggnog riot took place at West Point on December 24-25, 1826, two hundred years before Christmas 2026.",
+   "The cadets were told their Christmas eggnog would be alcohol-free because alcohol was prohibited.",
+   "Three cadets took a boat across the Hudson and smuggled two gallons of whiskey into the barracks.",
+   "Another cadet returned with one gallon of rum.",
+   "Around 4 a.m. on December 25 Captain Hitchcock found six cadets drunk in room No. 28.",
+   "He gave a stern lecture and later went down to his room to sleep.",
+   "Several cadets attacked his door and one fired a pistol shot into the room.",
+   "The riot involved more than one-third of the cadets; windows and stair railings were broken.",
+   "Twenty cadets were court-martialed.",
+   "Jefferson Davis, future Confederate president, took part but was not court-martialed."
+  ],
+  "scenes": [],
+  "photos": [
+   [
+    "Glass of eggnog with cinnamon 11.jpg",
+    "John Hill, after George Catlin, United States Military Academy, Looking South, 1828, NGA 182717.jpg"
+   ],
+   [
+    "Portrait of Sylvanus Thayer by Robert Walter Weir, 1834.jpg"
+   ],
+   [
+    "Homes of the New World - Hudson Highlands from West Point.jpg",
+    "49 William England - West Point on the Hudson River.jpg"
+   ],
+   [
+    "Benny Havens (page 54 crop).jpg"
+   ],
+   [
+    "Gen Ethan Allen Hitchcock.jpg"
+   ],
+   [
+    "Eastm1831 Pg377 WEST POINT MILITARY ACADEMY.jpg"
+   ],
+   [
+    "Detroit Photographic Company (0636).jpg"
+   ],
+   [
+    "Cadets in formation, West Point, by George Kendall Warren (Getty 108VD5).jpg",
+    "Design cover for West Point Song of the Graduates, by James McNeill Whistler, 1852, transfer lithograph, from the Art Institute of Chicago - 1933.281.jpg"
+   ],
+   [
+    "Library, West Point, N.Y - NARA - 526432.jpg",
+    "President-Jefferson-Davis.jpg"
+   ]
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-session",
+ "written": "2026-12-23T02:20+00:00",
+ "for_slot": "2026-12-24 slot 5"
+}
