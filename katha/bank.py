@@ -1316,16 +1316,16 @@ add2("draupadi_untied_hair", "ta", "myth", ["Draupadi#vows of untied hair", "Wiv
      "why Draupadi left her hair untied for years after the dice game: the vow told in the old play Venisamhara. No gore: "
      "say she would tie it only when Dushasana had been punished" + _WHY)
 add2("vidura_broke_bow", "ta", "myth", ["Vidura"],
-     ["Vidura Dhritarashtra painting", "Vidura Mahabharata", "Krishna Hastinapura court painting"],
+     ["Vidura Dhritarashtra", "Vidura Mahabharata", "Duryodhana painting"],
      "why Vidura broke his own bow before the great war: Duryodhana insulted his mother in open court, he resigned on the "
      "spot and never fought; some tellings say it was Vishnu's own bow and with it the Kauravas could not have lost" + _WHY)
 add2("shakuni_bone_dice", "ta", "folk", ["Shakuni#Some versions of the tale", "Shakuni"],
-     ["Shakuni dice painting", "Mahabharata dice game painting", "Indian dice pasa"],
+     ["Shakuni Mahabharata", "Duryodhana painting", "Draupadi Raja Ravi Varma", "Pachisi"],
      "why Shakuni's dice never lost: a later folk version says he carved them from his own family's bones, and that he was "
      "avenging them on the house he pretended to help; say plainly that the old epic itself tells it differently" + _WHY)
 # Tamil land: guardians, hills, temples
 add2("karuppasamy_outside_village", "ta", "folk", ["Karuppannaswamy"],
-     ["Karuppasamy statue", "Karuppannaswamy temple", "Ayyanar temple horse statues Tamil Nadu", "aruval"],
+     ["Karuppasamy statue", "Ayyanar horse", "Ayyanar temple horse statues Tamil Nadu"],
      "why Karuppasamy's temple stands outside the village with no tower, only a giant with wide eyes and a sickle blade: "
      "he guards the village and its justice, and at his festivals the oracle speaks standing on top of the blade" + _WHY)
 add2("sathuragiri_siddhars", "ta", "folk", ["Sathuragiri"],
@@ -1356,7 +1356,7 @@ add2("kuyili_ghee", "ta", "history", ["Kuyili", "Velu Nachiyar"],
      "her own life; a village still worships her. Say it is told in folk songs, and say gently that she gave her life: "
      "never describe how")
 add2("maruthu_valari", "ta", "history", ["Maruthu Pandiyar", "Valari"],
-     ["Maruthu Pandiyar statue", "Marudhu brothers Sivaganga", "valari weapon", "Kalaiyar Kovil temple"],
+     ["Marudhu Pandiyar", "Sivaganga palace", "Kalayarkoil", "Marudhu brothers Sivaganga"],
      "the Tamil boomerang, the valari, and the two Marudhu brothers of Sivaganga who were masters of it and fought the East "
      "India Company until 1801. Say they gave their lives, not how")
 add2("uthiramerur_pot_vote", "ta", "history", ["Uthiramerur#Two later inscriptions"],
@@ -1365,7 +1365,7 @@ add2("uthiramerur_pot_vote", "ta", "history", ["Uthiramerur#Two later inscriptio
      "draw them; anyone who had not shown his accounts, or whose relatives had not, was barred. Leave caste out: use only "
      "the pot, the boy, the accounts, the one-year term")
 add2("tiruppur_kumaran_flag", "ta", "history", ["Tiruppur Kumaran"],
-     ["Tiruppur Kumaran statue", "Indian National Congress flag 1931", "Tirupur Noyyal river"],
+     ["Tiruppur Kumaran", "Indian National Congress flag 1931", "Swaraj flag", "Tirupur"],
      "why Kumaran of Tiruppur is called Kodi Kaatha Kumaran: he fell on a march in January 1932 and never let the banned "
      "flag out of his hand" + _WHY)
 # Festival days, January to April 2027 (dates in festivals.py)
