@@ -31,9 +31,10 @@ LATEST_CATCHUP_H = 24
 QUOTA = 10_000
 PER_SHORT = 1_750
 PER_CAPTION = 400
+PER_COVER = 60                       # our own cover picture (shortcover.py, 2026-12-23): 50 + a few status looks
 PER_FILM = 2_150
 CAPTIONED_PER_DAY = 2
-MARGIN = 300
+MARGIN = 200                         # was 300 until the covers (4 x 60) were counted on their own
 
 
 def quota_day(now):
@@ -74,7 +75,7 @@ def quota_used(now, led, film_dates=()):
             continue
         if start <= t <= now:
             n += 1
-            used += PER_SHORT + (PER_CAPTION if r.get("captions", True) else 0)
+            used += PER_SHORT + (PER_CAPTION if r.get("captions", True) else 0) + (PER_COVER if r.get("cover") else 0)
     used += PER_FILM * sum(1 for d in film_dates if d == str(pday))
     return used, n
 

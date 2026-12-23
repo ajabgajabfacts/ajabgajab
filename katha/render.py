@@ -83,16 +83,16 @@ def wrap(words, f, maxw):
 
 
 def text_rgba(words, f, maxw, color=(255, 255, 255), hi=None, hi_color=SAFFRON, stroke=9,
-              glow=None, line_colors=None, align="center"):
+              glow=None, line_colors=None, align="center", lead=1.08):
     """RGBA image of wrapped words; word index `hi` drawn in hi_color."""
     words = [clean(w) for w in words]                  # keep the count: `hi` indexes into it
     lines = wrap(words, f, maxw)
     asc, desc = f.getmetrics()
-    lh = int((asc + desc) * 1.08)
+    lh = int((asc + desc) * lead)
     sp = f.getlength(" ")
     widths = [sum(f.getlength(w) for w in ln) + sp * (len(ln) - 1) for ln in lines]
     pad = stroke + 30
-    iw, ih = int(max(widths)) + 2 * pad, lh * len(lines) + 2 * pad
+    iw, ih = int(max(widths)) + 2 * pad, lh * len(lines) + 2 * pad + max(0, asc + desc - lh)
     im = Image.new("RGBA", (iw, ih), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     k = 0
@@ -393,6 +393,37 @@ def chunks(sentences, maxn=6, maxc=30):
     return out
 
 
+def cover_image(job, shot, out):
+    """The Short's own cover (shortcover.py, 2026-12-23): the opening picture, bright and clean, with the hook in the
+    biggest type that fits. It is seen about 180 px wide on a phone, so no brand line, no kicker and no caption."""
+    L = job["L"]
+    fr = shot.draw(0.0).astype(np.float32)
+    fr = np.clip((fr - 128) * 1.08 + 134, 0, 255)                     # a touch more light and contrast than the video
+    yy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    fr *= 1 - 0.62 * np.clip((yy - 0.44) / 0.30, 0, 1)                 # dark floor under the words
+    fr = fr.astype(np.uint8)
+    words, maxw = job["hook_text"].split(), W - 90
+    size = 190
+    while size > 84:
+        f = font(L, size); ln = wrap(words, f, maxw)
+        if len(ln) <= 3 and max(f.getlength(" ".join(x)) for x in ln) <= maxw:
+            break
+        size -= 6
+    cols = [(255, 255, 255), (255, 214, 64), (255, 255, 255)]
+    h = text_rgba(words, font(L, size), maxw, stroke=max(12, size // 10), glow=(0, 0, 0),
+                  line_colors=(cols if len(ln) != 2 else [cols[0], cols[1]]) + cols[:1] * 6,
+                  lead=0.80 if job["hook_text"].isascii() else 1.0)
+    blit(fr, h, W / 2, min(1290, H - 330 - h.shape[0] / 2))           # clear of the title and view count at the foot
+    if job.get("festival"):
+        fw, fs = job["festival"].split(), 190
+        while fs > 90 and font(L, fs).getlength(" ".join(fw)) > maxw:
+            fs -= 6
+        g = text_rgba(fw, font(L, fs), W + 200, color=(255, 214, 64), stroke=16, glow=(255, 70, 0))
+        blit(fr, g, W / 2, 250)
+    Image.fromarray(fr).save(out, quality=92)
+    return out
+
+
 def render(job, out_mp4, work):
     """job: L, sentences, word_times (per word over all sentences), sentence_word_counts, hook_text,
     kicker, cta, subscribe, shots (PIL images), voice wav, music path, duration.
@@ -473,6 +504,11 @@ def render(job, out_mp4, work):
         print(f"[depth] {sum(sh.dmap is not None for sh in shots)}/{len(shots)} shots with parallax "
               f"({time.time() - t_shots:.0f}s)")
     hard = [h for _, _, h in specs]
+    if job.get("cover") and not LANDSCAPE:
+        try:
+            cover_image(job, shots[0], job["cover"])
+        except Exception as e:                                       # never cost a day's Short its cover's bug
+            print(f"[cover] not drawn: {e}")
 
     cap_size, cap_chars = L.get("cap", (84, 30))
     f_brand = font(L, 40); f_kick = font(L, 40); f_hook = font(L, 100); f_cta = font(L, 48)

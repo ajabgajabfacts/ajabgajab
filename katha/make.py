@@ -402,7 +402,29 @@ def upload(mp4, meta, cfg_json, thumb=None):
     if meta["captioned"]:
         import ytcaptions
         ytcaptions.upload(yt, vid, meta["captions"], meta["lang"])
+    # Our own cover, last: it has to wait until YouTube has processed the video (shortcover.py).
+    if meta.get("cover") and Path(meta["cover"]).exists() and cover_fits(meta):
+        import shortcover
+        meta["covered"] = shortcover.set_cover(yt, vid, meta["cover"])
     return vid
+
+
+def cover_fits(meta):
+    """Room for the cover's ~60 quota units (due.PER_COVER) with one more Short still fitting afterwards. WTR (en) has
+    its own Cloud project."""
+    if meta["lang"] == "en":
+        return True
+    try:
+        import due
+        used, n = due.quota_used(dt.datetime.now(dt.timezone.utc), ledger())
+        this = due.PER_SHORT + (due.PER_CAPTION if meta.get("captioned") else 0) + due.PER_COVER
+        ok = due.QUOTA - due.MARGIN - used - this >= (due.PER_SHORT if n < 4 else 0)
+        if not ok:
+            print(f"[cover] skipped: ~{used} quota units used by {n} Shorts today")
+        return ok
+    except Exception as e:
+        print(f"[cover] quota count failed ({e}); skipping the cover")
+        return False
 
 
 LONGFORM_ON = False     # Ajab long-forms stopped 2026-12-04 (owner): katha_long.yml has no schedule
@@ -759,6 +781,7 @@ def produce(a, L, e):
                endcard="wtr" if a.lang == "en" else "ajab",     # like + subscribe sign-off (owner, 2026-10-28)
                edit=edit_variant(), depth=depth_on(e["key"]), shot_scores=[c.get("score", 0) for c in shots],
                festival=fest["name"] if fest else None,
+               cover=work / "cover.jpg",                        # shortcover.py, 2026-12-23
                shot_lines=[c.get("lines", []) for c in shots])
     print(f"[render] edit {job['edit']}, depth {'on' if job['depth'] else 'off'}")
     t0 = time.time()
@@ -779,6 +802,7 @@ def produce(a, L, e):
                 synthetic=any(c.get("ai") for c in shots))      # YouTube's altered/synthetic disclosure for AI art
     import ytcaptions
     meta["captions"] = ytcaptions.sentence_cues(s["sentences"], wt)
+    meta["cover"] = str(work / "cover.jpg")
     (work / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     if a.no_upload:
         return
@@ -797,6 +821,7 @@ def produce(a, L, e):
                     status="posted", video_id=vid, title=s["title"], seconds=round(total, 1),
                     slot=a.slot if a.slot >= 0 else None, edit=job["edit"], depth=job["depth"],
                     captions=meta.get("captioned", False),
+                    cover=meta.get("covered", False),
                     title_style=("fest_lead" if fest else
                                  "emoji_lead" if s["title"][:1] and _EMO.match(s["title"]) else "emoji_end"),
                     festival=fest["event"] if fest else None, long=e["long"] or None))
