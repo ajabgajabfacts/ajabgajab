@@ -197,7 +197,9 @@ def main():
     work = Path(a.out) / f"{dt.date.today()}_long_{a.lang}_{cid}"; work.mkdir(parents=True, exist_ok=True)
     print(f"[long] {a.lang} / {cid}: {len(cands)} candidates")
     # A film may not draw the pictures the day's Shorts need (12-22: two films within 24 h left three Tamil Shorts on photos).
-    aiart.LOG[0], aiart.RESERVE[0] = "long", 5 * aiart.SHORT_COST
+    # SHORTS_AHEAD: drawn Shorts still to come before the older drawings leave the 24 h window (2026-12-23: with the flat 5
+    # a retry on the same day had room for only ~45 of the film's ~75 pictures).
+    aiart.LOG[0], aiart.RESERVE[0] = "long", int(os.environ.get("SHORTS_AHEAD") or 5) * aiart.SHORT_COST
     print(f"[aiart] {aiart.spent():.0f} of {aiart.DAILY} neurons used in the last 24 h; {aiart.RESERVE[0]} kept for Shorts")
     early = thumb_pictures(pre["frame"], a.lang, work) if pre and pre.get("frame") else []
 

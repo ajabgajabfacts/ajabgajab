@@ -45,6 +45,10 @@ on:
         description: "Collection (mysteries, gods, marvels, mahabharata, wild, devotion, legends, food); blank = next"
         type: string
         default: ""
+      shorts_ahead:
+        description: "Drawn Shorts to keep Cloudflare pictures for; blank = 5"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -137,6 +141,7 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}     # katha/aiart.py: illustrated chapters + thumbnail
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           AI_ART: ${{ vars.AI_ART }}     # repo variable AI_ART=0 turns the AI pictures off
+          SHORTS_AHEAD: ${{ inputs.shorts_ahead }}
         run: |
           ARGS="--lang ${{ steps.lang.outputs.l }}"
           [ -n "${{ steps.lang.outputs.c }}" ] && ARGS="$ARGS --collection ${{ steps.lang.outputs.c }}"

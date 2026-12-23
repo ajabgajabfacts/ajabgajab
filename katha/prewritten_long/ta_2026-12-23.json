@@ -19,9 +19,9 @@
     "kicker": "நடராஜர் கதை",
     "sentences": [
      "ஒருத்தருக்குப் புலிக்கால், இன்னொருத்தருக்குப் பாம்பு உடம்பு, ரெண்டு பேரும் காத்திருந்தது ஒரே ஒரு நடனத்துக்காக.",
-     "தில்லை வனத்துல தவம் செஞ்ச முனிவர்கள் முன்னாடி, சிவன் நடனமாடும் பிச்சைக்காரனாவும், விஷ்ணு மோகினியாவும் வந்தாங்கன்னு புராணம் சொல்லுது.",
+     "ஒரு வனத்துல தவம் செஞ்ச முனிவர்கள் முன்னாடி, சிவன் நடனமாடும் பிச்சைக்காரனாவும், விஷ்ணு மோகினியாவும் வந்தாங்கன்னு புராணம் சொல்லுது.",
      "கடைசியில அந்த முனிவர்கள், தங்களோட தவம் எவ்வளவு மேலோட்டமானதுன்னு உணர்ந்தாங்க.",
-     "அந்த நடனத்தை மறுபடி பார்க்க ஏங்கினவங்கள்ல ஒருத்தர், புலிக்கால் முனிவர் வியாக்ரபாதர்.",
+     "அந்த நடனத்தைத் தில்லை வனத்துல மறுபடி பார்க்க ஏங்கினவங்கள்ல ஒருத்தர், புலிக்கால் முனிவர் வியாக்ரபாதர்.",
      "தேனீ கூடத் தொடாத புதுப் பூக்களைப் பறிச்சு, சிவனுக்குப் படைக்கிறதுதான் அவர் வேலை.",
      "முள்ளும் கல்லும் குத்திக் கால்கள் காயப்பட, சிவன் அவருக்குப் புலியோட கால்களையே கொடுத்தாராம்.",
      "அதுக்கப்புறம் கரடுமுரடான மரங்கள்லயும் சுலபமா ஏறி, பூக்களைப் பறிச்சார்.",
@@ -34,7 +34,7 @@
     ],
     "scenes": [
      "Vyaghrapada, a sage with tiger legs and feet, and Patanjali, a sage with serpent coils and a five-hooded cobra hood, seated side by side in a misty mangrove forest at dawn, gazing towards a glowing clearing",
-     "Shiva as a radiant wandering mendicant dancing through an ancient mangrove forest, Vishnu beside him as the graceful Mohini in a modest silk sari and jewels, astonished ascetics with matted hair watching",
+     "Shiva as a radiant wandering mendicant dancing through an ancient mythical forest, Vishnu beside him as the graceful Mohini in a modest silk sari and jewels, astonished ascetics with matted hair watching",
      "Ascetic sages with long white beards sitting humbled in a forest hermitage, heads bowed in realisation, soft morning light",
      "Vyaghrapada with tiger legs gazing longingly up at the sky in a misty forest, palms joined, golden dawn light",
      "Vyaghrapada gently plucking fresh white flowers from a blossoming tree before dawn, dew on the petals, a temple lamp glowing in the distance",
@@ -53,7 +53,7 @@
      "Patanjali statue"
     ],
     "claims_en": [
-     "Legend (Chidambara-mahatmya): Shiva visited the sages in the forest as a dancer mendicant (Bhikshatana), accompanied by Vishnu as Mohini.",
+     "Legend (Chidambara-mahatmya): Shiva visited the sages in a mythical forest as a dancer mendicant (Bhikshatana), accompanied by Vishnu as Mohini.",
      "The sages ultimately realised how superficial their austerities had been.",
      "Two sages, Patanjali and Vyaghrapada (the tiger-footed sage), wanted to see a repeat of this dance of bliss in the Thillai forest, Chidambaram.",
      "Legend: Vyaghrapada picked fresh flowers untouched even by honeybees for Shiva; wounded by thorns and sharp stones, he was given the feet of tigers by Shiva, and then easily climbed rough trees to pluck flowers untouched by honeybees.",
@@ -62,6 +62,13 @@
      "They set up a Shivalinga, prayed, meditated and waited; their asceticism impressed Shiva, who appeared before them in Chidambaram and performed the dance.",
      "According to the mahatmya embedded in the Tamil Sthalapurana, this is how the temple started."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-23",
+    "by": "longform CHECK, by hand",
+    "sha": "deb57f9c492496e1"
    }
   },
   {
@@ -322,6 +329,13 @@
      "His slightly smiling face represents his calmness despite his energetic dance.",
      "Coomaraswamy: the place of the dance, Chidambaram, portrayed as the centre of the universe, is actually within the heart."
     ]
+   },
+   "gemini_check": {
+    "ok": true,
+    "problems": [],
+    "date": "2026-12-23",
+    "by": "longform run 51261036828",
+    "sha": "4f2cb7a149bff07c"
    }
   },
   {
