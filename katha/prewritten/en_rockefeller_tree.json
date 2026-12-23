@@ -77,8 +77,13 @@
   "problems": [],
   "by": "claude self-check"
  },
- "verified": false,
+ "verified": true,
  "by": "claude-session",
  "written": "2026-12-23T02:20+00:00",
- "for_slot": "2026-12-25 slot 5"
+ "for_slot": "2026-12-25 slot 5",
+ "gemini_check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ }
 }
