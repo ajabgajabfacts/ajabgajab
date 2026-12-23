@@ -161,10 +161,16 @@ def _groq(images):
 def ask(images):
     """What a second reviewer says about these pictures: {index: what it shows} for the unsafe ones (empty = all fine), or
     None when neither Gemini nor Groq can be asked."""
-    if not images:
-        return {}
-    v = _gemini(images)
-    return v if v is not None else _groq(images)
+    out, gemini = {}, True
+    for k in range(0, len(images), 6):
+        grp = images[k:k + 6]
+        v = _gemini(grp) if gemini else None
+        if v is None:
+            gemini = False; v = _groq(grp)
+        if v is None:
+            return out or None                       # something unsafe already found is an answer; otherwise nobody could look
+        out.update({k + i: w for i, w in v.items()})
+    return out
 
 
 def clean(img):
@@ -203,6 +209,18 @@ def _frames(mp4):
     return step, list(np.frombuffer(raw[:n * tw * th * 3], np.uint8).reshape(n, th, tw, 3))
 
 
+def _distinct(fr, hits):
+    """Flagged frames without repeats of the same picture, so every different one gets the second look."""
+    import cv2
+    import numpy as np
+    kept, small = [], []
+    for s, i in hits:
+        t = cv2.resize(cv2.cvtColor(fr[i], cv2.COLOR_BGR2GRAY), (24, 24), interpolation=cv2.INTER_AREA).astype(np.int16)
+        if all(np.abs(t - o).mean() > 8 for o in small):
+            kept.append((s, i)); small.append(t)
+    return kept
+
+
 def guard(mp4, checked=False):
     """Raise Unsafe unless the finished video is fine to post. checked=True: Gemini already passed every picture in it, so a
     detector hit counts only if Gemini confirms it (with Gemini out of quota the earlier pass stands)."""
@@ -215,7 +233,7 @@ def guard(mp4, checked=False):
     except Exception as e:
         raise Unsafe(f"the nudity check could not run: {str(e)[:160]}")
     worst = hits[0][0]
-    hits = [(s, i) for s, i in hits if s[0] >= BAR][:6]
+    hits = _distinct(fr, [(s, i) for s, i in hits if s[0] >= BAR])
     if not hits:
         print(f"[safe] {len(fr)} frames checked, nothing found (highest {worst[0]:.2f})"); return
     where = ", ".join(f"{i * step:.0f}s {s[1]} {s[0]:.2f}" for s, i in hits)
