@@ -33,6 +33,7 @@ from pathlib import Path
 
 import requests
 from PIL import Image
+import safepic
 
 KLEIN = "@cf/black-forest-labs/flux-2-klein-4b"
 SCHNELL = "@cf/black-forest-labs/flux-1-schnell"
@@ -177,7 +178,8 @@ What each one should show:
 Reject a picture ONLY for a real defect:
 - visible text, letters or a signature
 - a deformed or doubled face, or broken hands or limbs a viewer would notice
-- blood, gore or nudity
+- blood, gore, nudity, bare breasts, cleavage, a woman's bare stomach or thighs, see-through or tight clothes, a sensual
+  pose, or anything else unsuitable for a family with children (a bare-chested man, god or priest is fine)
 - a named deity or epic figure drawn WITHOUT the defining look written above (e.g. Hanuman with a human face instead
   of a monkey face, Ganesha without an elephant head, Ravana without ten heads), or shown undignified or comic
 - people who look European in an Indian story, or wear Roman or medieval European armour or clothes
@@ -199,11 +201,13 @@ def style(kind, lang):
 
 PEOPLE = {
     "south": (" Every human is South Indian (Tamil): warm brown to dark skin, dark eyes, black hair, South Indian features. "
+              "Women wear a sleeved blouse and a sari draped over the chest, stomach and shoulder. "
               "Clothes are silk or cotton saris, dhotis and South Indian gold temple jewellery; warriors wear Chola or "
               "Pandya dress, never European faces, Roman or medieval European armour, trousers or boots. Kings, ministers "
               "and villagers have a bare head, a silk turban or a crown, never a skullcap. Buildings are "
               "Dravidian: carved granite halls and gopuram towers."),
     "india": (" Every human is Indian: brown skin, dark eyes, black hair, Indian features, Indian clothes of the period; "
+              "women are fully covered in a blouse and sari; "
               "never European faces or European armour."),
 }
 SOUTH = {"ta", "te", "kn", "ml"}
@@ -234,7 +238,8 @@ def thumbnail_image(scene, kind, lang):
     """One picture made for a long video's thumbnail (longform.thumbnail adds the title), or None."""
     if not enabled() or not scene:
         return None
-    return generate(compose(scene + ". Extreme close-up at the peak of emotion", kind, lang, THUMB), THUMB_SIZE)
+    im = generate(compose(scene + ". Extreme close-up at the peak of emotion", kind, lang, THUMB), THUMB_SIZE)
+    return im if im is not None and safepic.clean(im) else None
 
 
 # ── the free allowance (2026-12-23) ─────────────────────────────────────────────
@@ -410,7 +415,7 @@ def claim_scenes(script, n):
 
 
 def vet(images, prompts):
-    """Indices to redraw. A failed vet call rejects nothing (the post must go out)."""
+    """Indices to redraw, or None when Gemini could not look (then safepic's offline check decides, _bad)."""
     try:
         import ai
         parts = []
@@ -426,7 +431,20 @@ def vet(images, prompts):
         return bad
     except Exception as e:
         print(f"[aiart] vet skipped: {str(e)[:120]}")
-        return []
+        return None
+
+
+def _bad(images, prompts):
+    """(indices to redraw, did Gemini look?). Without Gemini, a picture the offline nudity check flags is rejected."""
+    v = vet(images, prompts)
+    if v is not None:
+        return v, True
+    hits = [i for i, im in enumerate(images) if safepic.hit(im)]
+    a = safepic.ask([images[i] for i in hits])       # Groq, when Gemini is out: a bare-chested Shiva also trips the detector
+    bad = hits if a is None else [hits[k] for k in a]
+    if hits:
+        print(f"[safe] drawings flagged by the offline check: {hits}, rejected: {bad}")
+    return bad, False
 
 
 def shots(script, kind, lang, lang_name, facts, every=1, wide=False):
@@ -461,20 +479,23 @@ def shots(script, kind, lang, lang_name, facts, every=1, wide=False):
             face = face_ref(im)
             print(f"[aiart] {name}'s face from the opening picture goes into scenes {sorted(same)}")
     have = [i for i, im in enumerate(imgs) if im is not None]
-    redo = [have[i] for i in vet([imgs[i] for i in have], [prompts[i] for i in have])]
+    bad, looked = _bad([imgs[i] for i in have], [prompts[i] for i in have])
+    redo = [have[i] for i in bad]
     for k in redo:
-        imgs[k] = draw(k, " Clean anatomy, natural hands, exactly as described.")
+        imgs[k] = draw(k, " Clean anatomy, natural hands, everyone fully and modestly dressed, exactly as described.")
         if k == 0 and same and imgs[0] is not None:
             face = face_ref(imgs[0])
     redone = [k for k in redo if imgs[k] is not None]
     if redone:                       # a redraw is checked too (11-23 test: a redrawn Ravana came back with a fake signature)
-        for i in vet([imgs[k] for k in redone], [prompts[k] for k in redone]):
+        bad, again = _bad([imgs[k] for k in redone], [prompts[k] for k in redone])
+        looked = looked and again
+        for i in bad:
             print(f"[aiart] redraw of {redone[i]} still rejected: dropped (its line keeps the picture before it)")
             imgs[redone[i]] = None
     if imgs[0] is None:
         return None
     out = [dict(img=im, lines=covers[starts[i]], score=9, file=f"File:AI illustration {i + 1}", artist="AI illustration",
-                license="FLUX.2 klein 4B", ai=True, what=prompts[i][:120], where="", scene=prompts[i])
+                license="FLUX.2 klein 4B", ai=True, checked=looked, what=prompts[i][:120], where="", scene=prompts[i])
            for i, im in enumerate(imgs) if im is not None]
     print(f"[aiart] {len(out)}/{len(prompts)} pictures in {time.time() - t0:.0f}s (first {imgs[0].size[0]}x{imgs[0].size[1]})")
     return out if len(out) >= min(MIN_OK, len(prompts) - 1) else None

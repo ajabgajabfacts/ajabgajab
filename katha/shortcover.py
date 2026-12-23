@@ -21,6 +21,9 @@ def processed(yt, vid):
 def set_cover(yt, vid, image, wait=WAIT_S):
     """Wait for `vid` to finish processing (at most `wait` seconds), then give it `image`. True when it is set."""
     from googleapiclient.http import MediaFileUpload
+    import safepic
+    if not safepic.ok_file(image):
+        return False
     try:
         end, st = time.time() + wait, None
         while True:

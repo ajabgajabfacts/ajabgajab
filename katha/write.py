@@ -37,7 +37,8 @@ HARD RULES
   4. REVEAL (second-to-last sentence): the answer/twist, clearly stated - the moment the hook pays off.
   5. {ending_struct}
   Every sentence must follow logically from the one before; a viewer must never feel lost.
-- CLEAN: no gore, blood, wounds, torture, corpses described, sexual content or cruelty in detail. Deaths and
+- CLEAN: no gore, blood, wounds, torture, corpses described, sexual content or cruelty in detail. Never mention breasts,
+  nudity, seduction or sex, even when the source does: tell the story without that detail ("a strange mark"). Deaths and
   battles are stated plainly in a few words, never graphically. Suitable for a family audience.
 - Mythology and legends are framed as what the scripture/legend says ("पुराणों के अनुसार", "मान्यता है"),
   never as historical fact. History and places: only what the source states as fact.

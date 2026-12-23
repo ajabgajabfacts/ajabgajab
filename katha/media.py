@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 import requests
 from PIL import Image
-import ai
+import ai, safepic
 
 UA = {"User-Agent": "AjabGajabStories/1.0 (https://github.com/ajabgajabfacts/ajabgajab; story research bot)"}
 OK_LICENSES = ("public domain", "pd", "cc0", "cc by", "cc-by", "cc by-sa", "cc-by-sa")
@@ -138,6 +138,9 @@ def photos_by_line(rows):
             im = fetch_image(c["url"]) if c else None
             if im is None:
                 print(f"[img] chosen photo missing: {f[:80]}"); continue
+            bad = safepic.BAD_NAME.search(f.replace("_", " ")) or safepic.hit(im)
+            if bad:
+                print(f"[safe] chosen photo dropped: {f[:80]}"); continue
             out.append(dict(c, img=im, score=10 - 0.1 * j, lines=[k], fx=fx.get(f), what=f, where=c.get("desc") or f))
     print(f"[img] {len(out)}/{len(flat)} chosen photos, on {len({c['lines'][0] for c in out})} of {len(rows)} lines")
     return enhance(out)
@@ -220,14 +223,16 @@ another country's river, another temple, another king, an unrelated epic scene.
 Judge EACH image. use=false if ANY of these:
 - match is false;
 - skeletons, bones, skulls, corpses, blood, wounds, weapons in use on a person, violence, gore, death scenes;
-- any nudity or sexualised content (including in sculpture or painting);
+- any nudity or sexualised content, in photos, paintings, statues and carvings alike, however old or sacred: a bare female
+  breast, bare buttocks, genitals, see-through clothes, an erotic pose or couple. Then also set nude=true (a bare-chested
+  man, god or priest is not nudity);
 - a map, diagram, chart, document/page scan, coin, stamp, book cover, modern signboard or poster;
 - a collage, grid, stereo pair, before/after comparison or any multi-panel image (it must be ONE picture);
 - modern people as a subject: tourists, selfies, a child or family in frame, crowds, anyone posing or walking through
   (tiny distant figures for scale are fine);
 - large readable text, a watermark or logo; blurry, tiny or very dark.
 score = how cinematic and scroll-stopping it is full-screen on a phone (10 = stunning).{lines_note}
-Return JSON {{"results": [{{"i": 0, "where": "what and where", "match": bool, "use": bool, "score": 0-10,
+Return JSON {{"results": [{{"i": 0, "where": "what and where", "nude": bool, "match": bool, "use": bool, "score": 0-10,
 "what": "5 words"}}, ...one per image]}}"""
 
 
@@ -352,7 +357,8 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
         if len(cands) >= max_cands:
             break
     junk = ("stereo", "collage", "montage", "comparison", "composite", "anaglyph", "diagram", "map of", "logo")
-    cands = [c for c in cands if not any(j in c["file"].lower() for j in junk)]
+    cands = [c for c in cands if not any(j in c["file"].lower() for j in junk)
+             and not safepic.BAD_NAME.search(c["file"].replace("_", " ") + " " + (c.get("desc") or ""))]     # safepic.py, 2026-12-23
     # A file whose name shares no word with the story is usually a different place ("Mystery Lake,
     # New Zealand" for Roopkund). Keep those only if too few named files exist.
     named = [c for c in cands if c.get("article") or any(k in c["file"].lower() for k in kws)]
@@ -368,6 +374,9 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
     for c in cands[:max_vet]:
         im = fetch_image(c["url"])
         if im is not None:
+            bad = safepic.hit(im)                    # the offline nudity check: every photo, vetted or not
+            if bad:
+                print(f"[safe] photo dropped ({bad}): {c['file'][5:70]}"); continue
             c["img"] = im; pool.append(c)
     for i in range(0, len(pool), BATCH):
         group = pool[i:i + BATCH]
@@ -392,6 +401,10 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
             # the vet judged mood, not subject. Now it must name the place first, and a file whose name
             # shares no word with the story needs a higher bar.
             bar = 5 if any(k in c["file"].lower() for k in kws) else 6 if archive is True else 7   # articles show related temples too
+            if r.get("nude"):
+                print(f"[safe] photo dropped (Gemini: nudity): {c['file'][5:70]}")
+                c["nude"] = True; continue
+            c["checked"] = bool(r)                   # Gemini looked at it (safepic.guard)
             if c.get("hand"):                        # chosen by eye: the vision model only says which lines it fits
                 r = dict(r, use=True, match=True, score=max(8, r.get("score") or 0))
             if r.get("use") and r.get("match") is not False and (r.get("score") or 0) >= bar:
@@ -408,14 +421,17 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
     if vet_failed and len(picked) < min(need, 4):
         # Only files whose name names the story: an article page also carries sidebar pictures of other things
         # (Chandrayaan-3's page gave a comet and an asteroid), and a wrong picture is worse than no chapter.
-        spare = [c for c in pool if c.get("article") and c not in picked and any(k in c["file"].lower() for k in kws)]
+        # Nothing with a figure in it goes out unlooked at: the offline check cannot judge stone (2026-12-23, safepic.py).
+        spare = [c for c in pool if c.get("article") and c not in picked and any(k in c["file"].lower() for k in kws)
+                 and not c.get("nude") and not safepic.FIGURE.search(c["file"] + " " + (c.get("desc") or ""))
+                 and safepic.score(c["img"])[0] < 0.15]
         for c in spare[:max(0, need - len(picked))]:
             c.update(score=6, lines=[], what=c["file"][5:], where=c["file"][5:])
             picked.append(c)
         print(f"[img] vision vet unavailable ({vet_failed} batch(es)): {len(spare)} article image(s) used unvetted")
     if archive:
         picked += [dict(c, score=8, lines=[], what=c["file"][5:], where=c.get("desc") or c["file"][5:])
-                   for c in pool if c.get("hand") and not any(p["file"] == c["file"] for p in picked)]     # vet call failed
+                   for c in pool if c.get("hand") and not c.get("nude") and not any(p["file"] == c["file"] for p in picked)]     # vet call failed
         picked = _dedupe(picked)
     picked.sort(key=lambda c: -c["score"])
     if not lines:

@@ -3789,5 +3789,14 @@
   "long": null,
   "show": "ODD TRADITION",
   "photos": 12
+ },
+ {
+  "key": "meenakshi",
+  "lang": "ta",
+  "date": "2026-12-23",
+  "status": "redo",
+  "first": true,
+  "replaces": "vHTymK2_gmU",
+  "why": "wrong pictures (a Jesus-like figure, European armour); made private 2026-12-23 with the owner's yes"
  }
 ]

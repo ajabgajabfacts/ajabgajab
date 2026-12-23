@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import bank, festivals, insights, media, render, trends, write
+import bank, festivals, insights, media, render, safepic, trends, write
 from langs import LANGS
 
 LEDGER = HERE / "ledger.json"
@@ -474,6 +474,8 @@ def upload(mp4, meta, cfg_json, thumb=None):
     from google.auth.transport.requests import Request
     from googleapiclient.discovery import build
     from googleapiclient.http import MediaFileUpload
+    if not meta.get("guarded"):                      # films (longform.py) get their last look here
+        safepic.guard(mp4, checked=bool(meta.get("pics_checked")))
     c = json.loads(cfg_json)["credentials"]
     creds = Credentials.from_authorized_user_info(c)
     if not creds.valid:
@@ -497,7 +499,7 @@ def upload(mp4, meta, cfg_json, thumb=None):
                 raise
             print("[upload] retry", str(e)[:100]); time.sleep(10 * (attempt + 1))
     vid = resp["id"]
-    if thumb:
+    if thumb and safepic.ok_file(thumb):
         try:                                     # custom thumbnails need a phone-verified channel
             yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
         except Exception as e:
@@ -853,6 +855,9 @@ def produce(a, L, e, last=False):
         raise GeminiDown(err)
     (work / "script.json").write_text(json.dumps(dict(script=s, check=chk), ensure_ascii=False, indent=1), encoding="utf-8")
     print("\n".join(s["sentences"]))
+    rude = safepic.BAD_WORDS.search(" ".join([s["title"], s["hook_text"], s["description"]] + s["sentences"]))
+    if rude:                                         # the first Meenakshi title counted her breasts (12-22)
+        raise StoryFailed(f"the script says {rude.group(0)!r}: not for a family channel")
     if a.dry:
         return
 
@@ -866,6 +871,7 @@ def produce(a, L, e, last=False):
         shots = json.loads((d / "shots.json").read_text(encoding="utf-8"))
         for i, c in enumerate(shots):
             c["img"] = Image.open(d / f"img_{i}.jpg").convert("RGB")
+            c["checked"] = c.get("checked") or d == ready
         print(f"[katha] {len(shots)} pictures from {d.name}")
     else:
         # Illustrated character scenes first (aiart.py, owner 2026-11-23); Wikimedia when it is off or fails.
@@ -965,6 +971,10 @@ def produce(a, L, e, last=False):
     t0 = time.time()
     mp4 = render.render(job, work / "short.mp4", work)
     print(f"[render] {mp4} in {time.time() - t0:.0f}s")
+    try:                                             # nothing unsafe is ever posted (safepic.py, owner 2026-12-23)
+        safepic.guard(mp4, checked=all(c.get("checked") for c in shots))
+    except safepic.Unsafe as err:                    # new drawings may be fine another time; the same photos never will be
+        raise (ArtOut if drawn else StoryFailed)(f"safety check: {err}")
 
     tags = [h.lstrip("#").strip() for h in s.get("hashtags", [])]
     desc = s["description"] + "\n\n🔔 " + L["sub"] + "\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:5]) + "\n\n" + credits(sources, shots)
@@ -980,7 +990,7 @@ def produce(a, L, e, last=False):
                 season=bool(season), show=show["playlist"] if show else None,
                 synthetic=any(c.get("ai") for c in shots))      # YouTube's altered/synthetic disclosure for AI art
     import ytcaptions
-    meta["captions"] = ytcaptions.sentence_cues(s["sentences"], wt)
+    meta["captions"] = ytcaptions.sentence_cues(s["sentences"], wt); meta["guarded"] = True
     meta["cover"] = str(work / "cover.jpg")
     (work / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     if a.no_upload:

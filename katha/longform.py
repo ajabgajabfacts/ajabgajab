@@ -359,7 +359,8 @@ def main():
     desc = (fr["description"] + "\n\n" + "\n".join(f"{ts(m[0])} {m[1]}" for m in marks) + "\n\n"
             + " ".join("#" + x.replace(" ", "") for x in tags[:6]) + "\n\n" + "\n".join(credit))
     meta = dict(title=fr["title"], description=desc, tags=tags + ["ajab gajab", "stories", L["name"]], lang=a.lang,
-                comment=fr["outro"][0], captions=caps, long=True, synthetic=any_ai)
+                comment=fr["outro"][0], captions=caps, long=True, synthetic=any_ai,
+                pics_checked=all(sh.get("checked") for c in chapters for sh in c[2]))     # safepic.guard, in upload()
     (work / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     if a.no_upload:
         return
