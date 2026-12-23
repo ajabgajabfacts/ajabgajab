@@ -1280,7 +1280,7 @@ add2("radha_krishna_one_soul", "ta", "myth", ["Radha#why he can't marry her"],
      "why Krishna did not marry Radha: when she asked him, he said marriage joins two souls and they were one soul already; "
      "some texts say Brahma himself married them in secret in the Bhandirvan forest (say it is some texts)" + _WHY)
 add2("floating_stones_nala", "ta", "myth", ["Nala (Ramayana)"],
-     ["Monkeys and Bears Build a Bridge to Lanka", "Rama Varuna Ravi Varma", "Adam's Bridge", "Ramayana vanara painting"],
+     ["Rama Varuna Ravi Varma", "Monkeys and Bears Build a Bridge to Lanka", "Adam's Bridge", "Hanuman painting"],
      "why the stones of Rama's bridge floated: the monkey Nala used to throw the sages' idols into the river as a naughty "
      "child, so they decreed that nothing he threw would ever sink; the stones floated apart until Rama's name was written "
      "on them. Tell only the legend: no geology and no present-day debate about the bridge" + _WHY)
@@ -1365,7 +1365,7 @@ add2("uthiramerur_pot_vote", "ta", "history", ["Uthiramerur#Two later inscriptio
      "draw them; anyone who had not shown his accounts, or whose relatives had not, was barred. Leave caste out: use only "
      "the pot, the boy, the accounts, the one-year term")
 add2("tiruppur_kumaran_flag", "ta", "history", ["Tiruppur Kumaran"],
-     ["Tiruppur Kumaran", "Indian National Congress flag 1931", "Swaraj flag", "Tirupur"],
+     ["Tiruppur Kumaran", "Indian National Congress flag 1931"],
      "why Kumaran of Tiruppur is called Kodi Kaatha Kumaran: he fell on a march in January 1932 and never let the banned "
      "flag out of his hand" + _WHY)
 # Festival days, January to April 2027 (dates in festivals.py)
@@ -1374,7 +1374,7 @@ add2("abhirami_pattar_new_moon", "ta", "saint", ["Abhirami Pattar"],
      "Thai Amavasai: Abhirami Pattar told the king it was a full moon on a new-moon day, and was given until nightfall for "
      "the moon to rise or burn; he sang to the goddess Abhirami, and that song is still sung")
 add2("suryanar_nine_planets", "ta", "myth", ["Suryanar Kovil"],
-     ["Suryanar Kovil", "Navagraha sculpture", "Surya chariot seven horses painting"],
+     ["Navagraha sculpture", "Surya chariot painting"],
      "the one Tamil temple that belongs to the Sun and all nine planets: they healed a sage without Brahma's leave, were "
      "cursed with his illness themselves, and Shiva gave them this place" + _WHY)
 add2("kumbakonam_pot", "ta", "myth", ["Adi Kumbeswarar Temple, Kumbakonam"],
@@ -1416,7 +1416,7 @@ add2("ekambareswarar_mango", "ta", "myth", ["Ekambareswarar Temple (Kanchipuram)
      "Panguni Uthiram, the day of divine weddings: Parvati made a Shiva of sand under a mango tree, the river rose to wash "
      "it away and she held it in her arms, and Shiva himself came out and married her")
 add2("puthandu_first_sight", "ta", "history", ["Puthandu"],
-     ["Puthandu tray fruits", "Vishu kani tray", "Tamil New Year kolam", "mango neem flower pachadi"],
+     ["Vishu kani", "Ugadi pachadi"],
      "why Tamil families lay out a tray with a mirror, gold and three fruits the night before Puthandu and look at it "
      "before anything else" + _WHY)
 add2("kallazhagar_late_wedding", "ta", "myth", ["Kallalagar Temple"],
