@@ -84,9 +84,13 @@ ICONS = [
     (("Brahma",), "FOUR bearded faces, four arms holding the Vedas, seated on a lotus"),
     (("Narasimha",), "a LION head and mane on a man's body, fierce"),
     (("Murugan", "Kartikeya", "Subramanya", "Skanda"), "a youthful god holding a tall vel spear, a peacock beside him, crown"),
-    (("Ayyappa", "Ayyappan", "Manikandan", "Manikantha"),
-     "clearly a BOY with a boyish male face, no make-up, bare chest with beads and a small bell at the neck; "
-     "a youthful god seated in a yoga posture with a band around his knees, crown, a tiger nearby"),
+    # The boy prince of the Pandalam stories stands, walks and rides; only the deity sits in the yoga pose (12-23: with one
+    # entry for both, every palace scene grew a seated god behind the boy, and he came out as a girl in make-up).
+    (("Manikandan", "Manikantha"),
+     "a twelve-year-old BOY prince with a boyish male face and short black hair, no make-up, a small gold crown, a small bell "
+     "on a cord at his neck, a silk shoulder cloth and dhoti"),
+    (("Ayyappa", "Ayyappan"),
+     "a youthful MALE god with a male face, seated in a yoga posture with a band around his knees, crown, a tiger nearby"),
     (("Garuda",), "an eagle-man with a golden beak and great wings on a human body, crown"),
     (("Jatayu", "Sampati"), "a giant old VULTURE with huge wings and a jewelled crown"),
     (("Nandi",), "a white bull with decorations, kneeling"),
