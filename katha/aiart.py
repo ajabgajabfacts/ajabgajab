@@ -268,14 +268,61 @@ def _record(n):
         print(f"[aiart] usage not logged: {str(e)[:80]}")
 
 
-def _run(model, prompt, size):
+# ── one face per story (2026-12-23) ─────────────────────────────────────────────
+# The fast-growing Tamil story channels keep one recognisable hero from the first frame to the last; ours drew a new
+# person for every line (Meenakshi, 12-22: four different women). klein takes reference pictures, so the opening
+# close-up now goes along with every later scene that names the same person.
+REF_SIDE = 504                           # Cloudflare: each reference must be smaller than 512x512
+REF_COST = 6                             # neurons per reference tile
+_NOT_NAMES = set("""Extreme Close Medium Wide Full Shot Lord King Queen Prince Princess Saint Sage Goddess God Young Old Elderly
+South North Indian India Tamil Hindu Dravidian Temple Chola Pandya Chera Pallava Kerala Nadu Inside Outside Warm Soft Low High
+Night Dawn Dusk Golden Dramatic Cinematic Devotees Priests Priest People Raja Swami Vaishnava Shaiva Shown""".split())
+_AGE = re.compile(r"\b(baby|infant|newborn|toddler|child|little|boy|girl)\b", re.I)
+
+
+def hero(prompts):
+    """The person the opening picture shows, if at least two later scenes name them too; else None."""
+    if not prompts:
+        return None
+    names = [w for w in dict.fromkeys(re.findall(r"\b[A-Z][a-z]{3,}\b", prompts[0])) if w not in _NOT_NAMES]
+    count = {w: sum(bool(re.search(rf"\b{w}\b", p)) for p in prompts[1:]) for w in names}
+    best = max(names, key=lambda w: count[w], default=None)
+    return best if best and count[best] >= 2 else None
+
+
+def ref_lines(prompts):
+    """Indices of the scenes drawn with the opening face: they name the hero, at the same age."""
+    h = hero(prompts)
+    if not h:
+        return h, set()
+    age = bool(_AGE.search(prompts[0]))
+    return h, {i for i, p in enumerate(prompts) if i and re.search(rf"\b{h}\b", p) and bool(_AGE.search(p)) == age}
+
+
+def face_ref(im):
+    """The opening close-up as a reference: the square around the face, under 512 px, as JPEG bytes."""
+    w, h = im.size
+    top = min(int(h * 0.15), max(0, h - w))
+    b = io.BytesIO()
+    im.convert("RGB").crop((0, top, w, min(h, top + w))).resize((REF_SIDE, REF_SIDE)).save(b, "JPEG", quality=92)
+    return b.getvalue()
+
+
+def with_ref(scene, name):
+    return (f"{name} is the person in image 0: the same face, skin, hair, crown and jewellery. Draw {name} in a NEW scene with a "
+            f"new pose and camera distance, not a copy of image 0. Scene: {scene}")
+
+
+def _run(model, prompt, size, ref=None):
     """(image or None, retryable). klein takes multipart form data with a size; schnell takes JSON, square only."""
     acct, tok = os.environ.get("CF_ACCOUNT_ID", ""), os.environ.get("CF_API_TOKEN", "")
     url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}"
     hdr = {"Authorization": f"Bearer {tok}"}
     if model == KLEIN:
-        r = requests.post(url, headers=hdr, timeout=TIMEOUT, files={
-            "prompt": (None, prompt[:2000]), "width": (None, str(size[0])), "height": (None, str(size[1]))})
+        form = {"prompt": (None, prompt[:2000]), "width": (None, str(size[0])), "height": (None, str(size[1]))}
+        if ref:
+            form["input_image_0"] = ("ref.jpg", ref, "image/jpeg")
+        r = requests.post(url, headers=hdr, timeout=TIMEOUT, files=form)
     else:
         r = requests.post(url, headers=hdr, timeout=TIMEOUT, json={"prompt": prompt[:2000], "steps": 4})
     if r.status_code == 429 and "daily free allocation" in r.text:
@@ -297,18 +344,19 @@ def _run(model, prompt, size):
     return Image.open(io.BytesIO(base64.b64decode(b64))).convert("RGB"), False
 
 
-def generate(prompt, size=LINE_SIZE):
-    """One picture as a PIL image, or None. klein-4b first, schnell as the fallback. Never raises."""
-    cost = TILE * -(-size[0] // 512) * -(-size[1] // 512)
+def generate(prompt, size=LINE_SIZE, ref=None):
+    """One picture as a PIL image, or None. klein-4b first, schnell as the fallback. ref = JPEG bytes of the hero's face;
+    if klein refuses it, the caller draws the scene without it. Never raises."""
+    cost = TILE * -(-size[0] // 512) * -(-size[1] // 512) + (REF_COST if ref else 0)
     if RESERVE[0] and spent() + cost > DAILY - RESERVE[0]:
         print(f"[aiart] keeping {RESERVE[0]} neurons for the day's Shorts: no more pictures for this film")
         return None
-    for model in (KLEIN, SCHNELL):
+    for model in ((KLEIN,) if ref else (KLEIN, SCHNELL)):
         for attempt in range(2):
             if EXHAUSTED[0]:
                 return None
             try:
-                im, retry = _run(model, prompt, size)
+                im, retry = _run(model, prompt, size, ref)
                 if im is not None:
                     _record(cost)
                     return im
@@ -388,15 +436,27 @@ def shots(script, kind, lang, lang_name, facts, every=1, wide=False):
     sizes = [WIDE_SIZE if wide else (HOOK_SIZE if i == 0 else LINE_SIZE) for i in range(len(full))]
     t0 = time.time()
     imgs = []
-    for i, p in enumerate(full):
-        im = generate(p, sizes[i])
+    name, same = (None, set()) if wide or lang == "en" else ref_lines(prompts)
+    full_ref = {i: compose(with_ref(prompts[i], name), kind, lang) for i in same}
+    face = None
+
+    def draw(i, more=""):
+        im = generate(full_ref[i] + more, sizes[i], face) if face and i in same else None
+        return im if im is not None else generate(full[i] + more, sizes[i])
+    for i in range(len(full)):
+        im = draw(i)
         if im is None and i == 0:
             print("[aiart] first picture failed: using Wikimedia"); return None
         imgs.append(im)
+        if i == 0 and same:
+            face = face_ref(im)
+            print(f"[aiart] {name}'s face from the opening picture goes into scenes {sorted(same)}")
     have = [i for i, im in enumerate(imgs) if im is not None]
     redo = [have[i] for i in vet([imgs[i] for i in have], [prompts[i] for i in have])]
     for k in redo:
-        imgs[k] = generate(full[k] + " Clean anatomy, natural hands, exactly as described.", sizes[k])
+        imgs[k] = draw(k, " Clean anatomy, natural hands, exactly as described.")
+        if k == 0 and same and imgs[0] is not None:
+            face = face_ref(imgs[0])
     redone = [k for k in redo if imgs[k] is not None]
     if redone:                       # a redraw is checked too (11-23 test: a redrawn Ravana came back with a fake signature)
         for i in vet([imgs[k] for k in redone], [prompts[k] for k in redone]):

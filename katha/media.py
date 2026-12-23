@@ -290,6 +290,12 @@ This channel tells true stories with archive photos. For it, these replace the r
   period, a wrong country or a mere mood picture is match=false.
 - A modern photo with visitors in it is fine if the place itself is the subject and nobody poses for the camera."""
 
+TA_NOTE = """
+- The temple, tower, idol, tank or palace must be THE one this story names. Another temple is match=false, however alike.
+- A festival, ritual, lamp, flower, instrument, river or offering that a narration line talks about is match=true from any
+  Tamil temple or home. Say in "where" what it is.
+- A photo that is dark, blurred, tilted or full of wires, parked vehicles, signboards or passers-by scores 4 or less."""
+
 
 def _dhash(img):
     g = np.asarray(img.convert("L").resize((17, 16)), dtype=np.int16)
@@ -311,7 +317,8 @@ def _dedupe(picked):
 
 
 def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archive=False):
-    """archive=True (English): more searches and candidates, EN_NOTE, no picture twice."""
+    """archive=True (English): more searches and candidates, EN_NOTE, no picture twice. archive="ta" (a Tamil story told in
+    photos, make.pics_arm): the same wide search, with the strict place rules and TA_NOTE."""
     kws = _keywords(entry)
     seen, cands = set(), []
     max_cands, max_vet = (60, 36) if archive else (36, 24)
@@ -370,7 +377,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
             parts.append(ai.image_part(b.getvalue()))
         try:
             note = LINES_NOTE.format(lines="\n".join(f"{k}: {x}" for k, x in enumerate(lines))) if lines else ""
-            note += (PAINT_NOTE if paint else "") + (EN_NOTE if archive else "")
+            note += (PAINT_NOTE if paint else "") + (TA_NOTE if archive == "ta" else EN_NOTE if archive else "")
             v = ai.json_call(VET.format(story=story_en, n=len(group), last=len(group) - 1, lines_note=note,
                                         names="\n".join(f"{j}: {c['file'][5:]}" + (f" | {c['desc']}" if c.get("desc") else "")
                                                         for j, c in enumerate(group))),
@@ -384,7 +391,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
             # 2026-10-26: the Surdas Short used "Soor bei Eupen" (a Belgian stream, scored 8) because
             # the vet judged mood, not subject. Now it must name the place first, and a file whose name
             # shares no word with the story needs a higher bar.
-            bar = 5 if any(k in c["file"].lower() for k in kws) else 6 if archive else 7   # articles show related temples too
+            bar = 5 if any(k in c["file"].lower() for k in kws) else 6 if archive is True else 7   # articles show related temples too
             if c.get("hand"):                        # chosen by eye: the vision model only says which lines it fits
                 r = dict(r, use=True, match=True, score=max(8, r.get("score") or 0))
             if r.get("use") and r.get("match") is not False and (r.get("score") or 0) >= bar:

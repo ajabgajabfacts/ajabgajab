@@ -103,6 +103,28 @@ def depth_on(key, day=None):
     import zlib
     return (day or dt.date.today()) >= DEPTH_AB_FROM and zlib.crc32(f"depth:{key}".encode()) % 2 == 1
 MIN_PHOTOS = 6          # a Tamil Short without artwork (ArtOut)
+
+
+# Real photos or our own drawings? (2026-12-23.) Middle views per Short: Tamil 560 with photos (15 Shorts) against 104
+# drawn (50), Telugu 420 (22) against 58 (38). Most photo Shorts are older than the drawings and the outage of
+# 11-15..11-23 lies between, so that alone proves nothing; but on 12-21/22 four photo Shorts got 896-2,138 while the
+# four drawn ones around them got 12-78. So from 12-23 Tamil stories are split in half by a hash of the key, recorded
+# in the ledger as "pics_arm" (what was asked for) and "pics" (what was shown). md5, not crc32: crc32 of two prefixes
+# differs by a constant for keys of the same length, so it would have tied this split to depth_on's.
+# Verdict 2027-01-07 (~28 Shorts an arm): the better median takes every story it can.
+PICS_AB_FROM = dt.date(2026, 12, 23)
+
+
+def pics_arm(key, lang, day=None):
+    v = os.environ.get("PICS", "")
+    if v in ("photo", "drawn"):
+        return v
+    if lang != "ta" or (day or dt.date.today()) < PICS_AB_FROM:
+        return "drawn"
+    import hashlib
+    return "photo" if hashlib.md5(f"pics:{key}".encode()).digest()[0] % 2 else "drawn"
+
+
 MIN_PHOTOS_EN = 6       # Wait, That's Real?: different photos a story needs (2026-12-23)
 FEST_MIN_IMAGES = 6     # Rajyotsava had 4 usable images (25% of lines); the Mysore hits had plenty
 
@@ -828,7 +850,17 @@ def produce(a, L, e, last=False):
         # fallback in that week got 1,124). AI drawings of real people (Lincoln, Galileo) read as fake to that
         # audience. Ajab's te/ta AI Shorts held their photo-era range, so Indian languages keep the illustrations.
         use_ai = aiart.enabled() and a.lang != "en"
-        shots = aiart.shots(s, e.get("kind"), a.lang, L["name"], story_en) if use_ai else None
+        shots = found = None
+        if a.lang == "ta" and pics_arm(e["key"], a.lang) == "photo":
+            found = media.images(e, s.get("visuals"), story_en, need=13, lines=s["sentences"], archive="ta")
+            if len(found) >= MIN_PHOTOS:
+                shots = found
+            else:
+                print(f"[katha] photo story with only {len(found)} good photos: drawing it instead")
+        if not shots and use_ai:
+            shots = aiart.shots(s, e.get("kind"), a.lang, L["name"], story_en)
+        if not shots and found:
+            shots = found
         if not shots:
             en = a.lang == "en"
             shots = media.photos_by_line(s["photos"]) if en and s.get("photos") else []
@@ -884,6 +916,9 @@ def produce(a, L, e, last=False):
         s = dict(s, title=emoji_lead(s["title"]))
     counts = [len(x.split()) for x in s["sentences"]]
     starts = [0.0] + [wt[sum(counts[:k])][0] for k in range(1, len(counts))]
+    drawn = any(c.get("ai") for c in shots)
+    # Never the same photo twice (v3): every English Short, and a Tamil one told in photos (pics_arm).
+    fresh = a.lang == "en" or (a.lang == "ta" and not drawn and len(shots) >= MIN_PHOTOS)
     job = dict(L=L, sentences=s["sentences"], word_times=wt, hook_text=s["hook_text"], kicker=s["kicker"],
                # "Comment below" under a line that asks nothing is noise (viewer review, 2026-12-23)
                cta=s.get("cta") if "?" in s["sentences"][-1] else None, subscribe=L["sub"], shots=[c["img"] for c in shots], voice=voice,
@@ -891,8 +926,8 @@ def produce(a, L, e, last=False):
                music=story_music(e, total, work), duration=total,
                endcard="wtr" if a.lang == "en" else "ajab",     # like + subscribe sign-off (owner, 2026-10-28)
                endcard_tag=festivals.coming_up(dt.date.today()) if a.lang == "ta" else None,
-               edit="v3" if a.lang == "en" else edit_variant(),     # v3 = never the same photo twice (2026-12-23)
-               photo_plan=media.fresh_plan(shots, [y - x for x, y in zip(starts, starts[1:] + [total])]) if a.lang == "en" else None,
+               edit="v3" if fresh else edit_variant(),     # v3 = never the same photo twice (2026-12-23)
+               photo_plan=media.fresh_plan(shots, [y - x for x, y in zip(starts, starts[1:] + [total])]) if fresh else None,
                depth=depth_on(e["key"]), shot_scores=[c.get("score", 0) for c in shots],
                festival=fest["name"] if fest else None,
                cover=work / "cover.jpg",                        # shortcover.py, 2026-12-23
@@ -942,7 +977,8 @@ def produce(a, L, e, last=False):
                                  "emoji_lead" if s["title"][:1] and _EMO.match(s["title"]) else
                                  "emoji_end" if _EMO.search(s["title"]) else "plain"),
                     festival=fest["event"] if fest else None, long=e["long"] or None,
-                    show=(show or {}).get("name"), photos=len(shots) if a.lang == "en" else None))
+                    show=(show or {}).get("name"), photos=None if drawn else len(shots),
+                    pics="drawn" if drawn else "photo", pics_arm=pics_arm(e["key"], a.lang) if a.lang == "ta" else None))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
