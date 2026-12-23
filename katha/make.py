@@ -113,6 +113,7 @@ MIN_PHOTOS = 6          # a Tamil Short without artwork (ArtOut)
 # differs by a constant for keys of the same length, so it would have tied this split to depth_on's.
 # Verdict 2027-01-07 (~28 Shorts an arm): the better median takes every story it can.
 PICS_AB_FROM = dt.date(2026, 12, 23)
+PHOTO_COVER = 0.5        # share of a story's lines that its photos must really show
 
 
 IDOL = re.compile(r"\b(idol|statue|bronze|sculpture|murti|gopuram|temple tower)\b", re.I)
@@ -859,12 +860,16 @@ def produce(a, L, e, last=False):
         # audience. Ajab's te/ta AI Shorts held their photo-era range, so Indian languages keep the illustrations.
         use_ai = aiart.enabled() and a.lang != "en"
         shots = found = None
-        if a.lang == "ta" and (idol_story(s) and not os.environ.get("PICS") or pics_arm(e["key"], a.lang) == "photo"):
+        idol = idol_story(s) and os.environ.get("PICS") not in ("photo", "drawn")
+        if a.lang == "ta" and (idol or pics_arm(e["key"], a.lang) == "photo"):
             found = media.images(e, s.get("visuals"), story_en, need=13, lines=s["sentences"], archive="ta")
-            if len(found) >= MIN_PHOTOS:
+            # Photos only when they show the story: the test render of 12-23 told a king and a priest with six views of one
+            # tower (38% of the lines). An idol is drawn so badly that a few real photos of its temple still win.
+            cov = media._coverage(found, len(s["sentences"]))
+            if len(found) >= (4 if idol else MIN_PHOTOS) and (idol or cov >= PHOTO_COVER):
                 shots = found
             else:
-                print(f"[katha] photo story with only {len(found)} good photos: drawing it instead")
+                print(f"[katha] {len(found)} good photos showing {cov:.0%} of the lines: drawing it instead")
         if not shots and use_ai:
             shots = aiart.shots(s, e.get("kind"), a.lang, L["name"], story_en)
         if not shots and found:
