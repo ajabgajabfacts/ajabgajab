@@ -115,7 +115,8 @@ def _gemini(images):
     for m in MODELS:
         for k in keys:
             try:
-                r = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=25000)).models.generate_content(
+                client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=25000))    # named: a temporary one is closed mid-call
+                r = client.models.generate_content(
                     model=m, contents=parts + [ASK.format(n=len(images), last=len(images) - 1)], config=cfg)
                 return _verdict(r.text, len(images))
             except Exception as e:
