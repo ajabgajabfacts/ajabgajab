@@ -68,5 +68,15 @@
   "space": "victor/ace-step-jam",
   "made": "2026-12-22",
   "approved": false
+ },
+ "murugan_heroic_devotion": {
+  "mood": "epic",
+  "prompt": "Instrumental Tamil devotional music for a hill temple festival, nadaswaram and bamboo flute with mridangam and thavil, heroic yet devotional, festive, 90 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -13.6,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-23",
+  "approved": false
  }
 }
