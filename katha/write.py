@@ -59,7 +59,7 @@ HARD RULES
   lists of three adjectives, a colon reveal ("The answer: ..."), an exclamation mark, or a moral at the end.
 
 Return JSON:
-{{"title": "{lang_name} title, 40-60 chars. Make people NEED to tap, but every word must be TRUE to the story: name the character and the shocking act or clash, and leave the outcome open (patterns that work: 'When <character> <did the shocking thing>, <who> <reacted>...', '<Character> <did X>. Then <Y> happened', '<Character> refused <Z>. Why?'). Never vague words like secret/mystery on their own. No ALL CAPS, no exclamation mark, no hashtags. End with exactly ONE emoji that fits the feeling: 😱 🤯 🔥 ⚔️ 👑 🙏 🚩 (🚩 and 🙏 only for devotional stories)",
+{{"title": "{title_rule}",
  "hook_text": "on-screen hook, max 6 words, {lang_name}: the character and the shocking act, the punchiest words in the script",
  "kicker": "1-2 word label in {lang_name}, e.g. the equivalent of MYSTERY / TRUE STORY / LEGEND",
  "sentences": ["..."],
@@ -70,6 +70,36 @@ Return JSON:
  "claims_en": ["every factual claim in the script, in English, one per item"],
  "scenes": ["one English image prompt PER SENTENCE (same count and order as sentences) for an illustrated still: the character in that moment - who, doing what, the face and its emotion, the setting, the light, the camera framing. Scene 1 is an extreme close-up of the main character's face at the peak of emotion: this frame decides whether people stop scrolling. Deities in their traditional iconography, dignified and fully clothed. Period-accurate clothes and places. Never text, letters, logos, blood, gore or living people."]}}
 {feedback}"""
+
+# Titles by what our own Shorts did (2026-12-23, owner: "clickbait titles ... are must"; 83 en and 61 ta Shorts).
+# en winners: "How a German Horse Fooled Scientists Into Thinking It Knew Math" 3,007, "Why a Desert Crater Has Been on
+# Fire Since 1971" 1,586, "They Dynamited Jefferson Off Rushmore and Started Over" 1,418. en losers, all 6-42 views, are
+# the shape this prompt used to ask for: an unknown name, then a teaser ("Jay Gould tried to corner America's gold. Then
+# Grant moved 🤯"). ta winners end in a real question (தெரியுமா 57k, ஏன் 8.9k and 7.5k).
+_TITLE = ("{lang_name} title, 40-60 chars: honest clickbait. One claim so strange people have to check it, and every "
+          "word TRUE to the story. ")
+TITLE_RULES = {
+    "English": _TITLE + (
+        "Start with How, Why, They, This or A/The + a ROLE anyone can picture (a horse, a tycoon, a blind boy, the Navy), "
+        "then the impossible-sounding thing that really happened, in plain words with one concrete detail (a place, a "
+        "number, a year, an everyday object). Models: 'How a German Horse Fooled Scientists Into Thinking It Knew Math', "
+        "'Why a Desert Crater Has Been on Fire Since 1971', 'They Dynamited Jefferson Off Rushmore and Started Over'. "
+        "Use a person's name only when most Americans know it. NEVER the shape '<unknown name> did X. Then Y...' and never "
+        "a bare 'Why?' at the end. No vague words like secret or mystery, no ALL CAPS, no exclamation mark, no hashtags, "
+        "NO emoji."),
+    "Tamil": _TITLE + (
+        "Name the god, king, saint, temple or town everyone in Tamil Nadu knows, state the shocking act or odd custom, and "
+        "close on the real question the story answers (ஏன், யார், எது தெரியுமா, என்ன ஆச்சு). Spoken Tamil, not textbook. "
+        "Never vague words like secret/mystery on their own, no exclamation mark, no hashtags. End with exactly ONE emoji "
+        "that fits the feeling: 😱 🤯 🔥 ⚔️ 👑 🙏 🚩 (🚩 and 🙏 only for devotional stories)."),
+}
+
+
+def title_rule(lang_name):
+    return TITLE_RULES.get(lang_name, TITLE_RULES["Tamil"].replace("everyone in Tamil Nadu knows", "every {lang_name} "
+                           "speaker knows").replace(" (ஏன், யார், எது தெரியுமா, என்ன ஆச்சு). Spoken Tamil", ". Spoken "
+                           "{lang_name}")).replace("{lang_name}", lang_name)
+
 
 CHECK = """You are a strict fact-checker and native {lang_name} editor.
 
@@ -94,7 +124,7 @@ Check:
    the fact itself. Rounded numbers marked "about/around/more than" that stay true to the source are fine; each sentence must follow logically. No graphic violence/gore/blood/sexual detail.
 4. Nothing disrespectful to any faith/community, no politics, no living people, no medical/miracle claims as fact.
    REJECT anything touching disputed religious sites or temple/mosque destruction or inter-community conflict.
-5. Title and hook are true to the story (no false clickbait).
+5. Title and hook are strong clickbait AND true to the story (reject a claim the SOURCE does not support).
 6. Voice: reject ONLY if the script uses a stock AI phrase ("the twist", "here's the thing", "little did they know",
    "a testament to", "a mere", "shrouded in mystery", "not just X but Y", a colon reveal, an exclamation mark) or its
    {lang_name} equivalent; name the phrase and give a plain replacement. Do not reject for style otherwise.
@@ -143,7 +173,7 @@ def write(entry, lang, L, source, max_rounds=4, chapter=False):
         w0, w1 = (int(x * scale) for x in L.get("words", (85, 110)))
         voice = L.get("voice") or (f"Natural spoken {L['name']}, like a gripping storyteller at a chai stall. No English "
                                    f"words unless they are everyday in spoken {L['name']}.")
-        s = ai.json_call(WRITE.format(audience=L["audience"], lang_name=L["name"], source=source[:14000], voice=voice,
+        s = ai.json_call(WRITE.format(audience=L["audience"], lang_name=L["name"], title_rule=title_rule(L["name"]), source=source[:14000], voice=voice,
                                       topic_hint=hint, w0=w0, w1=w1, feedback=feedback, **mode,
                                       angle_line=(f"ANGLE (this IS the spine; tell this moment, not the source's better-known episodes): "
                                                   f"{entry['angle']}") if entry.get("angle") else "",
