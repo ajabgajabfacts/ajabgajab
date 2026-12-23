@@ -84,7 +84,8 @@ ICONS = [
     (("Brahma",), "FOUR bearded faces, four arms holding the Vedas, seated on a lotus"),
     (("Narasimha",), "a LION head and mane on a man's body, fierce"),
     (("Murugan", "Kartikeya", "Subramanya", "Skanda"), "a youthful god holding a tall vel spear, a peacock beside him, crown"),
-    (("Ayyappa", "Ayyappan", "Manikandan"),
+    (("Ayyappa", "Ayyappan", "Manikandan", "Manikantha"),
+     "clearly a BOY with a boyish male face, no make-up, bare chest with beads and a small bell at the neck; "
      "a youthful god seated in a yoga posture with a band around his knees, crown, a tiger nearby"),
     (("Garuda",), "an eagle-man with a golden beak and great wings on a human body, crown"),
     (("Jatayu", "Sampati"), "a giant old VULTURE with huge wings and a jewelled crown"),
@@ -176,6 +177,8 @@ Reject a picture ONLY for a real defect:
 - a named deity or epic figure drawn WITHOUT the defining look written above (e.g. Hanuman with a human face instead
   of a monkey face, Ganesha without an elephant head, Ravana without ten heads), or shown undignified or comic
 - people who look European in an Indian story, or wear Roman or medieval European armour or clothes
+- a male character drawn as a woman, or a woman as a man
+- a skullcap on anyone in a Hindu story, unless the line is about a Muslim person
 - something clearly different from what the line describes
 Return JSON {{"bad": [indices of rejected pictures], "why": ["one short reason per rejected index"]}}."""
 
@@ -193,7 +196,8 @@ def style(kind, lang):
 PEOPLE = {
     "south": (" Every human is South Indian (Tamil): warm brown to dark skin, dark eyes, black hair, South Indian features. "
               "Clothes are silk or cotton saris, dhotis and South Indian gold temple jewellery; warriors wear Chola or "
-              "Pandya dress, never European faces, Roman or medieval European armour, trousers or boots. Buildings are "
+              "Pandya dress, never European faces, Roman or medieval European armour, trousers or boots. Kings, ministers "
+              "and villagers have a bare head, a silk turban or a crown, never a skullcap. Buildings are "
               "Dravidian: carved granite halls and gopuram towers."),
     "india": (" Every human is Indian: brown skin, dark eyes, black hair, Indian features, Indian clothes of the period; "
               "never European faces or European armour."),
@@ -203,7 +207,7 @@ SOUTH = {"ta", "te", "kn", "ml"}
 
 def people(scene, lang):
     if lang == "en" or re.search(r"\b(British|English|European|Portuguese|Dutch|French|Danish|German|American|Thai|Thailand|"
-                                 r"Burmese|Chinese|Japanese|Greek|Roman|Arab|Persian|Mughal)\b", scene or "", re.I):
+                                 r"Burmese|Chinese|Japanese|Greek|Roman|Arab|Persian|Mughal|Muslim|Sultan|Nawab|Sufi|Vavar)\b", scene or "", re.I):
         return ""                                    # the scene names foreigners: leave its own words alone
     return PEOPLE["south" if lang in SOUTH else "india"]
 
