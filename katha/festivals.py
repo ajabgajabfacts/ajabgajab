@@ -74,13 +74,17 @@ EVENTS = [
     ("Margazhi / Dhanurmasam", D(2026, 12, 16), D(2027, 1, 14), {
         "ta": ["kolam_ants", "tirumala_tiruppavai", "tiruppavai_thailand", "andal_parrot", "srivilliputhur_tower",
                "andal_ramanuja_pots", "manikkavacakar_horses", "chidambara_rahasyam", "margazhi_gita",
-               # Tamil-only top-up 2026-12-21 (bank.py): best first, the tamarind-tree pair kept apart
+               # Tamil-only top-up 2026-12-21 (bank.py)
                "madhurakavi_light", "athi_varadar_40yrs", "mudhal_alvars_rain", "parthasarathy_moustache",
-               "tiruppan_shoulders", "sowriraja_hair", "tirumalisai_bed", "tirumangai_toe_ring", "oppiliappan_salt",
-               "thondaradippodi_wakeup", "andal_cloud_messenger", "kulasekhara_lanka", "tiruvasagam_signed",
-               "nathamuni_12000", "araiyar_sevai", "periyalvar_pallandu",
-               "srirangam_faces_south", "suchindram_musical_pillars", "rameswaram_two_lingams", "kapaleeshwarar_peahen",
-               "thazhambu_banned", "vaitheeswaran_doctor", "nammalvar_nine_garudas", "darasuram_singing_steps"],
+               "tiruppan_shoulders", "sowriraja_hair",
+               # REORDERED 2026-12-23: big temples first. YouTube Shorts demand (bank.py, Tamil "why" stories):
+               # Rameswaram 163k median, temple secrets 40k, Sathuragiri 50k against 1.8k for Alvar stories. From
+               # 12-25 Margazhi keeps only the 08:05 IST slot (slots_for), 17 free mornings, so the Alvars run last.
+               "rameswaram_two_lingams", "kapaleeshwarar_peahen", "srivanchiyam_yama_first", "thazhambu_banned",
+               "suchindram_musical_pillars", "sathuragiri_siddhars", "vaitheeswaran_doctor", "srirangam_faces_south",
+               "darasuram_singing_steps", "oppiliappan_salt", "tirumalisai_bed", "andal_cloud_messenger",
+               "tirumangai_toe_ring", "kulasekhara_lanka", "tiruvasagam_signed", "nammalvar_nine_garudas",
+               "thondaradippodi_wakeup", "nathamuni_12000", "araiyar_sevai", "periyalvar_pallandu"],
         "te": ["tirumala_tiruppavai", "kolam_ants", "andal_garland", "tiruppavai_thailand", "andal_parrot",
                "andal_ramanuja_pots", "srivilliputhur_tower", "margazhi_gita"]}),
     # Arudra Darshan: Margazhi Thiruvathirai, 24 Dec 2026 (Thiruvathirai star from 04:53 that day; Chidambaram).
@@ -134,11 +138,67 @@ EVENTS = [
                "avvaiyar_naaval"]}),
     ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {
         "ta": ["thaipusam_vel", "batu_caves_vel", "idumban_kavadi", "thaipusam_world"]}),
+    # Tamil "why" stories (owner 2026-12-23; bank.py has the demand numbers): the names people actually search for, one
+    # question each, strongest first, at 12:05 and 20:35 IST until they run out. Margazhi keeps 08:05 and the pilgrim
+    # guides 18:05, so the four slots of a day compare the kinds. Verdict ~2027-01-10: median vs the same days' others.
+    ("Epic whys", D(2026, 12, 25), D(2027, 2, 28), {
+        "ta": ["ravana_kailash", "karna_bhanumati_pearls", "ganesha_cursed_moon", "draupadi_untied_hair",
+               "karuppasamy_outside_village", "floating_stones_nala", "kali_foot_shiva", "karna_kavacha",
+               "dhanushkodi_1964", "radha_krishna_one_soul", "kundotharan_vaigai", "kumbhakarna", "vidura_broke_bow",
+               "squirrel_rama_stripes", "shakuni_bone_dice", "ashwatthama", "bhringi_third_leg", "jatayu",
+               "bhishma_vow", "mandodari_frog", "gandhari", "urmila_fourteen_year_sleep", "garuda_vishnu",
+               "krishna_last_day"]}),
+    ("Valluvar statue day", D(2027, 1, 1), D(2027, 1, 1), {"ta": ["thiruvalluvar_statue_tsunami"]}),   # unveiled 1-1-2000
+    ("Velu Nachiyar's birthday", D(2027, 1, 3), D(2027, 1, 3), {"ta": ["velu_nachiyar"]}),
+    # Late January to April 2027 (2026-12-23). Dates: drikpanchang, prokerala, hindu-blog; day windows only, so nothing
+    # goes up early. CONFIRM the Madurai dates in March (Thirukalyanam 18 Apr, the Vaigai entry at the full moon, 20-21).
+    ("Republic Day", D(2027, 1, 26), D(2027, 1, 26), {
+        "ta": ["uthiramerur_pot_vote", "kuyili_ghee", "tiruppur_kumaran_flag", "maruthu_valari"]}),
+    ("Thai Amavasai", D(2027, 2, 6), D(2027, 2, 6), {"ta": ["abhirami_pattar_new_moon", "markandeya"]}),
+    ("Ratha Saptami", D(2027, 2, 13), D(2027, 2, 13), {"ta": ["suryanar_nine_planets"]}),
+    ("Masi Magam", D(2027, 2, 20), D(2027, 2, 20), {"ta": ["kumbakonam_pot", "mahamaham_nine_rivers"]}),
+    ("Shivaratri season", D(2027, 2, 27), D(2027, 3, 5), {
+        "ta": ["five_element_temples", "shiva_ganga_jata", "vedaranyam_door"]}),
+    ("Maha Shivaratri", D(2027, 3, 6), D(2027, 3, 6), {
+        "ta": ["shivaratri_stay_awake", "brahma_lie_no_temple", "neelakantha_throat", "nataraja_changed_leg"]}),
+    ("Mayana Kollai", D(2027, 3, 7), D(2027, 3, 7), {"ta": ["mayana_kollai"]}),
+    ("Karadaiyan Nombu", D(2027, 3, 15), D(2027, 3, 15), {"ta": ["savitri_satyavan"]}),
+    ("Panguni Uthiram", D(2027, 3, 22), D(2027, 3, 22), {"ta": ["ekambareswarar_mango", "kartikeya_wives"]}),
+    ("Tamil New Year", D(2027, 4, 13), D(2027, 4, 14), {"ta": ["puthandu_first_sight"]}),      # the tray is laid on the eve
+    ("Chithirai festival, Madurai", D(2027, 4, 20), D(2027, 4, 21), {"ta": ["kallazhagar_late_wedding"]}),
     # Wait, That's Real? (en, slots 4/5 via EVENT_SLOTS), 2026-12-22: US-holiday stories on their days (bank.py). 12-23 is a
     # Wednesday (one WTR slot), so the six cover 12-23..12-26 with NORAD on Christmas Eve, when the Santa tracker runs.
     ("Christmas (WTR)", D(2026, 12, 23), D(2026, 12, 26), {"en": [
         "gavle_goat", "norad_tracks_santa", "eggnog_riot", "jingle_bells_space", "rockefeller_tree", "trafalgar_tree"]}),
-    ("New Year (WTR)", D(2027, 1, 1), D(2027, 1, 1), {"en": ["rose_parade"]}),
+    ("New Year (WTR)", D(2027, 1, 1), D(2027, 1, 1), {"en": ["rose_parade", "mammoth_cheese_jefferson"]}),
+    # 2026-12-23 (bank.py "Wait, That's Real? top-up"): US days and anniversaries, each story on its own day.
+    ("Blizzard anniversary (WTR)", D(2027, 1, 12), D(2027, 1, 12), {"en": ["schoolteacher_blizzard"]}),
+    ("Hawaii alert anniversary (WTR)", D(2027, 1, 13), D(2027, 1, 13), {"en": ["hawaii_missile_alert"]}),
+    ("Brink's anniversary (WTR)", D(2027, 1, 17), D(2027, 1, 17), {"en": ["brinks_halloween_masks"]}),
+    ("Serum run anniversary (WTR)", D(2027, 1, 30), D(2027, 1, 30), {"en": ["togo_ran_the_farthest"]}),
+    ("Mooninite anniversary (WTR)", D(2027, 1, 31), D(2027, 1, 31), {"en": ["2007_boston_mooninite_panic"]}),
+    ("Groundhog Day (WTR)", D(2027, 2, 2), D(2027, 2, 2), {"en": ["groundhog_never_dies"]}),
+    # Super Bowl LXI is Sunday 14 Feb 2027 (nfl.com), the same day as Valentine's; Presidents' Day is the 15th.
+    ("Super Bowl (WTR)", D(2027, 2, 13), D(2027, 2, 13), {"en": ["super_bowl_one_erased", "heidi_game"]}),
+    ("Valentine's Day (WTR)", D(2027, 2, 14), D(2027, 2, 14), {"en": ["vinegar_valentines"]}),
+    ("Presidents' Day (WTR)", D(2027, 2, 15), D(2027, 2, 16), {"en": [
+        "washington_teeth_not_wood", "resolute_desk_ghost_ship", "dying_president_twain"]}),
+    ("Meat shower anniversary (WTR)", D(2027, 3, 3), D(2027, 3, 3), {"en": ["meat_fell_from_the_sky"]}),
+    ("April Fools (WTR)", D(2027, 4, 1), D(2027, 4, 1), {"en": ["spaghetti_trees_bbc"]}),
+    ("Titanic anniversary (WTR)", D(2027, 4, 14), D(2027, 4, 15), {"en": ["violet_jessop", "titanic_1943_film"]}),
+    # Best first: animals and one person doing the impossible lead our own top Shorts. Evening slot only.
+    ("WTR best bets", D(2026, 12, 27), D(2027, 3, 31), {"en": [
+        "bear_became_corporal", "gta_was_a_police_game", "dog_walked_home_oregon", "magician_hacked_marconi",
+        "homework_was_unsolvable", "bat_bomb_burned_base", "blind_boy_whistled_calls", "jack_won_an_elephant",
+        "emperor_of_the_united_states", "tv_pirate_never_caught", "lawn_chair_balloons", "machine_signed_its_maker",
+        "bank_heist_one_typo", "133_days_on_a_raft", "secret_flat_in_a_mall", "cia_cat_spy", "great_impostor_surgeon",
+        "cuckoos_egg_75_cents", "ghost_army_rubber_tanks", "octopus_guarded_eggs", "bridge_insurance_never_sent",
+        "nuclear_whistle_prison", "lipizzaner_horse_rescue", "pumpkin_on_the_tower", "captain_midnight_hbo",
+        "jet_flew_without_pilot", "pigeon_guided_bomb", "movie_star_torpedo_radio", "wannacry_kill_switch",
+        "glass_flowers_harvard", "ship_cat_three_wrecks", "love_letter_virus", "fake_dead_officer_fooled",
+        "moon_bat_people_newspaper", "penny_you_cannot_own", "night_sky_powered_telegraph", "first_computer_virus_note",
+        "girl_wrote_to_the_kremlin", "bell_ringing_since_1840", "luckiest_unluckiest_man", "wow_signal_72_seconds",
+        "turing_was_the_computer"]}),
 ]
 
 
@@ -152,15 +212,20 @@ def active(day):
 # alongside the Ayyappa season, so it takes the morning slots instead (0 = ta 08:05 IST, 1 = te 12:05 IST).
 EVENING_SLOTS = (2, 3, -1, 6)
 ALL_SLOTS = (0, 1, 2, 3, -1, 6)
+WTR_SLOTS = (4, 5, -1)
 EVENT_SLOTS = {"Margazhi / Dhanurmasam": (0, 1, -1), "Devotee miracles": (0, 1, -1),
                # two evenings a day, so the six run 01-16..18 instead of all on 01-16 (2026-12-21)
                "Thai month: Murugan": (2, 3, -1),
                # the season's two peak days take every slot (2026-12-04)
                "Mandala Pooja": ALL_SLOTS, "Makaravilakku": ALL_SLOTS,
                # WTR's own slots (prewrite.EN_SLOT 4 evening, EN_SLOT2 5 midday)
-               "Christmas (WTR)": (4, 5, -1), "New Year (WTR)": (4, 5, -1),
+               # (4, 5, -1) for every "(WTR)" event: see slots_for
+               "WTR best bets": (4, -1),
                # one guide an evening, so they sit among the other evening Shorts they are judged against
-               "Pournami girivalam": (2, -1), "Pilgrim guides": (2, -1)}
+               "Pournami girivalam": (2, -1), "Pilgrim guides": (2, -1),
+               "Epic whys": (1, 3, -1), "Shivaratri season": (2, -1),
+               # read in the morning: the Sun's own day, and a fast women prepare for
+               "Ratha Saptami": (0, -1), "Karadaiyan Nombu": (0, 2, -1)}
 # The two biggest days of the Ayyappa season, our Mysore-Dasara: the extra evening slot (6) opens on them too.
 PEAK_DAYS = {dt.date(2026, 12, 26), dt.date(2026, 12, 27), dt.date(2027, 1, 13), dt.date(2027, 1, 14)}
 
@@ -169,7 +234,8 @@ PEAK_DAYS = {dt.date(2026, 12, 26), dt.date(2026, 12, 27), dt.date(2027, 1, 13),
 # that broke out that week (641k on 2,160 subs, 255k, 590k) all posted ON Vaikunta Ekadashi, with the festival's name
 # first; our one Vaikunta Short (43 views) never named it. The eve stays in the evening slots.
 MAIN_DAYS = {"Arudra Darshan": dt.date(2026, 12, 24), "Tamil Hanuman Jayanthi": dt.date(2027, 1, 7),
-             "Sankranti / Pongal": dt.date(2027, 1, 15), "Thaipusam": dt.date(2027, 1, 22)}
+             "Sankranti / Pongal": dt.date(2027, 1, 15), "Thaipusam": dt.date(2027, 1, 22),
+             "Republic Day": dt.date(2027, 1, 26), "Maha Shivaratri": dt.date(2027, 3, 6)}
 
 
 # The eve only gets a teaser: windows open the day before, so without this the eve's evening slots used up the
@@ -182,7 +248,9 @@ def slots_for(name, day):
     """The Shorts slots event `name` may fill on `day`."""
     if MAIN_DAYS.get(name) == day:
         return ALL_SLOTS
-    return EVENT_SLOTS.get(name, EVENING_SLOTS)
+    if name == "Margazhi / Dhanurmasam" and day >= dt.date(2026, 12, 25):
+        return (0, -1)              # 12:05 IST goes to the "why" stories (2026-12-23)
+    return EVENT_SLOTS.get(name, WTR_SLOTS if name.endswith("(WTR)") else EVENING_SLOTS)
 
 
 # The festival's Tamil name leads the title and fills the opening frame (make.py, render.py) for these day festivals,
@@ -191,7 +259,13 @@ TA_NAMES = {"Vaikunta Ekadashi": ("வைகுண்ட ஏகாதசி", "�
             "Pournami girivalam": ("பௌர்ணமி கிரிவலம்", "🌕"), "Mandala Pooja": ("மண்டல பூஜை", "🪔"),
             "Tamil Hanuman Jayanthi": ("அனுமன் ஜெயந்தி", "🚩"), "Thiruvabharanam procession": ("திருவாபரணம்", "✨"),
             "Bhogi / Goda Kalyanam": ("போகி", "🔥"), "Makaravilakku": ("மகரவிளக்கு", "🌟"),
-            "Sankranti / Pongal": ("தைப்பொங்கல்", "🌾"), "Thaipusam": ("தைப்பூசம்", "🦚")}
+            "Sankranti / Pongal": ("தைப்பொங்கல்", "🌾"), "Thaipusam": ("தைப்பூசம்", "🦚"),
+            "Republic Day": ("குடியரசு தினம்", "🙏"), "Thai Amavasai": ("தை அமாவாசை", "🌑"),
+            "Ratha Saptami": ("ரத சப்தமி", "🌞"), "Masi Magam": ("மாசி மகம்", "🌊"),
+            "Maha Shivaratri": ("மகா சிவராத்திரி", "🔱"), "Mayana Kollai": ("மயானக் கொள்ளை", "🔥"),
+            "Karadaiyan Nombu": ("காரடையான் நோன்பு", "🪔"), "Panguni Uthiram": ("பங்குனி உத்திரம்", "🌕"),
+            "Tamil New Year": ("தமிழ்ப் புத்தாண்டு", "🌾"),
+            "Chithirai festival, Madurai": ("சித்திரைத் திருவிழா", "🐎")}
 
 
 def festival_of(key, lang, day):

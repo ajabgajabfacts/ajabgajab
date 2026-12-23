@@ -978,6 +978,452 @@ add2("meenakshi_first", "ta", "myth", ["Meenakshi Temple"],
      "Meenakshi, the princess of Madurai. " + GUIDE_TITLE)
 
 
+# ── Wait, That's Real? top-up (owner 2026-12-23: "scout if we need any additional topics", "gta6, cybersec incidents etc.",
+# "scout through reddit as well") ──────────────────────────────────────────────────────────────────────────────────
+# Where they come from: r/todayilearned's most-upvoted posts of the month (10k-47k votes each), the hacker stories that
+# get millions on YouTube (one person doing the impossible; dry news explainers got under 250 views), and US dates in
+# January-April. Every fact in an angle was read in the Wikipedia article on 2026-12-23. A living person who is only
+# part of the story stays unnamed ("a satellite engineer"). festivals.py plays them: "WTR best bets" one an evening,
+# best first (the midday slot keeps the ordinary picks, so the two can be compared), dated ones on their day.
+_UNNAMED = " Do not name this person: say who they are instead."
+# Hackers and machines
+add2("magician_hacked_marconi", "en", "people", ["Nevil Maskelyne (magician)", "Guglielmo Marconi"],
+     ["Nevil Maskelyne magician", "Guglielmo Marconi wireless", "Marconi wireless telegraph 1903"],
+     "in 1903 a stage magician hacked Marconi's public demonstration of wireless telegraphy and broadcast his own message "
+     "into it, to make the claim of 'secure and private communication' look foolish; tell it through the magician")
+add2("blind_boy_whistled_calls", "en", "people", ["Joybubbles"],
+     ["Vintage telephone operator", "Rotary dial telephone", "Telephone exchange 1950s"],
+     "a boy born blind, in love with telephones from age four, had perfect pitch and could whistle the exact 2600 hertz "
+     "tone the phone network used as an operator signal; keep to the telephones and the whistle, leave out the rest of his life")
+add2("nuclear_whistle_prison", "en", "people", ["Kevin Mitnick"],
+     ["Payphone 1990s", "Kevin Mitnick", "Prison cell corridor"],
+     "a hacker spent eight months in solitary because, by his own account, officials convinced a judge he could start a "
+     "nuclear war by whistling into a pay phone; the twist is that he later ran his own security firm")
+add2("cuckoos_egg_75_cents", "en", "people", ["The Cuckoo's Egg (book)"],
+     ["Lawrence Berkeley National Laboratory", "Computer terminal 1980s", "Mainframe computer room 1980s"],
+     "in 1986 an astronomer working at a California lab was asked to explain a 75-cent hole in the computer bill; he borrowed "
+     "fifty terminals from colleagues' desks over a long weekend to watch the phone lines and ended up catching a hacker who "
+     "sold US military secrets to the KGB." + _UNNAMED)
+add2("love_letter_virus", "en", "wonder", ["ILOVEYOU"],
+     ["Computer email 2000", "Office computer Windows 2000", "Floppy disk computer virus"],
+     "on 4 May 2000 a love letter arrived in inboxes and infected tens of millions of computers, about 10 percent of the "
+     "machines online; the student who made it walked free because his country had no law against hacking." + _UNNAMED)
+add2("wannacry_kill_switch", "en", "wonder", ["WannaCry ransomware attack"],
+     ["WannaCry ransomware", "Hospital computer", "Server room"],
+     "an attack that locked more than 300,000 computers in 150 countries, hospitals among them, stopped within hours because "
+     "a researcher registered one gibberish web address hidden in its code." + _UNNAMED)
+add2("first_computer_virus_note", "en", "science", ["Creeper and Reaper"],
+     ["PDP-10 computer", "Teleprinter terminal", "ARPANET computer room"],
+     "in 1971 a program moved from computer to computer by itself and printed 'I'M THE CREEPER : CATCH ME IF YOU CAN'; the "
+     "first antivirus program, Reaper, was written to hunt it down. Tell it as a chase between the two")
+add2("bank_heist_one_typo", "en", "wonder", ["Bangladesh Bank robbery"],
+     ["Federal Reserve Bank of New York", "Bangladesh Bank building", "Bank vault door"],
+     "hackers sent thirty-five orders to take nearly a billion dollars from one country's account at the New York Fed; one "
+     "misspelled word raised suspicion and thirty of them, 850 million dollars, were blocked")
+add2("tv_pirate_never_caught", "en", "wonder", ["Max Headroom signal hijackings"],
+     ["Chicago skyline 1980s", "Television static", "Television broadcast antenna Chicago"],
+     "one night in November 1987 someone in a rubber mask broke into two Chicago TV stations two hours apart; the "
+     "government investigated and nobody has ever been identified. Keep it clean: the mask, the buzzing sound, the 90 "
+     "seconds, the hunt; do not describe what was said or done on screen")
+add2("captain_midnight_hbo", "en", "people", ["Captain Midnight broadcast signal intrusion"],
+     ["Satellite dish 1980s", "Satellite uplink dish", "Television set 1986"],
+     "in 1986 a satellite engineer angry about a 12.95-dollar monthly fee jammed HBO across the eastern half of America for "
+     "four and a half minutes in the middle of a film and signed the message Captain Midnight." + _UNNAMED)
+add2("gta_was_a_police_game", "en", "wonder", ["Grand Theft Auto (video game)"],
+     ["Computer game 1997", "Police car chase", "Dundee Scotland city"],
+     "the first Grand Theft Auto was meant to be a game called Race 'n' Chase where you played the police officer; testers "
+     "found it dull, people overseeing it tried to stop it several times, and only when the player became the criminal did it work. Name nobody")
+add2("machine_signed_its_maker", "en", "wonder", ["Maillardet's automaton"],
+     ["Maillardet automaton", "Franklin Institute Philadelphia", "Automaton drawing machine"],
+     "a broken brass machine that had been in a fire reached a Philadelphia museum in 1928, and the family had the wrong "
+     "inventor's name; once repaired it began to draw and write, and in the border of its last poem it wrote who made it")
+add2("turing_was_the_computer", "en", "science", ["Turochamp"],
+     ["Alan Turing", "Chess board 1950s", "Ferranti Mark 1 computer"],
+     "Alan Turing wrote a chess program before any computer could run it, so in 1952 he played the computer himself, working "
+     "out each move by hand on paper for up to half an hour; it lost in 29 moves")
+# Animals
+add2("bear_became_corporal", "en", "animal", ["Wojtek (bear)"],
+     ["Wojtek bear soldier", "Wojtek bear statue Edinburgh", "Battle of Monte Cassino 1944"],
+     "Polish soldiers raised a bear cub that learned to salute, and at Monte Cassino he is said to have carried ammunition "
+     "crates like the men; he was promoted from private to corporal and retired to Edinburgh Zoo")
+add2("dog_walked_home_oregon", "en", "animal", ["Bobbie the Wonder Dog"],
+     ["Bobbie the Wonder Dog", "Silverton Oregon mural", "Scotch collie dog 1920s"],
+     "a family from Oregon lost their dog Bobbie on a trip to Indiana in August 1923 and had to drive home without him; six "
+     "months later he walked into town, having crossed rivers and the Rocky Mountain divide in winter")
+add2("jack_won_an_elephant", "en", "animal", ["Alaska Zoo"],
+     ["Alaska Zoo", "Asian elephant snow", "Anchorage Alaska 1960s"],
+     "a grocer in Alaska won a toilet-paper contest whose prize was '3,000 dollars or a baby elephant', and he chose the "
+     "elephant; she had to live in the only heated horse stalls in town, and a zoo was built around her")
+add2("pigeon_guided_bomb", "en", "animal", ["Project Pigeon"],
+     ["Project Pigeon", "B. F. Skinner", "Pigeon laboratory"],
+     "in World War II the US paid a scientist 25,000 dollars to train pigeons to steer bombs by pecking at a picture of the "
+     "target; he complained that 'no one would take us seriously'. Keep it light: the pigeons never flew a real mission")
+add2("bat_bomb_burned_base", "en", "animal", ["Bat bomb"],
+     ["Bat bomb", "Mexican free-tailed bat Carlsbad", "Carlsbad Army Airfield"],
+     "a dentist wrote to the White House with a plan to fit bats with tiny fire bombs, and the army tried it; in May 1943 "
+     "some armed bats escaped, roosted under a fuel tank and burned down the army's own base")
+add2("cia_cat_spy", "en", "animal", ["Acoustic Kitty"],
+     ["Cat park bench", "CIA headquarters 1960s", "Soviet embassy Washington"],
+     "in the 1960s the CIA put a microphone in a cat's ear and a radio at its neck to spy on Soviet diplomats, for about 20 "
+     "million dollars by one former officer's account; one says a taxi hit it on its first mission, another says the cat could not be "
+     "trained, the equipment was taken out and it lived a long life. Tell both versions and end on the happy one")
+add2("ship_cat_three_wrecks", "en", "animal", ["Unsinkable Sam"],
+     ["Unsinkable Sam cat", "HMS Ark Royal 1941", "German battleship Bismarck"],
+     "wartime newspapers told of a black cat pulled from the sea on a plank after the carrier Ark Royal went down, said to "
+     "have survived the Bismarck too; it must be told as the story sailors told, because there is no firm proof of the earlier wrecks")
+add2("octopus_guarded_eggs", "en", "animal", ["Graneledone boreopacifica"],
+     ["Graneledone octopus", "Deep sea octopus eggs", "Monterey Canyon deep sea"],
+     "researchers kept finding the same deep-sea octopus on the same rock guarding the same eggs, for 53 months, longer than "
+     "any animal known; most octopuses live only a year or two and there is no sign mothers eat again")
+add2("lipizzaner_horse_rescue", "en", "animal", ["Operation Cowboy"],
+     ["Lipizzaner horses", "Spanish Riding School Vienna", "M24 Chaffee tank"],
+     "in the last days of World War II American soldiers and German soldiers fought on the same side to save the white "
+     "Lipizzaner horses of Vienna; it is one of only two times that happened")
+# People and wonders
+add2("emperor_of_the_united_states", "en", "folk", ["Emperor Norton"],
+     ["Emperor Norton", "Emperor Norton banknote", "San Francisco 1870s"],
+     "a businessman ruined by a rice deal declared himself Emperor of the United States in 1859, and San Francisco played "
+     "along: shops took the money he printed, he rode ferries and trains free, and he ordered a bridge that was later built")
+add2("133_days_on_a_raft", "en", "people", ["Poon Lim"],
+     ["Poon Lim", "Wooden life raft ocean", "South Atlantic Ocean"],
+     "a ship's steward survived 133 days alone on a wooden raft; he braided his fishing line double, used seabirds as "
+     "bait, caught a shark with his hands wrapped in canvas and made a skirt from a sack. End with the king's medal")
+add2("homework_was_unsolvable", "en", "people", ["George Dantzig"],
+     ["Blackboard equations", "George Dantzig", "University lecture hall 1930s"],
+     "a student came late to class, copied two problems off the blackboard and handed them in days later, sorry they were "
+     "overdue; they were not homework but two unsolved problems in statistics, and he had solved them both")
+add2("great_impostor_surgeon", "en", "people", ["Ferdinand Waldo Demara"],
+     ["HMCS Cayuga", "Naval surgeon 1951", "Benedictine monk"],
+     "one man worked as a monk, a sheriff's deputy, a prison warden's assistant and a teacher, all under borrowed names, and "
+     "ended up as the surgeon on a warship in the Korean War with no medical degree; his motive, he said, was 'pure rascality'")
+add2("lawn_chair_balloons", "en", "people", ["Lawnchair Larry flight"],
+     ["Cluster balloons flight", "Weather balloon", "Long Beach Airport"],
+     "a truck driver whose eyesight kept him from being a pilot tied 42 weather balloons to a lawn chair in 1982, shot far "
+     "higher than he planned, was spotted by two airliners and came down in power lines unhurt. End on the landing, nothing later")
+add2("movie_star_torpedo_radio", "en", "people", ["Hedy Lamarr"],
+     ["Hedy Lamarr", "Hedy Lamarr patent", "Player piano roll"],
+     "a Hollywood star with no formal training invented a radio system that jumps between frequencies so enemies could not "
+     "jam torpedoes, with a composer who borrowed the idea from player pianos; the Navy turned it down. Keep to the invention")
+add2("bridge_insurance_never_sent", "en", "wonder", ["Tacoma Narrows Bridge (1940)"],
+     ["Tacoma Narrows Bridge collapse", "Tacoma Narrows Bridge 1940", "Galloping Gertie bridge"],
+     "a bridge that bounced so much in the wind that its builders nicknamed it Galloping Gertie tore itself apart in 1940; "
+     "then the state found that an insurance agent had kept the premium money for an 800,000-dollar policy instead of paying "
+     "it in. The agent is the twist")
+add2("night_sky_powered_telegraph", "en", "wonder", ["Carrington Event"],
+     ["Aurora borealis", "Telegraph operator 1850s", "Solar flare drawing Carrington 1859"],
+     "in September 1859 a solar storm lit the sky so brightly that miners in the Rockies got up and made breakfast, and two "
+     "telegraph operators unplugged their batteries and talked for about two hours on the storm's current alone")
+add2("fake_dead_officer_fooled", "en", "wonder", ["Operation Mincemeat"],
+     ["Operation Mincemeat", "Royal Marines officer 1943", "HMS Seraph submarine"],
+     "British spies invented an officer who never existed, gave him a fiancee, love letters and a receipt for an engagement "
+     "ring, and let the enemy find his briefcase of false letters; the message to Churchill read 'Mincemeat swallowed rod, "
+     "line and sinker'. Respectful and not graphic about the body")
+add2("ghost_army_rubber_tanks", "en", "wonder", ["Ghost Army"],
+     ["Ghost Army inflatable tank", "Inflatable tank World War II", "Ghost Army insignia"],
+     "the US Army recruited artists from art schools and advertising agencies, gave them inflatable tanks and sound trucks and "
+     "sent them to fool the German army more than twenty times; it stayed secret for over fifty years")
+add2("moon_bat_people_newspaper", "en", "folk", ["Great Moon Hoax"],
+     ["Great Moon Hoax", "Great Moon Hoax lithograph", "The Sun newspaper New York 1835"],
+     "in 1835 a New York newspaper reported that a giant telescope had seen unicorns, tail-less beavers that walk upright and "
+     "bat-winged people building temples on the Moon; it was never retracted")
+add2("glass_flowers_harvard", "en", "wonder", ["Glass Flowers"],
+     ["Glass Flowers Harvard", "Blaschka glass models", "Harvard Museum of Natural History"],
+     "a professor needed plants that would never wilt for his students, so a father and son near Dresden made them out of "
+     "glass, from 1887 to 1936: 4,400 models so real that visitors think they are picked flowers")
+add2("bell_ringing_since_1840", "en", "wonder", ["Oxford Electric Bell"],
+     ["Oxford Electric Bell", "Clarendon Laboratory Oxford", "Zamboni pile"],
+     "a bell at Oxford has rung almost without stopping since 1840 on the same battery, about ten billion times, and nobody "
+     "knows exactly what is inside the battery. Give it a character: the professor who bought it")
+add2("pumpkin_on_the_tower", "en", "folk", ["Cornell University pumpkin prank"],
+     ["McGraw Tower Cornell", "Cornell University clock tower", "Pumpkin"],
+     "one October morning in 1997 a pumpkin sat on the spike of a university clock tower in New York; it stayed until March, a "
+     "webcam watched it, a crane knocked it off, and how it got there is still a mystery")
+add2("secret_flat_in_a_mall", "en", "wonder", ["Providence Place"],
+     ["Providence Place Mall", "Shopping mall parking garage", "Shopping mall interior"],
+     "eight artists built a furnished apartment in a hidden space inside a Rhode Island shopping mall in 2003 and used it "
+     "for about four years before security found it; it had no running water, so they used the mall's bathrooms. Name nobody")
+add2("penny_you_cannot_own", "en", "wonder", ["1974 aluminum cent"],
+     ["1974 aluminum cent", "United States Mint Philadelphia", "Lincoln cent"],
+     "the US Mint struck 1.5 million pennies out of aluminum, handed some to members of Congress, then changed its mind and "
+     "asked for them back; a few never came home, and one turned up in 2014. Name nobody")
+add2("jet_flew_without_pilot", "en", "wonder", ["1989 Belgium MiG-23 crash"],
+     ["MiG-23 fighter", "F-15 Eagle Soesterberg", "MiG-23 cockpit"],
+     "in 1989 a Soviet pilot lost power on take-off and ejected, and the engine came back; the jet flew on alone across "
+     "Poland, East Germany and West Germany for over an hour with two American F-15s beside an empty cockpit. It killed one "
+     "person when it fell, so tell the end gently")
+add2("girl_wrote_to_the_kremlin", "en", "people", ["Samantha Smith"],
+     ["Samantha Smith Artek", "Yuri Andropov", "Artek camp Crimea"],
+     "a ten-year-old from Maine wrote to the leader of the Soviet Union to ask about war, and he answered and invited her "
+     "over; she came back saying the Russians were 'just like us'. End there")
+add2("wow_signal_72_seconds", "en", "space", ["Wow! signal"],
+     ["Wow signal printout", "Big Ear radio telescope", "Radio telescope Ohio"],
+     "in 1977 an Ohio telescope picked up a 72-second radio signal so strange that the astronomer circled it and wrote 'Wow!' on the "
+     "printout; it has never come back and nobody has explained it")
+add2("luckiest_unluckiest_man", "en", "folk", ["Frano Selak"],
+     ["Jablanica canyon train", "Croatia lottery", "Old steam train Bosnia"],
+     "a Croatian music teacher said he had cheated death again and again in trains, a plane and cars, and then he really won the lottery; "
+     "reporters who checked found no record of the plane crash. The reveal is that the win is the part that checks out")
+# On their day (festivals.py)
+add2("mammoth_cheese_jefferson", "en", "folk", ["Cheshire Mammoth Cheese"],
+     ["Cheshire Mammoth Cheese", "Thomas Jefferson portrait", "White House 1800s"],
+     "a Massachusetts town used the milk of every cow it had to make one giant cheese and delivered it to President Jefferson on "
+     "New Year's Day 1802")
+add2("schoolteacher_blizzard", "en", "people", ["Schoolhouse Blizzard"],
+     ["Schoolhouse Blizzard 1888", "One-room schoolhouse Nebraska", "Prairie blizzard"],
+     "12 January 1888 began so warm on the Great Plains that people went out without coats, then a blizzard hit during school; a Nebraska "
+     "teacher, Minnie Freeman, led thirteen children safely through it. Respectful: 235 people died that day")
+add2("hawaii_missile_alert", "en", "wonder", ["2018 Hawaii false missile alert"],
+     ["Hawaii missile alert phone", "Honolulu Waikiki", "Emergency alert phone"],
+     "on 13 January 2018 every phone in Hawaii said a missile was coming and 'THIS IS NOT A DRILL'; it took 38 minutes for "
+     "the second message to say it was a mistake. Tell it through people sheltering; name nobody and no politics")
+add2("brinks_halloween_masks", "en", "wonder", ["Great Brink's Robbery"],
+     ["Great Brink's Robbery", "Brink's armored truck 1950", "North End Boston"],
+     "on 17 January 1950 robbers in Halloween masks and rubber soles used copied keys to walk into Brink's in Boston and "
+     "left with 2.7 million dollars; it was called the perfect crime until one of them talked days before the time limit ran out")
+add2("togo_ran_the_farthest", "en", "animal", ["1925 serum run to Nome", "Togo (dog)"],
+     ["Togo sled dog", "Leonhard Seppala", "Balto statue Central Park"],
+     "twenty mushers and about 150 dogs carried medicine across Alaska to save the town of Nome in the winter of 1925; Balto got the "
+     "statue, but another dog, Togo, ran the farthest and the most dangerous part")
+add2("groundhog_never_dies", "en", "folk", ["Punxsutawney Phil"],
+     ["Punxsutawney Phil", "Groundhog Day Gobbler's Knob", "Groundhog"],
+     "the club that runs Groundhog Day says there has only ever been one Phil, kept alive since the 1800s by a sip of "
+     "'elixir of life', and his forecasts are right only 35 to 41 percent of the time")
+add2("super_bowl_one_erased", "en", "wonder", ["Super Bowl I"],
+     ["Super Bowl I 1967", "Los Angeles Memorial Coliseum 1967", "Quadruplex videotape"],
+     "51 million people watched the first Super Bowl and both networks wiped the tapes to save money; decades later the best "
+     "surviving copy, missing the halftime show, was found in an attic in Pennsylvania. Name nobody")
+add2("vinegar_valentines", "en", "folk", ["Vinegar valentines"],
+     ["Vinegar valentine card", "Victorian valentine card", "Victorian postman"],
+     "for a century people mailed Valentine cards with insulting poems to people they disliked, without signing them, and in the "
+     "early days the person who got the insult had to pay the postage")
+add2("washington_teeth_not_wood", "en", "wonder", ["George Washington's teeth"],
+     ["George Washington dentures", "George Washington portrait", "Mount Vernon"],
+     "George Washington took the oath as president with one real tooth left, and his false teeth were never wood: they were "
+     "ivory, metal springs, animal teeth and human teeth, some bought from the people he enslaved. Say that part plainly and respectfully")
+add2("resolute_desk_ghost_ship", "en", "wonder", ["Resolute desk"],
+     ["Resolute desk", "HMS Resolute", "Oval Office desk"],
+     "the desk American presidents sit at was once a ship: abandoned in the Arctic ice, found drifting by an American "
+     "whaler who sailed her home for Christmas 1855, given back to Britain, and sent to the White House as a desk by "
+     "Queen Victoria. No living president")
+add2("dying_president_twain", "en", "people", ["Personal Memoirs of U. S. Grant"],
+     ["Ulysses S. Grant writing memoirs", "Mark Twain", "Ulysses S. Grant Mount McGregor"],
+     "Ulysses Grant, broke after a swindler took everything and dying of cancer, raced to finish his life story so his "
+     "wife would not be poor; Mark Twain published it and it earned her more than 450,000 dollars")
+add2("meat_fell_from_the_sky", "en", "wonder", ["Kentucky meat shower"],
+     ["Kentucky meat shower", "Turkey vulture", "Kentucky farm 1870s"],
+     "on 3 March 1876 a farmer's wife in Kentucky was making soap on her porch when chunks of red meat fell out of a sky; two "
+     "men tasted it. The locals' explanation, vultures, is the reveal; keep it light and not gross")
+add2("spaghetti_trees_bbc", "en", "folk", ["Spaghetti-tree hoax"],
+     ["Spaghetti tree hoax", "BBC Panorama 1957", "Spaghetti drying"],
+     "on 1 April 1957 the BBC's most serious news programme showed a Swiss family picking spaghetti from trees, and viewers "
+     "called to ask how to grow their own")
+
+
+# ── Tamil "why" stories (owner 2026-12-23: "scout if we need any additional topics", "do as much deep research as you want") ──
+# How they were chosen: 150 Tamil topics searched on YouTube Shorts, 25-39 results each, ranked by the MEDIAN views of
+# what comes up (one viral outlier can't fool a median). Strong: Rameswaram 163k, Meenakshi temple 156k, Ravana 151k,
+# Draupadi 122k, Thanjavur 113k, Karna 69k, Karuppasamy 67k, Sathuragiri 50k, Velu Nachiyar 41k, Shakuni 37k, Bhishma 33k,
+# Dhanushkodi 30k, Vidura 24k. Weak: Alvars 1.8k, Nayanmars 1.5k, Pandyas 2.2k, Siddhars 2.5k, i.e. most of what our
+# Margazhi mornings were telling. The titles that travelled furthest ask one plain WHY about a name everybody knows
+# ("why did Ganesha curse the moon" 20M). Every fact below was read in the Wikipedia article on 2026-12-23; a legend the
+# article marks as a later or folk telling keeps that label in its angle.
+_WHY = (" TITLE for this one: the plain question people ask (ஏன்), with the best-known name first; the narration must "
+        "answer exactly that question.")
+_ROOT = "Thiruvilaiyadal Puranam"
+
+# The pan-Indian stories below had no angle, so the writer retold a whole life in 35 seconds. One question each now.
+for _k, _w, _a in [
+    ("ravana_kailash", ["Ravana#Ravananugraha", "Nandi (Hinduism)#Nandi cursed Ravana"],
+     "why Ravana sang to Shiva for a thousand years: he tried to lift Mount Kailash, Shiva pressed it down and trapped him, "
+     "and he made a veena from his own head, hands and tendons and sang until Shiva blessed him; Nandi had already cursed "
+     "him that a monkey would burn his kingdom, and Hanuman did" + _WHY),
+    ("karna_kavacha", ["Karna#Surya meets Karna"],
+     "why Karna gave away the armour he was born with, although his own father the Sun god came first and warned him that "
+     "the Brahmin who would beg for it was Indra in disguise" + _WHY),
+    ("kumbhakarna", ["Kumbhakarna"],
+     "why Kumbhakarna slept six months at a time: the goddess of speech entered his mouth as he asked for his boon, and "
+     "one wrong word gave him sleep instead of a throne; a thousand elephants had to walk over him to wake him" + _WHY),
+    ("ashwatthama", ["Ashwatthama"],
+     "why Krishna cursed Ashwatthama to wander the earth alone for three thousand years, and the gem he was born with on "
+     "his forehead" + _WHY),
+    ("bhishma_vow", ["Bhishma"],
+     "why Bhishma lay on a bed of arrows for fifty-one days and did not die: his father's boon let him choose the hour of "
+     "his death, and he waited for the sun to turn north" + _WHY),
+    ("gandhari", ["Gandhari (Mahabharata)#thirty-six years"],
+     "why Gandhari, who had tied a cloth over her own eyes for life, cursed Krishna, and told him what would happen "
+     "thirty-six years later; Krishna accepted it" + _WHY),
+    ("jatayu", ["Jatayu"],
+     "why Rama himself performed the last rites of a bird: old Jatayu fought Ravana alone to save Sita and stayed alive "
+     "just long enough to tell Rama which way they went" + _WHY),
+    ("savitri_satyavan", ["Savitri and Satyavan"],
+     "how Savitri won her husband back from Yama with words alone, walking behind the god of death and choosing her boons; "
+     "Tamil women remember her on the day of Karadaiyan Nonbu"),
+    ("markandeya", ["Markandeya", "Amritaghateswarar-Abirami Temple, Thirukkadaiyur"],
+     "why couples go to Thirukkadaiyur when they turn sixty: it is where Shiva is believed to have saved young Markandeya "
+     "from Yama himself" + _WHY),
+]:
+    ANGLES[_k] = _a
+    _s = next(s for s in S if s["key"] == _k)
+    _s["angle"], _s["wiki"] = _a, _w
+
+# Ganesha, Shiva, Krishna, Rama
+add2("ganesha_cursed_moon", "ta", "myth", ["Chandra#laughed at Ganesha"],
+     ["Ganesha painting Ravi Varma", "Ganesha rat painting", "Chandra moon god painting"],
+     "why nobody should look at the moon on Vinayaka Chaturthi: Ganesha fell off his little mount after a feast, the moon "
+     "laughed, and Ganesha broke off his own tusk, threw it at him and cursed him never to stay whole" + _WHY)
+add2("kali_foot_shiva", "ta", "myth", ["Raktabīja", "Kali#stepped on her husband's chest"],
+     ["Kali standing on Shiva painting", "Kali Ravi Varma press", "Kalighat painting Kali"],
+     "why Kali has her foot on Shiva's chest and her tongue out: after killing the demon whose every drop of blood became "
+     "another demon she could not stop, so Shiva lay down in her path. Keep the battle bloodless on screen and in words" + _WHY)
+add2("radha_krishna_one_soul", "ta", "myth", ["Radha#why he can't marry her"],
+     ["Radha Krishna painting", "Radha Krishna Kangra painting", "Radha Ravi Varma"],
+     "why Krishna did not marry Radha: when she asked him, he said marriage joins two souls and they were one soul already; "
+     "some texts say Brahma himself married them in secret in the Bhandirvan forest (say it is some texts)" + _WHY)
+add2("floating_stones_nala", "ta", "myth", ["Nala (Ramayana)"],
+     ["Monkeys and Bears Build a Bridge to Lanka", "Rama Varuna Ravi Varma", "Adam's Bridge", "Ramayana vanara painting"],
+     "why the stones of Rama's bridge floated: the monkey Nala used to throw the sages' idols into the river as a naughty "
+     "child, so they decreed that nothing he threw would ever sink; the stones floated apart until Rama's name was written "
+     "on them. Tell only the legend: no geology and no present-day debate about the bridge" + _WHY)
+add2("squirrel_rama_stripes", "ta", "myth", ["Indian palm squirrel"],
+     ["Indian palm squirrel", "Monkeys and Bears Build a Bridge to Lanka", "Funambulus palmarum"],
+     "why the squirrel in every Tamil yard has three stripes: a little squirrel rolled in the sand and shook it off at the "
+     "end of Rama's bridge, grain by grain, and Rama stroked its back" + _WHY)
+add2("bhringi_third_leg", "ta", "myth", ["Ardhanarishvara#Bhringi", "Tiruchengode"],
+     ["Ardhanarishvara painting", "Ardhanarishvara Chola bronze", "Bhringi sculpture", "Tiruchengode temple"],
+     "why Shiva is half Parvati: the sage Bhringi would only walk around Shiva and ignored her, so she joined Shiva's body, "
+     "and he turned into a beetle to circle only the male half; he is the saint with three legs, and Tiruchengode has the "
+     "temple of the half-and-half god" + _WHY)
+add2("kundotharan_vaigai", "ta", "myth", [_ROOT + "#The insatiable Kundotharan", _ROOT + "#produced the river Vaigai"],
+     ["Meenakshi Sundareswarar wedding painting", "Vaigai river Madurai", "Meenakshi Amman Temple"],
+     "at Meenakshi's own wedding one hungry dwarf, Kundotharan, ate the whole feast and then drank every well dry, so Shiva "
+     "called the river: that is how the legend says Madurai got the Vaigai" + _WHY)
+add2("urmila_fourteen_year_sleep", "ta", "myth", ["Urmila#Exile and Urmila Nidra"],
+     ["Lakshmana Urmila painting", "Rama Sita Lakshmana exile painting", "Ramayana painting Ayodhya palace"],
+     "why Urmila slept for fourteen years: Lakshmana had to stay awake to guard Rama and Sita, so his wife took his share "
+     "of sleep as well as her own" + _WHY)
+add2("mandodari_frog", "ta", "myth", ["Mandodari#frog for twelve years"],
+     ["Mandodari painting", "Ravana Mandodari painting", "Ravana Ravi Varma press"],
+     "Ravana's queen Mandodari had once lived twelve years as a frog in a well under a curse, and grew up to be the one "
+     "person in Lanka who told Ravana to send Sita back. Say only that Parvati was angry with her, no more" + _WHY)
+# Mahabharata
+add2("karna_bhanumati_pearls", "ta", "folk", ["Wives of Duryodhana#Tamil folktale"],
+     ["Karna Mahabharata painting", "Duryodhana painting", "Indian dice game painting", "pearl necklace India"],
+     "a Tamil folktale: Karna, playing dice with Duryodhana's wife, pulled at her shawl and scattered her pearls just as "
+     "Duryodhana walked in, and he only asked: shall I pick them up, or string them too? That trust is why Karna never "
+     "left him. Keep it clean: the pearls scatter, nothing else" + _WHY)
+add2("draupadi_untied_hair", "ta", "myth", ["Draupadi#vows of untied hair", "Wives of Duryodhana#disheveled hair"],
+     ["Draupadi painting Ravi Varma", "Draupadi Raja Ravi Varma", "Draupadi vastraharan painting"],
+     "why Draupadi left her hair untied for years after the dice game: the vow told in the old play Venisamhara. No gore: "
+     "say she would tie it only when Dushasana had been punished" + _WHY)
+add2("vidura_broke_bow", "ta", "myth", ["Vidura"],
+     ["Vidura Dhritarashtra painting", "Vidura Mahabharata", "Krishna Hastinapura court painting"],
+     "why Vidura broke his own bow before the great war: Duryodhana insulted his mother in open court, he resigned on the "
+     "spot and never fought; some tellings say it was Vishnu's own bow and with it the Kauravas could not have lost" + _WHY)
+add2("shakuni_bone_dice", "ta", "folk", ["Shakuni#Some versions of the tale", "Shakuni"],
+     ["Shakuni dice painting", "Mahabharata dice game painting", "Indian dice pasa"],
+     "why Shakuni's dice never lost: a later folk version says he carved them from his own family's bones, and that he was "
+     "avenging them on the house he pretended to help; say plainly that the old epic itself tells it differently" + _WHY)
+# Tamil land: guardians, hills, temples
+add2("karuppasamy_outside_village", "ta", "folk", ["Karuppannaswamy"],
+     ["Karuppasamy statue", "Karuppannaswamy temple", "Ayyanar temple horse statues Tamil Nadu", "aruval"],
+     "why Karuppasamy's temple stands outside the village with no tower, only a giant with wide eyes and a sickle blade: "
+     "he guards the village and its justice, and at his festivals the oracle speaks standing on top of the blade" + _WHY)
+add2("sathuragiri_siddhars", "ta", "folk", ["Sathuragiri"],
+     ["Sathuragiri hills", "Sundara Mahalingam temple Sathuragiri", "Western Ghats Srivilliputhur"],
+     "why locals tell you to be polite to every stranger you meet on Sathuragiri: the Siddhars are believed to walk that "
+     "hill unseen even today. It is a belief: tell it as one" + _WHY)
+add2("srivanchiyam_yama_first", "ta", "wonder", ["Srivanchiyam"],
+     ["Srivanchiyam temple", "Yama painting", "Yama buffalo sculpture", "Tamil Nadu Shiva temple gopuram"],
+     "the Tamil temple where you greet Yama, the god of death, before Shiva, where the doors stay open during an eclipse, "
+     "and even when someone in the village has died" + _WHY)
+add2("dhanushkodi_1964", "ta", "history", ["1964 Rameswaram cyclone", "Dhanushkodi"],
+     ["Dhanushkodi church ruins", "Dhanushkodi", "Dhanushkodi railway ruins", "Pamban Bridge"],
+     "Dhanushkodi was a busy railway town until one December night in 1964; the sea took it and it was declared unfit to "
+     "live in, and forty years later the sea drew back for a moment and showed the drowned town again. Respectful: real "
+     "people died, so no horror words and no exact death toll (the sources disagree)")
+add2("thiruvalluvar_statue_tsunami", "ta", "wonder", ["Thiruvalluvar Statue"],
+     ["Thiruvalluvar Statue Kanyakumari", "Thiruvalluvar statue Vivekananda rock", "Kanyakumari sunrise statue"],
+     "why the Thiruvalluvar statue at Kanyakumari, unveiled on 1 January 2000, stood untouched when the 2004 tsunami hit "
+     "it, and why it is exactly 133 feet with its pedestal: one for each chapter of the Kural. No politicians" + _WHY)
+# Tamil freedom fighters (Republic Day; Velu Nachiyar on her birthday, 3 January)
+add2("velu_nachiyar", "ta", "history", ["Velu Nachiyar"],
+     ["Velu Nachiyar", "Velu Nachiyar statue Sivaganga", "Sivaganga palace"],
+     "Rani Velu Nachiyar of Sivaganga lost her husband and her kingdom to the East India Company, spent eight years "
+     "planning, and took it back: the first Indian queen to go to war with the Company" + _WHY)
+add2("kuyili_ghee", "ta", "history", ["Kuyili", "Velu Nachiyar"],
+     ["Kuyili Sivaganga", "Velu Nachiyar", "Sivaganga palace", "oil lamp flame India"],
+     "Kuyili, commander in Velu Nachiyar's army, who by local oral tradition destroyed the Company's armoury at the cost of "
+     "her own life; a village still worships her. Say it is told in folk songs, and say gently that she gave her life: "
+     "never describe how")
+add2("maruthu_valari", "ta", "history", ["Maruthu Pandiyar", "Valari"],
+     ["Maruthu Pandiyar statue", "Marudhu brothers Sivaganga", "valari weapon", "Kalaiyar Kovil temple"],
+     "the Tamil boomerang, the valari, and the two Marudhu brothers of Sivaganga who were masters of it and fought the East "
+     "India Company until 1801. Say they gave their lives, not how")
+add2("uthiramerur_pot_vote", "ta", "history", ["Uthiramerur#Two later inscriptions"],
+     ["Uthiramerur inscription", "Vaikunta Perumal Temple Uthiramerur", "palm leaf manuscript Tamil"],
+     "a Tamil village chose its council 1,100 years ago by dropping names on palm leaves into a pot and letting a small boy "
+     "draw them; anyone who had not shown his accounts, or whose relatives had not, was barred. Leave caste out: use only "
+     "the pot, the boy, the accounts, the one-year term")
+add2("tiruppur_kumaran_flag", "ta", "history", ["Tiruppur Kumaran"],
+     ["Tiruppur Kumaran statue", "Indian National Congress flag 1931", "Tirupur Noyyal river"],
+     "why Kumaran of Tiruppur is called Kodi Kaatha Kumaran: he fell on a march in January 1932 and never let the banned "
+     "flag out of his hand" + _WHY)
+# Festival days, January to April 2027 (dates in festivals.py)
+add2("abhirami_pattar_new_moon", "ta", "saint", ["Abhirami Pattar"],
+     ["Abhirami Pattar", "Thirukkadaiyur temple", "full moon night temple India"],
+     "Thai Amavasai: Abhirami Pattar told the king it was a full moon on a new-moon day, and was given until nightfall for "
+     "the moon to rise or burn; he sang to the goddess Abhirami, and that song is still sung")
+add2("suryanar_nine_planets", "ta", "myth", ["Suryanar Kovil"],
+     ["Suryanar Kovil", "Navagraha sculpture", "Surya chariot seven horses painting"],
+     "the one Tamil temple that belongs to the Sun and all nine planets: they healed a sage without Brahma's leave, were "
+     "cursed with his illness themselves, and Shiva gave them this place" + _WHY)
+add2("kumbakonam_pot", "ta", "myth", ["Adi Kumbeswarar Temple, Kumbakonam"],
+     ["Adi Kumbeswarar Temple", "Mahamaham tank Kumbakonam", "Kumbakonam temple tank"],
+     "why Kumbakonam is named after a pot: when the old world ended, Brahma's pot with the seed of all life floated to that "
+     "spot, and Shiva's arrow broke it open; its nectar is believed to have filled two tanks there" + _WHY)
+add2("brahma_lie_no_temple", "ta", "myth", ["Lingodbhava"],
+     ["Lingodbhava sculpture", "Lingodbhava Airavatesvara", "Brahma painting", "Brahma Vishnu Shiva painting"],
+     "why Brahma has almost no temples: Shiva stood as an endless pillar of light, Vishnu dug down and admitted he had lost, "
+     "Brahma flew up and lied that he had seen the top" + _WHY)
+add2("neelakantha_throat", "ta", "myth", ["Halahala", "Maha Shivaratri#gulped the Halahala"],
+     ["Shiva drinking poison painting", "Samudra manthan painting", "Neelakantha Shiva painting"],
+     "why Shiva's throat is blue: he drank the poison that was killing gods and demons alike, and his wife gripped his neck "
+     "with both hands so it could go no further; this is one of the things remembered on Maha Shivaratri night" + _WHY)
+add2("shivaratri_stay_awake", "ta", "myth", ["Maha Shivaratri"],
+     ["Maha Shivaratri temple night", "Shivaratri lamps temple", "Shiva Parvati marriage painting"],
+     "why devotees stay awake all night on Maha Shivaratri: in one tradition it is the night Shiva and Parvati married, in "
+     "another the night of his great dance; what they do through the four parts of that night" + _WHY)
+add2("vedaranyam_door", "ta", "saint", ["Vedaranyam#gates of the temple", "Vedaranyeswarar Temple"],
+     ["Vedaranyeswarar Temple", "Appar saint sculpture", "Sambandar Chola bronze", "temple door India"],
+     "the temple door that the Vedas themselves had locked: at Vedaranyam the old saint Appar had to sing to open it and "
+     "the child saint Sambandar sang to close it" + _WHY)
+add2("five_element_temples", "ta", "wonder", ["Pancha Bhuta Sthalam"],
+     ["Ekambareswarar Temple Kanchipuram", "Jambukeswarar Temple", "Arunachaleswarar Temple", "Srikalahasti temple",
+      "Nataraja temple Chidambaram"],
+     "five temples where Shiva is worshipped as earth, water, fire, air and space, and what a visitor sees in each: at "
+     "Chidambaram, space itself")
+add2("nataraja_changed_leg", "ta", "myth", [_ROOT + "#alters his attitude in the Silver Temple", "Meenakshi Temple"],
+     ["Nataraja bronze Chola", "Meenakshi Amman Temple", "Meenakshi temple hall pillars"],
+     "why the dancing Shiva in Madurai lifts the other leg: a Pandya king learning to dance found out how much it hurts, and "
+     "begged the god to change feet and rest" + _WHY)
+add2("mayana_kollai", "ta", "myth", ["Mayana Kollai", "Angala Devi#fifth head of Brahma"],
+     ["Angalamman temple Melmalayanur", "Mayana Kollai festival", "Bhairava skull bowl sculpture", "Kali Ravi Varma press"],
+     "why the goddess is carried to the cremation ground the day after Shivaratri: Brahma's head clung to Shiva's hand and "
+     "ate everything he was given, so Parvati as Angalamman laid out food on the burning ground and freed him. No animal "
+     "sacrifice, no blood" + _WHY)
+add2("ekambareswarar_mango", "ta", "myth", ["Ekambareswarar Temple (Kanchipuram)"],
+     ["Ekambareswarar Temple Kanchipuram", "Ekambareswarar mango tree", "Kamakshi painting"],
+     "Panguni Uthiram, the day of divine weddings: Parvati made a Shiva of sand under a mango tree, the river rose to wash "
+     "it away and she held it in her arms, and Shiva himself came out and married her")
+add2("puthandu_first_sight", "ta", "history", ["Puthandu"],
+     ["Puthandu tray fruits", "Vishu kani tray", "Tamil New Year kolam", "mango neem flower pachadi"],
+     "why Tamil families lay out a tray with a mirror, gold and three fruits the night before Puthandu and look at it "
+     "before anything else" + _WHY)
+add2("kallazhagar_late_wedding", "ta", "myth", ["Kallalagar Temple"],
+     ["Kallalagar Vaigai river festival", "Kallalagar golden horse", "Chithirai festival Madurai", "Alagar Koyil"],
+     "why Kallazhagar turns back in the middle of the Vaigai: he sets out for his sister Meenakshi's wedding, steps into the "
+     "river, and hears that it is already over" + _WHY)
+
 # Same-plot families (2026-12-04). Tamil got the tiger's-milk plot 3 times in 5 days under three keys
 # (ayyappa_tiger_milk 11-28: 1,248 views, ayyappan 11-29: 330, ayyappa_found_baby 12-02: 24), and Mahishi twice
 # (11-30, 12-03): these angles sit on the same episode of the same article and the writer drifts to it.
@@ -990,5 +1436,8 @@ FAMILIES = {
     "periyalvar_prize": ["srivilliputhur_tower", "periyalvar_pallandu"],     # 2026-12-21: both tell his debate prize
     "murugan_gives_up_all": ["palani_tonsure", "murugan_fruit"],     # 2026-12-22: both turn on the fruit contest
     "meenakshi_born": ["meenakshi", "meenakshi_first"],
+    "halahala": ["samudra_manthan", "neelakantha_throat"],     # 2026-12-23
+    "valluvar_statue": ["thiruvalluvar", "thiruvalluvar_statue_tsunami"],
+    "sivaganga": ["velu_nachiyar", "kuyili_ghee"],
 }
 FAMILY_DAYS = 14

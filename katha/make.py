@@ -823,7 +823,8 @@ def produce(a, L, e):
                     captions=meta.get("captioned", False),
                     cover=meta.get("covered", False),
                     title_style=("fest_lead" if fest else
-                                 "emoji_lead" if s["title"][:1] and _EMO.match(s["title"]) else "emoji_end"),
+                                 "emoji_lead" if s["title"][:1] and _EMO.match(s["title"]) else
+                                 "emoji_end" if _EMO.search(s["title"]) else "plain"),
                     festival=fest["event"] if fest else None, long=e["long"] or None))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

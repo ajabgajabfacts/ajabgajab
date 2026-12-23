@@ -9,17 +9,34 @@ UA = {"User-Agent": "AjabGajabStories/1.0 (https://github.com/ajabgajabfacts/aja
 OK_LICENSES = ("public domain", "pd", "cc0", "cc by", "cc-by", "cc by-sa", "cc-by-sa")
 
 
+BUSY_BUDGET = [150]      # seconds one run may spend waiting on a busy photo search, all searches together
+
+
 def _get_json(url, params, tries=5):
-    """Wikimedia returns an empty/HTML body when it rate-limits; back off instead of crashing the run."""
+    """Wikimedia returns an empty/HTML body when it rate-limits; back off instead of crashing the run.
+    2026-12-23: a busy photo search answers HTTP 200 with {"error": {"code": "cirrussearch-too-busy-error"}}. That
+    used to pass as a good reply, so the story was told "no photos found" (57 of 100 searches in one check). Wait and
+    ask again; if it stays busy, return the reply as before so the run carries on with the article's own photos."""
     import time
+    busy = None
     for i in range(tries):
         try:
             r = requests.get(url, headers=UA, timeout=60, params=params)
             if r.status_code == 200:
-                return r.json()
+                d = r.json()
+                code = str((d.get("error") or {}).get("code", "")) if isinstance(d, dict) else ""
+                if not re.search(r"busy|ratelimit|maxlag|readonly|timeout", code):
+                    return d
+                busy = d
+                if BUSY_BUDGET[0] <= 0:
+                    break
+                BUSY_BUDGET[0] -= 3 * (i + 1)
         except (requests.RequestException, ValueError):
             pass
         time.sleep(3 * (i + 1))
+    if busy is not None:
+        print(f"[wikimedia] still busy after {i + 1} tries: {busy['error'].get('code')} ({params.get('gsrsearch', '')})")
+        return busy
     raise RuntimeError(f"Wikimedia unavailable: {url}")
 
 
