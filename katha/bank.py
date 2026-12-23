@@ -1042,6 +1042,23 @@ add2("turing_was_the_computer", "en", "science", ["Turochamp"],
      "Alan Turing wrote a chess program before any computer could run it, so in 1952 he played the computer himself, working "
      "out each move by hand on paper for up to half an hour; it lost in 29 moves")
 # Animals
+# On the channel's banner (2026-12-23): each has striking real photos. festivals.py "Banner stories (WTR)".
+add2("signalman_jack", "en", "animal", ["Jack (baboon)"],
+     ["Jack baboon signalman", "Uitenhage railway station", "Chacma baboon"],
+     "a South African signalman who had lost his legs trained a baboon to work the railway signals; the railway tested the "
+     "baboon and put him on the payroll for twenty cents a day and half a bottle of beer a week")
+add2("blondin_omelette", "en", "people", ["Charles Blondin"],
+     ["Charles Blondin tightrope", "Niagara Gorge 1859", "Niagara Suspension Bridge"],
+     "an acrobat crossed the Niagara Gorge on a rope again and again, blindfolded, in a sack, with his manager on his back, and "
+     "once sat down halfway to cook and eat an omelette. Leave out the deaths in Dublin")
+add2("barrel_niagara", "en", "people", ["Annie Edson Taylor"],
+     ["Annie Edson Taylor", "Annie Taylor barrel Niagara", "Horseshoe Falls 1901"],
+     "a broke schoolteacher rode a barrel over Niagara Falls on her 63rd birthday, telling people she was 42, after testing the "
+     "barrel with a cat that lived")
+add2("dazzle_ships", "en", "history", ["Dazzle camouflage"],
+     ["Dazzle camouflage ship 1918", "Dazzle ships painting", "Norman Wilkinson camouflage"],
+     "in World War I navies painted warships in loud zebra stripes and zigzags, not to hide them but so a submarine could not "
+     "tell which way they were going")
 add2("bear_became_corporal", "en", "animal", ["Wojtek (bear)"],
      ["Wojtek bear soldier", "Wojtek bear statue Edinburgh", "Battle of Monte Cassino 1944"],
      "Polish soldiers raised a bear cub that learned to salute, and at Monte Cassino he is said to have carried ammunition "

@@ -1,0 +1,86 @@
+{
+ "script": {
+  "title": "The Teacher Who Rode a Barrel Over Niagara Falls at 63",
+  "hook_text": "She rode this over Niagara Falls",
+  "kicker": "SURVIVED IT",
+  "sentences": [
+   "A 63-year-old teacher rode a barrel over Niagara Falls, on purpose.",
+   "It was 1901, she was broke, and she figured being first would pay.",
+   "She told people she was 42.",
+   "Two days before, they sent a cat over in it, and the cat lived.",
+   "Then she climbed in with a mattress and her lucky pillow.",
+   "Friends screwed down the lid and pumped in air with a bicycle pump.",
+   "It took under twenty minutes, and she came out with a small gash on her head.",
+   "She said she'd sooner walk up to the mouth of a cannon than do it again."
+  ],
+  "cta": "Tell us below",
+  "description": "October 24, 1901: Annie Edson Taylor became the first person to survive Niagara Falls in a barrel.\nShe did not recommend it.",
+  "hashtags": [
+   "NiagaraFalls",
+   "Daredevil",
+   "WomenInHistory",
+   "TrueStory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Annie Edson Taylor barrel",
+   "Niagara Falls 1901",
+   "Horseshoe Falls photograph",
+   "Annie Edson Taylor portrait",
+   "cat portrait",
+   "Annie Taylor barrel museum",
+   "Niagara rapids",
+   "Annie Taylor helped to shore",
+   "cannon mouth"
+  ],
+  "claims_en": [
+   "Annie Edson Taylor was a schoolteacher who on her 63rd birthday, October 24, 1901, became the first person to survive a trip over Niagara Falls in a barrel.",
+   "She had fallen on hard times and hoped to secure her later years financially by being the first.",
+   "She claimed to be only 42.",
+   "Two days before, a domestic cat was sent over the falls in her barrel to test its strength, and it survived.",
+   "The barrel was padded with a mattress and she carried her lucky heart-shaped pillow.",
+   "Friends screwed down the lid and used a bicycle tire pump to compress the air in the barrel.",
+   "The trip itself took less than twenty minutes and she had only a small gash on her head.",
+   "She said she would sooner walk up to the mouth of a cannon than make another trip over the Fall."
+  ],
+  "scenes": [],
+  "photos": [
+   [
+    "Queen-of-the-Mist.jpg",
+    "71 William England - Niagara Falls from Prospect Point.jpg@0.7"
+   ],
+   [
+    "Falls of Niagara LCCN2002716220.jpg@0.35"
+   ],
+   [
+    "Annie Taylor.jpg@0.7"
+   ],
+   [
+    "AJ (4433484891).jpg@0.45"
+   ],
+   [
+    "Taylor's Barrell.jpg"
+   ],
+   [
+    "FMIB 38013 Leaping Wave, Whirlpool Rapids, Niagara.jpeg",
+    "74 William England - Terrapin Tower and Horseshoe Falls.jpg@0.6"
+   ],
+   [
+    "Annietaylorwater.jpg@0.45",
+    "Babbitt, Platt D. - Touristen an den Niagarafällen (Zeno Fotografie).jpg@0.45"
+   ],
+   [
+    "500px photo (48797088).jpeg"
+   ]
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-session",
+ "written": "2026-12-23T03:20Z",
+ "for_slot": "2026-12-27 slot 4"
+}

@@ -1,0 +1,87 @@
+{
+ "script": {
+  "title": "The Acrobat Who Cooked an Omelette on a Rope Over Niagara",
+  "hook_text": "He carried his manager across Niagara",
+  "kicker": "GOT AWAY WITH IT",
+  "sentences": [
+   "An acrobat carried his manager across the Niagara Gorge on a tightrope.",
+   "The rope was 1,100 feet long and about three inches thick, 160 feet above the water.",
+   "He first crossed on June 30, 1859, then kept coming back with new tricks.",
+   "He did it blindfolded.",
+   "He did it in a sack, on stilts, and pushing a wheelbarrow.",
+   "He stood on a chair with only one of its legs on the rope.",
+   "Once he sat down halfway, cooked an omelette, and ate it.",
+   "They called him the Great Blondin, and he lived to be 72."
+  ],
+  "cta": "Tell us below",
+  "description": "Charles Blondin walked a rope over the Niagara Gorge in 1859.\nThen he started bringing things with him.",
+  "hashtags": [
+   "Niagara",
+   "Tightrope",
+   "Daredevil",
+   "TrueStory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Charles Blondin tightrope",
+   "Niagara Suspension Bridge",
+   "Whirlpool Rapids Niagara",
+   "Charles Blondin portrait",
+   "Niagara Falls 1850s",
+   "Blondin caricature",
+   "tightrope walker engraving",
+   "omelette plate",
+   "Blondin poster"
+  ],
+  "claims_en": [
+   "Charles Blondin crossed the Niagara Gorge on a tightrope 1,100 ft long, 3.25 in in diameter and 160 ft above the water.",
+   "He first did this on 30 June 1859 and a number of times thereafter.",
+   "He crossed blindfolded, in a sack, trundling a wheelbarrow and on stilts.",
+   "He carried his manager, Harry Colcord, on his back.",
+   "He sat down midway while he cooked and ate an omelette.",
+   "He stood on a chair with only one of its legs balanced on the rope.",
+   "He was billed as The Great Blondin.",
+   "He was born on 28 February 1824 and died on 22 February 1897, aged 72."
+  ],
+  "scenes": [],
+  "photos": [
+   [
+    "Charles.Blondin.jpg",
+    "73 William England - Niagara Suspension Bridge and the falls.jpg@0.5"
+   ],
+   [
+    "Charles Blondin over Coney Island.jpg@0.42",
+    "FMIB 38013 Leaping Wave, Whirlpool Rapids, Niagara.jpeg"
+   ],
+   [
+    "Portrait de Charles Blondin (1824-1897), (équilibriste), PH47393.jpg",
+    "Babbitt, Platt D. - Touristen an den Niagarafällen (Zeno Fotografie).jpg@0.45"
+   ],
+   [
+    "Le Drolatique N14 Blondin.jpg"
+   ],
+   [
+    "1880-22 Blondin.JPG"
+   ],
+   [
+    "Blondin at Shoreditch by Dore.jpg"
+   ],
+   [
+    "2707796094 1b7a69b430.jpg@0.45"
+   ],
+   [
+    "CharlesBlondinWien1864-06-23 crop.jpg",
+    "Portrait de Charles Blondin (1824-1897), (équilibriste), PH47394.jpg"
+   ]
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-session",
+ "written": "2026-12-23T03:20Z",
+ "for_slot": "2026-12-26 slot 4"
+}

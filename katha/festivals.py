@@ -171,6 +171,9 @@ EVENTS = [
     ("Christmas (WTR)", D(2026, 12, 23), D(2026, 12, 26), {"en": [
         "gavle_goat", "norad_tracks_santa", "eggnog_riot", "jingle_bells_space", "rockefeller_tree", "trafalgar_tree"]}),
     ("New Year (WTR)", D(2027, 1, 1), D(2027, 1, 1), {"en": ["rose_parade", "mammoth_cheese_jefferson"]}),
+    # The four stories pictured on the channel banner that it had never told (2026-12-23), in both slots.
+    ("Banner stories (WTR)", D(2026, 12, 26), D(2026, 12, 31), {"en": [
+        "signalman_jack", "blondin_omelette", "barrel_niagara", "dazzle_ships"]}),
     # 2026-12-23 (bank.py "Wait, That's Real? top-up"): US days and anniversaries, each story on its own day.
     ("Blizzard anniversary (WTR)", D(2027, 1, 12), D(2027, 1, 12), {"en": ["schoolteacher_blizzard"]}),
     ("Hawaii alert anniversary (WTR)", D(2027, 1, 13), D(2027, 1, 13), {"en": ["hawaii_missile_alert"]}),
