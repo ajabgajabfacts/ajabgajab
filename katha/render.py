@@ -100,7 +100,7 @@ def text_rgba(words, f, maxw, color=(255, 255, 255), hi=None, hi_color=SAFFRON, 
         x = pad + ((iw - 2 * pad - widths[li]) / 2 if align == "center" else 0)
         y = pad + li * lh
         for w in ln:
-            c = hi_color if k == hi else (line_colors[li] if line_colors else color)
+            c = hi_color if k == hi else (line_colors[li % len(line_colors)] if line_colors else color)
             d.text((x, y), w, font=f, fill=c + (255,), stroke_width=stroke, stroke_fill=(0, 0, 0, 255))
             x += f.getlength(w) + sp; k += 1
     if glow:
@@ -571,6 +571,8 @@ def render(job, out_mp4, work):
     hs = 100
     while hs > 60 and len(wrap(hw, f_hook, HOOK_W)) > 2:     # the hook gets two lines, never three
         hs -= 8; f_hook = font(L, hs)
+    while hs > 44 and len(wrap(hw, f_hook, HOOK_W)) > 3:     # five long Tamil words made four lines and crashed (12-23)
+        hs -= 4; f_hook = font(L, hs)
     hook = text_rgba(hw, f_hook, HOOK_W, stroke=12, glow=(255, 120, 0),
                      line_colors=[(255, 255, 255), SAFFRON, (255, 255, 255)])
     # text_rgba pads stroke+30 px on every side; the visible top must clear the brand pill (~35 px below BRAND_Y)

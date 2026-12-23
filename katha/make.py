@@ -115,6 +115,14 @@ MIN_PHOTOS = 6          # a Tamil Short without artwork (ArtOut)
 PICS_AB_FROM = dt.date(2026, 12, 23)
 
 
+IDOL = re.compile(r"\b(idol|statue|bronze|sculpture|murti|gopuram|temple tower)\b", re.I)
+
+
+def idol_story(s):
+    """Opens on a temple object: real photos show it right, while our drawings give an idol odd paint and limbs (12-23)."""
+    return bool(IDOL.search(str(((s or {}).get("scenes") or [""])[0])))
+
+
 def pics_arm(key, lang, day=None):
     v = os.environ.get("PICS", "")
     if v in ("photo", "drawn"):
@@ -851,7 +859,7 @@ def produce(a, L, e, last=False):
         # audience. Ajab's te/ta AI Shorts held their photo-era range, so Indian languages keep the illustrations.
         use_ai = aiart.enabled() and a.lang != "en"
         shots = found = None
-        if a.lang == "ta" and pics_arm(e["key"], a.lang) == "photo":
+        if a.lang == "ta" and (idol_story(s) and not os.environ.get("PICS") or pics_arm(e["key"], a.lang) == "photo"):
             found = media.images(e, s.get("visuals"), story_en, need=13, lines=s["sentences"], archive="ta")
             if len(found) >= MIN_PHOTOS:
                 shots = found
@@ -978,7 +986,7 @@ def produce(a, L, e, last=False):
                                  "emoji_end" if _EMO.search(s["title"]) else "plain"),
                     festival=fest["event"] if fest else None, long=e["long"] or None,
                     show=(show or {}).get("name"), photos=None if drawn else len(shots),
-                    pics="drawn" if drawn else "photo", pics_arm=pics_arm(e["key"], a.lang) if a.lang == "ta" else None))
+                    pics="drawn" if drawn else "photo", pics_arm=("idol" if idol_story(s) else pics_arm(e["key"], a.lang)) if a.lang == "ta" else None))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

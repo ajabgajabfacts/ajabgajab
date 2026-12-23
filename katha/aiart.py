@@ -98,9 +98,10 @@ ICONS = [
                  "parrot perched on her raised left hand, silk sari and gold temple jewellery, gentle devoted face"),
     (("Ranganatha", "Ranganathar"), "Vishnu reclining on the coils of a giant many-hooded serpent, dark skin, tall golden "
                                     "crown, calm half-closed eyes, one hand resting near his head"),
-    # 2026-12-21 (Chidambaram film): from Wikipedia's Nataraja, Vyaghrapada, Patanjali and Manikkavacakar articles
+    # 2026-12-21 (Chidambaram film): from Wikipedia's Nataraja, Vyaghrapada, Patanjali and Manikkavacakar articles.
+    # 12-23: no dwarf under the foot any more; klein drew a small dark child being stepped on.
     (("Nataraja", "Natarajar"), "Shiva as the four-armed cosmic dancer inside a ring of flames, left leg raised and "
-                                "swung across, right foot pressing down a small dwarf, a small hourglass drum in the "
+                                "swung across, right foot on a round lotus pedestal, a small hourglass drum in the "
                                 "upper right hand and a flame in the upper left, matted hair flying out sideways with a "
                                 "crescent moon, a cobra on one forearm, dark bronze skin, gold ornaments"),
     (("Patanjali",), "a serene sage whose upper body is human and lower body a serpent's coils, a hood of five cobras "
