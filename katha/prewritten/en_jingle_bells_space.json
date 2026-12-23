@@ -1,0 +1,69 @@
+{
+ "script": {
+  "title": "How Two Astronauts Smuggled a Harmonica Into Space in 1965",
+  "hook_text": "Astronauts smuggled a harmonica into space",
+  "kicker": "GOT AWAY WITH IT",
+  "sentences": [
+   "Two astronauts radioed Mission Control about an unknown object in orbit.",
+   "It was December 16, 1965, aboard Gemini 6, just before Christmas.",
+   "They said it was heading north to south and might reenter soon.",
+   "\"You might just let me try to pick up that thing,\" one said.",
+   "Then music came from the capsule.",
+   "They had smuggled a harmonica and small bells on board.",
+   "The harmonica was about one inch long, a Hohner Little Lady.",
+   "The song was Jingle Bells, played live, not on tape.",
+   "The Smithsonian calls them the first instruments played in space and keeps them on display."
+  ],
+  "cta": "Comment below",
+  "description": "December 1965: Gemini 6 reported a strange object in orbit.\nThen Mission Control heard Jingle Bells.",
+  "hashtags": [
+   "Gemini6",
+   "JingleBells",
+   "Christmas",
+   "SpaceHistory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Gemini 6 astronauts",
+   "Mission Control 1965",
+   "Gemini 6 launch",
+   "Gemini 7 from Gemini 6",
+   "Gemini 6A Stafford Schirra",
+   "Hohner harmonica",
+   "Sleigh bells",
+   "Gemini 6 harmonica",
+   "Smithsonian National Air and Space Museum"
+  ],
+  "claims_en": [
+   "The Gemini 6 astronauts reported to Mission Control an object that looked like a satellite.",
+   "This happened in space on December 16, 1965, as a Christmas-themed prank.",
+   "They said it was traveling from north to south in a very low trajectory and might reenter soon.",
+   "One said: 'You might just let me try to pick up that thing.'",
+   "Then the sound of Jingle Bells came from the spacecraft.",
+   "The astronauts had smuggled a harmonica and a handful of small bells.",
+   "The harmonica was a Hohner 'Little Lady', approximately one inch long.",
+   "The song was Jingle Bells, and the crew said it was live, not tape.",
+   "The Smithsonian claims these were the first musical instruments played in space and keeps them on display."
+  ],
+  "scenes": [
+   "Extreme close-up of a 1960s astronaut's face inside a helmet, suppressing a grin while speaking into the radio, capsule panel lights reflecting.",
+   "A Gemini capsule orbiting above Earth's curve in December 1965, sunlight on the hull.",
+   "Two astronauts in a cramped capsule pointing out the window, serious mock expressions, instrument panel glow.",
+   "1965 Mission Control room, controllers in white shirts leaning toward consoles, puzzled faces.",
+   "Inside the capsule an astronaut lifting a tiny harmonica to his lips, eyes twinkling.",
+   "Close-up of a tiny harmonica and a few small bells floating in zero gravity inside the capsule.",
+   "Macro shot of a one-inch Hohner harmonica in a gloved hand.",
+   "One astronaut playing the harmonica and the other shaking bells, both laughing, cramped capsule.",
+   "A small harmonica and bells displayed in a museum glass case, soft gallery light."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-23T19:53+00:00",
+ "for_slot": "2026-12-24 slot 5"
+}

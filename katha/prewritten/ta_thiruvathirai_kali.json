@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "திருவாதிரைக்கு நடராஜருக்கு ஏன் களி படைக்கிறாங்க தெரியுமா 🙏",
+  "hook_text": "நடராஜருக்கு ஒரு கிண்ணம் களி",
+  "kicker": "பாரம்பரியம்",
+  "sentences": [
+   "நடராஜர் ஆடுற ராத்திரிக்கு, தமிழ் வீடுகள்ல களி கிண்டுவாங்க.",
+   "மார்கழி பௌர்ணமி, திருவாதிரை நாள், வருஷத்துலயே நீளமான ராத்திரி அது.",
+   "அன்னிக்குதான் சிவன் நடராஜரா ஆனந்த தாண்டவம் ஆடுறார்னு நம்பிக்கை.",
+   "அந்த ஆட்டம் தங்கச் சிவப்பு நெருப்பா வெளிப்படும்னு சொல்றாங்க, அதான் ஆருத்ரா.",
+   "கொங்குப் பகுதியில சுமங்கலிகள் பத்து நாள் விரதம் இருந்து, நிலா பார்த்த பிறகுதான் சாப்பிடுவாங்க.",
+   "இந்த விழா 1,500 வருஷத்துக்கு மேலா நடக்குதுன்னு கல்வெட்டுகள் சொல்லுது.",
+   "அந்த நாள்ல நடராஜருக்கு நைவேத்தியமா படைக்கிறது, அரிசி, வெல்லம், பாசிப்பருப்பு, தேங்காய், ஏலக்காய், நெய் சேர்த்த திருவாதிரைக் களி.",
+   "கூடவே ஏழு காய் போட்ட கூட்டு இல்லாம, உங்க வீட்டுக் களி இறங்குமா?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "திருவாதிரை அன்று நடராஜருக்கு களி படைக்கும் பாரம்பரியம்.\nமார்கழியின் நீண்ட இரவும் ஆருத்ரா தரிசனமும்.",
+  "hashtags": [
+   "திருவாதிரை",
+   "நடராஜர்",
+   "ThiruvathiraiKali",
+   "ArudraDarshan",
+   "TamilShorts"
+  ],
+  "visuals": [
+   "Thiruvathirai kali",
+   "Arudra Darshan Chidambaram",
+   "Nataraja bronze"
+  ],
+  "claims_en": [
+   "Thiruvathirai Kali is prepared in Tamil homes for the Thiruvathirai festival that celebrates Nataraja's cosmic dance.",
+   "Thiruvathirai is observed on the full moon night of Margazhi, under the Thiruvathirai asterism, which coincides with the longest night of the year.",
+   "On this day Shiva is believed to incarnate as Nataraja and the festival celebrates his Ananda Tandava.",
+   "The dance is believed to manifest as a golden-red flame (Arudhra).",
+   "In the Kongunadu region married women observe a ten-day fast and break it only after sighting the moon.",
+   "Stone inscriptions indicate the festival has been celebrated for over 1,500 years.",
+   "Thiruvathirai Kali, made with rice, jaggery, moong dal, coconut, cardamom and ghee, is offered as neivedhyam to Nataraja.",
+   "The Thiruvathirai feast also features Ezhu Curry Koottu, a stew of seven vegetables."
+  ],
+  "scenes": [
+   "Extreme close-up of Lord Nataraja's serene bronze face lit by golden-red lamp flame, eyes half closed in bliss, temple darkness behind, cinematic warm light.",
+   "Wide shot of a Tamil village street under a full moon on a long winter night, kolam patterns at doorways, oil lamps glowing.",
+   "Lord Shiva as Nataraja in traditional iconography mid Ananda Tandava, ring of fire around him, dignified and fully clothed, divine glow.",
+   "The cosmic dance seen as a towering golden-red flame rising in the night sky above a temple tower, devotees looking up in awe.",
+   "Married Tamil women in silk saris on a terrace at dusk, folded hands, looking up at the rising moon with calm devotion.",
+   "Close-up of an ancient stone inscription in Tamil script on a temple wall lit by morning sun, carved letters weathered, no readable text.",
+   "A brass plate of golden-brown Thiruvathirai kali with ghee and cardamom placed before a Nataraja idol, priest's hands offering it, lamp light.",
+   "A banana leaf with kali and a seven-vegetable koottu in a Tamil home kitchen, family smiling, warm evening light."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-23T19:53+00:00",
+ "for_slot": "2026-12-24 slot 0"
+}
