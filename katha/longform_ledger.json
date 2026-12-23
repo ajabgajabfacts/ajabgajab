@@ -171,5 +171,25 @@
   "minutes": 9.0,
   "by": "claude",
   "claude_chapters": 8
+ },
+ {
+  "date": "2026-12-23",
+  "lang": "ta",
+  "collection": "nataraja",
+  "keys": [
+   "thillai_vyaghrapada",
+   "chidambara_rahasyam",
+   "chidambaram_dance_contest",
+   "nataraja_apasmara",
+   "nataraja_symbols",
+   "manikkavacakar_horses",
+   "uthirakosamangai_emerald",
+   "arudra_darshan"
+  ],
+  "video_id": "35woUZojvvg",
+  "title": "சிதம்பர ரகசியம் என்ன? 🙏 நடராஜர் முழு கதை | Arudra Darshan | Chidambaram Story in Tamil",
+  "minutes": 9.1,
+  "by": "claude",
+  "claude_chapters": 8
  }
 ]
