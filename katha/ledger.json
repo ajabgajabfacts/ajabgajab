@@ -3930,5 +3930,34 @@
   "photos": null,
   "pics": "drawn",
   "pics_arm": "drawn"
+ },
+ {
+  "key": "arudra_darshan",
+  "lang": "ta",
+  "date": "2026-12-24",
+  "status": "failed_check",
+  "why": "festival story with only 4 usable images (need 6)"
+ },
+ {
+  "key": "pancha_sabhai",
+  "lang": "ta",
+  "date": "2026-12-24",
+  "utc": "13:43",
+  "status": "posted",
+  "video_id": "IThm-8NxOFQ",
+  "title": "🔱 ஆருத்ரா தரிசனம் | நடராஜர் ஆடிய 5 சபைகளும் தமிழ்நாட்டில், எங்கெங்கே தெரியுமா 🙏",
+  "seconds": 31.3,
+  "slot": 2,
+  "edit": "v1",
+  "depth": true,
+  "captions": false,
+  "cover": true,
+  "title_style": "fest_lead",
+  "festival": "Arudra Darshan",
+  "long": null,
+  "show": null,
+  "photos": null,
+  "pics": "drawn",
+  "pics_arm": "drawn"
  }
 ]
