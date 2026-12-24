@@ -78,5 +78,15 @@
   "space": "victor/ace-step-jam",
   "made": "2026-12-23",
   "approved": false
+ },
+ "andal_longing_bhairavi": {
+  "mood": "devotional",
+  "prompt": "Instrumental tender Carnatic devotional piece, violin and veena duet in raga Bhairavi, soft tanpura, longing and devotion, slow, 66 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -12.9,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-24",
+  "approved": false
  }
 }
