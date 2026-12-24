@@ -3886,5 +3886,27 @@
   "photos": 6,
   "pics": "photo",
   "pics_arm": "photo"
+ },
+ {
+  "key": "thiruvathirai_kali",
+  "lang": "ta",
+  "date": "2026-12-24",
+  "utc": "09:17",
+  "status": "posted",
+  "video_id": "L-VmgdE5H-s",
+  "title": "🔱 ஆருத்ரா தரிசனம் | திருவாதிரைக்கு நடராஜருக்கு ஏன் களி படைக்கிறாங்க தெரியுமா 🙏",
+  "seconds": 38.0,
+  "slot": 0,
+  "edit": "v3",
+  "depth": true,
+  "captions": true,
+  "cover": true,
+  "title_style": "fest_lead",
+  "festival": "Arudra Darshan",
+  "long": null,
+  "show": null,
+  "photos": 12,
+  "pics": "photo",
+  "pics_arm": "idol"
  }
 ]
