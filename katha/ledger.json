@@ -3908,5 +3908,27 @@
   "photos": 12,
   "pics": "photo",
   "pics_arm": "idol"
+ },
+ {
+  "key": "chidambaram_dance_contest",
+  "lang": "ta",
+  "date": "2026-12-24",
+  "utc": "12:40",
+  "status": "posted",
+  "video_id": "7wW-WDjIBh4",
+  "title": "🔱 ஆருத்ரா தரிசனம் | நடனப் போட்டியில் பார்வதியை சிவன் வென்றது எப்படி தெரியுமா 🔥",
+  "seconds": 35.8,
+  "slot": 1,
+  "edit": "v1",
+  "depth": false,
+  "captions": true,
+  "cover": true,
+  "title_style": "fest_lead",
+  "festival": "Arudra Darshan",
+  "long": null,
+  "show": null,
+  "photos": null,
+  "pics": "drawn",
+  "pics_arm": "drawn"
  }
 ]
