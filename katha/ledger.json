@@ -3988,5 +3988,27 @@
   "photos": null,
   "pics": "drawn",
   "pics_arm": "drawn"
+ },
+ {
+  "key": "eggnog_riot",
+  "lang": "en",
+  "date": "2026-12-24",
+  "utc": "15:45",
+  "status": "posted",
+  "video_id": "YkFxFu1rPI4",
+  "title": "How Christmas Eggnog Started a Riot at West Point in 1826",
+  "seconds": 32.7,
+  "slot": 5,
+  "edit": "v3",
+  "depth": true,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "BIG MISTAKE",
+  "photos": 13,
+  "pics": "photo",
+  "pics_arm": null
  }
 ]
