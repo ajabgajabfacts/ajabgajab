@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "கர்ணன் முத்தைச் சிதறடித்தும் துரியோதனன் கோபப்படல, ஏன் 🤯",
+  "hook_text": "கர்ணன் இழுத்தார், முத்துக்கள் சிதறின",
+  "kicker": "நாட்டுப்புறக் கதை",
+  "sentences": [
+   "ஒரு தமிழ் நாட்டுப்புறக் கதையில், கர்ணன் இழுத்ததில் பானுமதியின் முத்துக்கள் தரையெங்கும் சிதறின.",
+   "வேலையாக இருந்த துரியோதனன், மனைவி பானுமதிக்குத் துணையாக இருக்கக் கர்ணனிடம் சொல்லியிருந்தார்.",
+   "இருவரும் பகடை ஆடினார்கள், கர்ணன் ஜெயித்துக்கொண்டே இருந்தார்.",
+   "திடீரென்று துரியோதனன் சீக்கிரமே திரும்பி வர, பானுமதி மரியாதையாக எழுந்தார்.",
+   "அவர் வந்ததைக் கவனிக்காத கர்ணன், பானுமதி கோபித்துக்கொண்டு போகிறார் என்று நினைத்து மேலாடையைப் பிடித்து இழுத்தார்.",
+   "துரியோதனனைப் பார்த்ததும் கர்ணன் உறைந்து நின்றார்.",
+   "துரியோதனன் அமைதியாகக் கேட்டார், \"முத்துக்களைப் பொறுக்கித் தரட்டுமா, இல்லை கோர்த்தும் தரட்டுமா?\"",
+   "அவர் இருவரையும் நம்பினார், தப்பாக நினைத்தது அவர்கள்தான்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "பகடை ஆட்டத்தில் சிதறிய பானுமதியின் முத்துக்கள்.\nகர்ணன் மேல் துரியோதனன் வைத்த நம்பிக்கை பற்றிய தமிழ் நாட்டுப்புறக் கதை.",
+  "hashtags": [
+   "கர்ணன்",
+   "துரியோதனன்",
+   "mahabharata",
+   "karna",
+   "tamilshorts"
+  ],
+  "visuals": [
+   "Karna Mahabharata painting",
+   "Duryodhana painting",
+   "Indian dice game painting"
+  ],
+  "claims_en": [
+   "In a Tamil folktale, Karna pulled at Bhanumati's shawl and her pearl ornaments scattered.",
+   "Duryodhana, occupied with duties, asked Karna to keep his wife Bhanumati entertained.",
+   "They played a game of dice and Karna started winning.",
+   "Duryodhana returned early and Bhanumati rose respectfully.",
+   "Karna, unaware of Duryodhana's arrival, thought she was leaving out of frustration and pulled her shawl to stop her.",
+   "Realizing Duryodhana was watching, Karna stood in shame and dread.",
+   "Duryodhana calmly asked: 'Should I collect the pearls, or would you like me to string them as well?'",
+   "The folktale highlights trust; Karna and Bhanumati were ashamed of how they had misjudged him."
+  ],
+  "scenes": [
+   "Extreme close-up of Karna's face, a noble warrior with golden earrings and crown, eyes wide in sudden dread, pearls flying through the air in the foreground, warm palace lamplight, Mahabharata painting style",
+   "Duryodhana, a regal Kuru prince in royal robes, speaking to Karna in a palace corridor, gesturing toward the queen's chamber, friendly expression, evening light",
+   "Karna and queen Bhanumati, fully and modestly dressed in royal silks, seated across a dice board on a carpet, Karna smiling as he wins, oil lamps glowing",
+   "Duryodhana stepping into the doorway unexpectedly while Bhanumati rises respectfully from the dice board, soft lamplight, medium shot",
+   "Karna, back to the door, reaching out and catching the edge of the queen's shawl, a string of pearls snapping and scattering across the marble floor, motion and surprise",
+   "Karna frozen standing, face full of shame and fear, looking toward Duryodhana in the doorway, scattered pearls at their feet",
+   "Duryodhana kneeling calmly and gathering pearls from the floor with a gentle smile, Karna and Bhanumati watching in shock, warm golden light",
+   "Wide shot of the three in the lamp-lit palace chamber, Duryodhana holding out a handful of pearls, Karna lowering his head in humility"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-24T19:41Z",
+ "for_slot": "2026-12-25 slot 3"
+}

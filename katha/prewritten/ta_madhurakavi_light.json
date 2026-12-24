@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "16 வயசு வரை பேசாத நம்மாழ்வாரை பேச வச்சது யார் தெரியுமா 🙏",
+  "hook_text": "ஒளியைத் தொடர்ந்து நடந்த மதுரகவி",
+  "kicker": "மரபுக் கதை",
+  "sentences": [
+   "மரபுப்படி, அயோத்தி யாத்திரையில் இருந்த மதுரகவி ஆழ்வார் தெற்கு வானத்தில் ஒரு ஒளியைக் கண்டார்.",
+   "அந்த ஒளி தெற்கே நகர, அவரும் பின்னாலேயே போனார்.",
+   "ஆழ்வார்திருநகரி வந்ததும் ஒளி மறைந்துவிட்டது.",
+   "அங்கே ஒரு புளியமரத்தடியில், பிறந்ததிலிருந்து அசையாமல் பேசாமல் பதினாறு வயது நம்மாழ்வார் அமர்ந்திருந்தார்.",
+   "மதுரகவி ஒரு கல்லைப் போட்டுப் பார்த்தார், எந்த அசைவும் இல்லை.",
+   "அப்போது ஒரு புதிர் கேட்டார், \"செத்ததன் வயிற்றில் சிறியது பிறந்தால் எத்தைத் தின்று எங்கே கிடக்கும்?\"",
+   "பதினாறு வருட மௌனத்தை உடைத்து நம்மாழ்வார் சொன்னார், \"அத்தைத் தின்று அங்கே கிடக்கும்.\"",
+   "ஒரு கல் எழுப்பாததை ஒரு கேள்வி எழுப்பிவிட்டது."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "அயோத்தியிலிருந்து ஒரு ஒளியைத் தொடர்ந்து வந்த மதுரகவி ஆழ்வார்.\nபுளியமரத்தடியில் மௌனமாக இருந்த நம்மாழ்வார் பேசிய முதல் வார்த்தைகள்.",
+  "hashtags": [
+   "நம்மாழ்வார்",
+   "மதுரகவிஆழ்வார்",
+   "alwarthirunagari",
+   "tamilshorts",
+   "vaishnavism"
+  ],
+  "visuals": [
+   "Nammalvar",
+   "Madhurakavi Alvar",
+   "Alwarthirunagari temple"
+  ],
+  "claims_en": [
+   "According to tradition, Madhurakavi Alvar was in Ayodhya on a pilgrimage when he saw a glowing light in the southern sky.",
+   "The light moved southward and he followed it.",
+   "The light guided him to Alwarthirunagari, where it vanished.",
+   "Nammalvar, a sixteen-year-old youth, had remained motionless and silent beneath a tamarind tree since birth.",
+   "Madhurakavi dropped a stone to test his awareness and got no reaction.",
+   "He then posed the riddle: 'செத்ததன் வயிற்றில் சிறியது பிறந்தால் எத்தைத்தின்று எங்கே கிடக்கும்?'",
+   "Nammalvar broke his lifelong silence and replied 'அத்தைத் தின்று அங்கே கிடக்கும்'."
+  ],
+  "scenes": [
+   "Extreme close-up of Madhurakavi Alvar, a middle-aged Tamil Vaishnava sage with Sri Vaishnava namam on his forehead, eyes wide in awe, a soft golden light reflected in his eyes, night sky behind, ancient India",
+   "Madhurakavi Alvar walking alone on a dusty road at dusk, a glowing light floating low in the southern sky ahead, wide shot, ancient Indian countryside",
+   "The glowing light fading above a quiet ancient Tamil village with a temple tower, Madhurakavi standing still looking up, puzzled, blue twilight",
+   "A serene sixteen-year-old youth Nammalvar seated in meditation in the hollow beneath a huge old tamarind tree, eyes closed, calm glowing face, dappled morning light, medium shot",
+   "Madhurakavi Alvar dropping a small stone near the meditating youth, watching intently, the youth unmoving, close two-shot under the tamarind tree",
+   "Madhurakavi Alvar leaning forward and speaking a riddle with a raised hand, earnest searching expression, the silent youth before him, warm afternoon light",
+   "Nammalvar opening his eyes and speaking for the first time, gentle radiant expression, Madhurakavi stunned with folded hands, close-up, golden light",
+   "Madhurakavi Alvar bowing at the feet of young Nammalvar under the tamarind tree, peaceful wide shot, soft evening light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-24T19:41Z",
+ "for_slot": "2026-12-25 slot 0"
+}

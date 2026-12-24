@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "கைலாய மலைக்கடியில் ராவணன் ஆயிரம் வருஷம் பாடியது ஏன் 🙏",
+  "hook_text": "மலைக்கடியில் சிக்கிப் பாடிய ராவணன்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "புராணங்களின்படி, கைலாய மலைக்கடியில் சிக்கிய ராவணன் ஆயிரம் வருஷம் பாடிக்கொண்டிருந்தார்.",
+   "இலங்கை அரசன் ராவணன் ஒருமுறை கைலாய மலையையே தூக்கப் பார்த்தார்.",
+   "சிவன் அந்த மலையைத் திரும்ப அதன் இடத்தில் அழுத்தினார், ராவணன் அடியில் மாட்டிக்கொண்டார்.",
+   "அங்கிருந்தபடியே சிவனைப் புகழ்ந்து சிவ தாண்டவ ஸ்தோத்திரம் பாடத் தொடங்கினார்.",
+   "குப்தர் காலத்தில் பிரபலமான ராவணானுக்கிரகம் சிற்பங்களில், அவர் வாசிக்கும் வீணை அவருடைய தலையும் கைகளுமே.",
+   "அதன் தந்திகள் அவருடைய நரம்புகள்.",
+   "ஆயிரம் வருஷம் கழித்து சிவன் அவரை ஆசீர்வதித்து, வெல்ல முடியாத வாளும் ஆத்மலிங்கமும் கொடுத்தார்.",
+   "மலையைத் தூக்க வந்தவர், கடைசியில் பாட்டால்தான் சிவனை அசைத்தார்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "கைலாய மலையைத் தூக்க முயன்ற ராவணன் மலைக்கடியில் சிக்கிய புராணக் கதை.\nஆயிரம் வருஷம் சிவ தாண்டவ ஸ்தோத்திரம் பாடியவருக்கு சிவன் தந்த வரம்.",
+  "hashtags": [
+   "ராவணன்",
+   "சிவன்",
+   "kailash",
+   "shivatandavastotram",
+   "tamilshorts"
+  ],
+  "visuals": [
+   "Ravananugraha",
+   "Ravana lifting Kailash",
+   "Ravana veena Shiva sculpture"
+  ],
+  "claims_en": [
+   "According to scriptures, Ravana trapped beneath Mount Kailash sang for a thousand years.",
+   "Ravana, king of Lanka, once tried to lift Mount Kailash.",
+   "Shiva pushed the mountain into place and trapped Ravana beneath it.",
+   "The imprisoned Ravana sang the Shiva Tandava Stotra, a hymn in praise of Shiva.",
+   "The Ravananugraha image, popular in the Gupta era, shows Ravana playing a veena made of his head and hands.",
+   "The veena's strings are made of his tendons.",
+   "Shiva finally blessed him and granted him an invincible sword and the Atmalinga."
+  ],
+  "scenes": [
+   "Extreme close-up of the ten-headed demon king Ravana's central face, straining and singing with eyes shut in fervent devotion, crowned, dim rocky light from above, mythic Indian painting style",
+   "Ravana, the mighty crowned king of Lanka with ten heads and many arms, gripping the base of snowy Mount Kailash and heaving it upward, determined fierce face, dramatic wide shot",
+   "Lord Shiva seated calmly atop Mount Kailash with Parvati, pressing down gently with one toe, serene face, while the mountain settles on Ravana below, majestic Himalayan light",
+   "Ravana pinned beneath the rocky mass of Kailash, ten heads lifted, singing a hymn with longing, shafts of light through the rocks, medium shot",
+   "A Gupta-era style stone sculpture panel of Ravana under Mount Kailash playing a veena, Shiva and Parvati seated above, warm museum light, close framing",
+   "Close detail of Ravana's hands drawing music from a veena, the strings glowing faintly, devotional mood, no blood, stylised mythic art",
+   "Lord Shiva in traditional iconography raising his hand in blessing as Ravana kneels with folded hands receiving a shining sword and a glowing linga, golden divine light",
+   "Ravana standing free at the foot of Mount Kailash at dawn, head bowed, holding the veena, humbled peaceful expression, wide shot"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-24T19:41Z",
+ "for_slot": "2026-12-25 slot 1"
+}
