@@ -3959,5 +3959,34 @@
   "photos": null,
   "pics": "drawn",
   "pics_arm": "drawn"
+ },
+ {
+  "key": "nataraja_symbols",
+  "lang": "ta",
+  "date": "2026-12-24",
+  "status": "failed_check",
+  "why": "festival story with only 5 usable images (need 6)"
+ },
+ {
+  "key": "thillai_vyaghrapada",
+  "lang": "ta",
+  "date": "2026-12-24",
+  "utc": "15:15",
+  "status": "posted",
+  "video_id": "ng_jwsrgRlw",
+  "title": "🔱 ஆருத்ரா தரிசனம் | சிதம்பரத்துல புலிக்கால் முனிவர் மரமேறிப் பூ பறிச்சது ஏன் 🙏",
+  "seconds": 30.9,
+  "slot": 3,
+  "edit": "v1",
+  "depth": true,
+  "captions": false,
+  "cover": true,
+  "title_style": "fest_lead",
+  "festival": "Arudra Darshan",
+  "long": null,
+  "show": null,
+  "photos": null,
+  "pics": "drawn",
+  "pics_arm": "drawn"
  }
 ]
