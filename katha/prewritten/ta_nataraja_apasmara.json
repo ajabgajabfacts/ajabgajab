@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "நடராஜர் கால் அடியில் இருக்கும் முயலகனை சிவன் கொல்லாதது ஏன் 🙏",
+  "hook_text": "முயலகனை நடராஜர் எப்பவுமே கொல்ல மாட்டார்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "நடராஜர் வலது காலால் மிதிக்கும் முயலகனை எப்பவுமே கொல்ல மாட்டார்.",
+   "சைவ மரபின்படி, பாம்பைப் பிடித்திருக்கும் இந்த அசுரன் அறியாமையும் அகங்காரமும் கொண்டவன்.",
+   "சிவன் நினைத்திருந்தால் இவனை நொடியில் அழித்திருக்கலாம்.",
+   "ஆனால் அப்படிச் செய்யல.",
+   "அபஸ்மாரன் என்ற இவன் தான் நினைவை மறக்க வைக்கிறவன்.",
+   "நடராஜர் கையும் மிதிக்கும் காலைக் காட்டல, தூக்கிய இடது காலைத் தான் காட்டுது.",
+   "உயிர்கள் பழைய பிறவியை மறந்து புது உடலில் வாழ இந்த மறதி தேவை என்பதால், சிவன் அவனைக் கொல்லாமல் அடக்குறார்.",
+   "தூக்கிய கால் மோட்சத்தைக் காட்டினாலும், நடராஜர் ஆடும் வரை முயலகன் காலடியில் கிடந்துட்டே இருப்பான்."
+  ],
+  "cta": "கமெண்டில் சொல்லுங்க",
+  "description": "நடராஜர் வலது காலால் மிதிக்கும் முயலகன் அறியாமையின் அடையாளம், ஆனாலும் சிவன் அவனைக் கொல்லாமல் ஆட்டத்தால் அடக்கி வைக்கிறார்.\nதூக்கிய இடது கால் காட்டும் மோட்சத்தின் பின்னால் இருக்கும் இந்த ஆழமான தத்துவத்தைத் தெரிந்துகொள்ளுங்கள்.",
+  "hashtags": [
+   "நடராஜர்",
+   "முயலகன்",
+   "Nataraja",
+   "Shiva",
+   "TamilShorts"
+  ],
+  "visuals": [
+   "Chola bronze Nataraja sculpture Chidambaram",
+   "Apasmara Muyalaka dwarf under Nataraja foot",
+   "Nataraja cosmic dance Shiva bronze statue South India",
+   "Nataraja raised left foot gajahasta mudra bronze"
+  ],
+  "claims_en": [
+   "Nataraja tramples Apasmara (Muyalaka) under his right foot without ever killing him.",
+   "In Shaivite tradition, the dwarf demon Muyalaka clutching a cobra symbolizes spiritual ignorance and ego (ahamkara).",
+   "Apasmara means loss of memory, representing the forgetting of past lives.",
+   "Nataraja's hand points toward his raised left foot rather than the right foot trampling Muyalaka.",
+   "Souls need this forgetting to live each new life in a new body, so Shiva subdues Apasmara through his dance rather than destroying him.",
+   "Nataraja's raised left foot symbolizes moksha (release), while Apasmara remains subdued beneath his foot as long as the cosmic dance continues."
+  ],
+  "scenes": [
+   "Extreme close-up of Shiva's serene, slightly smiling face as Nataraja at the peak of his cosmic dance, third eye slightly open on his forehead, crescent moon and personified Ganga in swirling matted locks, warm temple oil-lamp glow against a dark backdrop of cosmic flames, dramatic chiaroscuro lighting.",
+   "Low-angle medium shot of the diminutive dwarf demon Apasmara lying beneath Nataraja's right foot on a lotus pedestal, clutching a coiled cobra, wide-eyed expression of stubborn pride and ignorance, dressed in traditional ancient South Indian attire and ornaments, illuminated by warm flickering torchlight.",
+   "Wide dramatic shot of four-armed Nataraja dignified and fully clothed in traditional flowing silk dhoti and sacred adornments inside a circular arch of cosmic flames, upper right hand holding an hourglass drum and upper left hand holding fire, poised powerfully over Muyalaka.",
+   "Close-up of Nataraja's right foot adorned with traditional ankle bells resting firmly and steadily on Muyalaka's back without striking him down, Muyalaka alive and blinking on the lotus pedestal, rich golden temple lighting.",
+   "Atmospheric symbolic illustration of Muyalaka clutching his cobra as faint, misty silhouettes of past earthly scenes dissolve into shadowy smoke behind him, representing memory fading, soft moonlight and deep indigo shadows.",
+   "Medium shot of Nataraja's front left arm crossing his chest in traditional dance posture, pointing gracefully toward his raised left foot hovering off the lotus pedestal, swirling hair fanning out behind him, tranquil expression under warm golden firelight.",
+   "Ethereal wide scene showing gentle glowing soul-sparks entering new mortal lives in a quiet cycle of rebirth below, while above in cosmic space Nataraja rhythmically dances to hold Muyalaka subdued in balance, warm amber and indigo lighting.",
+   "Majestic full-body hero shot of Nataraja fully clothed in traditional South Indian temple attire dancing eternally inside the ring of fire, left foot gracefully raised toward the viewer symbolizing release, Muyalaka permanently subdued beneath his right foot, serene cosmic glow."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-24T10:26+00:00",
+ "for_slot": "2026-12-24 slot 3"
+}
