@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "சபரிமலைக்கு இருமுடியில நெய் கொண்டு போறது ஏன் தெரியுமா 🙏",
+  "hook_text": "பக்தர் சுமந்த நெய் ஐயப்பன் மேல",
+  "kicker": "நம்பிக்கை",
+  "sentences": [
+   "ஐயப்ப பக்தர் தலையில சுமந்து வந்த நெய், ஐயப்பன் மேலேயே ஊத்தப்படுது.",
+   "அந்த நெய் இருக்கிறது இருமுடியில, கையால நெய்த பருத்தித் துணியில ரெண்டு அறை கொண்ட பை.",
+   "வழக்கப்படி, இந்தப் பை இல்லாம 18 படி ஏறவே முடியாது.",
+   "மேலே போனதும், உடைச்ச தேங்காயில ஒரு பங்கு ஆழி-ங்கிற நெருப்புக் குண்டத்துக்குப் போகுது.",
+   "நெய் மட்டும் நேரா ஐயப்பன் விக்கிரகத்து மேல, இதுதான் நெய்யபிஷேகம்.",
+   "இந்த அபிஷேகத்துக்கு என்ன அர்த்தம்?",
+   "ஜீவாத்மா பரமாத்மாவோட கலக்கறதுதான் இதன் அடையாளம்னு நம்பிக்கை.",
+   "நீங்க சுமந்த இருமுடி நெய், இதுவரைக்கும் எத்தனை முறை ஐயப்பனைத் தொட்டிருக்கு?"
+  ],
+  "cta": "கீழே சொல்லுங்க",
+  "description": "இருமுடியில கொண்டு போற நெய்க்கு என்ன ஆகுது?\nநெய்யபிஷேகத்தோட அர்த்தம் இதுதான்.",
+  "hashtags": [
+   "சபரிமலை",
+   "நெய்யபிஷேகம்",
+   "Sabarimala",
+   "Irumudi",
+   "Ayyappa"
+  ],
+  "visuals": [
+   "Sabarimala pilgrims irumudi",
+   "Sabarimala temple",
+   "Sabarimala pilgrims"
+  ],
+  "claims_en": [
+   "At Sabarimala, ghee brought by pilgrims is poured on the idol of Ayyappan.",
+   "The ghee is carried in the Pallikettu or Irumudi, a two-compartment bag of handwoven cotton carried on the head.",
+   "As per custom, no pilgrim without Irumudikkettu can ascend the 18 sacred steps.",
+   "Devotees offer part of the broken coconut to the fireplace called Azhi.",
+   "Pouring the ghee on Ayyappan's idol is the Neyyabhishekam ritual.",
+   "It symbolically means the merging of Jeevatma with the Paramatma."
+  ],
+  "scenes": [
+   "Extreme close-up of a Tamil Ayyappa devotee in black, eyes closed in deep devotion, a cloth irumudi bundle balanced on his head, lamp glow on his face",
+   "Close-up of hands tying a two-compartment handwoven cotton bag with a ghee-filled coconut inside, warm home lamplight",
+   "A pilgrim with the irumudi on his head stepping onto 18 golden temple steps, crowd behind, low angle, oil lamps",
+   "A pilgrim throwing half a coconut into a large blazing temple fire pit at night, sparks rising, other pilgrims around",
+   "Golden ghee being poured over the dignified seated idol of Lord Ayyappa in yogic posture, priest's hands, sanctum lamps glowing",
+   "Close-up of a pilgrim's thoughtful face looking toward the sanctum, soft golden light",
+   "Symbolic image of a small flame merging into a vast radiant light above a hill temple, serene night sky",
+   "A pilgrim smiling softly with folded hands before the sanctum, ghee shine on the brass floor, warm light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-25T19:50Z",
+ "for_slot": "2026-12-26 slot 1"
+}

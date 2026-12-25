@@ -1,0 +1,66 @@
+{
+ "script": {
+  "title": "Why Britain Painted 4,000 Ships in Crazy Stripes in WWI",
+  "hook_text": "Ships painted loud to fool U-boats",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Britain painted over 4,000 ships in loud, clashing stripes, on purpose.",
+   "In 1917, German submarines were sinking merchant ships in huge numbers.",
+   "A marine painter named Norman Wilkinson knew paint could never make a ship invisible.",
+   "So he went the other way.",
+   "Art students tested patterns on small wooden models through a periscope.",
+   "Every British ship got its own pattern, so no two looked alike.",
+   "The point was to fool a submarine commander about the ship's heading and speed.",
+   "A U-boat captain said the stripes made a stern look like a bow, the best camouflage he'd ever seen."
+  ],
+  "cta": "Tell us below",
+  "description": "In World War I, Britain painted over 4,000 merchant ships in dazzle camouflage.\nIt was never meant to hide them.",
+  "hashtags": [
+   "DazzleCamouflage",
+   "WW1",
+   "NavalHistory",
+   "TrueStory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "dazzle camouflage ship",
+   "U-boat World War I",
+   "merchant ship 1917",
+   "Norman Wilkinson",
+   "dazzle ship 1918",
+   "dazzle camouflage model",
+   "periscope",
+   "Edward Wadsworth dazzle",
+   "dazzle painted ship",
+   "HMS Argus dazzle"
+  ],
+  "claims_en": [
+   "Over 4,000 British merchant ships were painted in dazzle camouflage of contrasting colours.",
+   "In 1917 heavy losses of merchant ships to Germany's unrestricted submarine warfare led to a new desire for camouflage.",
+   "Marine artist Norman Wilkinson knew it was impossible to make a ship invisible with paint, so he used the extreme opposite.",
+   "Wilkinson's team of art students and artists tested designs on models observed through a periscope; British patterns were tested on small wooden models viewed through a periscope.",
+   "All British patterns were different; each ship's dazzle pattern was unique.",
+   "The intention was to make it difficult to estimate a ship's speed and heading, confusing enemy submarine commanders.",
+   "A U-boat captain said the dark stripes made a ship's stern appear her bow and called it the best camouflage he had ever seen."
+  ],
+  "scenes": [
+   "Extreme close-up of a WWI British sailor's astonished face looking up at a ship hull painted in huge black and white zigzags, harbor light",
+   "A German U-boat surfacing in grey Atlantic waves, 1917, overcast sky",
+   "A marine painter in a 1917 naval reserve uniform studying a ship from a dock, sketchbook in hand, thoughtful",
+   "Painters on scaffolding covering a ship hull with bold geometric stripes in a dry dock",
+   "Young art students painting a small wooden ship model in a studio while one looks through a periscope",
+   "A harbor full of ships each painted in a different wild geometric pattern, wide shot",
+   "View through a submarine periscope of a striped ship on the horizon, hard to read its direction",
+   "A U-boat captain in WWI uniform lowering binoculars, puzzled frown, sea spray"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-25T19:50Z",
+ "for_slot": "2026-12-26 slot 5"
+}

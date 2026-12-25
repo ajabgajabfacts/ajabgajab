@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "சபரிமலைக்கு சபரியோட பேர் வந்தது ஏன் தெரியுமா 🙏",
+  "hook_text": "ராமருக்காக பழம் ருசித்த சபரி",
+  "kicker": "புராணம்",
+  "sentences": [
+   "சபரி ஒவ்வொரு பழத்தையும் ருசி பார்த்துட்டுத்தான் கூடையில போட்டாங்க.",
+   "ராமாயணப்படி, அவங்க ராமர் மேல பக்தி கொண்ட ஒரு பழங்குடிப் பெண்.",
+   "குரு மதங்க முனிவர் சாகும் தருவாயில, ராமர் உனக்கு தரிசனம் தருவார், காத்திருன்னு சொன்னார்.",
+   "அன்னையிலிருந்து தினமும் ராமருக்காக பழம் பறிக்க மட்டும் வெளியே போனாங்க.",
+   "இனிப்பா இருந்தா கூடைக்கு, கசந்தா தூக்கிப் போடுவாங்க, ராமருக்கு இனிப்பு மட்டும்தான்.",
+   "சீதையைத் தேடி வந்த ராமருக்கு, அந்தப் பழங்களையே ஊட்டினாங்க.",
+   "சபரிமலைன்னா சபரியோட மலை, ராமர் அவங்களுக்கு மோட்சம் தந்ததா நம்பப்படுற இடம் சபரி பீடம்.",
+   "அங்கே தவம் செய்தவர் யாருன்னு ராமர் கேட்டப்போ, சபரி சொன்ன பதில், சாஸ்தா, நம்ம ஐயப்பன்."
+  ],
+  "cta": "கீழே சொல்லுங்க",
+  "description": "சபரிமலைக்கும் ராமாயண சபரிக்கும் என்ன தொடர்பு?\nசபரி பீடம் கதை இதுதான்.",
+  "hashtags": [
+   "சபரிமலை",
+   "சபரி",
+   "Sabarimala",
+   "Ramayana",
+   "Ayyappa"
+  ],
+  "visuals": [
+   "Shabari Rama painting",
+   "Sabarimala hills",
+   "Shabari"
+  ],
+  "claims_en": [
+   "Shabari would pick a berry, taste it, and put it in her basket if it was sweet.",
+   "Shabari was a tribal devotee of Rama mentioned in the Ramayana.",
+   "On his deathbed Sage Matanga, her guru, foretold that Rama would come to grant her darshan and told her to wait.",
+   "Since then she left her ashram each day only to gather berries for Rama.",
+   "She discarded the bitter berries because she wanted Rama to have only sweet ones.",
+   "While searching for Sita, Rama visited her ashram and she fed him the berries.",
+   "Sabarimala literally means the hill of Sabari, and the place in Sabarimala where it is believed Rama gave moksha to Sabari is called Sabari Peedam.",
+   "Rama saw a divine person doing penance and asked Shabari who it was; she said it was Shastha (Ayyappan)."
+  ],
+  "scenes": [
+   "Extreme close-up of elderly Shabari's wrinkled, glowing face as she tastes a small red berry, eyes full of love and hope, forest light filtering through leaves",
+   "Old Shabari in simple saffron cloth standing in a forest ashram, a woven basket on her arm, dignified, gentle morning light",
+   "Dying Sage Matanga lying on a mat in a forest hermitage, raising a hand to speak to Shabari kneeling beside him, lamp glow, tender mood",
+   "Shabari walking out of her hut with a walking stick toward berry bushes at sunrise, mist, wide shot",
+   "Close-up of Shabari's hands sorting berries, sweet ones into the basket, bitter ones tossed aside, focused loving expression",
+   "Lord Rama in traditional iconography with bow, seated humbly in Shabari's hut as she feeds him berries, Lakshmana nearby, warm light",
+   "Lush green Sabarimala hills at dawn with a small sacred stone seat in a forest clearing, soft rays of light",
+   "Rama looking toward a radiant figure of Lord Shastha (Ayyappa) meditating on a hilltop, Shabari pointing, dignified traditional style"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-25T19:50Z",
+ "for_slot": "2026-12-26 slot 2"
+}

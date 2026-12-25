@@ -1,0 +1,70 @@
+{
+ "script": {
+  "title": "How a Baboon Got Hired to Run Railway Signals for Beer",
+  "hook_text": "Baboon worked the railway signals",
+  "kicker": "ANIMAL LEGENDS",
+  "sentences": [
+   "A baboon worked the railway signals, and the railway paid him.",
+   "This was South Africa, in the 1880s.",
+   "His boss, a signalman, had lost both legs below the knee.",
+   "In 1881 the man bought a young baboon, Jack, at a market.",
+   "He taught Jack to push his wheelchair and pull the signal levers.",
+   "Then a passenger complained that a baboon was changing the signals.",
+   "Officials tested the baboon, and the railway hired him.",
+   "His pay was twenty cents a day and half a bottle of beer a week.",
+   "In nine years, it's said, he never made one mistake."
+  ],
+  "cta": "Tell us below",
+  "description": "In the 1880s a chacma baboon named Jack worked railway signals at Uitenhage, South Africa.\nThe railway tested him, then hired him.",
+  "hashtags": [
+   "Baboon",
+   "AnimalStories",
+   "Railway",
+   "TrueStory",
+   "WaitThatsReal"
+  ],
+  "visuals": [
+   "Jack baboon signalman",
+   "Chacma baboon",
+   "Port Elizabeth 1880s",
+   "Uitenhage railway station",
+   "wheelchair 19th century",
+   "oxcart South Africa",
+   "railway signal lever",
+   "Cape Government Railways locomotive",
+   "bottle of beer",
+   "Albany Museum Grahamstown"
+  ],
+  "claims_en": [
+   "Jack, a chacma baboon, assisted a railway signalman by operating railway signals and was employed by the railway.",
+   "This was at Uitenhage near Port Elizabeth, South Africa, between 1881 and 1890.",
+   "The signalman, James Wide, lost both legs below the knee after a fall.",
+   "Wide first encountered Jack at the Uitenhage market in 1881, where the young baboon was leading an oxcart, and convinced the merchant to sell him.",
+   "Wide trained Jack to push his wheelchair and to operate the railway signals.",
+   "A rider complained that a baboon was changing railway signals.",
+   "Officials investigated, tested the baboon's skills, and the railway decided to employ him officially.",
+   "Jack was paid twenty cents a day and half a bottle of beer each week.",
+   "It is widely reported that in nine years of employment he never made a single mistake."
+  ],
+  "scenes": [
+   "Extreme close-up of a chacma baboon's intent face as it grips a big iron railway signal lever, 1880s, warm sunlight",
+   "A small 19th-century South African railway station with tracks and a signal post, dry hills, wide shot",
+   "A railway signalman with no lower legs sitting in a wooden wheelchair beside the tracks, weathered face, period clothes",
+   "A young baboon leading an oxcart through a busy 1880s South African market, the signalman watching closely",
+   "A baboon pushing a man in a wooden wheelchair along a railway platform, steam train in the background",
+   "A surprised Victorian-era passenger leaning out of a train window, pointing at a baboon working a signal lever",
+   "Railway officials in 1880s suits and hats watching a baboon pull signal levers in a signal box, one taking notes",
+   "A small pile of coins and half a bottle of beer on a wooden signal-box ledge, the baboon nearby",
+   "A baboon sitting on the signal box roof at sunset looking down the tracks as a steam train passes"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-25T19:50Z",
+ "for_slot": "2026-12-26 slot 4"
+}

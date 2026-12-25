@@ -1,0 +1,57 @@
+{
+ "script": {
+  "title": "திரௌபதி தன் கூந்தலை முடியாமலே விட்டது ஏன் தெரியுமா ⚔️",
+  "hook_text": "கூந்தலை முடிக்காத திரௌபதி",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "சூதாட்டம் முடிஞ்சதும், திரௌபதி தன் கூந்தலை முடிக்கவே இல்லை.",
+   "இதைச் சொல்றது 8-ஆம் நூற்றாண்டு நாடகம், வேணீசம்ஹாரம்.",
+   "சூதாட்ட சபையில நடந்த அவமானம் அவங்களுக்கு இன்னும் ஆறவே இல்லை.",
+   "அந்த விரிச்ச கூந்தல்தான் அதுக்கு அடையாளம்.",
+   "துரியோதனனோட மனைவி பானுமதி, அந்தக் கூந்தலைப் பார்த்துக் கேலியாப் பேசினாங்க.",
+   "ஒரு அரச குடும்பப் பெண் ஏன் இப்படிக் கூந்தலை விரிச்சே வச்சிருக்கணும்?",
+   "துச்சாதனன் மேல பழி தீர்க்கிற வரைக்கும் கூந்தலை முடிக்க மாட்டேன்னு திரௌபதி சபதம் போட்டிருந்தாங்க.",
+   "அதுவரைக்கும் அந்தக் கூந்தலுக்கு சீப்பும் இல்லை, முடிச்சும் இல்லை."
+  ],
+  "cta": "கீழே சொல்லுங்க",
+  "description": "சூதாட்டத்துக்குப் பிறகு திரௌபதி ஏன் கூந்தலை முடியலை?\nவேணீசம்ஹாரம் நாடகம் சொல்லும் சபதம்.",
+  "hashtags": [
+   "திரௌபதி",
+   "மகாபாரதம்",
+   "Draupadi",
+   "Mahabharata",
+   "Venisamhara"
+  ],
+  "visuals": [
+   "Draupadi painting Ravi Varma",
+   "Draupadi Raja Ravi Varma",
+   "Draupadi vastraharan painting"
+  ],
+  "claims_en": [
+   "After the dice game Draupadi left her hair untied.",
+   "The 8th-century play Venisamhara introduces the narrative of her vow of untied hair.",
+   "Her untied hair was a sign of her unresolved humiliation from the dice game.",
+   "In the play, Duryodhana's wife Bhanumati sarcastically commented on Draupadi's disheveled hair.",
+   "Draupadi vowed to keep her hair untied as a symbol of revenge against Dushasana."
+  ],
+  "scenes": [
+   "Extreme close-up of Draupadi's face, eyes burning with resolve, long dark untied hair falling around her, dignified, dark palace hall, low lamp light",
+   "An ancient Sanskrit play being staged in a temple courtyard theatre, actors in classical costume, oil lamps, wide shot",
+   "Draupadi standing tall in an empty royal assembly hall, fully clothed in a deep red sari, scattered dice on the floor, grave expression",
+   "Back view of Draupadi with long loose hair flowing down her back, walking through palace corridors, shafts of light",
+   "Queen Bhanumati in rich jewels smirking and speaking to her maid, glancing at Draupadi across a palace garden",
+   "Close-up of a maid looking puzzled at Draupadi's untied hair, palace interior, soft light",
+   "Draupadi raising her hand in a solemn vow before a sacred fire, untied hair, determined face, warm firelight, dignified",
+   "An untouched ivory comb and hair ties lying on a carved wooden table beside a window, Draupadi's silhouette beyond, quiet mood"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-25T19:50Z",
+ "for_slot": "2026-12-26 slot 3"
+}
