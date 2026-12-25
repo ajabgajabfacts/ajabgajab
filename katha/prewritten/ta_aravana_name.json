@@ -1,0 +1,56 @@
+{
+ "script": {
+  "title": "சபரிமலை அரவணைப் பெயருக்குப் பின்னால் உள்ள உண்மை என்ன தெரியுமா 🙏",
+  "hook_text": "அரவணைப் பெயரிலேயே சமையல் குறிப்பா",
+  "kicker": "பிரசாத ரகசியம்",
+  "sentences": [
+   "சபரிமலை அரவணைப் பாயாசப் பெயரிலேயே அதன் ரகசிய சமையல் குறிப்பு இருக்கிறது.",
+   "சபரிமலை கோயிலில் அரவணை மற்றும் அப்பம் இரண்டு முக்கிய பிரசாதங்கள்.",
+   "அரிசி, கதலிப்பழம், நெய் சேர்த்து இனிப்பு உருண்டையாக அப்பம் தயாராகிறது.",
+   "மைசூரு உணவு ஆராய்ச்சி மையமே இதன் தரத்தைப் பராமரிக்க ஆலோசனை வழங்குகிறது.",
+   "அரவணை என்ற வினோதப் பெயர் எப்படி உருவானது தெரியுமா?",
+   "மலையாளத்தில் அரிசி, வெள்ளம், நெய் ஆகிய சொற்களின் சுருக்கமே அரவணை என மாறியது.",
+   "ஒரு பிரசாதத்தின் பெயரே அதன் முழு செய்முறை பட்டியலாக இருப்பது ஒரு அபூர்வம்."
+  ],
+  "cta": "கருத்தைப் பகிருங்கள்",
+  "description": "சபரிமலை அரவணைப் பிரசாதத்தின் பெயருக்குப் பின்னால் இருக்கும் ஆச்சரியமான விளக்கம்.\nஅப்பம் மற்றும் அரவணை தயாரிப்பின் தனித்துவமான பின்னணி.",
+  "hashtags": [
+   "SabarimalaPrasadam",
+   "AravanaPayasam",
+   "AyyappanTemple",
+   "TamilDevotional",
+   "SabarimalaSecrets"
+  ],
+  "visuals": [
+   "Sabarimala temple sanctum sanctorum",
+   "Aravana payasam prasadam Sabarimala",
+   "Appam prasadam Kerala temple",
+   "CFTRI Mysore campus building"
+  ],
+  "claims_en": [
+   "The recipe of Sabarimala Aravana payasam is embedded in its name.",
+   "Aravana payasam and Appam are the prasadams at Sabarimala temple.",
+   "Appam is a sweet ball made of rice, kadalippazham banana, and ghee.",
+   "The Central Food Technological Research Institute in Mysore provides guidance to maintain the quality of the prasadam preparations.",
+   "The name Aravana is derived from Malayalam words for rice (ari), water (vellam), and ghee (neyy)."
+  ],
+  "scenes": [
+   "Extreme close-up of a traditional temple cook's eyes glowing with dedication beside a steaming brass uruli filled with rich dark brown Aravana payasam, warm amber lighting.",
+   "Wide shot of the Sabarimala temple sanctorum courtyard with traditional brass containers holding freshly prepared Aravana payasam and golden Appams.",
+   "Close-up shot of hands mixing rice flour, ripe kadalippazham bananas, and fragrant golden ghee into round sweet balls for Appam in a traditional temple kitchen.",
+   "Mid shot of food technology scientists at the Central Food Technological Research Institute examining pure ingredients under clean laboratory lights.",
+   "Medium shot of an inquisitive pilgrim in black traditional attire looking thoughtfully at an earthen bowl of Aravana prasadam against the forest hill backdrop.",
+   "Cinematic close-up of raw raw rice grains, clear water drops, and rich melted ghee blending together over a gentle flame in a sacred copper pot.",
+   "Gentle low-angle shot of Sabarimala temple golden roof bathed in mist, with traditional clay lamps glowing around the sanctum."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-25T10:52+00:00",
+ "for_slot": "2026-12-26 slot 1"
+}

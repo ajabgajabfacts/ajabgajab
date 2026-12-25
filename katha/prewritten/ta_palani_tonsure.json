@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "பழனி போறவங்க கட்டாயம் தெரிஞ்சுக்க வேண்டிய மொட்டை ரகசியம் 🙏",
+  "hook_text": "பழனி முருகன் துறந்த தலைமுடி ரகசியம்",
+  "kicker": "தல புராணம்",
+  "sentences": [
+   "பழனிக்கு வந்த முருகன் தன் முடியையும் உடமைகளையும் துறந்ததாக தல புராணம் சொல்கிறது.",
+   "ஞானப்பழம் கிடைக்காமல் ஏமாந்த கோபத்தில் அவர் கைலாயத்தை விட்டே வெளியேறினாராம்.",
+   "உலகை சுற்றியும் பயனில்லை என்று துறவியாக வாழ முடிவெடுத்தார்.",
+   "கோவணமும் தண்டமும் மட்டுமே தாங்கி பழனி மலையில் நின்றார்.",
+   "முருகன் எடுத்த அதே துறவிக் கோலத்தை நினைவுகூரவே பக்தர்கள் தங்கள் முடியை மழித்து நேர்த்திக்கடன் செலுத்துகிறார்கள்.",
+   "அங்கே வழங்கப்படும் ஐந்து பொருட்கள் கலந்த பஞ்சாமிர்தம் இந்தியாவின் புவியியல் குறியீடும் பெற்றது.",
+   "இந்த பழனி ஆண்டியை தரிசிக்க நீங்களும் மொட்டை அடித்திருக்கிறீர்களா?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "பழனி முருகன் கோவிலில் பக்தர்கள் மொட்டை அடிப்பதன் பின்னணி.\nபழனி பஞ்சாமிர்தம் பெற்ற புவியியல் குறியீடு.",
+  "hashtags": [
+   "PalaniMurugan",
+   "பழனி",
+   "TonsureTradition",
+   "Panchamritam",
+   "TamilShorts"
+  ],
+  "visuals": [
+   "Palani Murugan temple hill view",
+   "Dhandayuthapani Swamy idol Palani",
+   "Palani tonsuring hair offering devotees",
+   "Palani panchamritam prasadam offering"
+  ],
+  "claims_en": [
+   "According to temple legend, Murugan discarded his hair and material possessions when settling at Palani.",
+   "According to Hindu mythology, Murugan left Mount Kailasha in anger after feeling cheated out of the fruit of knowledge (gnana-palam).",
+   "Murugan decided to live as a hermit after realizing his efforts circling the world were in vain.",
+   "Murugan assumed the form of a monk at Palani hills wearing only a loincloth and carrying a staff (dhandam).",
+   "Devotees perform tonsure at Palani to fulfill a vow in imitation of the hermit form Murugan assumed there.",
+   "Panchamritam, made of five ingredients and offered at Palani, holds a Geographical Indication tag.",
+   "Devotees shave their heads to worship the presiding deity at Palani."
+  ],
+  "scenes": [
+   "Extreme close-up of young Murugan's sorrowful and resolute face, shorn of youthful vanity, with dramatic divine light touching his determined eyes.",
+   "Medium shot of Murugan angrily walking away from Mount Kailasha in the snowy background, carrying himself with youthful indignation.",
+   "Wide shot of young Murugan standing alone on a rugged trail, leaving all royal garments behind under an open sunset sky.",
+   "Full-body portrait of Murugan as a recluse atop the rocky Palani hill, clad only in a simple loincloth, gripping his ascetic staff with quiet grace.",
+   "Mid shot of a humble devotee at Palani temple having their head shaved in an open pavilion, hands folded in devout reverence.",
+   "Close-up of a traditional brass bowl containing glistening Panchamritam made of crushed fruits and honey, decorated with fragrant tulsi leaves.",
+   "Wide cinematic view of the golden vimanam atop Palani hill as groups of pilgrims with tonsured, sandalwood-covered heads ascend the steps."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-25T10:26+00:00",
+ "for_slot": "2026-12-25 slot 2"
+}

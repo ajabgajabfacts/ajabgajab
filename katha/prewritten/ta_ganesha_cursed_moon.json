@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "விநாயகர் சதுர்த்தி அன்று நிலாவைப் பார்க்கக் கூடாது, ஏன் 🙏",
+  "hook_text": "சந்திரன் மீது தந்தத்தை எறிந்த விநாயகர்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "ஒரு புராணக் கதையின்படி, விநாயகர் தன் தந்தத்தை உடைத்து சந்திரன் மீது வீசினார்.",
+   "பௌர்ணமி இரவில் குபேரனின் விருந்து முடிந்து, விநாயகர் தமது மூஞ்சூறு வாகனத்தில் சென்றார்.",
+   "வழியில் ஒரு பாம்பு குறுக்கிட, பயந்துபோன மூஞ்சூறு சட்டென ஓடியது.",
+   "அதிக கொழுக்கட்டை உண்டிருந்த விநாயகர் நிலைதடுமாறி கீழே விழுந்தார்.",
+   "இதைப் பார்த்த சந்திரன் அவரைப் பார்த்து ஏளனமாகச் சிரித்தார்.",
+   "கோபமடைந்த விநாயகர் தன் தந்தத்தை உடைத்து எறிந்து, சந்திரன் முழுமையாக இருக்கக்கூடாது என சபித்தார்.",
+   "அதனால் தான் விநாயகர் சதுர்த்தி அன்று சந்திரனைப் பார்க்கக்கூடாது என்று சொல்லப்படுகிறது.",
+   "நிலவில் தெரியும் அந்தப் பெரிய தழும்பை நீங்கள் கவனித்தது உண்டா?"
+  ],
+  "cta": "கருத்துக்களைப் பகிருங்கள்",
+  "description": "விநாயகர் சதுர்த்தி அன்று சந்திரனை ஏன் பார்க்கக் கூடாது?\nஅதன் பின்னணியில் இருக்கும் சுவாரசியமான கதை.",
+  "hashtags": [
+   "Vinayakar",
+   "GaneshChaturthi",
+   "Chandra",
+   "TamilShorts",
+   "Puranas"
+  ],
+  "visuals": [
+   "Ganesha sculpture Kailasanathar Temple",
+   "Chandra deity stone relief",
+   "Full moon close up crater",
+   "Ganesha riding mouse painting"
+  ],
+  "claims_en": [
+   "According to a legend, Ganesha broke off his tusk and flung it at Chandra.",
+   "Ganesha was returning home on his mount, a shrew, on a full moon night after a feast by Kubera.",
+   "A snake crossed their path, frightening the mount which ran away.",
+   "Overstuffed with modaks, Ganesha fell to the ground on his stomach.",
+   "Chandra observed Ganesha falling and laughed at him.",
+   "Ganesha lost his temper, broke off his tusk, threw it at the Moon, and cursed him never to be whole again.",
+   "Because of this curse, it is forbidden to behold Chandra on Ganesh Chaturthi.",
+   "This legend explains the crater on the Moon visible from Earth."
+  ],
+  "scenes": [
+   "Extreme close-up of Lord Ganesha's expressive face, his eyes blazing with divine anger, traditional ornaments, dynamic dramatic lighting.",
+   "Lord Ganesha seated gracefully on his shrew mount Krauncha under a bright full moon night sky after a grand banquet.",
+   "A snake slithering across a dusty pathway in the moonlight, startling the small shrew mount which darts away in fear.",
+   "Lord Ganesha gently dislodged and falling onto the ground on a moonlit path, clutching his stomach.",
+   "Chandra, the radiant white moon deity in the night sky, smiling mockingly down at the scene below.",
+   "Lord Ganesha snapping his own ivory tusk in righteous anger and hurling it straight toward the moon in the sky.",
+   "Devotees indoors turning their gaze away from the night moon during the festival of Ganesh Chaturthi.",
+   "A detailed view of the glowing full moon in the dark sky, highlighting a prominent dark crater spot on its surface."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-25T10:29+00:00",
+ "for_slot": "2026-12-25 slot 3"
+}
