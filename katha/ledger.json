@@ -4142,5 +4142,27 @@
   "photos": 12,
   "pics": "photo",
   "pics_arm": null
+ },
+ {
+  "key": "trafalgar_tree",
+  "lang": "en",
+  "date": "2026-12-25",
+  "utc": "22:13",
+  "status": "posted",
+  "video_id": "i0Krp2nUeEI",
+  "title": "How James Bond's Creator Put a Tree in Trafalgar Square",
+  "seconds": 33.3,
+  "slot": 4,
+  "edit": "v3",
+  "depth": false,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "ODD TRADITION",
+  "photos": 13,
+  "pics": "photo",
+  "pics_arm": null
  }
 ]
