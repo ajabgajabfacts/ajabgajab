@@ -4120,5 +4120,27 @@
   "photos": null,
   "pics": "drawn",
   "pics_arm": "photo"
+ },
+ {
+  "key": "rockefeller_tree",
+  "lang": "en",
+  "date": "2026-12-25",
+  "utc": "15:40",
+  "status": "posted",
+  "video_id": "c_Dw_Kg70n4",
+  "title": "Why the First Rockefeller Center Tree Wore Tin Cans",
+  "seconds": 33.1,
+  "slot": 5,
+  "edit": "v3",
+  "depth": false,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "ODD TRADITION",
+  "photos": 12,
+  "pics": "photo",
+  "pics_arm": null
  }
 ]
