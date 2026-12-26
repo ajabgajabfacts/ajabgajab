@@ -4274,5 +4274,27 @@
   "photos": 8,
   "pics": "photo",
   "pics_arm": "photo"
+ },
+ {
+  "key": "signalman_jack",
+  "lang": "en",
+  "date": "2026-12-26",
+  "utc": "15:43",
+  "status": "posted",
+  "video_id": "yQ0vyLnrfDI",
+  "title": "How a Baboon Got Hired to Run Railway Signals for Beer",
+  "seconds": 30.4,
+  "slot": 5,
+  "edit": "v3",
+  "depth": false,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "ANIMAL LEGENDS",
+  "photos": 13,
+  "pics": "photo",
+  "pics_arm": null
  }
 ]
