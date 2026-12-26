@@ -1,0 +1,56 @@
+{
+ "script": {
+  "title": "திருநள்ளாறுல எண்ணெய் முழுக்கு, கறுப்பு உடை ஏன் தெரியுமா 🙏",
+  "hook_text": "சனி பிடிச்ச நள மகாராஜா",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "நியம சுத்தத்தை ஒரு நாள் தவறவிட்டார் நள மகாராஜா, அன்னைக்கே சனி பிடிச்சுது.",
+   "மரபுக் கதைப்படி, தர்ப்பைப் புல் நிறைஞ்ச திருநள்ளாறு பகுதியை ஆண்டவர் நளன்.",
+   "சனியோட பிடியிலிருந்து விடுபட, நளன் அங்க இருக்கிற சிவன் கோயில்லயே தங்கிட்டார்.",
+   "அங்க சிவன்கிட்ட அவர் கேட்டது ஒரு பெரிய வரம்.",
+   "சனியால கஷ்டப்படுற யார் இந்தக் கோயிலுக்கு வந்தாலும் அவங்களைக் காப்பாத்தணும்.",
+   "அதனாலதான், சனி பாதிப்பு இருக்கிறவங்க நள தீர்த்தத்துல எண்ணெய் தேய்ச்சு முழுகி, கறுப்பு உடை போடுறாங்க.",
+   "இங்க சனி பகவான் வாசல் காவலரா இருக்கார், அவரைக் கும்பிட்டுதான் சிவன்கிட்ட போகணும்."
+  ],
+  "cta": "கீழே சொல்லுங்க",
+  "description": "சனி பிடிச்ச நள மகாராஜா திருநள்ளாறுல கேட்ட வரம்.\nநள தீர்த்தத்துல எண்ணெய் முழுக்கு ஏன்?",
+  "hashtags": [
+   "திருநள்ளாறு",
+   "சனிபகவான்",
+   "Thirunallar",
+   "Shani",
+   "Navagraha"
+  ],
+  "visuals": [
+   "Tirunallar temple",
+   "Thirunallar Saneeswaran temple",
+   "Nala theertham"
+  ],
+  "claims_en": [
+   "Per legend, Nala was afflicted by Saturn on a day he skipped standard practices of cleanliness.",
+   "Nala ruled this region, full of darba grass, now Thirunallar.",
+   "He resided in the temple to get himself off the curse of Shani.",
+   "He prayed to Shiva to protect all devotees afflicted by Shani when they visit the temple.",
+   "Following the legend, people afflicted take a holy dip with oil in Nala theertham, the temple tank, and wear black dress.",
+   "Shani is treated as the door keeper of the shrine, and the tradition is to worship Shani before entering Shiva's inner sanctum."
+  ],
+  "scenes": [
+   "Extreme close-up of King Nala's anxious face, crown slightly askew, eyes heavy with dread, dark storm clouds reflected in his eyes, dim palace light",
+   "Ancient Tamil kingdom of tall darba grass fields swaying, King Nala on a hilltop in royal clothes, a small Shiva shrine below, morning haze",
+   "King Nala in simple clothes sitting humbly inside an ancient stone Shiva temple, oil lamps, lingam in the distance, solemn mood",
+   "King Nala kneeling with folded hands before a Shiva lingam, lamp smoke rising, hopeful upturned face",
+   "Crowds of worried pilgrims from many places arriving at a temple gopuram gate, King Nala's prayer glowing above them as soft light",
+   "Devotees in black clothes taking a dip in a large stone temple tank at dawn, oil sheen on the water, five-tiered gopuram behind",
+   "Shani deity in traditional dark iconography, dignified, standing as door guardian at a temple entrance, devotees bowing before entering the inner shrine, lamp light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-26T19:47",
+ "for_slot": "2026-12-27 slot 2"
+}

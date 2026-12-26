@@ -1,0 +1,70 @@
+{
+ "script": {
+  "title": "The Polish Army Drafted a Bear, and He Made Corporal",
+  "hook_text": "Bear drafted into the army",
+  "kicker": "ANIMAL LEGENDS",
+  "sentences": [
+   "The Polish Army drafted a bear as a private.",
+   "It was 1942, and Polish soldiers in Iran had bought him as a cub.",
+   "They fed him condensed milk from an old vodka bottle.",
+   "Then their British ship to Italy banned pets.",
+   "So the bear, Wojtek, got his own rank, paybook and serial number.",
+   "At Monte Cassino in 1944, he is said to have carried 100-pound crates of artillery shells.",
+   "He copied the men, and never dropped one.",
+   "That earned him a promotion to corporal.",
+   "He ended his days in Edinburgh Zoo, still responding when people spoke Polish to him."
+  ],
+  "cta": "Comment below",
+  "description": "A bear cub bought in Iran ended up a corporal in the Polish Army.\nHe carried artillery shells at Monte Cassino in 1944.",
+  "hashtags": [
+   "WojtekTheBear",
+   "WW2",
+   "PolishArmy",
+   "AnimalStories",
+   "TrueStory"
+  ],
+  "visuals": [
+   "Wojtek bear soldier",
+   "Polish soldiers Iran 1942",
+   "Syrian brown bear cub",
+   "Wojtek bear",
+   "troopship 1944",
+   "Wojtek bear statue Edinburgh",
+   "Battle of Monte Cassino 1944",
+   "artillery shells crates",
+   "22nd Artillery Supply Company emblem",
+   "Edinburgh Zoo"
+  ],
+  "claims_en": [
+   "Wojtek was officially drafted into the Polish Army as a private.",
+   "In 1942 in Iran, Polish soldiers bought the bear as a young cub.",
+   "He was fed condensed milk from an old vodka bottle.",
+   "Regulations for the British transport ship to Italy forbade mascot and pet animals.",
+   "As an enlisted soldier he had his own paybook, rank and serial number.",
+   "During the Battle of Monte Cassino in 1944 he is said to have carried 100-pound crates of artillery shells.",
+   "He mimicked the soldiers lifting crates and never dropped any.",
+   "This service earned him promotion to corporal.",
+   "He spent the rest of his life at Edinburgh Zoo and still responded to being spoken to in Polish."
+  ],
+  "scenes": [
+   "Extreme close-up of a brown bear's face, eyes alert and curious, a soldier's hand saluting beside him, 1940s army camp, warm light",
+   "Polish soldiers in 1940s uniforms in Iran holding a small bear cub, dusty road, desert hills",
+   "A soldier feeding a bear cub milk from a glass bottle, tent camp, soft morning light",
+   "A gray 1940s troopship at a dock, soldiers boarding with kit bags, an officer reading a notice",
+   "A brown bear sitting beside soldiers at a table while an officer stamps a small army paybook",
+   "A large brown bear standing on hind legs carrying a wooden ammunition crate past artillery guns, mountain monastery ruins behind, smoky 1944 light",
+   "Soldiers lifting crates onto a truck while the bear copies them, stacking a crate carefully",
+   "Polish soldiers cheering around the bear, an officer pinning a corporal insignia on a board beside him",
+   "An old brown bear in a zoo enclosure looking up as elderly men in coats call to him over the railing, Edinburgh, 1950s"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-26T19:47",
+ "for_slot": "2026-12-27 slot 4"
+}
