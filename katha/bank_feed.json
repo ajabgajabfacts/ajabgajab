@@ -2254,5 +2254,69 @@
   "angle": "Louis Antoine technically reigned as King of France for only twenty minutes before signing his abdication.",
   "score": 8,
   "added": "2026-12-24"
+ },
+ {
+  "key": "salmon_chaos",
+  "lang": "en",
+  "kind": "food",
+  "wiki": [
+   "Salmon chaos"
+  ],
+  "art": [
+   "Salmon chaos Taiwan ID",
+   "Sushiro restaurant Taiwan",
+   "Salmon chaos"
+  ],
+  "angle": "Hundreds of Taiwanese citizens legally changed their names to salmon to claim free sushi from a restaurant chain.",
+  "score": 9,
+  "added": "2026-12-26"
+ },
+ {
+  "key": "rai_stones",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Rai stones"
+  ],
+  "art": [
+   "Rai stone Yap",
+   "Yap giant stone money",
+   "Rai stones"
+  ],
+  "angle": "The island of Yap uses giant stone disks as currency, even trading ones lost at the bottom of the sea.",
+  "score": 9,
+  "added": "2026-12-26"
+ },
+ {
+  "key": "1933_double_eagle",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "1933 double eagle"
+  ],
+  "art": [
+   "1933 double eagle gold coin",
+   "Saint-Gaudens double eagle 1933",
+   "1933 double eagle"
+  ],
+  "angle": "Nearly half a million 1933 gold coins were melted down, turning a few stolen survivors into multimillion-dollar contraband.",
+  "score": 8,
+  "added": "2026-12-26"
+ },
+ {
+  "key": "k_foundation",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "K Foundation"
+  ],
+  "art": [
+   "K Foundation burn a million quid",
+   "Bill Drummond Jimmy Cauty K Foundation",
+   "K Foundation"
+  ],
+  "angle": "Two British pop musicians withdrew one million pounds in cash and burned it all inside an abandoned boathouse.",
+  "score": 8,
+  "added": "2026-12-26"
  }
 ]
