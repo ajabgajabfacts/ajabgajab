@@ -1,0 +1,57 @@
+{
+ "script": {
+  "title": "சபரிமலையில் நெய்யை ஐயப்பன் மீது ஊற்றுவது ஏன் தெரியுமா 🙏",
+  "hook_text": "ஐயப்பன் மேல் ஊற்றும் நெய்!",
+  "kicker": "நெய்யபிஷேகம்",
+  "sentences": [
+   "ஒரு பக்தர் தலையில் சுமந்து வந்த நெய்யை ஐயப்பன் சிலை மீது ஊற்றுகிறார்.",
+   "கைத்தறி பருத்தி துணியால் செய்த இருமுடியில் தான் இந்த நெய்த்தேங்காயை எடுத்து வருகிறார்கள்.",
+   "சன்னிதானத்தில் தேங்காயை உடைத்து, நெய்யை மட்டும் தனியாக பிரித்து எடுக்கிறார்கள்.",
+   "உடைந்த தேங்காயின் ஒரு பகுதியை அங்கே எரியும் ஆழி நெருப்பில் போடுகிறார்கள்.",
+   "அந்த தூய நெய் ஐயப்பனின் விக்கிரகத்தின் மீது அபிஷேகமாக வழிகிறது.",
+   "ஜீவாத்மா பரமாத்மாவோடு முழுமையாக கலப்பதை தான் இந்த நெய்யபிஷேகம் குறிக்கிறது.",
+   "எரியும் ஆழியில் உங்கள் நெய்த்தேங்காயை போட்டிருக்கிறீர்களா?"
+  ],
+  "cta": "கருத்தை பகிருங்கள்",
+  "description": "சபரிமலை நெய்யபிஷேகத்தின் உண்மையான தத்துவார்த்த பின்னணி.\nஜீவாத்மா பரமாத்மாவுடன் இணையும் புனிதமான வழிபாடு.",
+  "hashtags": [
+   "Sabarimala",
+   "Ayyappan",
+   "Neyyabhishekam",
+   "சபரிமலை",
+   "ஐயப்பன்"
+  ],
+  "visuals": [
+   "Sabarimala temple Sannidhanam",
+   "Sabarimala Irumudi kettu pilgrim",
+   "Sabarimala Azhi fireplace",
+   "Ayyappan idol abhishekam ghee"
+  ],
+  "claims_en": [
+   "Pilgrims carry sacred ghee to Sabarimala on their heads in a two-compartment bag made of handwoven cotton called Irumudi.",
+   "The ghee-filled coconut is broken and the ghee is separated at the temple.",
+   "Devotees offer part of the broken coconut to the temple fireplace known as Azhi.",
+   "The sacred ghee is poured as Neyyabhishekam over the idol of Ayyappan.",
+   "The Neyyabhishekam ritual symbolically signifies the merging of the Jeevatma with the Paramatma.",
+   "Devotees personally participate in casting the coconut shell into the Azhi flame."
+  ],
+  "scenes": [
+   "Extreme close-up of a devout bearded Ayyappa pilgrim with sacred sandalwood paste on his forehead, eyes filled with emotion and reverence, sweat on his brow under soft morning temple light.",
+   "Medium shot of the pilgrim carrying a traditional two-compartment handwoven cotton Irumudi bag balanced carefully on his head, walking up the Sabarimala path.",
+   "Close-up shot of hands carefully cracking open the ghee-filled Neythenga coconut, pouring out the pure clarified butter into a brass vessel at the temple.",
+   "Dynamic shot of the devotee casting the outer half of the broken coconut into the roaring sacred fireplace called Azhi, golden flames rising high.",
+   "Sanctum sanctorum view of golden clarified ghee being poured gently over the dark stone idol of Lord Ayyappan, bathed in warm oil lamp light.",
+   "Spiritual visual representation of a glowing soul or Jeevatma merging seamlessly into the brilliant divine light of the deity, serene and sacred atmosphere.",
+   "Devotees standing reverently in front of the massive Azhi bonfire at Sabarimala Sannidhanam, orange flames reflecting across their solemn faces."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-26T10:20+00:00",
+ "for_slot": "2026-12-26 slot 3"
+}
