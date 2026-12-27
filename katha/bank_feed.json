@@ -2318,5 +2318,21 @@
   "angle": "Two British pop musicians withdrew one million pounds in cash and burned it all inside an abandoned boathouse.",
   "score": 8,
   "added": "2026-12-26"
+ },
+ {
+  "key": "domesticated_silver_fox",
+  "lang": "en",
+  "kind": "animal",
+  "wiki": [
+   "Domesticated silver fox"
+  ],
+  "art": [
+   "Domesticated silver fox",
+   "Institute of Cytology and Genetics fox",
+   "Domesticated silver fox"
+  ],
+  "angle": "Russian scientists bred wild foxes solely for tameness, unexpectedly causing them to develop floppy ears and wagging tails.",
+  "score": 9,
+  "added": "2026-12-27"
  }
 ]
