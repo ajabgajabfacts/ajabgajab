@@ -4428,5 +4428,27 @@
   "photos": null,
   "pics": "drawn",
   "pics_arm": "drawn"
+ },
+ {
+  "key": "barrel_niagara",
+  "lang": "en",
+  "date": "2026-12-27",
+  "utc": "22:08",
+  "status": "posted",
+  "video_id": "jZx6_-uw5zo",
+  "title": "The Teacher Who Rode a Barrel Over Niagara Falls at 63",
+  "seconds": 28.3,
+  "slot": 4,
+  "edit": "v3",
+  "depth": false,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "SURVIVED IT",
+  "photos": 11,
+  "pics": "photo",
+  "pics_arm": null
  }
 ]
