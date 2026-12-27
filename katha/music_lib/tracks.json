@@ -88,5 +88,15 @@
   "space": "victor/ace-step-jam",
   "made": "2026-12-24",
   "approved": false
+ },
+ "chola_empire_grandeur": {
+  "mood": "epic",
+  "prompt": "Instrumental epic South Indian historical score, nadaswaram fanfare, thavil war drums, sweeping strings, ancient empire grandeur, 88 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -9.2,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-27",
+  "approved": false
  }
 }
