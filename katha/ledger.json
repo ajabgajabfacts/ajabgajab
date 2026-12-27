@@ -4406,5 +4406,27 @@
   "photos": 13,
   "pics": "photo",
   "pics_arm": "photo"
+ },
+ {
+  "key": "karuppasamy_outside_village",
+  "lang": "ta",
+  "date": "2026-12-27",
+  "utc": "15:09",
+  "status": "posted",
+  "video_id": "ar6qTITgRnw",
+  "title": "🔥 கருப்பசாமி கோயில் ஊருக்கு வெளியே இருக்கிறது ஏன் தெரியுமா",
+  "seconds": 33.4,
+  "slot": 3,
+  "edit": "v2",
+  "depth": false,
+  "captions": false,
+  "cover": true,
+  "title_style": "emoji_lead",
+  "festival": null,
+  "long": null,
+  "show": null,
+  "photos": null,
+  "pics": "drawn",
+  "pics_arm": "drawn"
  }
 ]
