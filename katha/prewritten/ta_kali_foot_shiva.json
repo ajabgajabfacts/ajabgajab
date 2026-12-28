@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "காளி தேவி சிவன் மார்பில் ஏன் கால் வைத்தார் தெரியுமா 🙏",
+  "hook_text": "சிவன் மார்பில் காளி கால் வைத்தது ஏன்",
+  "kicker": "புராண வரலாறு",
+  "sentences": [
+   "காளி தேவி ஏன் சிவன் மார்பில் கால் வைத்து நாக்கை நீட்டினார் தெரியுமா?",
+   "புராணங்களின்படி, ரக்தபீஜன் என்ற அசுரனை அழிக்க தேவியர் போர்க்களம் புகுந்தனர்.",
+   "அசுரனின் ஒரு சொட்டு ரத்தம் தரையில் விழுந்தாலும், உடனே பல அசுரர்கள் உருவாவார்கள்.",
+   "காளி அவனது ரத்தம் ஒரு சொட்டுக்கூட கீழே விழாமல் குடித்து அவனை அழித்தார்.",
+   "ஆனால் அசுரனை அழித்த பிறகும் காளியின் கோபத்தைக் கட்டுப்படுத்த முடியாமல் போனது.",
+   "பிரபஞ்சத்தைக் காப்பாற்ற சிவன் காளியின் வழியில் தரையில் குறுக்கே படுத்துக்கொண்டார்.",
+   "தெரியாமல் சிவன் மார்பில் கால் வைத்த காளி, வெட்கத்திலும் அதிர்ச்சியிலும் நாக்கை வெளியே நீட்டினார்.",
+   "அந்தத் திகைப்புதான் இன்றும் நாம் பார்க்கும் காளியின் அடையாளம்."
+  ],
+  "cta": "கருத்தை பதிவிடுங்கள்",
+  "description": "காளி தேவி சிவன் மார்பில் கால் வைத்து நாக்கை நீட்டிய புராண நிகழ்வு.\nரக்தபீஜனை வதம் செய்த பிறகு நடந்த உண்மை பின்னணி.",
+  "hashtags": [
+   "GoddessKali",
+   "LordShiva",
+   "TamilDevotional",
+   "SpiritualStory",
+   "Puranas"
+  ],
+  "visuals": [
+   "Kali standing on Shiva painting Bengal tradition",
+   "Durga fighting Raktabija Devi Mahatmya",
+   "Shiva supine under Kali Kalighat style",
+   "Goddess Kali iconic posture classical art"
+  ],
+  "claims_en": [
+   "According to Hindu Puranas, the goddesses entered battle to defeat the asura Raktabija.",
+   "Raktabija had a boon where every drop of his blood touching the ground generated more Raktabijas of identical strength and weapons.",
+   "Kali consumed all the blood without letting any drop touch the ground and Raktabija was beheaded.",
+   "After the battle, Kali remained enraged and threatened universal destruction.",
+   "To pacify her, Shiva lay down flat across her path.",
+   "When Kali accidentally stepped on Shiva's chest, she felt sudden embarrassment and shock, biting her tongue.",
+   "This iconic moment is portrayed widely in traditional Hindu paintings and iconography."
+  ],
+  "scenes": [
+   "Extreme close-up of Goddess Kali's face, wide eyes filled with fierce intensity, majestic dark complexion, adorned with traditional golden crown, dramatic divine lighting.",
+   "Goddess Durga and Matrikas standing resolute on an ancient mythological battlefield, ready for battle, dignified posture, celestial skies above.",
+   "A formidable demon warrior standing in battle, mystical aura around him, ancient Indian warrior attire, dramatic atmosphere without any blood.",
+   "Goddess Kali in full dignified divine form standing tall and vanquishing the demon, dark mystical backdrop, divine glowing aura.",
+   "Goddess Kali in a towering stance, eyes blazing with cosmic wrath, dark stormy skies and celestial energies swirling around her.",
+   "Lord Shiva lying calm and peaceful on the battlefield ground, serene smile on his divine face, matted locks, ash-smeared form, looking up with immense patience.",
+   "Full shot of Goddess Kali's right foot gently resting on the chest of the supine Lord Shiva, Kali looking down with sudden realization, biting her protruding tongue in deep modesty and shock.",
+   "Classical temple-style artistic representation of Goddess Kali standing upon Lord Shiva, reverent sacred iconography, glowing golden divine background."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-28T11:27+00:00",
+ "for_slot": "2026-12-28 slot 3"
+}

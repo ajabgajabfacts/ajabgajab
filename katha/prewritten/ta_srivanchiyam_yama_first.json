@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "ஸ்ரீவாஞ்சியம் கோயிலில் சிவனுக்கு முன் எமனுக்கு முதல் பூஜை ஏன் தெரியுமா 🙏",
+  "hook_text": "எமதர்மனுக்கு முதல் பூஜை ஏன்?",
+  "kicker": "உண்மை வரலாறு",
+  "sentences": [
+   "ஸ்ரீவாஞ்சியம் கோயிலில் விநாயகருக்கு முன்னாடி எமதர்மனைத்தான் மக்கள் கும்பிடுறாங்க.",
+   "இங்க சிவனைப் பாக்குறதுக்கு முன்னாடி எமனின் சன்னதிக்குத்தான் போகணும்.",
+   "ராஜேந்திர சோழன் கட்டின ஸ்ரீவாஞ்சினாதர் கோயில் காசிக்கு சமமான ஆறு தலங்களில் ஒன்று.",
+   "சாதாரணமா ஊர்ல யாராவது இறந்தா கோயில் நடை மூடப்படும்.",
+   "ஆனா இந்த ஊர்ல யார் இறந்தாலும் கோயில் கதவை மூட மாட்டாங்க.",
+   "கிரகணம் பிடிக்கும்போதும் இந்த கோயில் நடை திறந்தே தான் இருக்கும்.",
+   "எமன் தீர்த்தமும் குப்த கங்கையும் இருக்குற இந்த மண்ணில் மரணமடைந்தால் மோட்சம் கிடைக்குமாம்.",
+   "இறப்பின் கடவுளுக்கே முதல் வணக்கம் வைக்கும் இந்த தலத்தின் பெருமை புரிகிறதா?"
+  ],
+  "cta": "கீழே கமெண்ட் பண்ணுங்க",
+  "description": "ஸ்ரீவாஞ்சியம் எமதர்மன் சன்னதியின் விசித்திரமான வழக்கங்கள் மற்றும் சிறப்புகள் பற்றி இந்த வீடியோவில் பாருங்கள்.",
+  "hashtags": [
+   "Srivanchiyam",
+   "TamilNaduTemples",
+   "LordYama",
+   "ShivaTemple",
+   "SpiritualTamil"
+  ],
+  "visuals": [
+   "Srivanchiyam Vanchinadha Swamy Temple stone shrine",
+   "Yama statue shrine in South Indian temple",
+   "Gupta Ganga holy tank Srivanchiyam",
+   "Rajendra Chola era temple granite pillars",
+   "Temple open doors during eclipse Tamil Nadu"
+  ],
+  "claims_en": [
+   "In Srivanchiyam temple, visitors visit the shrine of Lord Yama first before entering the temple, unlike other temples where Ganesha is propitiated first.",
+   "Visitors must visit Yama's shrine before seeing Lord Vanchinadar (Shiva).",
+   "Srivanchiyam Vanchinadha Swamy temple was built by King Rajendra Chola in 850 CE and is one of six temples on the Cauvery river bank equivalent to Kasi.",
+   "Usually, temples close when there is a death in the village.",
+   "The Srivanchiyam temple is not closed when any person dies in the village.",
+   "The temple remains open during solar and lunar eclipses.",
+   "The temple features Yama theertham and Gupta Ganga, and death in this place is considered sacred giving Moksha.",
+   "The temple accords unique first reverence to Yama, the god of death and justice."
+  ],
+  "scenes": [
+   "Extreme close-up of Lord Yama's intense dignified divine face with ornate crown and traditional iconography, dark dramatic temple oil lamp lighting.",
+   "Devotees walking toward the separate shrine of Lord Yama inside an ancient Tamil Nadu temple corridor with carved granite pillars.",
+   "Wide cinematic view of ancient stone temple architecture with King Rajendra Chola standing in royal attire looking at the structure, golden hour light.",
+   "Close-up of heavy wooden temple doors of a traditional village temple being closed, deep shadows.",
+   "Wide view of Srivanchiyam temple entrance with tall wooden doors standing wide open as villagers walk past, daytime light.",
+   "Low angle shot of the temple tower illuminated by lamps against a dramatic darkened sky during an eclipse.",
+   "Serene holy temple tank with stone steps, Gupta Ganga theertham at dusk with soft water ripples.",
+   "Medium shot of a devotee standing with folded hands before the illuminated shrine of Lord Yama inside the ancient temple."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-28T11:49+00:00",
+ "for_slot": "2026-12-29 slot 0"
+}

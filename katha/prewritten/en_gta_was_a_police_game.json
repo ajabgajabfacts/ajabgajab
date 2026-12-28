@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "Why the Biggest Crime Game Ever Started as a Cop Simulator",
+  "hook_text": "GTA Started as a Cop Game",
+  "kicker": "BIG MISTAKE",
+  "sentences": [
+   "The biggest crime game ever made started as a police simulator.",
+   "In 1995, a studio began building a game called Race 'n' Chase.",
+   "Players controlled a cop chasing criminals, but testers found it completely dull.",
+   "Company bosses tried to cancel the project after it missed every milestone.",
+   "Out of options, the developers flipped the script.",
+   "They stopped forcing players to enforce the law and let them break it instead.",
+   "That switch turned a failing game into one of the biggest franchises in history.",
+   "Who actually wants to pull people over in a video game?"
+  ],
+  "cta": "Tell us below",
+  "description": "The original Grand Theft Auto began as a dull cop simulator called Race 'n' Chase.\nWhen developers let players play as the criminal, video game history changed forever.",
+  "hashtags": [
+   "gta",
+   "grandtheftauto",
+   "gaminghistory",
+   "retrogaming",
+   "truestory"
+  ],
+  "visuals": [
+   "Grand Theft Auto 1997 game cover",
+   "DMA Design office Dundee 1990s",
+   "Race n Chase concept document 1995",
+   "90s video game developer office"
+  ],
+  "claims_en": [
+   "Grand Theft Auto originally began development under the title Race 'n' Chase.",
+   "In the original design of Race 'n' Chase, the player controlled a police officer pursuing criminals.",
+   "Development began in April 1995.",
+   "Testers found the original cop gameplay dull.",
+   "Overseers tried to halt development multiple times after the team missed planned milestones.",
+   "The game became a success after changing the concept to let players play as a criminal.",
+   "Grand Theft Auto became one of the best-selling video game franchises in history."
+  ],
+  "scenes": [
+   "Extreme close-up of a tired 1990s male game developer in a dark studio, illuminated by the harsh glow of a bulky CRT monitor, sweating with intense frustration as code flashes across the screen.",
+   "Wide shot of a bustling 1990s software studio filled with heavy desktop computers, printed design documents, and posterboards showing early top-down city map layouts.",
+   "Medium shot of a game tester sitting in front of an old computer screen displaying a top-down police car driving down a street, looking unamused and bored.",
+   "A dark corporate conference room where stern executives in 1990s business suits glare at papers listing missed deadlines and incomplete milestones.",
+   "Medium shot of a tired game designer sitting at his desk late at night, suddenly throwing his hands up in a stroke of sudden inspiration in front of whiteboards covered with game notes.",
+   "Over-the-shoulder view of a computer screen showing a top-down pixelated city where a yellow car speeds past blue police cruisers, leaving tire tracks on the street.",
+   "Low angle shot of retail store shelves filled with bright big-box computer game boxes, lit under fluorescent store lights as eager customers reach for them.",
+   "Close-up of a vintage retro gaming setup on a desk, with a player's hands on a controller next to a lit keyboard in a dimly lit room."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-28T11:37+00:00",
+ "for_slot": "2026-12-28 slot 4"
+}
