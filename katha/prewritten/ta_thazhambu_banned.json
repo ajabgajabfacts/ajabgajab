@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "சிவன் கோயில்ல தாழம்பூ ஏன் வைக்கிறதில்ல தெரியுமா 🙏",
+  "hook_text": "பிரம்மா பொய்க்கு தாழம்பூ துணை",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "பிரம்மா ஒரு பொய் சொன்னார், அதுக்கு தாழம்பூ துணை நின்னுச்சு.",
+   "சைவ புராணங்கள் சொல்றபடி, யார் பெரியவர்னு பிரம்மாவும் விஷ்ணுவும் போட்டி போட்டாங்க.",
+   "அப்போ சிவன் ஒரு தீப்பிழம்பா தோன்றி, அதோட மூலத்தைக் கண்டுபிடிங்கன்னு சவால் விட்டார்.",
+   "பிரம்மா அன்னமா மேல பறந்தார், விஷ்ணு வராகமா அடியைத் தேடிப் போனார்.",
+   "ரெண்டு பேராலயும் கண்டுபிடிக்க முடியல, விஷ்ணு தோல்வியை ஒத்துக்கிட்டார்.",
+   "ஆனா பிரம்மா, தாழம்பூ உதவியோட, உச்சியைப் பார்த்துட்டேன்னு பொய் சொன்னார்.",
+   "தண்டனையா, பூமியில பிரம்மாவுக்குக் கோயிலே இருக்காதுன்னு சிவன் விதிச்சார்.",
+   "அதனால தான் சிவன் கோயில்கள்ல தாழம்பூ வைக்கிறதில்ல.",
+   "ஆனா உத்தரகோசமங்கை கோயில்ல, இன்னிக்கும் பூஜைக்குத் தாழம்பூ பயன்படுத்துறாங்க."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "பிரம்மாவின் பொய்க்கு துணை நின்ற தாழம்பூவின் கதை.\nஉத்தரகோசமங்கையில இன்னும் தாழம்பூ பூஜை நடக்குது.",
+  "hashtags": [
+   "தாழம்பூ",
+   "உத்தரகோசமங்கை",
+   "சிவன்",
+   "Shiva",
+   "TamilDevotional"
+  ],
+  "visuals": [
+   "Thazhambu flower",
+   "Uthirakosamangai temple",
+   "Lingodbhava Shiva"
+  ],
+  "claims_en": [
+   "According to Shaivite scripture legend, Brahma lied with the help of the thazhambu flower.",
+   "Vishnu and Brahma contested for superiority.",
+   "Shiva appeared as a flame and challenged them to find its source.",
+   "Brahma took the form of a swan and flew up; Vishnu became the boar Varaha and sought the base.",
+   "Neither found the source, and Vishnu conceded defeat.",
+   "Brahma, with the help of thazhambu, lied that he had found the pinnacle.",
+   "As punishment, Shiva ordained that Brahma would never have temples on earth.",
+   "Shiva temples do not use thazhambu in worship.",
+   "Uthirakosamangai temple still uses thazhambu for worship."
+  ],
+  "scenes": [
+   "Extreme close-up of four-faced Lord Brahma in traditional iconography, golden crown, eyes averted with guilt, a cream thazhambu flower held near him, fiery orange light",
+   "Lord Brahma and Lord Vishnu in traditional iconography facing each other proudly in a celestial realm of clouds, dignified, golden light",
+   "An endless pillar of divine flame rising from earth into the sky, Lord Shiva's serene face glowing within it, Brahma and Vishnu looking up in awe, night sky",
+   "A white swan soaring upward along the towering flame while a great boar digs downward at its base, cosmic scale, warm firelight",
+   "Lord Vishnu in traditional iconography with folded hands bowing humbly before the flame, Brahma tired beside him, soft glow",
+   "Lord Brahma holding up a cream screw pine flower and speaking boldly, the flower glowing, Vishnu watching in surprise, golden light",
+   "Lord Shiva in traditional iconography, stern and majestic, raising his hand in judgment before a bowed Brahma, blazing flame behind",
+   "A quiet South Indian Shiva temple sanctum with lamps and flower offerings, a thazhambu flower set aside outside, dim oil-lamp light",
+   "Priests in the Uthirakosamangai temple offering a cream thazhambu flower at the shrine, oil lamps, ancient stone pillars, warm devotional light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-28T19:41Z",
+ "for_slot": "2026-12-29 slot 0"
+}

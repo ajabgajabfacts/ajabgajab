@@ -1,0 +1,59 @@
+{
+ "script": {
+  "title": "கிருஷ்ணர் ஏன் ராதாவைக் கல்யாணம் பண்ணிக்கல தெரியுமா 🙏",
+  "hook_text": "ராதா கேட்ட ஒரே கேள்வி",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "ராதா கிருஷ்ணர்கிட்ட கேட்டாங்க, ஏன் என்னைக் கல்யாணம் பண்ணிக்க முடியாது?",
+   "பல இந்து நூல்கள் இந்தக் கேள்வியைப் பத்திச் சொல்லுது.",
+   "பிரம்ம வைவர்த்த புராணம், ராதாவை கிருஷ்ணர்கிட்டேருந்து பிரிக்கவே முடியாதுன்னு சொல்லுது.",
+   "நாரத பஞ்சராத்திரம் இன்னும் ஒரு படி மேல போகுது.",
+   "ஒரே இறைவன் ரெண்டா ஆனாராம், கிருஷ்ணர் ஆணா, ராதா பெண்ணா.",
+   "கிருஷ்ணர் சொன்னார், கல்யாணம்னா ரெண்டு ஆத்மாக்கள் ஒண்ணு சேர்றது.",
+   "நீயும் நானும் ஒரே ஆத்மா, என்னை நானே எப்படிக் கல்யாணம் பண்ணிக்க முடியும்?",
+   "ஆனா சில நூல்கள் சொல்லுது, பாண்டீர வனத்துல பிரம்மா முன்னிலையில அவங்களுக்கு ரகசியமா கல்யாணம் நடந்துச்சாம்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "ராதா கேட்ட கேள்விக்கு கிருஷ்ணர் சொன்ன பதில்.\nபுராணங்கள் சொல்லும் ராதா கிருஷ்ணர் கதை.",
+  "hashtags": [
+   "ராதாகிருஷ்ணா",
+   "கிருஷ்ணர்",
+   "RadhaKrishna",
+   "Krishna",
+   "TamilDevotional"
+  ],
+  "visuals": [
+   "Radha Krishna painting",
+   "Radha Krishna Kangra painting",
+   "Bhandirvan Vrindavan"
+  ],
+  "claims_en": [
+   "Radha asked Krishna why he can't marry her.",
+   "Several Hindu texts allude to these circumstances.",
+   "In the Brahma Vaivarta Purana, Radha is inseparable from Krishna.",
+   "The Narada Pancharatra Samhita describes the one single lord becoming two, a woman and a man; Krishna retained the male form and the female form became Radha.",
+   "Krishna replied that marriage is a union of two souls.",
+   "He said: You and I are one soul, how can I marry myself?",
+   "The Brahma Vaivarta Purana and Garga Samhita mention that Krishna secretly married Radha in the presence of Brahma in the Bhandirvan forest."
+  ],
+  "scenes": [
+   "Extreme close-up of Radha in traditional iconography, lotus eyes glistening with longing, jewelled veil, soft golden dusk light by the Yamuna",
+   "Ancient palm-leaf manuscripts and illustrated scriptures open in a temple library, an oil lamp glowing, painted images of Radha and Krishna on the pages",
+   "Radha and Krishna in traditional iconography standing side by side in a flowering Vrindavan grove, fully clothed, serene, dappled light",
+   "A sage holding a scripture, gazing upward in wonder, celestial clouds parting above him, morning light",
+   "A single radiant divine form dividing into two, Krishna in blue with a peacock feather and Radha in red, cosmic golden glow, dignified",
+   "Krishna in traditional iconography with flute, gentle loving smile, answering Radha under a kadamba tree, warm evening light",
+   "Close two-shot of Radha and Krishna facing each other, hands almost touching, faces calm and tender, glowing aura joining them",
+   "A quiet forest clearing in Bhandirvan, Brahma in traditional four-faced iconography blessing Radha and Krishna in wedding garlands, soft dawn light"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-28T19:46Z",
+ "for_slot": "2026-12-29 slot 3"
+}
