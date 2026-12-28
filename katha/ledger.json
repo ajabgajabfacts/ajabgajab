@@ -4523,5 +4523,34 @@
   "photos": null,
   "pics": "drawn",
   "pics_arm": "drawn"
+ },
+ {
+  "key": "kali_foot_shiva",
+  "lang": "ta",
+  "date": "2026-12-28",
+  "status": "failed_check",
+  "why": "only 0 usable images"
+ },
+ {
+  "key": "karna_kavacha",
+  "lang": "ta",
+  "date": "2026-12-28",
+  "utc": "15:35",
+  "status": "posted",
+  "video_id": "EoOb5q_sAIY",
+  "title": "🏹 கர்ணன் தன் கவசத்தை இந்திரனுக்கு தானமாக ஏன் கொடுத்தார் தெரியுமா",
+  "seconds": 32.6,
+  "slot": 3,
+  "edit": "v1",
+  "depth": true,
+  "captions": true,
+  "cover": false,
+  "title_style": "emoji_lead",
+  "festival": null,
+  "long": null,
+  "show": null,
+  "photos": null,
+  "pics": "drawn",
+  "pics_arm": "drawn"
  }
 ]
