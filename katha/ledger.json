@@ -4574,5 +4574,27 @@
   "photos": 11,
   "pics": "photo",
   "pics_arm": null
+ },
+ {
+  "key": "bear_became_corporal",
+  "lang": "en",
+  "date": "2026-12-28",
+  "utc": "22:14",
+  "status": "posted",
+  "video_id": "fj4r5tRXINs",
+  "title": "The Polish Army Drafted a Bear, and He Made Corporal",
+  "seconds": 27.6,
+  "slot": 4,
+  "edit": "v3",
+  "depth": false,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "ANIMAL LEGENDS",
+  "photos": 13,
+  "pics": "photo",
+  "pics_arm": null
  }
 ]
