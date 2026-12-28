@@ -98,5 +98,15 @@
   "space": "victor/ace-step-jam",
   "made": "2026-12-27",
   "approved": false
+ },
+ "wonder_discovery_plucks": {
+  "mood": "wonder",
+  "prompt": "Instrumental uplifting curious documentary music, plucked strings, bamboo flute and light percussion with South Indian colours, wonder and discovery, 92 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -9.7,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-28",
+  "approved": false
  }
 }
