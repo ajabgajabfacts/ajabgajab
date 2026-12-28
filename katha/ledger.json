@@ -4552,5 +4552,27 @@
   "photos": null,
   "pics": "drawn",
   "pics_arm": "drawn"
+ },
+ {
+  "key": "dazzle_ships",
+  "lang": "en",
+  "date": "2026-12-28",
+  "utc": "15:52",
+  "status": "posted",
+  "video_id": "G6o7UHKK_UU",
+  "title": "Why Britain Painted 4,000 Ships in Crazy Stripes in WWI",
+  "seconds": 34.0,
+  "slot": 5,
+  "edit": "v3",
+  "depth": false,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": null,
+  "photos": 11,
+  "pics": "photo",
+  "pics_arm": null
  }
 ]
