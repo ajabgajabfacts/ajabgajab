@@ -1,0 +1,66 @@
+{
+ "script": {
+  "title": "How a Late Student Solved Two Unsolved Problems as Homework",
+  "hook_text": "Late student solves unsolvable homework",
+  "kicker": "BIG MISTAKE",
+  "sentences": [
+   "A grad student solved two unsolved problems, thinking it was homework.",
+   "It was 1939 at Berkeley, and he walked into statistics class late.",
+   "Two problems were on the blackboard, so he copied them down.",
+   "They seemed \"a little harder than usual.\"",
+   "Days later, George Dantzig handed in both, sorry they were overdue.",
+   "Then, six weeks later, his professor gave him the news, beaming.",
+   "They were two of the most famous unsolved problems in statistics.",
+   "A year later, the professor said to put both in a binder, and he'd accept them as his thesis."
+  ],
+  "cta": "Comment below",
+  "description": "In 1939 a Berkeley student copied two problems off the blackboard and solved them.\nThey were famous unsolved problems, not homework.",
+  "hashtags": [
+   "WaitThatsReal",
+   "math",
+   "history",
+   "strangebuttrue",
+   "Berkeley"
+  ],
+  "visuals": [
+   "Blackboard equations",
+   "George Dantzig",
+   "University of California Berkeley 1930s",
+   "Sather Tower Berkeley",
+   "University lecture hall 1930s",
+   "Jerzy Neyman",
+   "Student writing notebook",
+   "Annals of Mathematical Statistics",
+   "Bound thesis binder"
+  ],
+  "claims_en": [
+   "Dantzig, a doctoral student, solved two open problems in statistical theory, which he mistook for homework.",
+   "This was in 1939, at the University of California, Berkeley, in a statistics class; he arrived late.",
+   "Near the beginning of the class, Professor Neyman wrote two problems on the blackboard and Dantzig copied/assumed they were homework.",
+   "According to Dantzig they seemed to be a little harder than usual.",
+   "A few days later he handed in completed solutions for both problems, still believing they were an overdue assignment.",
+   "Six weeks later an excited Neyman happily told him.",
+   "The problems were two of the most famous unsolved problems in statistics.",
+   "A year later Neyman told him to wrap the two problems in a binder and he would accept them as his thesis."
+  ],
+  "scenes": [
+   "Extreme close-up of a young 1930s graduate student with round glasses, eyebrows raised in quiet disbelief, chalk dust in the air, warm classroom light.",
+   "A young man in a 1930s suit hurrying through a lecture hall door at the University of California Berkeley, students already seated, morning light.",
+   "The student at a wooden desk copying two long equations from a large blackboard into a notebook, side view.",
+   "The student at a small desk at night, frowning and chewing a pencil over pages of math, a desk lamp glowing.",
+   "The student shyly handing a stack of handwritten pages to a stern professor in a 1930s office, apologetic face.",
+   "A middle-aged European professor with glasses hurrying down a university hallway holding papers, face lit up with excitement.",
+   "The professor showing the startled student his own pages, both leaning over a desk, sunlight through tall windows.",
+   "The professor shrugging and smiling as he hands the student a plain binder, the student laughing in amazement, office full of books."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-29T19:43+00:00",
+ "for_slot": "2026-12-30 slot 4"
+}

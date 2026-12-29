@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "விதுரர் போருக்கு முன் தன் வில்லை உடைச்சது ஏன் தெரியுமா ⚔️",
+  "hook_text": "தன் வில்லைத் தானே உடைத்த விதுரர்",
+  "kicker": "மகாபாரதக் கதை",
+  "sentences": [
+   "குருக்ஷேத்திரப் போருக்கு முன்னாடி, விதுரர் தன் வில்லைத் தானே உடைச்சார்.",
+   "மகாபாரதக் கதைப்படி, அப்போ அவர் ஹஸ்தினாபுரத்தோட பிரதம அமைச்சர்.",
+   "சில கதைகள்ல, அவர் கௌரவர் பக்கம் போர் செஞ்சிருந்தா பாண்டவர்கள் நசுங்கிப் போயிருப்பாங்களாம்.",
+   "அந்த வில்லை விஷ்ணுவே செஞ்சதா சொல்லுவாங்க.",
+   "கிருஷ்ணர் சமாதானத் தூதரா வந்தப்போ, தூதர் சொல்றதைக் கேளுங்கன்னு விதுரர் சபையில திரும்பத் திரும்பச் சொன்னார்.",
+   "பொறுமை இழந்த துரியோதனன், விதுரரோட அம்மாவை இழிவாப் பேசி, சோறு போட்டவங்களுக்குத் துரோகம்னு கத்தினான்.",
+   "அந்த அவமானத்தை எதிர்த்து, அதே இடத்துல பதவியை விட்டு, வில்லை உடைச்சு, போர்ல கலந்துக்க மாட்டேன்னு சபதம் செஞ்சார் விதுரர்.",
+   "அன்னைக்குத் துரியோதனன் வாயை மூடியிருந்தா, போர் எப்படி முடிஞ்சிருக்கும்?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "விஷ்ணு செய்த வில்லை விதுரர் ஏன் உடைத்தார்?\nதுரியோதனனின் ஒரு அவமானப் பேச்சு மாற்றிய மகாபாரதக் கதை.",
+  "hashtags": [
+   "விதுரர்",
+   "மகாபாரதம்",
+   "Vidura",
+   "Mahabharata",
+   "TamilShorts"
+  ],
+  "visuals": [
+   "Vidura Dhritarashtra",
+   "Vidura Mahabharata",
+   "Duryodhana painting"
+  ],
+  "claims_en": [
+   "Before the Kurukshetra War, Vidura broke his bow.",
+   "In the Mahabharata, Vidura was prime minister of the Kauravas at Hastinapura.",
+   "Lesser-known versions say if Vidura had fought for the Kauravas, the Pandavas would have been crushed.",
+   "Vidura's bow was crafted by Vishnu himself.",
+   "During Krishna's visit as peace emissary, Vidura repeatedly advised the court to heed the messenger.",
+   "Irritated, Duryodhana insulted Vidura's mother and blamed her for Vidura betraying the Kauravas who had been feeding him.",
+   "In protest, Vidura resigned on the spot as prime minister, broke his bow and vowed not to take part in the war.",
+   "Ending question (no factual claim): how the war might have ended if Duryodhana had not spoken."
+  ],
+  "scenes": [
+   "Extreme close-up of the elderly sage-minister Vidura, white beard, eyes blazing with hurt and resolve, gripping a bow as it snaps, golden court lamps behind.",
+   "Vidura in dignified white minister's robes standing in the grand pillared royal court of Hastinapura, the blind king Dhritarashtra on the throne, warm light.",
+   "Vidura on a battlefield vision, drawing a great bow with calm mastery, dust and banners of an ancient Indian army in the distance.",
+   "Close-up of a divine bow glowing faintly blue and gold in Vidura's hands, Lord Vishnu's conch and discus emblems carved on it.",
+   "Lord Krishna in yellow silk with a peacock feather seated in the Kaurava court as envoy, Vidura standing and urging the court with an open palm.",
+   "Duryodhana in royal armour and crown rising from his seat, pointing angrily at Vidura, courtiers turning in shock.",
+   "Vidura removing his minister's insignia and breaking his bow across his knee in the middle of the silent court, face calm and firm.",
+   "Wide shot of the empty Kurukshetra battlefield at dusk, a broken bow lying on the ground, long shadows."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-29T19:43+00:00",
+ "for_slot": "2026-12-30 slot 3"
+}
