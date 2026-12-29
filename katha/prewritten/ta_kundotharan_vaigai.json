@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "வைகை நதி மதுரைக்கு வர குண்டோதரன் காரணமானது ஏன் தெரியுமா 🙏",
+  "hook_text": "குண்டோதரன் குடித்த மதுரைத் தண்ணீர்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "திருவிளையாடற்புராணக் கதையின்படி, கல்யாண விருந்து மொத்தத்தையும் ஒரு குள்ளன் தின்று தீர்த்தான்.",
+   "மீனாட்சி திருமணத்தில் மிஞ்சிய உணவை முடிக்க குண்டோதரனை சிவன் அனுப்பினார்.",
+   "அவனுக்குள் வடமுகாக்கினி எரிய, மலை போல குவிந்த உணவெல்லாம் நொடியில் காலியானது.",
+   "பசி அடங்காமல் பூமி தந்த உணவையும் தின்று, அவனது உடம்பே பெருத்து வீங்கியது.",
+   "அடுத்து வந்த தாகத்தில், மதுரையின் மொத்த கிணறு குளத்து தண்ணீரையும் குடித்து முடித்தான்.",
+   "அவனின் தாகம் தணிக்கவே, சிவன் தன் சடையில் இருந்த கங்கையை வைகை நதியாக வரவழைத்தார்.",
+   "ஒரு குள்ளனின் தாகம்தான் மதுரைக்கு இந்த நதியைத் தந்ததா?"
+  ],
+  "cta": "பதில் சொல்லுங்க",
+  "description": "குண்டோதரனின் அடங்காத பசியும் வைகை நதியின் தோற்றமும்.\nமதுரை திருவிளையாடற் புராணத்தின் சுவாரசியமான கதை.",
+  "hashtags": [
+   "Kundotharan",
+   "VaigaiRiver",
+   "MaduraiMeenakshi",
+   "Thiruvilaiyadal",
+   "TamilShorts"
+  ],
+  "visuals": [
+   "Meenakshi Sundareswarar wedding mural Kundotharan eating Madurai",
+   "Kundotharan Thiruvilaiyadal Puranam painting Madurai temple",
+   "Vaigai river Madurai Meenakshi temple view",
+   "Shiva releasing Ganga Madurai Nayak art"
+  ],
+  "claims_en": [
+   "According to Thiruvilaiyadal Puranam, a dwarf ate the entire wedding feast.",
+   "Shiva sent Kundotharan to consume the leftover wedding feast of Meenakshi.",
+   "Shiva placed Vadamugagni (sea fire) inside him, and mountains of food vanished rapidly.",
+   "Still hungry, Kundotharan ate food emerging from the earth until his body swelled.",
+   "Thirsty, he drank all the water in the wells and tanks of Madurai.",
+   "To quench his thirst, Shiva commanded Ganga from his hair to flow as the river Vaigai.",
+   "Kundotharan's thirst is thus said to have brought the river Vaigai to Madurai."
+  ],
+  "scenes": [
+   "Extreme close-up of the dwarf Kundotharan, wild bulging eyes and gaping mouth crammed with food, sweating with an intense demonic appetite, dramatic warm firelight.",
+   "Medium shot of Lord Shiva with a serene smile gesturing towards the emaciated dwarf Kundotharan, at the grand royal wedding pavilion of Meenakshi in ancient Madurai.",
+   "Wide shot of mountains of cooked rice and savory dishes disappearing into Kundotharan's mouth with supernatural speed, as terrified cooks look on.",
+   "Medium shot of Kundotharan with a grotesquely swollen belly, eating food springing up spontaneously from four deep pits in the ground.",
+   "Wide shot of Kundotharan kneeling over an ancient stone stepwell in Madurai, drinking every last drop until the cracked earth beneath is dry.",
+   "Low angle dynamic shot of Lord Shiva releasing the fierce rushing torrent of goddess Ganga from his matted dreadlocks, transforming into the wide Vaigai river.",
+   "Medium wide shot of the river Vaigai flowing calmly under the evening sky towards ancient Madurai, with Kundotharan standing satisfied on the riverbank."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-29T11:18+00:00",
+ "for_slot": "2026-12-29 slot 3"
+}
