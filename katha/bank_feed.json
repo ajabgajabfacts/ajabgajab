@@ -2334,5 +2334,37 @@
   "angle": "Russian scientists bred wild foxes solely for tameness, unexpectedly causing them to develop floppy ears and wagging tails.",
   "score": 9,
   "added": "2026-12-27"
+ },
+ {
+  "key": "frozen_peas",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Frozen Peas"
+  ],
+  "art": [
+   "Orson Welles",
+   "Findus frozen peas",
+   "Frozen Peas"
+  ],
+  "angle": "Filmmaker Orson Welles complained on tape while narrating a series of British television commercials for Findus frozen peas.",
+  "score": 8,
+  "added": "2026-12-29"
+ },
+ {
+  "key": "madagascar_plan",
+  "lang": "en",
+  "kind": "history",
+  "wiki": [
+   "Madagascar Plan"
+  ],
+  "art": [
+   "Madagascar Plan",
+   "Madagascar 1940 map",
+   "Madagascar Plan"
+  ],
+  "angle": "Nazi Germany drafted a plan to relocate the Jewish population of Europe to the island of Madagascar.",
+  "score": 8,
+  "added": "2026-12-29"
  }
 ]
