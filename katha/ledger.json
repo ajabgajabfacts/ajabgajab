@@ -4706,5 +4706,27 @@
   "photos": 13,
   "pics": "photo",
   "pics_arm": null
+ },
+ {
+  "key": "gta_was_a_police_game",
+  "lang": "en",
+  "date": "2026-12-29",
+  "utc": "22:11",
+  "status": "posted",
+  "video_id": "ffsDEE404D0",
+  "title": "Why the Biggest Crime Game Ever Started as a Cop Simulator",
+  "seconds": 30.0,
+  "slot": 4,
+  "edit": "v3",
+  "depth": true,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "BIG MISTAKE",
+  "photos": 6,
+  "pics": "photo",
+  "pics_arm": null
  }
 ]
