@@ -108,5 +108,15 @@
   "space": "victor/ace-step-jam",
   "made": "2026-12-28",
   "approved": false
+ },
+ "village_folk_parai": {
+  "mood": "wonder",
+  "prompt": "Instrumental Tamil village folk music, parai drum and urumi melam with flute, earthy and lively, 100 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -15.1,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-29",
+  "approved": false
  }
 }
