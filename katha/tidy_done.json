@@ -1,6 +1,141 @@
 {
-"changed": [],
-"skipped": [],
+"changed": [
+{
+"id": "EfAlBz3CY2I",
+"lang": "te",
+"views": 141,
+"title": "భక్త కన్నప్ప త్యాగం వెనుక ఉన్న అసలు రహస్యం!",
+"prior": {
+"uploadStatus": "processed",
+"privacyStatus": "public",
+"license": "youtube",
+"embeddable": true,
+"publicStatsViewable": true,
+"madeForKids": false,
+"selfDeclaredMadeForKids": false
+},
+"at": "2026-12-29 15:48"
+},
+{
+"id": "wF4SXqX4FVI",
+"lang": "hi",
+"views": 47,
+"title": "एक परछाई ने भानगढ़ को कैसे बर्बाद कर दिया?",
+"prior": {
+"uploadStatus": "processed",
+"privacyStatus": "public",
+"license": "youtube",
+"embeddable": true,
+"publicStatsViewable": true,
+"madeForKids": false,
+"selfDeclaredMadeForKids": false
+},
+"at": "2026-12-29 15:48"
+},
+{
+"id": "XfiKaBRju9Y",
+"lang": "hi",
+"views": 179,
+"title": "भारत की 7 सबसे रहस्यमयी जगहें, जिनका सच आज भी पहेली है!",
+"prior": {
+"uploadStatus": "processed",
+"privacyStatus": "public",
+"license": "youtube",
+"embeddable": true,
+"publicStatsViewable": true,
+"madeForKids": false,
+"selfDeclaredMadeForKids": false
+},
+"at": "2026-12-29 15:48"
+},
+{
+"id": "qDn6fFjJ5eg",
+"lang": "hi",
+"views": 18,
+"title": "ऊपर से नीचे कैसे तराशा गया यह विशालकाय मंदिर?",
+"prior": {
+"uploadStatus": "processed",
+"privacyStatus": "public",
+"license": "youtube",
+"embeddable": true,
+"publicStatsViewable": true,
+"madeForKids": false,
+"selfDeclaredMadeForKids": false
+},
+"at": "2026-12-29 15:48"
+},
+{
+"id": "4pwBrxbAG2I",
+"lang": "te",
+"views": 100,
+"title": "రావణుడు కైలాస పర్వతాన్ని ఎత్తినప్పుడు ఏం జరిగింది?",
+"prior": {
+"uploadStatus": "processed",
+"privacyStatus": "public",
+"license": "youtube",
+"embeddable": true,
+"publicStatsViewable": true,
+"madeForKids": false,
+"selfDeclaredMadeForKids": false
+},
+"at": "2026-12-29 15:48"
+},
+{
+"id": "zJ1o_5EW6zc",
+"lang": "bn",
+"views": 517,
+"title": "জাতিঙ্গার রহস্য: রাতে আলো দেখে কেন আছড়ে পড়ে পাখিরা?",
+"prior": {
+"uploadStatus": "processed",
+"privacyStatus": "public",
+"license": "youtube",
+"embeddable": true,
+"publicStatsViewable": true,
+"madeForKids": false,
+"selfDeclaredMadeForKids": false
+},
+"at": "2026-12-29 15:48"
+},
+{
+"id": "PuXYM7yF72Q",
+"lang": "hi",
+"views": 30,
+"title": "अमृत पीते ही असुर के दो टुकड़े क्यों हुए?",
+"prior": {
+"uploadStatus": "processed",
+"privacyStatus": "public",
+"license": "youtube",
+"embeddable": true,
+"publicStatsViewable": true,
+"madeForKids": false,
+"selfDeclaredMadeForKids": false
+},
+"at": "2026-12-29 15:48"
+},
+{
+"id": "s62UOmzpc5M",
+"lang": "or",
+"views": 773,
+"title": "ଭାରତର ଏହି ୭ଟି ରହସ୍ୟମୟ ଜାଗା ବିଷୟରେ ଆପଣ ଜାଣିଛନ୍ତି କି?",
+"prior": {
+"uploadStatus": "processed",
+"privacyStatus": "public",
+"license": "youtube",
+"embeddable": true,
+"publicStatsViewable": true,
+"madeForKids": false,
+"selfDeclaredMadeForKids": false
+},
+"at": "2026-12-29 15:48"
+}
+],
+"skipped": [
+{
+"id": "hlxBJbcPMlI",
+"why": "gone or not public",
+"at": "2026-12-29 15:48"
+}
+],
 "promo": {
 "TPS3GNTTTpU": [
 "mSncBzlX164",
@@ -18,7 +153,13 @@
 "sLrhnlM7Qp4",
 "c_S_EJ-q2uM",
 "Z7U6oO0ez28",
-"2lotbWDh0Ls"
+"2lotbWDh0Ls",
+"WpUX8qZOP80",
+"Zq0kIvv6zAQ"
+],
+"35woUZojvvg": [
+"Q4yOhEXexlQ",
+"A0Lpe67X6vM"
 ]
 }
 }
