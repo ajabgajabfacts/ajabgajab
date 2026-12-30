@@ -1,61 +1,57 @@
 {
  "script": {
-  "title": "சுசீந்திரம் தூணைத் தட்டினா ஏன் சங்கீதம் கேட்குது தெரியுமா 🙏",
-  "hook_text": "கல்லைத் தட்டினா சங்கீதம்",
-  "kicker": "கோயில் அதிசயம்",
+  "title": "சுசீந்திரம் கோயில் தூணைத் தட்டினா இசை வருவது ஏன் தெரியுமா 🙏",
+  "hook_text": "பாடும் சுசீந்திரம் கல் தூண்கள்",
+  "kicker": "அதிசய தூண்",
   "sentences": [
-   "கல் தூணைத் தட்டினா சங்கீதம் கேட்குமா?",
-   "கன்னியாகுமரி பக்கம் சுசீந்திரம் கோயில்ல கேட்கும்.",
-   "அங்க அலங்கார மண்டபத்துல நாலு தூண், பதினெட்டு அடி உயரம்.",
-   "ஒரே கல்லுல செதுக்கின தூண்கள் அது.",
-   "தட்டினா ஒவ்வொண்ணும் வேற வேற சுரம் கொடுக்குது.",
-   "கோயில் பேர்லயும் ஒரு கணக்கு இருக்கு.",
-   "தாணுன்னா சிவன், மால்னா விஷ்ணு, அயன்னா பிரம்மா.",
-   "மூணு பேரும் ஒரே லிங்கத்துல இருக்கிறதால தான் அவர் தாணுமாலயன்.",
-   "கல்லு பாடுது, லிங்கத்துல மூணு சாமி, இந்த மார்கழித் திருவிழாவுக்குப் போவீங்களா?"
+   "சுசீந்திரம் கோயில் தூணைத் தட்டினா மட்டும் பாட்டு சத்தம் எப்படி கேட்குது?",
+   "இங்க இருக்கிற அலங்கார மண்டபத்துல மொத்தம் நாலு இசைத் தூண்கள் இருக்கு.",
+   "ஒவ்வொரு தூணும் பதினெட்டு அடி உயரத்துல, ஒரே பாறையில செதுக்கப்பட்டது.",
+   "விரலால தட்டுனாலே விதவிதமான இசை ஸ்வரங்கள் அதுல கேட்குது.",
+   "இந்த கோயிலோட மூலவர் பெயரிலேயே மும்மூர்த்திகளும் அடக்கம்.",
+   "ஸ்தானுன்னா சிவன், மால்னா விஷ்ணு, அயன்னா பிரம்மான்னு மூணு பேரும் இங்க ஒன்னா நிக்கிறாங்க.",
+   "மார்கழி மாசத்துல நடக்கிற இவங்களோட பெரிய திருவிழாவை நீங்க பார்த்திருக்கீங்களா?"
   ],
-  "cta": "கமெண்ட் பண்ணுங்க",
-  "description": "சுசீந்திரம் தாணுமாலயன் கோயிலின் இசைத் தூண்கள்.\nஒரே லிங்கத்தில் சிவன், விஷ்ணு, பிரம்மா.",
+  "cta": "கீழே சொல்லுங்க",
+  "description": "சுசீந்திரம் ஸ்தானுமாலயன் கோயிலின் அதிசய இசைத் தூண்கள் மற்றும் மும்மூர்த்திகளின் பெருமை. ஒரே கல்லில் செதுக்கப்பட்ட பதினெட்டு அடி தூண்களின் பின்னணி என்ன?",
   "hashtags": [
+   "SuchindramTemple",
+   "MusicalPillars",
    "சுசீந்திரம்",
-   "தாணுமாலயன்",
-   "Suchindram",
-   "Margazhi",
-   "TamilTemple"
+   "Sthanumalayan",
+   "TamilNaduTemples"
   ],
   "visuals": [
-   "Suchindram musical pillars",
-   "Thanumalayan Temple Suchindram",
-   "Suchindram temple gopuram",
-   "Suchindram temple corridor"
+   "Suchindram Temple musical pillars",
+   "Thanumalayan Temple Suchindram gopuram",
+   "Suchindram Alankara Mandapam pillars"
   ],
   "claims_en": [
-   "The Thanumalayan Temple is in Suchindram, Kanyakumari district.",
-   "There are four musical pillars carved out of a single stone, 18 feet tall, in the Alankara Mandapam.",
-   "They emit the sounds of various musical notes when struck.",
-   "Stanu means Shiva, Mal means Vishnu, Ayan means Brahma.",
-   "The main linga represents the three gods.",
-   "The festival during Margazhi is the temple's most prominent festival."
+   "The Thanumalayan Temple in Suchindram has four musical pillars carved out of a single stone.",
+   "The musical pillars are located in the Alankara Mandapam.",
+   "The musical pillars stand at 18 feet (5.5 m) in height.",
+   "The pillars emit different musical notes when struck.",
+   "The name Sthanumalaya represents the Trimurti: Stanu means Shiva, Mal means Vishnu, and Ayan means Brahma.",
+   "The linga represents Shiva, Vishnu, and Brahma in a single form.",
+   "The festival during Margazhi is the most prominent annual festival of the temple."
   ],
   "scenes": [
-   "Extreme close-up of an ear pressed to a carved granite pillar, eyes wide",
-   "The tall white gopuram of Suchindram at dawn",
-   "Four tall carved granite pillar clusters in a dim stone hall",
-   "A sculptor's chisel shaping granite, stone dust in the light",
-   "A hand gently tapping a slim stone column",
-   "Oil lamps in front of a sanctum door",
-   "Shiva, Vishnu and Brahma standing together, dignified, traditional iconography",
-   "A stone linga decorated with flowers in lamp light",
-   "Festival crowd with lamps before the white gopuram at night"
+   "Extreme close-up of a devotee's hand gently tapping an intricately carved granite musical pillar in a stone hall, ancient carvings catching warm oil lamp glow, cinematic depth of field.",
+   "Medium wide shot of the majestic Alankara Mandapam corridor inside Suchindram temple showing the four towering carved musical stone pillars under soft morning sunlight.",
+   "Low angle vertical shot emphasizing the full 18-foot height of a single monolithic stone pillar, exquisitely sculpted with ornate Indian motifs.",
+   "Close-up of fingers gently striking different slender shafts of the monolithic pillar, capturing the delicate craftsmanship of the granite stone.",
+   "Atmospheric view of the inner sanctum entrance adorned with brass oil lamps flickering in the dark, exuding sacred antiquity.",
+   "Artistic traditional representation of Lord Shiva, Lord Vishnu, and Lord Brahma standing together unified in divine grace with gentle ethereal backlighting.",
+   "Wide festive shot outside Suchindram temple during the Margazhi chariot festival, large crowds of devotees surrounding the grand wooden temple car beneath clear skies."
   ]
  },
  "check": {
   "ok": true,
   "problems": [],
-  "by": "claude self-check"
+  "fixed_sentences": []
  },
- "verified": false,
- "by": "claude",
- "written": "2026-12-30T23:36+00:00",
- "for_slot": "2026-12-31"
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-30T23:44+00:00",
+ "for_slot": "2026-12-31 slot 0"
 }

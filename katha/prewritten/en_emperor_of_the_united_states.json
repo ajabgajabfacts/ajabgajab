@@ -1,0 +1,66 @@
+{
+ "script": {
+  "title": "How a Ruined Rice Trader Became San Francisco's Emperor",
+  "hook_text": "Broke Trader Called Himself Emperor",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "A broke trader called himself emperor, and his city played along.",
+   "In 1859, ruined by a rice deal, Joshua Norton walked into a San Francisco paper.",
+   "He handed over a letter declaring himself ruler, and they ran it.",
+   "He wore a secondhand military uniform and rode ferries and trains free.",
+   "Then he issued his own bills.",
+   "Restaurants actually took them, and police saluted him on the street.",
+   "He even demanded a bay bridge, and in 1936 one opened.",
+   "Today, his surviving notes sell for over ten thousand dollars."
+  ],
+  "cta": "Comment below",
+  "description": "In 1859, a ruined businessman declared himself ruler of the nation, and San Francisco played right along.\nDecades later, the bridge he demanded across the bay actually opened.",
+  "hashtags": [
+   "EmperorNorton",
+   "SanFranciscoHistory",
+   "WeirdHistory",
+   "TrueStory",
+   "AmericanHistory"
+  ],
+  "visuals": [
+   "Emperor Norton uniform",
+   "San Francisco 1859",
+   "Joshua Norton portrait",
+   "San Francisco Bulletin",
+   "San Francisco ferry 1870",
+   "Emperor Norton scrip",
+   "San Francisco police 1870",
+   "San Francisco Bay Bridge"
+  ],
+  "claims_en": [
+   "Joshua Norton was ruined financially following a failed rice deal before 1859.",
+   "In 1859, Joshua Norton walked into a San Francisco newspaper office and hand-delivered a letter declaring himself Emperor of the United States.",
+   "The San Francisco newspaper published his proclamation.",
+   "Norton wore a secondhand United States Army blue uniform with gold-plated epaulettes.",
+   "Norton received free passage on ferries and trains.",
+   "Norton issued his own promissory notes, which were accepted by some restaurants in San Francisco.",
+   "San Francisco police officers saluted Norton as he passed in the street.",
+   "Norton issued decrees calling for a bridge across the bay, and the San Francisco–Oakland Bay Bridge opened in 1936.",
+   "Surviving notes issued by Norton sell for more than $10,000 at auction."
+  ],
+  "scenes": [
+   "Extreme close-up of a weathered middle-aged bearded man's face in 1859, eyes wide with fierce, proud conviction, wearing a tall dark beaver hat with a feather and gold-trimmed collar, warm gaslight illuminating his face against a blurred 19th-century city street.",
+   "Medium wide shot of Joshua Norton in a worn 1850s dark frock coat stepping through wooden double doors into a busy 1859 brick newspaper office in San Francisco, his expression tense and determined, warm afternoon sunlight streaming through tall paned windows.",
+   "Over-the-shoulder medium shot inside a dimly lit 1859 printing room with heavy cast-iron presses, Norton handing a folded parchment sheet to a startled editor in rolled-up sleeves, soft oil lamp glow on their faces.",
+   "Full-body tracking shot of Norton striding proudly onto the wooden deck of a 19th-century steam ferry on a misty bay, wearing a faded blue military coat with gold epaulettes, a feathered beaver hat, and carrying a walking stick, his face serene and regal.",
+   "Close-up of Norton's weathered hands on a polished wooden café counter presenting crisp antique engraved promissory paper notes without readable words, warm golden lantern light reflecting off a brass coin tray, Norton smiling faintly in soft focus behind.",
+   "Medium two-shot on a cobblestone 1870s San Francisco street in crisp morning light, a uniformed police officer in a period cap raising a crisp salute as Norton walks past with a dignified nod and a slight proud smile.",
+   "Wide cinematic landscape shot at golden hour of the towering steel suspension spans of the San Francisco–Oakland Bay Bridge stretching across calm shimmering water in 1936, dramatic warm sunset light breaking through coastal clouds.",
+   "Close-up studio-lit still life of an aged, delicately engraved 19th-century collector paper bill resting inside a velvet-lined wooden auction display case, soft directional museum lighting highlighting the worn paper fibers with no legible text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-30T23:50+00:00",
+ "for_slot": "2026-12-31 slot 4"
+}
