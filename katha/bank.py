@@ -1456,7 +1456,7 @@ def real(key, wiki, art, angle, kind="wonder"):
     add2(key, "ta", kind, wiki, art, angle + _REAL)
 
 
-real("kal_garuda_weight", ["Thirunarayur Nambi Temple#Kal Garuda"],
+real("kal_garuda_weight", ["Thirunarayur Nambi Temple#Kal Garuda, an image", "Thirunarayur Nambi Temple#Kal Garuda"],
      ["Nachiyar Koil temple", "Thirunarayur Nambi Temple", "Garuda statue temple Tamil Nadu", "Garuda sevai procession"],
      "why the stone Garuda at Nachiyar Koil needs 4 people to lift it in the shrine and 128 at the main gate: it is believed "
      "to get heavier at every gate it passes, 4, 8, 16, 32, 64, then 128")
