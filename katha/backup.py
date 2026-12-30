@@ -10,7 +10,7 @@ Needs only the standard library + requests, so the routine runs it without the r
     python katha/backup.py source <key>      # the English Wikipedia text a script may use
     python katha/backup.py validate          # shape + word-count check of backup/ and prewritten/ files
 """
-import json, re, sys
+import datetime as dt, json, re, sys
 from pathlib import Path
 import requests
 
@@ -20,8 +20,8 @@ import bank, festivals
 from langs import LANGS
 
 DIR = HERE / "backup"
-# The fixed daily slots: Kannada slot 0, Hindi slot 2, Telugu slot 3, Strange But True (en).
-TARGET = {"kn": 3, "te": 2, "hi": 2, "en": 2}
+# What posts daily: Tamil (Tamil-only since 2026-12-20; this still asked for kn/te/hi until 12-31) and Wait, That's Real? (en).
+TARGET = {"ta": 4, "en": 2}
 KEYS = ("title", "hook_text", "kicker", "sentences", "cta", "description", "hashtags", "visuals", "claims_en")
 
 
@@ -38,6 +38,10 @@ def _taken():
 def candidates(lang, n):
     """Next unused stories: the language's own regional ones first, then pan-Indian (not for en)."""
     taken = _taken()
+    if lang == "ta":                 # real temples and living customs only (make.REAL_ONLY_FROM), weakest first: the
+        #                              strongest are for ordinary days, a backup may sit here for weeks
+        held = festivals.reserved(dt.date.today())
+        return [s for k in reversed(bank.REAL) if (k, lang) not in taken and k not in held for s in bank.S if s["key"] == k][:n]
     regional = [s for s in bank.S if s["lang"] == lang and (s["key"], lang) not in taken]
     common = [s for s in bank.S if s["lang"] == "all" and (s["key"], lang) not in taken] if lang != "en" else []
     return (regional + common)[:n]
