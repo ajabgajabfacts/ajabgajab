@@ -137,7 +137,9 @@ EVENTS = [
         "ta": ["murugan_six_faces", "tiruchendur_peacock", "murugan_fruit", "swamimalai_teacher", "tiruttani_365",
                "avvaiyar_naaval"]}),
     ("Thaipusam", D(2027, 1, 21), D(2027, 1, 22), {
-        "ta": ["thaipusam_vel", "batu_caves_vel", "idumban_kavadi", "thaipusam_world"]}),
+        # the two legends moved here from "Thai month" on 12-31: outside festival days Tamil tells real temples only
+        "ta": ["thaipusam_vel", "batu_caves_vel", "idumban_kavadi", "thaipusam_world", "murugan_six_faces",
+               "tiruchendur_peacock"]}),
     # Tamil "why" stories (owner 2026-12-23; bank.py has the demand numbers): the names people actually search for, one
     # question each, strongest first, at 12:05 and 20:35 IST until they run out. Margazhi keeps 08:05 and the pilgrim
     # guides 18:05, so the four slots of a day compare the kinds. Verdict ~2027-01-10: median vs the same days' others.
@@ -154,13 +156,13 @@ EVENTS = [
     # goes up early. CONFIRM the Madurai dates in March (Thirukalyanam 18 Apr, the Vaigai entry at the full moon, 20-21).
     ("Republic Day", D(2027, 1, 26), D(2027, 1, 26), {
         "ta": ["uthiramerur_pot_vote", "kuyili_ghee", "tiruppur_kumaran_flag", "maruthu_valari"]}),
-    ("Thai Amavasai", D(2027, 2, 6), D(2027, 2, 6), {"ta": ["abhirami_pattar_new_moon", "markandeya"]}),
+    ("Thai Amavasai", D(2027, 2, 6), D(2027, 2, 6), {"ta": ["abhirami_pattar_new_moon", "sorimuthu_new_moon", "markandeya"]}),
     ("Ratha Saptami", D(2027, 2, 13), D(2027, 2, 13), {"ta": ["suryanar_nine_planets"]}),
     ("Masi Magam", D(2027, 2, 20), D(2027, 2, 20), {"ta": ["kumbakonam_pot", "mahamaham_nine_rivers"]}),
     ("Shivaratri season", D(2027, 2, 27), D(2027, 3, 5), {
         "ta": ["five_element_temples", "shiva_ganga_jata", "vedaranyam_door"]}),
     ("Maha Shivaratri", D(2027, 3, 6), D(2027, 3, 6), {
-        "ta": ["shivaratri_stay_awake", "brahma_lie_no_temple", "neelakantha_throat", "nataraja_changed_leg"]}),
+        "ta": ["shivaratri_stay_awake", "sivalaya_ottam_12", "brahma_lie_no_temple", "neelakantha_throat", "nataraja_changed_leg"]}),
     ("Mayana Kollai", D(2027, 3, 7), D(2027, 3, 7), {"ta": ["mayana_kollai"]}),
     ("Karadaiyan Nombu", D(2027, 3, 15), D(2027, 3, 15), {"ta": ["savitri_satyavan"]}),
     ("Panguni Uthiram", D(2027, 3, 22), D(2027, 3, 22), {"ta": ["ekambareswarar_mango", "kartikeya_wives"]}),
@@ -352,6 +354,23 @@ def langs_for(day):
     out = []
     for _, _, _, by_lang in active(day):
         out += [l for l in by_lang if l not in out and in_focus(l, day)]
+    return out
+
+
+SEASON_DAYS = 4                      # an event this long or longer is a season, not a festival day
+
+
+def day_keys(lang, day):
+    """Keys of the short festivals on `day` (Pongal, Thaipusam...), not of the seasons (Ayyappa, Margazhi, Epic whys).
+    make.may_tell: Tamil tells these as they are, and everything else only when it is a real temple or a living custom."""
+    out = []
+    for name, first, last, by_lang in active(day):
+        if (last - first).days + 1 >= SEASON_DAYS:
+            continue
+        ks = by_lang.get(lang, [])
+        if DAY_OF.get(name) and day < DAY_OF[name]:
+            ks = ks[:EVE_KEYS.get(name, 0)]
+        out += ks
     return out
 
 

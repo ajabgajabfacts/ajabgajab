@@ -21,6 +21,10 @@ Entry shape (new story):
    "art": ["Commons search", ...], "angle": "the one striking fact",
    "trend": {"why": "...", "signals": ["ta.wikipedia #3 Kanda Sashti Kavasam", ...], "until": "2026-11-16",
              "score": 9}, "added": "2026-11-14"}
+Tamil (from 2026-12-31): the entry also needs "real": true (it is about a temple people can visit or a custom people keep
+today) or "festival": "<the festival being kept that day>". Retold legends got a middle of 71 views against 255.
+Tamil STOCK (2026-12-31): Tamil uses about four real-temple stories a day, so the scout also adds plain ones that are not
+tied to a trend: the same entry with "stock": true, "real": true and no "trend". make.pick tells them after bank.REAL.
 An existing bank story only needs key, lang (the language to tell it in), trend and added.
 
     python katha/trends.py status         # active picks, posted or not, and today's slot languages
@@ -58,6 +62,11 @@ def keys_for(lang, day=None):
     return list(dict.fromkeys(e["key"] for e in es))
 
 
+def allowed_ta(key, day=None):
+    """The scout marked this Tamil pick as a real temple / living custom, or as today's festival (make.may_tell)."""
+    return any(e["key"] == key and e.get("lang") == "ta" and (e.get("real") or e.get("festival")) for e in active(day))
+
+
 def langs_for(day=None, done=frozenset()):
     """Languages with an active trend story not yet told (done = {(key, lang)}), best score first."""
     import festivals                                   # Ajab's Telugu + Tamil focus from 11-28 (festivals.FOCUS)
@@ -91,12 +100,24 @@ def validate():
                 bad.append(f"{where}: art needs at least 2 Commons search phrases")
             if not e.get("angle"):
                 bad.append(f"{where}: angle missing")
+        if e.get("stock"):
+            if not (new and e.get("lang") == "ta" and e.get("real") and not e.get("trend")):
+                bad.append(f"{where}: a stock entry is a new tr_ story with lang ta, \"real\": true and no trend")
+            try:
+                dt.date.fromisoformat(e["added"])
+            except Exception:
+                bad.append(f"{where}: added must be YYYY-MM-DD")
+            continue
         try:
             a, u = dt.date.fromisoformat(e["added"]), dt.date.fromisoformat(tr["until"])
             if not 0 <= (u - a).days <= MAX_DAYS:
                 bad.append(f"{where}: until must be 0-{MAX_DAYS} days after added")
         except Exception:
             bad.append(f"{where}: added / trend.until must be YYYY-MM-DD")
+        if e.get("lang") == "ta" and e.get("added", "") >= "2027-01-01" and not (e.get("real") or e.get("festival")) \
+                and k not in bank.REAL:
+            bad.append(f"{where}: Tamil needs \"real\": true (a temple you can visit or a custom people keep) or "
+                       "\"festival\": \"<name>\"; a retold legend is not posted on an ordinary day")
         if not tr.get("why") or not tr.get("signals") or not isinstance(tr.get("score"), (int, float)):
             bad.append(f"{where}: trend needs why, signals and a numeric score")
     for b in bad:
@@ -119,9 +140,18 @@ def status():
                  ("script verified" if pre.exists() and make._verified(pre) else
                   "script waiting for Gemini" if pre.exists() else "no script yet"))
         print(f"{e['added']}..{e['trend']['until']}  {e['lang']} {e['key']:32} score {e['trend'].get('score')}  {state}")
+    n = len(real_left())
+    print(f"Tamil real-temple stories left: {n} (about {n // 4} ordinary days)" + ("  <- LOW, add stock" if n < 40 else ""))
     for day in (today, today + dt.timedelta(days=1)):
         print(f"{day} slot languages: " + ", ".join(f"{s}={make.slot_lang(s, day)}" for s in (0, 1, 2, 3))
               + "  (WTR slots 4/5 = en)")
+
+
+def real_left():
+    """Untold Tamil real-temple / living-custom stories, the festival ones included (bank.REAL + the scout's own)."""
+    import bank, make
+    done = {(r["key"], r["lang"]) for r in make.ledger() if r.get("status") in ("posted", "failed_check")}
+    return [s["key"] for s in bank.S if s["real"] and (s["key"] in bank.REAL or s["lang"] == "ta") and (s["key"], "ta") not in done]
 
 
 def _signal(e):
@@ -147,7 +177,7 @@ def scorecard(days=21, min_age_h=36):
     ins = insights.load()
     vids = {v["video_id"]: v for ch in (ins.get("channels") or {}).values() for v in ch.get("videos", [])}
     since = str(dt.date.today() - dt.timedelta(days=days))
-    picks = load()
+    picks = [e for e in load() if e.get("trend")]
     rows = []
     for r in make.ledger():
         v = vids.get(r.get("video_id"))
@@ -180,7 +210,9 @@ def bank_list(lang):
     import bank, make
     done = {(r["key"], r["lang"]) for r in make.ledger() if r.get("status") in ("posted", "failed_check")}
     for s in bank.S:
-        if s["lang"] in (lang, "all") and (s["key"], lang) not in done:
+        if lang == "ta" and not s["real"]:
+            continue                             # Tamil: real temples and living customs only (2026-12-31)
+        if (s["lang"] in (lang, "all") or lang == "ta") and (s["key"], lang) not in done:
             print(f"{s['key']:28} {s['lang']:4} {s['kind']:12} {', '.join(s['wiki'])[:60]}  | {s.get('angle', '')[:80]}")
 
 

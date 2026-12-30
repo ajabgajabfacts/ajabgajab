@@ -129,7 +129,26 @@ LANG_RULES = {"English": """ENGLISH (Wait, That's Real?; American adults, mostly
     seconds. Every line must name something that can be SEEN in a photo. "visuals" for English: 8-10 short searches (2-4
     words each), in story order, the first one showing the hook itself, then the people, the place, the objects and the
     period ("Gemini 6 launch", "Walter Schirra", "Mission Control 1965").
+""",
+              # 2026-12-31 (owner: "go ahead with all the changes needed"): the big Tamil Shorts of small channels open on a
+              # plain everyday puzzle; ours opened on "according to Puranic tradition" and names nobody uses at home.
+              "Tamil": """TAMIL (families in Tamil Nadu, watching between chores; they know the big gods and temples, not the texts):
+  - SENTENCE 1 IS A PLAIN QUESTION ending in "?", the way someone standing in that temple would ask the person next to
+    them: at most 12 everyday spoken words, holding the odd fact itself. Model (never reuse it): "எல்லாப் பூவும் சாமிக்கு
+    வைக்கிறோம், தாழம்பூ மட்டும் ஏன் வைக்கிறதில்ல?" The question needs no character when the story is about a place or a custom.
+  - Before the answer NEVER use "புராணப்படி", "தல புராணம்", the name of a text, a date, a district, or a king or sage most
+    families could not place. The only name in sentence 1 is a god, temple or town everybody knows.
+  - A temple or a custom is told from TODAY: what a visitor sees, touches, brings or does there. At most two sentences of
+    legend, told as belief in spoken words ("சொல்றாங்க", "நம்பிக்கை") at the point where it answers the question.
+  - Everyday spoken Tamil from start to end, no textbook words. Say one thing once.
+  - Scene 1 shows the very thing the question is about, close up.
 """}
+
+
+def question_first(sentences):
+    """Tamil Shorts open on a question (LANG_RULES). One checker-style problem when they do not."""
+    first = (sentences or [""])[0].strip().rstrip('"\u201d\u2019\'')
+    return [] if first.endswith("?") else [f"Sentence 1 must be a plain spoken question ending in '?': {first}"]
 
 
 def kicker_rule(lang_name):
@@ -158,8 +177,8 @@ Check:
 2. The script is natural, correct {lang_name} in native script (no wrong-script words, no grammar errors
    a native speaker would notice), {w0}-{w1} words, built on one astonishing specific fact (not generic praise), opens with a hook (no greeting), {ending_check}.
 3. Structure: hook -> context -> escalation -> reveal -> {ending_name}. The hook is SUPPOSED to state the astonishing
-   fact; only the explanation (how/why/who) should wait for the reveal near the end. Do not flag a hook for stating
-   the fact itself. Rounded numbers marked "about/around/more than" that stay true to the source are fine; each sentence must follow logically. No graphic violence/gore/blood/sexual detail.
+   fact, or to ask it as a plain question; only the explanation (how/why/who) should wait for the reveal near the end. Do
+   not flag a hook for stating the fact itself or for being a question. Rounded numbers marked "about/around/more than" that stay true to the source are fine; each sentence must follow logically. No graphic violence/gore/blood/sexual detail.
 4. Nothing disrespectful to any faith/community, no politics, no living people, no medical/miracle claims as fact.
    REJECT anything touching disputed religious sites or temple/mosque destruction or inter-community conflict.
 5. Title and hook are strong clickbait AND true to the story (reject a claim the SOURCE does not support).
@@ -212,8 +231,9 @@ def write(entry, lang, L, source, max_rounds=4, chapter=False):
         voice = L.get("voice") or (f"Natural spoken {L['name']}, like a gripping storyteller at a chai stall. No English "
                                    f"words unless they are everyday in spoken {L['name']}.")
         s = ai.json_call(WRITE.format(audience=L["audience"], lang_name=L["name"], title_rule=title_rule(L["name"]), source=source[:14000], voice=voice,
-                                      hook_who=HOOK_WHO.get(L["name"], "Name that character in the hook and keep the camera on them."),
-                                      lang_rules=LANG_RULES.get(L["name"], ""), kicker_rule=kicker_rule(L["name"]),
+                                      hook_who=("A temple or custom story may open without a character (see TAMIL below)." if lang == "ta" and not chapter else
+                                                HOOK_WHO.get(L["name"], "Name that character in the hook and keep the camera on them.")),
+                                      lang_rules="" if chapter and lang == "ta" else LANG_RULES.get(L["name"], ""), kicker_rule=kicker_rule(L["name"]),
                                       topic_hint=hint, w0=w0, w1=w1, feedback=feedback, **mode,
                                       angle_line=(f"ANGLE (this IS the spine; tell this moment, not the source's better-known episodes): "
                                                   f"{entry['angle']}") if entry.get("angle") else "",
@@ -226,6 +246,8 @@ def write(entry, lang, L, source, max_rounds=4, chapter=False):
                          models=ai.CHECK_MODELS, temperature=0.1)
         if lang == "en" and (tells := ai_tells(s["sentences"])):
             c = {"ok": False, "problems": c.get("problems", []) + tells, "fixed_sentences": []}
+        if lang == "ta" and not chapter and (q := question_first(s["sentences"])):
+            c = {"ok": False, "problems": c.get("problems", []) + q, "fixed_sentences": []}
         print(f"[write] round {rnd + 1}: {len(script.split())} words, ok={c.get('ok')} {c.get('problems', [])[:3]}")
         if c.get("ok"):
             return s, c

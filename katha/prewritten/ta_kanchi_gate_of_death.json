@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "காஞ்சிபுரம் கோயில்ல இறப்பு வாசல் வழியா ஏன் தவழ்ந்து போறாங்க 😱",
+  "hook_text": "இறப்பு வாசல் வழியா உள்ளே",
+  "kicker": "கோயில் வழக்கம்",
+  "sentences": [
+   "இந்தக் காஞ்சிபுரம் கோயில்ல ஏன் தவழ்ந்து தவழ்ந்து உள்ளே போறாங்க?",
+   "கைலாசநாதர் கோயில், ஊர்லயே ரொம்பப் பழைய கோயில்கள்ல ஒண்ணு.",
+   "சிவனைச் சுத்தி வர அங்க ஒரு குறுகலான பாதை இருக்கு.",
+   "ஏழு படி ஏறி, சின்ன வழிக்குள்ள தவழ்ந்து தான் நுழையணும்.",
+   "அந்த நுழைவுக்குப் பேரு இறப்பு வாசல்.",
+   "சுத்தி முடிச்சா, இன்னொரு குறுகலான வழியா வெளியே வரணும்.",
+   "அதுக்குப் பேரு பிறப்பு வாசல்.",
+   "அம்மா வயித்துல இருந்து மறுபடியும் பிறந்து வர்ற மாதிரினு சொல்றாங்க.",
+   "உள்ளே போறது பழைய ஆள், வெளியே வர்றது புது ஆள்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "காஞ்சி கைலாசநாதர் கோயிலில் இறப்பு வாசல் வழியாக நுழைந்து பிறப்பு வாசல் வழியாக வெளியே வருகிறார்கள்.\nமறுபிறப்பின் அடையாளம்.",
+  "hashtags": [
+   "காஞ்சிபுரம்",
+   "கைலாசநாதர்",
+   "Kanchipuram",
+   "KailasanatharTemple",
+   "TamilTemple"
+  ],
+  "visuals": [
+   "Kailasanathar Temple Kanchipuram",
+   "Kanchi Kailasanathar temple passage",
+   "Kailasanathar temple Kanchipuram sculpture",
+   "Kailasanathar temple Kanchipuram lions"
+  ],
+  "claims_en": [
+   "Kailasanathar Temple is one of the oldest surviving monuments in Kanchipuram.",
+   "There is a narrow entry passage for the circumambulation which devotees must crawl through.",
+   "Seven steps must be climbed to reach the passage.",
+   "The entry point is called the Gate of Death.",
+   "The exit is through another narrow passage and is called the Gate of Birth.",
+   "Coming out is compared to coming out of the mother's womb and rebirth."
+  ],
+  "scenes": [
+   "Low close-up of a man crawling into a narrow dark opening in an ancient sandstone temple wall",
+   "Kailasanathar temple Kanchipuram in golden light, carved sandstone lions",
+   "A narrow stone passage around a sanctum lit by a single lamp",
+   "Seven worn stone steps leading up to a small dark opening",
+   "The small dark opening seen straight on, darkness inside",
+   "A woman's hands reaching out of a narrow stone gap towards the light",
+   "Bright daylight pouring through a narrow stone exit",
+   "A devotee smiling as she stands up outside in the sunlight, dust on her hands",
+   "The devotee walking away through the temple courtyard, long morning shadows"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude",
+ "written": "2026-12-30T23:36+00:00",
+ "for_slot": "2026-12-31"
+}

@@ -1,20 +1,21 @@
 {
  "script": {
-  "title": "சுசீந்திரம் லிங்கத்துல இருக்கும் மூணு கடவுள் யார் தெரியுமா 🙏",
-  "hook_text": "இந்திரன் தினமும் வழிபடும் சுசீந்திரம்",
-  "kicker": "தல புராணம்",
+  "title": "சுசீந்திரம் தூணைத் தட்டினா ஏன் சங்கீதம் கேட்குது தெரியுமா 🙏",
+  "hook_text": "கல்லைத் தட்டினா சங்கீதம்",
+  "kicker": "கோயில் அதிசயம்",
   "sentences": [
-   "புராணப்படி, தேவேந்திரன் ஒவ்வொரு நள்ளிரவும் வழிபட வர்ற கோயில் இது.",
-   "கன்னியாகுமரி மாவட்டம், சுசீந்திரம் தாணுமாலயன் கோயில்.",
-   "இந்திரனுக்குச் சாபம் நீங்கின இடம் இதுன்னு தல புராணம் சொல்லுது, \"சுசி\"ன்னா தூய்மை.",
-   "ஆனா அவர் வணங்குற லிங்கத்துல ஒரு கடவுள் இல்ல, மூணு பேர்.",
-   "தாணு சிவன், மால் விஷ்ணு, அயன் பிரம்மா.",
-   "அலங்கார மண்டபத்துல ஒரே கல்லுல செதுக்கின நாலு தூண்கள் நிக்குது, பதினெட்டு அடி உயரம்.",
-   "அதைத் தட்டினா, வெவ்வேறு இசைச் சுரங்கள் கேட்குது.",
-   "இந்தக் கோயிலோட பெரிய திருவிழா மார்கழியில தான், அப்போ போனா கல்லு பாடுறதைக் கேட்கலாம்."
+   "கல் தூணைத் தட்டினா சங்கீதம் கேட்குமா?",
+   "கன்னியாகுமரி பக்கம் சுசீந்திரம் கோயில்ல கேட்கும்.",
+   "அங்க அலங்கார மண்டபத்துல நாலு தூண், பதினெட்டு அடி உயரம்.",
+   "ஒரே கல்லுல செதுக்கின தூண்கள் அது.",
+   "தட்டினா ஒவ்வொண்ணும் வேற வேற சுரம் கொடுக்குது.",
+   "கோயில் பேர்லயும் ஒரு கணக்கு இருக்கு.",
+   "தாணுன்னா சிவன், மால்னா விஷ்ணு, அயன்னா பிரம்மா.",
+   "மூணு பேரும் ஒரே லிங்கத்துல இருக்கிறதால தான் அவர் தாணுமாலயன்.",
+   "கல்லு பாடுது, லிங்கத்துல மூணு சாமி, இந்த மார்கழித் திருவிழாவுக்குப் போவீங்களா?"
   ],
   "cta": "கமெண்ட் பண்ணுங்க",
-  "description": "சுசீந்திரம் தாணுமாலயன் கோயிலில் ஒரே லிங்கத்தில் சிவன், விஷ்ணு, பிரம்மா.\nதட்டினால் இசை எழுப்பும் பதினெட்டு அடி தூண்கள்.",
+  "description": "சுசீந்திரம் தாணுமாலயன் கோயிலின் இசைத் தூண்கள்.\nஒரே லிங்கத்தில் சிவன், விஷ்ணு, பிரம்மா.",
   "hashtags": [
    "சுசீந்திரம்",
    "தாணுமாலயன்",
@@ -25,27 +26,27 @@
   "visuals": [
    "Suchindram musical pillars",
    "Thanumalayan Temple Suchindram",
-   "Suchindram temple gopuram"
+   "Suchindram temple gopuram",
+   "Suchindram temple corridor"
   ],
   "claims_en": [
-   "According to legend, Indra visits the temple to perform Ardhajama Pooja at midnight every day.",
    "The Thanumalayan Temple is in Suchindram, Kanyakumari district.",
-   "By the Sthala Purana, Indra was relieved of a curse at the place of the main linga; 'Suchi' is believed to mean 'purify'.",
-   "The main linga represents three gods.",
-   "Stanu means Shiva, Mal means Vishnu, Ayan means Brahma.",
    "There are four musical pillars carved out of a single stone, 18 feet tall, in the Alankara Mandapam.",
    "They emit the sounds of various musical notes when struck.",
+   "Stanu means Shiva, Mal means Vishnu, Ayan means Brahma.",
+   "The main linga represents the three gods.",
    "The festival during Margazhi is the temple's most prominent festival."
   ],
   "scenes": [
-   "Extreme close-up of Lord Indra in traditional iconography with golden crown, eyes closed in deep devotion, lit by a single oil lamp at midnight inside a stone temple.",
-   "Wide shot of a tall white Dravidian gopuram covered in sculptures at Suchindram, dawn light, devotees walking in.",
-   "Lord Indra kneeling before a linga, a dark cloud of a curse lifting off his shoulders, soft golden light filling the sanctum.",
-   "Close view of a sacred stone linga decorated with flowers and sandalwood, three faint divine glows above it, lamp light.",
-   "Lord Shiva, Lord Vishnu and Lord Brahma in traditional iconography standing together serenely above a temple sanctum, dignified and fully clothed.",
-   "Tall carved granite pillars in a dim stone mandapam, an elderly priest looking up at them in awe, shafts of afternoon light.",
-   "The priest gently tapping a carved stone pillar with his knuckle, eyes widening as he listens, dust in the light.",
-   "A festive temple chariot procession at night in the Margazhi season, devotees with lamps, the white gopuram glowing behind."
+   "Extreme close-up of an ear pressed to a carved granite pillar, eyes wide",
+   "The tall white gopuram of Suchindram at dawn",
+   "Four tall carved granite pillar clusters in a dim stone hall",
+   "A sculptor's chisel shaping granite, stone dust in the light",
+   "A hand gently tapping a slim stone column",
+   "Oil lamps in front of a sanctum door",
+   "Shiva, Vishnu and Brahma standing together, dignified, traditional iconography",
+   "A stone linga decorated with flowers in lamp light",
+   "Festival crowd with lamps before the white gopuram at night"
   ]
  },
  "check": {
@@ -53,13 +54,8 @@
   "problems": [],
   "by": "claude self-check"
  },
- "verified": true,
- "by": "claude-routine",
- "written": "2026-12-29T19:43+00:00",
- "for_slot": "2026-12-30 slot 0",
- "gemini_check": {
-  "ok": true,
-  "problems": [],
-  "fixed_sentences": []
- }
+ "verified": false,
+ "by": "claude",
+ "written": "2026-12-30T23:36+00:00",
+ "for_slot": "2026-12-31"
 }

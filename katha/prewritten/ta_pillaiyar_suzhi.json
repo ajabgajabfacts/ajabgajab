@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "பேப்பர்ல முதல்ல பிள்ளையார் சுழி ஏன் போடுறோம் தெரியுமா 🙏",
+  "hook_text": "பிள்ளையார் சுழி எதுக்கு?",
+  "kicker": "நம்ம வழக்கம்",
+  "sentences": [
+   "பரீட்சை பேப்பர்ல கூட மேல ஒரு சுழி போடுறோமே, அது எதுக்கு?",
+   "புதுசா எதை எழுத ஆரம்பிச்சாலும் முதல்ல அது தான்.",
+   "உ மாதிரி ஒரு வளைவு, கீழ ரெண்டு கோடு, ஒரு புள்ளி.",
+   "தடை எதுவும் வராம இருக்க, முதல்ல பிள்ளையாரைக் கும்பிடுற வழக்கம் அது.",
+   "வியாசர் சொல்ல, மகாபாரதத்தை எழுதினவரும் அவர் தான்னு சொல்வாங்க.",
+   "ஆனா இன்னொரு காரணமும் இருக்கலாம்.",
+   "பேப்பர் வர்றதுக்கு முன்னாடி பனை ஓலையில தானே எழுதினாங்க?",
+   "வளைவு, கோடு, புள்ளி போட்டுப் பார்த்தா, ஓலை நல்ல ஓலையானு தெரிஞ்சிடும்.",
+   "அப்போ நம்ம முதல் சுழி, ஓலைக்கு வச்ச பரீட்சை."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "எழுதத் தொடங்கும் முன் போடும் பிள்ளையார் சுழி எதுக்கு?\nபனை ஓலைக்கு வைத்த பரீட்சை என்றும் ஒரு விளக்கம்.",
+  "hashtags": [
+   "பிள்ளையார்சுழி",
+   "பிள்ளையார்",
+   "PillaiyarSuzhi",
+   "Ganesha",
+   "TamilCulture"
+  ],
+  "visuals": [
+   "Pillaiyar suzhi",
+   "palm leaf manuscript Tamil",
+   "Ganesha statue Tamil Nadu",
+   "palm leaf manuscript stylus",
+   "Vyasa Ganesha Mahabharata"
+  ],
+  "claims_en": [
+   "Tamil Hindus usually write the Pillaiyar Suzhi before writing anything new; students write it before exams.",
+   "It is a curve like the Tamil letter u with two lines and a dot.",
+   "Ganesha is worshipped first to remove obstacles.",
+   "Ganesha was the scribe who helped Vyasa write the Mahabharata.",
+   "Before paper, palm leaves were used for writing.",
+   "The curve, lines and dot might have been used to test the quality of palm leaves."
+  ],
+  "scenes": [
+   "Extreme close-up of a pen drawing a small curl at the top of a blank page, a student's worried eyes behind it",
+   "A family elder opening a new account book on a wooden desk",
+   "A simple curved ink mark with two short lines and a dot on old paper",
+   "Lord Ganesha seated serenely with a lamp before him, traditional South Indian iconography",
+   "Ganesha writing on palm leaves as the sage Vyasa dictates under a tree",
+   "A stack of old palm-leaf manuscripts tied with thread",
+   "A scribe with an iron stylus bending over a palm leaf",
+   "Close view of a stylus testing a palm leaf with a curve, a line and a dot",
+   "The student smiling at the curl on the exam paper, sunlight through a classroom window"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude",
+ "written": "2026-12-30T23:36+00:00",
+ "for_slot": "2026-12-31"
+}

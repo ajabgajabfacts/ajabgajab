@@ -200,6 +200,23 @@ def _trends_today(lang, day):
                and (r.get("lang") == "en") == (lang == "en") and (r.get("key"), r.get("lang")) in picks)
 
 
+# Tamil on an ordinary day = a temple you can visit or a custom people keep (owner 2026-12-31, "go ahead with all the
+# changes needed"). Tamil Shorts of 12-08..12-30: those had a middle of 255 views (39) and all 7 that passed 2,000; retold
+# legends 71 (28), none past 2,000; on ordinary days alone 222 against 66. Festival days keep their own stories
+# (festivals.day_keys). None = off. Verdict 2027-01-14 (analyst): ordinary-day median against the 222 above.
+REAL_ONLY_FROM = dt.date(2026, 12, 31)
+REAL_LOW = 16            # untold real stories (4 days) at which the run starts warning
+
+
+def may_tell(lang, key, day=None):
+    """False for a Tamil legend outside its festival day."""
+    day = day or dt.date.today()
+    if lang != "ta" or not REAL_ONLY_FROM or day < REAL_ONLY_FROM:
+        return True
+    return key in bank.REAL or any(s["key"] == key and s["real"] for s in bank.S) \
+        or key in festivals.day_keys(lang, day) or trends.allowed_ta(key, day)
+
+
 def corrections(lang):
     """Keys to post again before anything else: a Short taken down for a mistake (ledger row status "redo", first true,
     replaces = the old video). Open until the ledger holds a later post of the same story (2026-12-23, Meenakshi)."""
@@ -231,7 +248,7 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
         # because pick() keeps returning it. Skip to stories that have one (2026-12-04).
         if ALLOW_UNVERIFIED and not (PREWRITTEN / f"{lang}_{k}.json").exists():
             continue
-        if (k, lang) not in done:
+        if (k, lang) not in done and may_tell(lang, k, day):
             s = next((s for s in bank.S if s["key"] == k), None)
             if s:
                 print(f"[festival] {lang}: {k}")
@@ -247,7 +264,7 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
         for k in trends.keys_for(lang, day or dt.date.today()):
             pre = PREWRITTEN / f"{lang}_{k}.json"
             s = next((s for s in bank.S if s["key"] == k), None)
-            if s and (k, lang) not in done and (not pre.exists() or ALLOW_UNVERIFIED or _verified(pre)) \
+            if s and (k, lang) not in done and may_tell(lang, k, day) and (not pre.exists() or ALLOW_UNVERIFIED or _verified(pre)) \
                     and not (ALLOW_UNVERIFIED and not pre.exists()):     # Gemini down: only a story with a script
                 print(f"[trend] {lang}: {k}")
                 return s
@@ -261,10 +278,25 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
     for p in sorted(PREWRITTEN.glob(f"{lang}_*.json")):
         k = p.stem[len(lang) + 1:]
         s = next((s for s in bank.S if s["key"] == k), None)
-        if s and (k, lang) not in done and (ALLOW_UNVERIFIED or _verified(p)):
+        if s and (k, lang) not in done and (ALLOW_UNVERIFIED or _verified(p)) and may_tell(lang, k, day):
             return s
+    if ALLOW_UNVERIFIED:                         # Gemini down: any finished script beats an empty slot
+        for p in sorted(PREWRITTEN.glob(f"{lang}_*.json")):
+            s = next((s for s in bank.S if s["key"] == p.stem[len(lang) + 1:]), None)
+            if s and (s["key"], lang) not in done:
+                return s
     held = festivals.reserved(day or dt.date.today())        # saved for their festival's days
     done |= {(k, lang) for k in held}
+    if lang == "ta" and REAL_ONLY_FROM and (day or dt.date.today()) >= REAL_ONLY_FROM:
+        left = [k for k in bank.REAL if (k, lang) not in done]
+        left += [s["key"] for s in bank.S if s["real"] and s["lang"] == "ta" and s["key"] not in bank.REAL
+                 and (s["key"], lang) not in done]           # the trend scout's own, once their window has passed
+        if len(left) < REAL_LOW:
+            print(f"::warning::{len(left)} real-temple stories left for Tamil: add some to bank.py (REAL)")
+        if left:
+            print(f"[real] ta: {left[0]} ({len(left)} left)")
+            return next(s for s in bank.S if s["key"] == left[0])
+        print("::warning::no real-temple story left for Tamil: telling a legend instead")
     regional = [s for s in bank.S if s["lang"] == lang and (s["key"], lang) not in done]
     if not regional and lang in NEIGHBOUR_STORIES and (day or dt.date.today()) >= festivals.TAMIL_ONLY:
         # Tamil's own stories first (the channel's identity); then the neighbours' (see NEIGHBOUR_STORIES)
@@ -1023,7 +1055,8 @@ def produce(a, L, e, last=False):
                                  "emoji_end" if _EMO.search(s["title"]) else "plain"),
                     festival=fest["event"] if fest else None, long=e["long"] or None,
                     show=(show or {}).get("name"), photos=None if drawn else len(shots),
-                    pics="drawn" if drawn else "photo", pics_arm=("idol" if idol_story(s) else pics_arm(e["key"], a.lang)) if a.lang == "ta" else None))
+                    pics="drawn" if drawn else "photo", pics_arm=("idol" if idol_story(s) else pics_arm(e["key"], a.lang)) if a.lang == "ta" else None,
+                    real=bool(e.get("real")) if a.lang == "ta" else None))
     LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
     (PREWRITTEN / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)
     (BACKUP / f"{a.lang}_{e['key']}.json").unlink(missing_ok=True)

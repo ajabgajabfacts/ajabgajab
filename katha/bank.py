@@ -480,7 +480,9 @@ for _f in _json.loads((_pl.Path(__file__).with_name("bank_feed.json")).read_text
 for _f in _json.loads((_pl.Path(__file__).with_name("bank_trend.json")).read_text(encoding="utf-8")) \
         if _pl.Path(__file__).with_name("bank_trend.json").exists() else []:
     if str(_f.get("key", "")).startswith("tr_") and _f["key"] not in {_s["key"] for _s in S}:
-        add2(_f["key"], _f["lang"], _f["kind"], _f["wiki"], _f["art"], _f["angle"])
+        add2(_f["key"], _f["lang"], _f["kind"], _f["wiki"], _f["art"],
+             _f["angle"] + (_REAL if _f["lang"] == "ta" and _f.get("real") else ""))
+        S[-1]["real"] = bool(_f.get("real"))      # a real temple or living custom (Tamil needs it, see REAL)
 
 # ── Festival calendar stories (festivals.py, owner 2026-11-01) ───────────────
 # Told in the festival's region while it happens. Wikipedia-grounded like the rest; one line spine each.
@@ -1441,6 +1443,268 @@ add2("kallazhagar_late_wedding", "ta", "myth", ["Kallalagar Temple"],
      "why Kallazhagar turns back in the middle of the Vaigai: he sets out for his sister Meenakshi's wedding, steps into the "
      "river, and hears that it is already over" + _WHY)
 
+# Real temples and living customs (owner 2026-12-31: "go ahead with all the changes needed"). Our Tamil Shorts of
+# 12-08..12-30: about a temple you can visit or a custom people keep, middle 255 views (39 Shorts) and all 7 that passed
+# 2,000; retold legends, middle 71 (28), none past 2,000 (ordinary days only: 222 against 66). Every fact below was read in
+# the article named. On ordinary days make.pick takes only REAL stories for Tamil (make.REAL_ONLY_FROM). Each angle is one
+# question a visitor would ask out loud.
+_REAL = (" Open on this question as a visitor would ask it out loud; the narration answers exactly that question. What people "
+         "believe is told as belief.")
+
+
+def real(key, wiki, art, angle, kind="wonder"):
+    add2(key, "ta", kind, wiki, art, angle + _REAL)
+
+
+real("kal_garuda_weight", ["Thirunarayur Nambi Temple#Kal Garuda"],
+     ["Nachiyar Koil temple", "Thirunarayur Nambi Temple", "Garuda statue temple Tamil Nadu", "Garuda sevai procession"],
+     "why the stone Garuda at Nachiyar Koil needs 4 people to lift it in the shrine and 128 at the main gate: it is believed "
+     "to get heavier at every gate it passes, 4, 8, 16, 32, 64, then 128")
+real("samayapuram_no_bath", ["Mariamman Temple, Samayapuram"],
+     ["Samayapuram Mariamman Temple", "Mariamman temple Tamil Nadu", "Mariamman idol", "neem leaves offering temple"],
+     "why the main idol of Samayapuram Mariamman is never bathed like other gods: it is made of sand, clay and herbs, so the "
+     "holy bath is given to a small stone statue in front of it", "folk")
+real("alagar_karuppu_door", ["Kallalagar Temple#18 granite steps", "Kallalagar Temple"],
+     ["Kallalagar temple Alagar Koyil", "Alagar Koyil gopuram", "Karuppasamy statue", "Alagar hills Madurai"],
+     "why one door at Alagar Koyil stays shut all year: the guardian Karuppuswamy is worshipped as the 18 steps behind it, it "
+     "opens once a year in Aadi, and even the temple's own festival god may not walk through", "folk")
+real("kanchi_gate_of_death", ["Kailasanathar Temple, Kanchipuram#Circumambulatory passage"],
+     ["Kailasanathar Temple Kanchipuram", "Kanchi Kailasanathar temple passage", "Kailasanathar temple Kanchipuram sculpture"],
+     "why people crawl through a narrow opening at one of the oldest temples in Kanchipuram: they go in by the Gate of Death and come "
+     "out by the Gate of Birth, as if born again")
+real("pillaiyar_suzhi", ["Pillaiyar Suḻi"],
+     ["Pillaiyar suzhi", "palm leaf manuscript Tamil", "Ganesha statue Tamil Nadu", "Tamil handwriting"],
+     "why Tamil people write a small curl (Pillaiyar Suzhi) at the top of the page before anything else, even in an exam: it "
+     "stands for Pillaiyar, and one explanation is that it tested whether a palm leaf was good enough to write on", "folk")
+real("madapuram_cut_coin", ["Madapuram"],
+     ["Madapuram Kali temple", "Bhadrakali statue Tamil Nadu", "terracotta horse Aiyanar temple", "Indian coins"],
+     "why people come to the Madapuram Kali in wet clothes and cut a coin in two: they treat the goddess as a court of justice "
+     "and state their complaint to her; she stands under the open sky with a 30-foot horse over her instead of a roof", "folk")
+real("tirunageswaram_blue_milk", ["Tirunageswaram Naganathar Temple#turning to blue colour", "Tirunageswaram Naganathar Temple"],
+     ["Tirunageswaram Naganathar Temple", "Rahu statue Navagraha", "milk abhishekam", "Navagraha shrine"],
+     "why crowds watch the milk at Tirunageswaram: poured over the image of Rahu during Rahu Kalam it is said to turn blue, and "
+     "devotees consider it a miracle")
+real("srirangam_never_out", ["Ranganathaswamy Temple, Srirangam#Padi Thandadha", "Ranganathaswamy Temple, Srirangam#Serthi Sevai"],
+     ["Srirangam Ranganathaswamy temple", "Srirangam gopuram", "Srirangam temple hall pillars", "Srirangam temple procession"],
+     "why Srirangam's goddess Ranganayaki never steps out of her shrine: she is called the wife who never crosses her doorstep, "
+     "and she and Ranganatha are seen together on one day a year, Panguni Uthiram. Do not mention his other brides or any "
+     "invasion", "folk")
+real("chennimalai_bulls", ["Chennimalai#temple bulls"],
+     ["Chennimalai Murugan temple", "Chennimalai", "temple bull Tamil Nadu", "Murugan temple hill steps"],
+     "who climbs 1,320 steps every single day at the Murugan temple of Chennimalai: the temple's own bulls, which carry the holy "
+     "water up from a well at the foot of the hill", "animal")
+real("full_circle_shiva", ["Parikrama#gomukhi", "Parikrama"],
+     ["Shiva temple Tamil Nadu", "gomukhi Shiva temple", "Shiva lingam abhishekam", "Indian temple corridor pillars"],
+     "why you do not walk a full circle around Shiva: at the outlet where the water of the holy bath flows out, people stop, "
+     "turn around and walk back the other way", "folk")
+real("nithya_kalyanam", ["Nithyakalyana Perumal temple"],
+     ["Nithyakalyana Perumal temple Thiruvidandai", "Varaha sculpture", "Hindu wedding garland", "Tamil wedding"],
+     "which god gets married every single day of the year: at Thiruvidandai near Chennai Vishnu is believed to marry one of 360 "
+     "maidens a day, so people whose own wedding is delayed go there")
+real("tiruvarur_feet", ["Thyagaraja Temple, Tiruvarur#feet of Thyagaraja", "Thyagaraja Temple, Tiruvarur#standing Nandi"],
+     ["Thyagaraja Temple Tiruvarur", "Tiruvarur temple gopuram", "Kamalalayam tank Tiruvarur", "Nandi statue"],
+     "what the temple at Tiruvarur keeps hidden under flowers: the feet of Thyagaraja are shown only twice a year; and here "
+     "Nandi stands instead of sitting")
+real("nagercoil_thatched", ["Nagaraja Temple, Nagercoil#thatched"],
+     ["Nagaraja Temple Nagercoil", "Nagaraja temple Nagercoil entrance", "naga stones temple", "thatched hut Tamil Nadu"],
+     "why a famous temple keeps a mud hut with a thatched roof as its holiest room: Nagercoil's snake god still sits on a sand "
+     "floor, visitors are given a little of that sand, and fresh river sand is laid every year")
+real("butterball_seven_elephants", ["Krishna's Butterball"],
+     ["Krishna's Butterball Mahabalipuram", "Krishna's Butter Ball Mamallapuram", "Thanjavur dancing doll"],
+     "why the giant round rock on a slope at Mamallapuram does not roll down: about 250 tonnes, and in 1908 seven elephants could "
+     "not move it; Raja Raja Chola is said to have had the never-falling Thanjavur doll made after it")
+real("rameswaram_22_wells", ["Ramanathaswamy Temple#22 arrows", "Ramanathaswamy Temple#Rama's quiver"],
+     ["Ramanathaswamy Temple Rameswaram", "Rameswaram temple corridor", "Rameswaram theertham well", "Rameswaram Agni theertham"],
+     "why pilgrims at Rameswaram bathe at 22 places inside one temple: the 22 wells and ponds stand for the 22 arrows in Rama's "
+     "quiver", "folk")
+real("koothanur_saraswathi", ["Koothanur Maha Saraswathi Temple"],
+     ["Koothanur Saraswathi temple", "Saraswati statue Tamil Nadu", "Saraswati veena painting", "palm leaf manuscript Tamil"],
+     "where in Tamil Nadu is the one temple that belongs to Saraswathi: temples for the goddess of learning are very rare, and "
+     "Koothanur is the only one in the state with her as the main deity; Ottakoothar and Kambar sang of it")
+real("srirangam_tower_400", ["Ranganathaswamy Temple, Srirangam#remained incomplete for over 400 years", "Gopuram#1987"],
+     ["Srirangam Rajagopuram", "Srirangam gopuram", "Ranganathaswamy Temple Srirangam aerial", "Srirangam temple tower"],
+     "why Srirangam's great tower stood unfinished for over 400 years: its base was built around 1500, and it was completed only "
+     "in 1987, when a head of the Ahobila Matha collected donations; it is 73 metres tall", "history")
+real("nellaiappar_96_notes", ["Nellaiappar Temple#musical notes"],
+     ["Nellaiappar Temple Tirunelveli", "Nellaiappar temple musical pillars", "Nellaiappar temple hall"],
+     "how a stone pillar can play music: in Tirunelveli's Nellaiappar temple two giant pillars, each cut from a single stone with 48 "
+     "small pillars, give out musical notes when struck")
+real("punnainallur_oil", ["Punnainallur Mariamman Temple"],
+     ["Punnainallur Mariamman temple Thanjavur", "Mariamman temple Tamil Nadu", "ant hill temple", "Mariamman idol"],
+     "why the Mariamman of Punnainallur near Thanjavur is anointed with oil only once in five years: her image is made of sand "
+     "over an ant-hill", "folk")
+real("thirukoshtiyur_secret", ["Sowmya Narayana Perumal temple#climbed up", "Sowmya Narayana Perumal temple"],
+     ["Sowmya Narayana Perumal temple Thirukoshtiyur", "Thirukoshtiyur temple", "Ramanuja statue", "Ramanuja painting"],
+     "what Ramanuja shouted from the top of the temple at Thirukoshtiyur: the sacred verse his teacher had told him never to "
+     "reveal; the teacher was pleased by his spirit and gave him a new name, Emperumanar. No mention of caste", "saint")
+real("tirupati_laddu_1715", ["Tirupati laddu"],
+     ["Tirupati laddu", "Tirumala Venkateswara temple", "Tirumala temple queue", "laddu sweet"],
+     "since when has Tirupati given a laddu: the offering began on 2 August 1715 as a loose sweet called Manoharam, it became "
+     "round only in 1940, and about 620 people now work on it", "food")
+real("temple_bell_why", ["Ghanta"],
+     ["temple bell India", "Hindu temple bell", "temple entrance bell Tamil Nadu"],
+     "why people ring the bell when they walk into a temple: the sound is believed to welcome the god, and it is said to pull the "
+     "mind away from whatever it was thinking", "folk")
+real("nageswaran_sun_rays", ["Nageswaraswamy Temple#first three days"],
+     ["Nageswaraswamy Temple Kumbakonam", "Kumbakonam Nageswaran temple", "sun rays temple", "Kumbakonam temple gopuram"],
+     "on which days of the year the sun itself enters a Kumbakonam temple: only in the first three days of Chithirai do its rays "
+     "fall straight on the base of the god in the sanctum")
+real("kanchi_two_lizards", ["Varadharaja Perumal Temple, Kanchipuram#lizards"],
+     ["Varadharaja Perumal Temple Kanchipuram", "Kanchipuram golden lizard", "Varadharaja Perumal temple pillars"],
+     "why there are a gold lizard and a silver lizard on the ceiling of Kanchipuram's Varadaraja temple: one legend says a sage's "
+     "disciples were cursed to become lizards", "folk")
+real("tiruvottiyur_armour", ["Thyagaraja Temple, Tiruvottiyur#armour"],
+     ["Thyagaraja Temple Tiruvottiyur", "Tiruvottiyur temple", "Shiva lingam armour", "Chennai temple gopuram"],
+     "why the god at Tiruvottiyur in Chennai wears armour all year: underneath is a mound of mud, and it is uncovered for devotees "
+     "at the full moon of Karthigai")
+real("toe_ring_silver", ["Toe ring#respected"],
+     ["toe ring India", "Indian toe ring silver", "bride feet India mehndi"],
+     "why the metti on a married woman's toe is silver and not gold: gold is held in such respect that many Hindus do not wear it "
+     "below the waist", "folk")
+real("thirukalukundram_birds", ["Vedagiriswarar Temple"],
+     ["Vedagiriswarar temple Thirukazhukundram", "Thirukazhukundram", "Egyptian vulture", "Thirukalukundram hill temple"],
+     "who came to lunch at the hill temple of Thirukalukundram: a pair of birds, most likely Egyptian vultures, believed to have "
+     "come for centuries before noon to be fed rice, wheat, ghee and sugar by the priests", "animal")
+real("ayiram_kali_five_years", ["Aayiram Kaliamman Temple"],
+     ["Aayiram Kaliamman temple", "Kali statue Tamil Nadu", "wooden Kali idol", "Karaikal temple"],
+     "why the Aayiram Kaliamman of Tirumalairayanpattinam gets her special pooja only once in five years: a palm leaf found with "
+     "her idol on the beach asked for 1,000 items every day, which nobody could manage. No mention of any caste", "folk")
+real("sarangapani_two_doors", ["Sarangapani Temple#Vaasal"],
+     ["Sarangapani Temple Kumbakonam", "Sarangapani temple chariot stone", "Kumbakonam temple gopuram"],
+     "why the temple of Sarangapani in Kumbakonam changes its door every six months: from 15 January to 15 July people enter by the "
+     "Uttarayana door and for the other half of the year by the Dakshinayana door")
+real("thayumanavar_mother", ["Thayumanaswami Temple, Rockfort"],
+     ["Thayumanaswami Temple Rockfort", "Rockfort Tiruchirappalli", "Rockfort temple Trichy", "Kaveri river Tiruchirappalli"],
+     "why Shiva is called the one who became a mother on Trichy's Rockfort: legend says a flood in the Kaveri kept a pregnant "
+     "woman's mother away, so he came in the mother's shape and looked after her", "myth")
+real("rudraksha_blue_fruit", ["Rudraksha"],
+     ["Rudraksha fruit", "Rudraksha beads", "Elaeocarpus ganitrus", "Rudraksha mala"],
+     "what a rudraksha really is: the stone of a bright blue fruit, which is why they are sometimes called blueberry beads; the "
+     "ridges are counted as faces", "nature")
+real("navagraha_look_away", ["Navagraha#no two grahas facing each other"],
+     ["Navagraha shrine Tamil Nadu", "Navagraha statues", "Navagraha temple", "Shani statue"],
+     "have you noticed that the nine planets in a temple never look at each other: each has its own direction, colour and mount, "
+     "and no two are placed face to face", "folk")
+real("ucchi_pillaiyar_why_hill", ["Ucchi Pillayar Temple, Rockfort#Vibhishana"],
+     ["Ucchi Pillayar Temple Rockfort", "Rockfort Tiruchirappalli", "Ganesha statue Tamil Nadu", "Srirangam from Rockfort"],
+     "why Pillaiyar sits right at the top of Trichy's Rockfort: legend says he was the boy who put down the Ranganatha idol that "
+     "Vibhishana was carrying to Lanka, then ran up this hill to get away", "myth")
+real("kumkum_from_turmeric", ["Kumkuma"],
+     ["Kumkuma powder", "turmeric powder", "kumkum market India", "turmeric root"],
+     "how yellow turmeric turns into red kumkum: the dried powder is mixed with a little slaked lime and changes colour", "folk")
+real("vadapalani_hut", ["Vadapalani Andavar Temple"],
+     ["Vadapalani Murugan temple", "Vadapalani Andavar Temple Chennai", "Murugan painting", "Palani temple steps"],
+     "how one picture became Chennai's Vadapalani temple: a devotee who could not afford a painting of Murugan was given it by the "
+     "shopkeeper, who said Murugan had come in his dream, and he worshipped it in a thatched hut on this spot. Leave out every "
+     "offering of a body part", "folk")
+real("tiruvarur_chariot", ["Thyagaraja Temple, Tiruvarur#chariot festival"],
+     ["Tiruvarur temple car", "Tiruvarur chariot festival", "Thyagaraja Temple Tiruvarur", "temple car Tamil Nadu"],
+     "how big is the temple chariot of Tiruvarur, the largest of its kind in Asia: 96 feet tall and 300 tonnes, and it is still "
+     "pulled around the temple's four streets each year")
+real("thirucherai_five", ["Saranathan Temple#five consorts"],
+     ["Saranathan temple Thirucherai", "Vishnu Bhudevi Sridevi bronze", "Thirucherai temple"],
+     "at which temple Vishnu is seen with five consorts: Thirucherai near Kumbakonam, the only one of the 108 Divya Desams; and why "
+     "Brahma is said to have made a pot from this village's sand")
+real("akhilandeshwari_earrings", ["Jambukeswarar Temple, Thiruvanaikaval#ear-rings", "Jambukeswarar Temple, Thiruvanaikaval#ear rings"],
+     ["Jambukeswarar Temple Thiruvanaikaval", "Thiruvanaikaval temple gopuram", "Akhilandeshwari", "Adi Shankara painting"],
+     "why the goddess of Thiruvanaikaval wears special earrings: she is believed to have been in deep anger, so Adi Shankara gave her "
+     "earrings with the Sri Chakra and placed her son Pillaiyar right opposite her", "myth")
+real("shaligram_sea_stone", ["Shaligram"],
+     ["Shaligram stone", "Ammonite fossil Nepal", "Kali Gandaki river", "Shaligram shila worship"],
+     "how a sea creature came to be worshipped as Vishnu: the saligramam is an ammonite fossil from an ancient sea, picked up in a "
+     "river in the Himalayas", "science")
+real("ramaswamy_three_rounds", ["Ramaswamy Temple, Kumbakonam"],
+     ["Ramaswamy Temple Kumbakonam", "Ramaswamy temple Kumbakonam pillars", "Ramayana painting temple"],
+     "how you can read the whole Ramayana by walking: at Kumbakonam's Ramaswamy temple it is painted along the walls in three "
+     "parts, one for each round you walk", "art")
+real("yathothkari_left", ["Yathothkari Perumal Temple"],
+     ["Yathothkari Perumal Temple Kanchipuram", "Ranganatha reclining sculpture", "Kanchipuram temple gopuram"],
+     "why Vishnu lies on his left hand in one Kanchipuram temple when elsewhere he lies on his right: legend says he got up and "
+     "left with his devotee when the king threw the man out, and came back", "myth")
+real("attukal_pongala", ["Attukal Temple"],
+     ["Attukal Pongala", "Attukal temple Thiruvananthapuram", "Pongala pots women Kerala", "Kannagi statue"],
+     "why millions of women light a stove on the streets of one city on the same day: Attukal Pongala, a Guinness record, at a "
+     "temple linked with Kannagi", "folk")
+real("tiruchengode_snake", ["Ardhanareeswarar Temple#60 ft long snake", "Ardhanareeswarar Temple"],
+     ["Tiruchengode temple", "Ardhanareeswarar Temple Tiruchengode", "Tiruchengode hill snake", "Ardhanarishvara sculpture"],
+     "why there is a 60-foot snake on the hill at Tiruchengode: the hill is called Nagamalai after it, and the temple above is for "
+     "the god who is half Shiva, half Parvati")
+real("valampuri_conch", ["Shankha#Valampuri"],
+     ["Valampuri shankha", "Dakshinavarta shankha", "Turbinella pyrum shell", "conch blowing temple"],
+     "why a valampuri conch is so prized: almost every conch coils one way, and the one that coils the other way is very rare and "
+     "is associated with Vishnu", "nature")
+real("mannargudi_butter", ["Rajagopalaswamy Temple, Mannargudi#Vennai Thazhi", "Rajagopalaswamy Temple, Mannargudi#Haridra"],
+     ["Rajagopalaswamy temple Mannargudi", "Mannargudi temple tank", "Krishna butter sculpture", "Mannargudi temple gopuram"],
+     "why the devotees at Mannargudi put fresh butter on their god: in the Vennai Thazhi procession Rajagopalan goes out as the "
+     "butter thief Krishna, and only here do people offer it onto him themselves", "folk")
+real("marundeeswarar_milk", ["Marundeeswarar Temple"],
+     ["Marundeeswarar Temple Thiruvanmiyur", "Thiruvanmiyur temple", "Chennai temple tank", "Shiva lingam milk abhishekam"],
+     "why the Shiva of Chennai's Thiruvanmiyur is bathed only in pure cow's milk: the holy cow Kamadhenu is said to have poured her "
+     "milk on him here. No claim that he cures anything")
+real("kolli_hills_fish", ["Kolli Hills#fish", "Kolli Hills"],
+     ["Kolli Hills", "Kolli Hills Arapaleeswarar temple", "Agaya Gangai waterfalls", "fish feeding temple river"],
+     "why nobody catches the fish in the river by the Shiva temple on Kolli Hills: legend says fish that were already being cooked "
+     "came back to life, so devotees feed them instead", "animal")
+real("hasanamba_once", ["Hasanamba Temple"],
+     ["Hasanamba Temple Hassan", "Hassan Karnataka temple", "ghee lamp temple"],
+     "which temple opens once a year: at Hasanamba in Karnataka the goddess is left with a lamp, flowers and rice until the next "
+     "Deepavali, and devotees believe the lamp is still burning when the door opens")
+real("ettumanoor_elephants", ["Ettumanoor Mahadevar Temple#Ezhara"],
+     ["Ettumanoor Mahadeva temple", "Ezhara Ponnana", "Kerala temple festival elephant"],
+     "what 'seven and a half elephants' means at Ettumanoor in Kerala: seven golden elephants two feet high and one half that size, "
+     "kept in the vault and shown once a year")
+real("padmanabha_three_doors", ["Padmanabhaswamy Temple#three doors"],
+     ["Padmanabhaswamy temple Thiruvananthapuram", "Padmanabhaswamy temple gopuram", "Vishnu reclining Ananta painting"],
+     "why you see the god of Thiruvananthapuram through three separate doors: his face side, his middle and his feet each have a door "
+     "of their own")
+real("mannarasala_snakes", ["Mannarasala Temple"],
+     ["Mannarasala temple", "Mannarasala Nagaraja temple snake idols", "naga stones Kerala"],
+     "where 100,000 stone snakes stand among the trees: Mannarasala in Kerala, because couples who are blessed with a child come "
+     "back with a new snake image")
+real("kottiyoor_across_river", ["Kottiyoor Temple"],
+     ["Kottiyoor temple", "Kottiyoor Vysakha Mahotsavam", "Kerala forest river temple"],
+     "why a temple in Kerala shuts for 27 days while its twin across the river opens: at Kottiyoor the other one is only a temporary "
+     "hut in the forest, used for that festival alone")
+real("srikalahasti_eclipse", ["Srikalahasteeswara temple#remains open during"],
+     ["Srikalahasti temple", "Srikalahasti temple gopuram", "solar eclipse India", "Rahu Ketu sculpture"],
+     "which temple stays open when every other one closes for an eclipse: Srikalahasti, where people pray about Rahu and Ketu, the "
+     "two said to cause eclipses")
+real("tulabhara_scales", ["Tulabhara"],
+     ["Tulabharam Guruvayur", "Tulabhara", "temple weighing scale Kerala", "Krishna tulabhara painting"],
+     "why people sit on a giant weighing scale in a temple: they give the god their own weight in something, as Rajaraja Chola did in "
+     "a Tamil temple about a thousand years ago", "folk")
+real("sivalaya_ottam_12", ["Sivalaya Ottam"],
+     ["Sivalaya Ottam", "Thirparappu Mahadeva temple", "Kanyakumari district temple", "saffron pilgrims running India"],
+     "why thousands run from temple to temple on Shivaratri in Kanyakumari district: twelve Shiva temples in one day, a palm-leaf fan "
+     "in hand, chanting Vishnu's names, Govinda, Gopala, all the way", "folk")
+real("sorimuthu_new_moon", ["Sorimuthu Ayyanar Temple"],
+     ["Sorimuthu Ayyanar temple", "Karaiyar dam Papanasam", "Papanasam Tirunelveli forest", "Aiyanar statue"],
+     "why two lakh people camp in a jungle on the new-moon day of Thai: they come to the Sorimuthu Ayyanar temple in the forest "
+     "above Papanasam, some pitching their tents a month early", "folk")
+
+# What make.pick may use for Tamil on an ordinary day, best guess of the strongest first (own famous temples and everyday
+# customs, then the neighbours' temples Tamil families travel to). Festival-day stories keep their day.
+REAL = [k for k in """
+    kal_garuda_weight samayapuram_no_bath kanchi_gate_of_death pillaiyar_suzhi alagar_karuppu_door tirunageswaram_blue_milk
+    full_circle_shiva madapuram_cut_coin srirangam_never_out chennimalai_bulls oppiliappan_salt tiruvarur_feet
+    nithya_kalyanam butterball_seven_elephants rameswaram_22_wells nagercoil_thatched meenakshi_first suchindram_musical_pillars
+    temple_bell_why sathuragiri_siddhars tirupati_laddu_1715 koothanur_saraswathi toe_ring_silver kanchi_two_lizards
+    sarangapani_two_doors srirangam_tower_400 vaitheeswaran_doctor thayumanavar_mother tiruvottiyur_armour navagraha_look_away
+    tirupati_hair thirukalukundram_birds rudraksha_blue_fruit nageswaran_sun_rays thirukoshtiyur_secret vadapalani_hut
+    srirangam_faces_south ayiram_kali_five_years kumkum_from_turmeric tiruvarur_chariot akhilandeshwari_earrings
+    simhachalam_chandanam ucchi_pillaiyar_why_hill thirucherai_five punnainallur_oil nellaiappar_96_notes attukal_pongala
+    shaligram_sea_stone nammalvar_nine_garudas mannargudi_butter ramaswamy_three_rounds venkateswara_loan tiruchengode_snake
+    padmanabha_three_doors yathothkari_left valampuri_conch hasanamba_once marundeeswarar_milk lepakshi thondaradippodi_wakeup
+    kolli_hills_fish ettumanoor_elephants darasuram_singing_steps srikalahasti_eclipse mannarasala_snakes araiyar_sevai
+    tulabhara_scales kottiyoor_across_river yaganti tr_chembai_guruvayur manu_needhi_cholan padmanabhaswamy tr_kanakana_kindi
+    vontimitta mahanandi kotappakonda murudeshwar annavaram ahobilam bengaluru_karaga hampi tr_tulasi_kalyanam ramappa
+    belur_temple thousand_pillar srisailam_karthika guruvayurappan halebidu somanathapura
+    tiruttani_365 swamimalai_teacher five_element_temples vedaranyam_door sivalaya_ottam_12 sorimuthu_new_moon""".split()]
+for _s in S:
+    _s["real"] = _s["key"] in REAL or bool(_s.get("real"))
+_missing = set(REAL) - {s["key"] for s in S}
+assert not _missing, f"bank.REAL names stories that do not exist: {_missing}"
+
 # Same-plot families (2026-12-04). Tamil got the tiger's-milk plot 3 times in 5 days under three keys
 # (ayyappa_tiger_milk 11-28: 1,248 views, ayyappan 11-29: 330, ayyappa_found_baby 12-02: 24), and Mahishi twice
 # (11-30, 12-03): these angles sit on the same episode of the same article and the writer drifts to it.
@@ -1456,5 +1720,14 @@ FAMILIES = {
     "halahala": ["samudra_manthan", "neelakantha_throat"],     # 2026-12-23
     "valluvar_statue": ["thiruvalluvar", "thiruvalluvar_statue_tsunami"],
     "sivaganga": ["velu_nachiyar", "kuyili_ghee"],
+    # 2026-12-31, the real-temple stories: the same wonder or the same temple twice in a fortnight reads as a repeat
+    "music_stone": ["suchindram_musical_pillars", "nellaiappar_96_notes", "darasuram_singing_steps"],
+    "mariamman_sand": ["samayapuram_no_bath", "punnainallur_oil"],
+    "srirangam": ["srirangam_never_out", "srirangam_tower_400", "srirangam_faces_south"],
+    "vishnu_left_kanchi": ["yathothkari_left", "tirumalisai_bed"],
+    "tiruvarur": ["tiruvarur_feet", "tiruvarur_chariot", "manu_needhi_cholan"],
+    "rockfort": ["thayumanavar_mother", "ucchi_pillaiyar_why_hill"],
+    "tirupati": ["tirupati_laddu_1715", "tirupati_hair", "venkateswara_loan", "tr_hathiram_dice"],
+    "padmanabha": ["padmanabhaswamy", "padmanabha_three_doors"],
 }
 FAMILY_DAYS = 14

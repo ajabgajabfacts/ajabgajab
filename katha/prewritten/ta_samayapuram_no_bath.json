@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "சமயபுரம் மாரியம்மனுக்கு அபிஷேகம் ஏன் பண்றதில்ல தெரியுமா 🙏",
+  "hook_text": "சமயபுரத்தம்மனுக்கு அபிஷேகம் இல்ல",
+  "kicker": "கோயில் வழக்கம்",
+  "sentences": [
+   "எல்லா சாமிக்கும் அபிஷேகம் உண்டு, சமயபுரத்தம்மனுக்கு மட்டும் ஏன் இல்ல?",
+   "கருவறையில இருக்கிற பெரிய அம்மனுக்கு அபிஷேகமே பண்றதில்ல.",
+   "பக்தர்கள் வேப்பிலை கொண்டு வர்றாங்க, உப்பு கொண்டு வர்றாங்க.",
+   "வெல்லம், அரிசி மாவு, நெய் சேர்த்து மாவிளக்கும் வைக்கிறாங்க.",
+   "ஆனா அபிஷேகம் மட்டும், முன்னாடி இருக்கிற சின்ன கல் சிலைக்குத் தான்.",
+   "ஏன்னா பெரிய அம்மன் கல்லுல செஞ்சவங்க இல்ல.",
+   "மணல், களிமண், மூலிகைச் சாறு சேர்த்துச் செஞ்ச உருவம் அது.",
+   "ஞாயிறு, செவ்வாய், வெள்ளி, இந்த மூணு நாளும் கூட்டம் அலைமோதும்.",
+   "அடுத்த தடவை போனா, முன்னாடி இருக்கிற அந்தச் சின்னச் சிலையைக் கவனிங்க."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "சமயபுரம் மாரியம்மன் கல் சிலை அல்ல: மணல், களிமண், மூலிகையால் ஆன உருவம்.\nஅபிஷேகம் முன்னால் உள்ள சின்ன சிலைக்குத் தான்.",
+  "hashtags": [
+   "சமயபுரம்",
+   "மாரியம்மன்",
+   "Samayapuram",
+   "Mariamman",
+   "TamilTemple"
+  ],
+  "visuals": [
+   "Samayapuram Mariamman Temple",
+   "Mariamman idol",
+   "Mariamman temple Tamil Nadu",
+   "neem leaves offering temple",
+   "mavilakku lamp"
+  ],
+  "claims_en": [
+   "The main image of Samayapuram Mariamman is made of sand and clay with medicinal herbs, unlike the usual stone idols.",
+   "No abhishekam is done to the main image.",
+   "The abhishekam is done to a small stone statue in front of it.",
+   "Devotees offer raw salt and neem leaves.",
+   "Mavilakku is made of jaggery, rice flour and ghee.",
+   "Thousands come on Sundays, Tuesdays and Fridays."
+  ],
+  "scenes": [
+   "Close-up of the serene face of goddess Mariamman in red silk and gold, neem leaves around her, lamp light",
+   "The large goddess in her sanctum, fully dressed and garlanded, a priest standing with folded hands",
+   "Women carrying baskets of neem leaves and rock salt towards a Tamil temple",
+   "Small lamps made of rice flour and jaggery burning on a brass plate",
+   "A priest pouring holy water over a small stone statue in front of the sanctum",
+   "The goddess's face in half shadow, a single oil lamp in front of her",
+   "Old hands mixing sand, clay and green herbs in a wide clay bowl",
+   "Thousands of devotees queueing before a colourful gopuram in morning light",
+   "A child pointing at the small stone statue in front of the sanctum"
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude",
+ "written": "2026-12-30T23:36+00:00",
+ "for_slot": "2026-12-31"
+}
