@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "How Armed Bats Set a Military Base on Fire in 1943",
+  "hook_text": "Armed bats burned an army base",
+  "kicker": "BIG MISTAKE",
+  "sentences": [
+   "The army accidentally set its own base on fire using bats.",
+   "In 1942, a dentist proposed attaching tiny incendiary bombs to hibernating bats.",
+   "He argued they would roost in roof eaves and start thousands of fires.",
+   "Scientists chilled the bats in ice trays and glued small napalm canisters to them.",
+   "During a 1943 test in New Mexico, several armed bats were accidentally released.",
+   "They escaped and roosted directly under a fuel tank.",
+   "The incendiaries ignited, incinerating the test range.",
+   "The military spent two million dollars on the project before canceling it."
+  ],
+  "cta": "Tell us below",
+  "description": "During World War II, the US military tested bats carrying tiny incendiaries.\nA bizarre accident at a New Mexico airfield ended in flames.",
+  "hashtags": [
+   "history",
+   "ww2",
+   "weirdhistory",
+   "military",
+   "truestory"
+  ],
+  "visuals": [
+   "Bat bomb Project X-Ray",
+   "Carlsbad Army Airfield 1943",
+   "Mexican free-tailed bat",
+   "Lytle S Adams bat bomb",
+   "Dugway Proving Ground Japanese Village"
+  ],
+  "claims_en": [
+   "The military accidentally set its own air base on fire using bats.",
+   "In 1942, a dentist proposed attaching incendiary bombs to hibernating bats.",
+   "He argued the bats would roost in eaves and start fires.",
+   "Scientists kept the bats in ice cube trays to hibernate and glued small napalm canisters to them.",
+   "During a 1943 test in New Mexico, armed bats were accidentally released.",
+   "The bats escaped and roosted under an airfield fuel tank.",
+   "The incendiaries ignited and incinerated the test range.",
+   "The military spent two million dollars on the bat bomb project before canceling it."
+  ],
+  "scenes": [
+   "Extreme close-up of a sweaty military officer staring in wide-eyed shock as orange flames reflect across his face at an airfield.",
+   "A middle-aged American dentist in a 1940s suit enthusiastically presenting technical sketches of a bat carrying a tiny bomb.",
+   "A flock of bats dispersing at dawn toward wooden rooftop eaves in a sprawling city.",
+   "Scientists in white lab coats inside a wartime laboratory carefully placing bats in ice trays and attaching miniature canisters.",
+   "An open metal canister on a New Mexico desert airstrip as several small bats flutter out into the sunny sky.",
+   "Close shot under a massive industrial airfield fuel tank where several bats cling silently to the metal underside.",
+   "A massive fireball and thick black smoke engulfing the wooden structures and fuel tanks across a desert military test range.",
+   "A high-ranking military official in uniform signing a cancellation order over a desk piled with bat bomb project files."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-30T11:17+00:00",
+ "for_slot": "2026-12-30 slot 4"
+}

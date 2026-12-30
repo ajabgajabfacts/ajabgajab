@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "அணில் முதுகில் மூன்று கோடுகள் வந்தது ஏன் தெரியுமா 🙏",
+  "hook_text": "அணில் முதுகில் விழுந்த ராமர் தடம்",
+  "kicker": "புராண ஐதிகம்",
+  "sentences": [
+   "ராமர் பாலம் கட்டும்போது ஒரு சின்ன அணில் மணலில் விழுந்து உருண்டது.",
+   "ராமேஸ்வரத்தில் ராமரும் வானர சேனையும் பாலம் அமைச்சாங்க.",
+   "இந்த குட்டி அணிலும் தனக்கு முடிஞ்ச உதவியைச் செய்ய நினைச்சது.",
+   "கடற்கரை மணலில் புரண்டு தன் உடம்பில் மணலை ஒட்டிக்கிச்சு.",
+   "அப்புறம் பாலம் வரை ஓடிப்போய் அந்த மணலை உதறிக்கொட்டுச்சு.",
+   "இதைப் பார்த்த ராமர் நெகிழ்ந்து அந்த அணிலின் முதுகைத் தன் விரல்களால் வருடினார்.",
+   "ராமர் தொட்ட அந்த மூன்று விரல் தடங்கள் தான் அணிலின் முதுகுக்கோடுகள்னு ஐதிகம் சொல்லுது.",
+   "உங்க வீட்டு மரத்துல ஓடுற அணிலைப் பார்க்கும்போது இனி இந்த ஞாபகம் வருமா?"
+  ],
+  "cta": "கீழே சொல்லுங்க",
+  "description": "அணிலின் முதுகில் மூன்று கோடுகள் எப்படி வந்தன என்பது பற்றிய புராணக் கதை.\nராமர் பாலம் கட்டியபோது நடந்த நெகிழ்ச்சியான நிகழ்வு.",
+  "hashtags": [
+   "Squirrel",
+   "RamaSetu",
+   "Rameswaram",
+   "அணில்",
+   "தமிழ்"
+  ],
+  "visuals": [
+   "Indian palm squirrel Funambulus palmarum Rameswaram",
+   "Rama Setu Adam's Bridge Rameswaram Tamil Nadu",
+   "Sri Rama caressing squirrel Rama Setu painting"
+  ],
+  "claims_en": [
+   "A small squirrel rolled in the sand during the construction of the bridge.",
+   "Sri Rama and the Vanara Sena were building the bridge at Rameswaram.",
+   "The small squirrel wanted to contribute in its own little way.",
+   "It rolled in the beach sand and got sand stuck all over its body.",
+   "Then it ran to the end of the bridge and shook off the sand.",
+   "Seeing this, Sri Rama was touched by its dedication and caressed the squirrel's back with his fingers.",
+   "Legend says the three white stripes on the back of the Indian palm squirrel are the marks of Rama's fingers.",
+   "Prompting the viewer if they will remember this when seeing a squirrel in their yard."
+  ],
+  "scenes": [
+   "Extreme close-up of a small Indian palm squirrel's expressive dark eyes and face covered in grains of sand, bright sunny beach lighting, hyper-detailed fur.",
+   "Wide shot of the seashore at Rameswaram where Sri Rama and the monkey army are gathered along the coast constructing the pathway into the ocean, dramatic ocean horizon.",
+   "Medium shot of the tiny squirrel standing on its hind legs looking toward the grand bridge construction with determination in its tiny posture.",
+   "Close-up of the small squirrel rolling vigorously in dry golden beach sand, dust particles and sand clinging to its soft fur.",
+   "Low angle tracking shot of the little squirrel scurrying rapidly toward the edge of the newly formed bridge and vigorously shaking sand off its back.",
+   "Warm, emotional medium shot of Sri Rama kneeling gently on the beach, smiling affectionately, caressing the tiny squirrel's back with three fingers of his hand.",
+   "Detailed close-up of the Indian palm squirrel's back clearly displaying three prominent pale white stripes running across its brownish-grey fur.",
+   "A lively Indian palm squirrel perched on a tree branch in a lush Tamil Nadu courtyard garden, looking curiously at the camera, soft natural morning sunlight."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-30T11:00+00:00",
+ "for_slot": "2026-12-30 slot 3"
+}
