@@ -2366,5 +2366,37 @@
   "angle": "Nazi Germany drafted a plan to relocate the Jewish population of Europe to the island of Madagascar.",
   "score": 8,
   "added": "2026-12-29"
+ },
+ {
+  "key": "ferdinand_cheval",
+  "lang": "en",
+  "kind": "wonder",
+  "wiki": [
+   "Ferdinand Cheval"
+  ],
+  "art": [
+   "Palais Ideal Hauterives",
+   "Ferdinand Cheval",
+   "Ferdinand Cheval"
+  ],
+  "angle": "A French postman spent 33 years building an elaborate palace from stones he picked up during his rounds.",
+  "score": 8,
+  "added": "2026-12-29"
+ },
+ {
+  "key": "pitch_drop_experiment",
+  "lang": "en",
+  "kind": "science",
+  "wiki": [
+   "Pitch drop experiment"
+  ],
+  "art": [
+   "Pitch drop experiment",
+   "University of Queensland pitch drop",
+   "Pitch drop experiment"
+  ],
+  "angle": "A long-term university experiment proves that solid-looking pitch is actually a liquid that drips once per decade.",
+  "score": 8,
+  "added": "2026-12-29"
  }
 ]
