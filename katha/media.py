@@ -177,6 +177,47 @@ def hand_picked(files):
     return out
 
 
+def own_categories(titles):
+    """The Commons categories of the story's own articles, best first, by way of Wikidata: article -> item -> Commons
+    category, then that category's subcategories. No guessing at spellings (the article says "Samayapuram Mariamman", the
+    category with its 20 photos "Mariyamman") and no search engine, which was "too busy" for hours on 12-30/31 and left a
+    real temple's Short to be drawn. Never raises."""
+    out = []
+    try:
+        names = list(dict.fromkeys(split_title(t)[0] for t in titles))[:20]
+        r = _get_json("https://en.wikipedia.org/w/api.php", dict(action="query", format="json", prop="pageprops", redirects=1,
+                                                                 ppprop="wikibase_item", titles="|".join(names)))
+        q = r.get("query", {})
+        to = {x["from"]: x["to"] for x in q.get("normalized", []) + q.get("redirects", [])}
+        item = {p["title"]: p.get("pageprops", {}).get("wikibase_item") for p in q.get("pages", {}).values()}
+        ids = []
+        for n in names:                                  # keep the story's own order: its main article comes first
+            for _ in range(3):
+                n = to.get(n, n)
+            if item.get(n) and item[n] not in ids:
+                ids.append(item[n])
+        if ids:
+            e = _get_json("https://www.wikidata.org/w/api.php", dict(action="wbgetentities", format="json", ids="|".join(ids),
+                                                                     props="claims|sitelinks", sitefilter="commonswiki")).get("entities", {})
+            for i in ids:
+                x = e.get(i, {})
+                p = [c.get("mainsnak", {}).get("datavalue", {}).get("value") for c in x.get("claims", {}).get("P373", [])]
+                link = x.get("sitelinks", {}).get("commonswiki", {}).get("title", "")
+                out += [n for n in p + ([link[9:]] if link.startswith("Category:") else []) if n]
+        out = list(dict.fromkeys(out))
+        subs = []
+        for n in out[:2]:                                # a big temple keeps its photos one level down
+            d = _get_json("https://commons.wikimedia.org/w/api.php", dict(action="query", format="json", list="categorymembers",
+                                                                          cmtitle="Category:" + n, cmtype="subcat", cmlimit=30))
+            subs += [m["title"][9:] for m in d.get("query", {}).get("categorymembers", [])]
+        subs = [n for n in subs if not re.search(r"\b(plans?|maps?|videos?|audio|logos?|inscriptions?|people|visitors|by year|in \d{4})\b", n, re.I)
+                and not safepic.BAD_NAME.search(n)]
+        out = [n for n in out if n in set(categories(out))] + categories(subs)[:4]
+    except Exception as e:
+        print("[img] own categories failed", str(e)[:80])
+    return list(dict.fromkeys(out))
+
+
 def article_images(titles, limit=30):
     """The photos on the story's own Wikipedia article(s) (2026-11-01). Editors chose them to show exactly
     what the article describes (the hanging pillar, the Nandi, the ceiling), so they match narration lines
@@ -353,8 +394,9 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
         if c["file"] not in seen:
             seen.add(c["file"]); c["article"] = True; cands.append(c)
     if archive:                                      # the story's own categories, before any search (2026-12-23)
-        cats = categories([split_title(x)[0].split(" (")[0] for x in entry["wiki"]] + [split_title(x)[0] for x in entry["wiki"]]
-                          + list(extra_queries or []) + entry["art"])[:6]
+        cats = (own_categories(entry["wiki"]) if archive == "ta" else []) + categories([split_title(x)[0].split(" (")[0] for x in entry["wiki"]] + [split_title(x)[0] for x in entry["wiki"]]
+                          + list(extra_queries or []) + entry["art"])
+        cats = list(dict.fromkeys(cats))[:6]
         for ci, name in enumerate(cats):
             fs = [c for c in category(name) if c["file"] not in seen]
             keep = 10 if ci < 2 else 5

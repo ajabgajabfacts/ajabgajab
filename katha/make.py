@@ -119,6 +119,11 @@ PICS_AB_FROM = dt.date(2026, 12, 23)
 # only when it has too few that fit (MIN_PHOTOS, PHOTO_COVER). Set to None to go back to the split.
 PHOTOS_FIRST_FROM = dt.date(2026, 12, 31)
 PHOTO_COVER = 0.5        # share of a story's lines that its photos must really show
+# A real temple or a custom (e["real"]) needs less: its own photos ARE the story. The 12-31 test had four good photos of
+# Samayapuram temple, fell short at 44% and was drawn as a glossy woman in a crown, the very look viewers call AI. A hint only,
+# sorted by hand and half of them festival days: real-temple Shorts of 12-23..12-28 had a middle of ~2,140 views with photos
+# (6) and ~230 drawn (8).
+REAL_MIN_PHOTOS, REAL_COVER = 4, 0.25
 
 
 IDOL = re.compile(r"\b(idol|statue|bronze|sculpture|murti|gopuram|temple tower)\b", re.I)
@@ -926,7 +931,12 @@ def produce(a, L, e, last=False):
             # Photos only when they show the story: the test render of 12-23 told a king and a priest with six views of one
             # tower (38% of the lines). An idol is drawn so badly that a few real photos of its temple still win.
             cov = media._coverage(found, len(s["sentences"]))
-            if len(found) >= (4 if idol else MIN_PHOTOS) and (idol or cov >= PHOTO_COVER):
+            need_n, need_cov = (REAL_MIN_PHOTOS, REAL_COVER) if e.get("real") else (MIN_PHOTOS, PHOTO_COVER)
+            if idol:
+                need_n, need_cov = 4, 0
+            if e["key"] in festivals.keys_for(a.lang, dt.date.today()):
+                need_n = max(need_n, FEST_MIN_IMAGES)            # fewer would fail the festival check below
+            if len(found) >= need_n and cov >= need_cov:
                 shots = found
             else:
                 print(f"[katha] {len(found)} good photos showing {cov:.0%} of the lines: drawing it instead")
