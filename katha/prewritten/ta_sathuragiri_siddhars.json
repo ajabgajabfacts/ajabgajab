@@ -1,0 +1,57 @@
+{
+ "script": {
+  "title": "சதுரகிரியில் யாரையும் கோபப்படுத்தக் கூடாதுனு ஏன் சொல்றாங்க 🙏",
+  "hook_text": "சதுரகிரியில் நடமாடும் சித்தர்கள்",
+  "kicker": "நம்பிக்கை",
+  "sentences": [
+   "சதுரகிரி மலையில நீங்க பார்க்கிற எந்த ஆளும் ஒரு சித்தரா இருக்கலாம்.",
+   "இந்த மலை ஸ்ரீவில்லிபுத்தூர் பக்கத்துல, வத்திராயிருப்புல இருந்து பத்து கிலோமீட்டர்ல, மேற்குத் தொடர்ச்சி மலையில இருக்கு.",
+   "சதுர வடிவத்துல இருக்கிறதால தான் சதுரகிரின்னு பேரு.",
+   "இது ஒரு புனித யாத்திரைத் தலம், ஏற மூணு பாதை இருக்கு.",
+   "ஆனா ஊர்க்காரங்க ஏறுறவங்ககிட்ட ஒரு விஷயம் சொல்லி அனுப்புவாங்க.",
+   "நிறைய சித்தர்கள் இன்னைக்கும் கண்ணுக்குத் தெரியாம இந்த மலையைச் சுத்தி நடக்குறாங்கனு நம்பிக்கை.",
+   "அதனால மலையில யாரைப் பார்த்தாலும் மரியாதையா நடந்துக்கணும், யாரையும் கோபப்படுத்தக் கூடாது.",
+   "அங்க நீங்க வழி கேட்ட ஆள் யாருன்னு, உங்களுக்கு எப்படித் தெரியும்?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "சதுரகிரி மலையில் சித்தர்கள் கண்ணுக்குத் தெரியாமல் நடமாடுவதாக நம்பிக்கை.\nஅதனால்தான் இந்த மலையில் எல்லோருக்கும் மரியாதை.",
+  "hashtags": [
+   "சதுரகிரி",
+   "சித்தர்கள்",
+   "Sathuragiri",
+   "Siddhar",
+   "TamilNadu"
+  ],
+  "visuals": [
+   "Sathuragiri hills",
+   "Sundara Mahalingam temple Sathuragiri",
+   "Western Ghats Srivilliputhur"
+  ],
+  "claims_en": [
+   "It is believed that many Siddhas walk around Sathuragiri hill in invisible form even today.",
+   "Sathuragiri is near Srivilliputhur, 10 km from Watrap, in the Western Ghats.",
+   "The name comes from the hill being square-shaped (Sathuram = square, Giri = hill).",
+   "It is a pilgrimage site with 3 trekking paths.",
+   "Locals advise visitors to be respectful of anyone they come across on the hill, as it might be a powerful Siddha, and warn against upsetting them."
+  ],
+  "scenes": [
+   "Extreme close-up of an old Tamil ascetic's calm, knowing face with matted grey hair and sacred ash on his forehead, eyes glinting with quiet power, misty forest light, on a mountain path.",
+   "Wide view of green Western Ghats hills near Srivilliputhur at sunrise, mist rolling over a square-topped mountain, a village at its foot.",
+   "A square-shaped forested hill seen from below, morning haze, a lone pilgrim looking up at it in awe.",
+   "Tamil pilgrims in simple dhotis and saris climbing a rocky forest trail with walking sticks, soft dawn light.",
+   "An elderly village woman at the foot of the hill raising a finger in gentle warning to young pilgrims, serious kind face.",
+   "A faint translucent figure of a Siddhar ascetic walking among the trees beside unaware pilgrims, rays of light through the canopy.",
+   "A young pilgrim bowing respectfully with folded hands to an ordinary-looking old man sitting on a rock beside the trail.",
+   "A pilgrim turning back on the trail to find the old man who gave directions has vanished, an empty rock, puzzled expression, misty light."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-30T19:50+00:00",
+ "for_slot": "2026-12-31 slot 0"
+}

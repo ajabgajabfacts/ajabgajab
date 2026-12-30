@@ -1,0 +1,66 @@
+{
+ "script": {
+  "title": "அஸ்வத்தாமனுக்கு கிருஷ்ணர் சாபம் கொடுத்தது ஏன் தெரியுமா 😱",
+  "hook_text": "அஸ்வத்தாமனுக்கு 3000 வருஷ சாபம்",
+  "kicker": "புராணக் கதை",
+  "sentences": [
+   "மூவாயிரம் வருஷம் பூமியில தனியா அலையணும்னு அஸ்வத்தாமனுக்கு கிருஷ்ணர் சாபம் கொடுத்தார்.",
+   "மகாபாரதம் சொல்றபடி, அவர் துரோணரோட மகன், நெற்றியில சக்தி தர்ற தெய்வீக மணி உள்ளவர்.",
+   "போர்ல துரோணர் இறந்ததும், பழிவாங்க சபதம் போட்டார்.",
+   "ராத்திரி தூங்கிட்டிருந்த பாண்டவர் முகாமுக்குள்ள புகுந்தார், திரௌபதியோட அஞ்சு மகன்களும் உயிர் இழந்தாங்க.",
+   "பாண்டவர்கள் துரத்தி வந்ததும், ஒரு புல்லை பிரம்மசிரஸ் அஸ்திரமா மாத்தி வீசினார்.",
+   "அர்ஜுனன் தன் அஸ்திரத்தை திரும்ப எடுத்தார், அஸ்வத்தாமனால முடியலை.",
+   "அதை உத்தரையோட வயித்துல இருந்த பரீட்சித்து மேல திருப்பினார்.",
+   "கிருஷ்ணர் குழந்தைக்கு உயிர் கொடுத்தார், அஸ்வத்தாமனுக்கு தனிமையும் வேதனையும் நிறைஞ்ச மூவாயிரம் வருஷத்தை தண்டனையா கொடுத்தார்.",
+   "அதுக்கப்புறம் அவர் காட்டுக்குள்ள போயிட்டார்."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "மகாபாரதத்தில் அஸ்வத்தாமன் செய்த ஒரு காரியம்.\nஅதற்கு கிருஷ்ணர் கொடுத்த மூவாயிரம் வருஷ சாபம்.",
+  "hashtags": [
+   "அஸ்வத்தாமன்",
+   "மகாபாரதம்",
+   "கிருஷ்ணர்",
+   "Mahabharata",
+   "Ashwatthama"
+  ],
+  "visuals": [
+   "Ashwatthama painting",
+   "Ashvatthama Razmnama",
+   "Krishna Mahabharata painting"
+  ],
+  "claims_en": [
+   "According to the Mahabharata, Krishna cursed Ashvatthama to wander the earth for three thousand years, afflicted by isolation and suffering.",
+   "Ashvatthama is the son of Drona.",
+   "He has a divine gem on his forehead which gives him extraordinary powers.",
+   "After Drona's death in the war, Ashvatthama vowed vengeance.",
+   "He raided the sleeping Pandava camp at night.",
+   "The five sons of the Pandavas from Draupadi were killed.",
+   "When the Pandavas pursued him, he charged a blade of grass with the incantation for the Brahmashirsha weapon and hurled it.",
+   "Arjuna retracted his own weapon, but Ashvatthama could not.",
+   "Ashvatthama instead targeted the Pandava lineage, including Uttara who was pregnant with Parikshit.",
+   "Krishna revived the child.",
+   "As punishment Krishna cursed Ashvatthama to wander for three thousand years.",
+   "He retreated to forests afterwards."
+  ],
+  "scenes": [
+   "Extreme close-up of Ashwatthama's anguished face, a glowing gem on his forehead, eyes wide with shock and grief, Krishna's raised hand blurred in the foreground, dawn light, ancient Indian setting.",
+   "Young Ashwatthama in ancient Indian warrior dress standing beside his father Drona, the sage-teacher in white, a soft glow from the gem on his forehead, forest hermitage.",
+   "Ashwatthama on a dusty Kurukshetra battlefield at dusk, fist clenched, face hard with grief, banners in the distance.",
+   "Ashwatthama creeping between dark tents of a sleeping war camp at night, moonlight on his grim face, drifting smoke behind, somber mood.",
+   "Ashwatthama dressed as an ascetic at a forest hermitage, hurling a single blade of grass that blazes with divine light, fierce face.",
+   "Arjuna calmly drawing back a glowing celestial weapon into his bow while Ashwatthama looks on in dismay, sages standing between them.",
+   "A beam of divine light turning in the sky toward a royal palace where a young queen, Uttara, rests protectively, dignified and fully clothed.",
+   "Krishna in traditional iconography, blue-skinned with peacock feather, raising his hand in judgment before a kneeling Ashwatthama, solemn morning light.",
+   "Ashwatthama walking alone into a deep misty forest, seen from behind, the faint glow of the gem on his forehead, grey dawn light."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-30T19:50+00:00",
+ "for_slot": "2026-12-31 slot 3"
+}

@@ -1,0 +1,70 @@
+{
+ "script": {
+  "title": "How a Blind Boy Made Free Phone Calls Just by Whistling",
+  "hook_text": "Blind boy whistled free phone calls",
+  "kicker": "GOT AWAY WITH IT",
+  "sentences": [
+   "A blind boy could make free long-distance calls by whistling.",
+   "Born blind in Richmond, Virginia, in 1949, he fell for telephones at four.",
+   "At five, he dialed numbers by tapping the hang-up switch fast.",
+   "At seven, he whistled along to the clicks on the line.",
+   "Then the phone switches started to answer him.",
+   "He had perfect pitch and could whistle 2600 hertz, an operator tone.",
+   "In college in Florida in the late 1960s, people called him Whistler.",
+   "Then a Canadian operator reported him for selling calls for a dollar.",
+   "He got suspended, fined 25 dollars, and soon let back in."
+  ],
+  "cta": "Comment below",
+  "description": "Born blind, he could whistle the exact tone the phone network listened for.\nIn college it earned him a nickname, and a 25 dollar fine.",
+  "hashtags": [
+   "phonephreak",
+   "telephone",
+   "weirdhistory",
+   "truestory",
+   "1960s"
+  ],
+  "visuals": [
+   "Vintage telephone receiver",
+   "Rotary dial telephone",
+   "Richmond Virginia 1950s",
+   "Telephone hook switch",
+   "Blind child telephone",
+   "Telephone exchange 1950s",
+   "Telephone switchboard operator",
+   "University of South Florida 1960s",
+   "Long distance operator",
+   "Blue box phreaking"
+  ],
+  "claims_en": [
+   "He was born blind.",
+   "He was born in Richmond, Virginia, in 1949.",
+   "He became interested in telephones at age four.",
+   "At five he discovered he could dial phone numbers by clicking the hang-up switch rapidly (tapping).",
+   "At seven, idly whistling along to clicks on the phone, he accidentally discovered that at certain frequencies he could activate phone switches.",
+   "He had absolute pitch and could whistle 2600 hertz, an operator tone, into a telephone.",
+   "As a University of South Florida student in the late 1960s he was nicknamed Whistler for placing free long-distance calls by whistling.",
+   "A Canadian operator reported him for selling such calls for $1.",
+   "He was suspended and fined $25 but soon reinstated."
+  ],
+  "scenes": [
+   "Extreme close-up of a young blind boy's face, eyes closed, lips pursed in a whistle, a black 1950s telephone receiver pressed to his ear, an expression of delighted concentration, warm lamplight.",
+   "A four-year-old boy in 1950s clothes in a small Richmond apartment, hugging a black rotary telephone, smiling, soft window light.",
+   "A five-year-old boy's small fingers rapidly tapping the hang-up cradle of a black telephone, receiver to his ear, focused face, close shot.",
+   "A seven-year-old boy sitting on a kitchen floor whistling into a telephone receiver, head tilted, listening, afternoon light.",
+   "Inside a 1950s telephone exchange, rows of mechanical switches clicking into motion, dim fluorescent light, wide shot.",
+   "The boy, now a teenager, whistling one clear long note into a telephone, eyebrows raised, a confident half-smile, close-up.",
+   "A young man in late-1960s clothes in a Florida college dorm hallway, phone receiver to his mouth, classmates watching with grins.",
+   "A 1960s long-distance switchboard operator with a headset frowning as she writes a note, plugs and cords around her.",
+   "The young man sitting alone on a dorm bed holding a telephone, a sheepish, amused expression, evening light."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-30T19:50+00:00",
+ "for_slot": "2026-12-30 slot 4"
+}

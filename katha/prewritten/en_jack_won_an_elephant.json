@@ -1,0 +1,68 @@
+{
+ "script": {
+  "title": "How an Alaska Grocer Picked a Baby Elephant Over $3,000",
+  "hook_text": "Grocer chose elephant over cash",
+  "kicker": "BIG MISTAKE",
+  "sentences": [
+   "A grocer in Alaska was offered $3,000 or a baby elephant.",
+   "It was 1966 in Anchorage, and he had just won a tissue contest.",
+   "He took the elephant.",
+   "She was a young Asian elephant called Annabelle, born in India in 1964.",
+   "She needed somewhere warm to live in Anchorage.",
+   "The only heated stalls available were at a horse ranch on the Anchorage Hillside.",
+   "Then crowds came, and the ranch owner started a nonprofit to build a zoo.",
+   "In 1969, a children's zoo opened next door, with Annabelle and a few donated animals.",
+   "Today it gets nearly 200,000 visitors a year."
+  ],
+  "cta": "Comment below",
+  "description": "In 1966 an Anchorage grocer won a contest and skipped the cash.\nHe took the baby elephant, and a zoo grew around her.",
+  "hashtags": [
+   "alaska",
+   "elephant",
+   "weirdhistory",
+   "truestory",
+   "anchorage"
+  ],
+  "visuals": [
+   "Baby Asian elephant",
+   "Anchorage Alaska 1960s",
+   "Grocery store 1960s",
+   "Asian elephant India",
+   "Anchorage winter snow",
+   "Horse stable barn",
+   "Asian elephant snow",
+   "Alaska Zoo",
+   "Alaska Zoo entrance"
+  ],
+  "claims_en": [
+   "In 1966, Anchorage grocer Jack Snyder won a contest offering $3,000 or a baby elephant.",
+   "The contest was a Chiffon Tissue contest.",
+   "He chose the elephant.",
+   "She was a female Asian elephant named Annabelle, born in India in 1964.",
+   "The only heated stalls available were at the Diamond H Horse Ranch in the Hillside area of Anchorage.",
+   "With Annabelle's increasing popularity, ranch owner Sammye Seawell formed a non-profit to build a place where the public could visit animals and learn about them.",
+   "The Alaska Children's Zoo opened in 1969 on land adjacent to the ranch, with Annabelle and other donated animals.",
+   "The Alaska Zoo has nearly 200,000 visitors per year."
+  ],
+  "scenes": [
+   "Extreme close-up of a 1960s Alaskan grocer's face, eyes wide, mouth half open in disbelief, holding a prize letter, store lights behind him.",
+   "A small 1960s Anchorage grocery store with snowy mountains outside the window, the grocer behind the counter with a box of tissue rolls.",
+   "The grocer grinning and shaking hands with a contest official, a baby Asian elephant beside them on a snowy street.",
+   "A young Asian elephant calf with curious eyes, standing in fresh snow, wide shot, soft daylight.",
+   "The baby elephant breathing frosty clouds outside in an Alaskan winter evening, the grocer looking worried beside her.",
+   "Inside a warm wooden horse barn with heated stalls, the baby elephant among horses, a lantern glow.",
+   "Families in 1960s winter coats crowding a ranch fence to see the elephant, a woman rancher watching with a thoughtful smile.",
+   "A simple wooden children's zoo entrance in 1969 on an Anchorage hillside, the elephant with goats and a black bear nearby.",
+   "A modern zoo path among spruce trees with visitors walking, mountains in the background, bright day."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-30T19:50+00:00",
+ "for_slot": "2026-12-31 slot 4"
+}

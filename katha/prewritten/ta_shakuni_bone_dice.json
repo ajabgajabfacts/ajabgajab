@@ -1,0 +1,60 @@
+{
+ "script": {
+  "title": "சகுனியோட பகடை மட்டும் ஏன் தோற்கவே இல்லை தெரியுமா 😱",
+  "hook_text": "எலும்பில் பகடை செய்த சகுனி",
+  "kicker": "நாட்டுப்புறக் கதை",
+  "sentences": [
+   "சகுனி தன் குடும்பத்தோட எலும்புல பகடைக்காய் செஞ்சார்னு ஒரு கதை இருக்கு.",
+   "அவர் காந்தார இளவரசர், கௌரவர்களோட தாய்மாமன்.",
+   "பிற்காலக் கதைகள்ல, பீஷ்மர் அவரோட குடும்பத்தை சிறையில அடைச்சு, கொஞ்சமா சாப்பாடு கொடுத்தார்.",
+   "எல்லாரும் தங்க பங்கை சகுனிக்கே கொடுத்தாங்க, அவர் மட்டும் பிழைச்சார்.",
+   "ஹஸ்தினாபுரத்தை அழிப்பேன்னு சபதம் போட்டு, துரியோதனனைத் தூண்டி போருக்கு இழுத்தார்.",
+   "அப்பாவோட ஆன்மா பகடையை அவர் நினைச்சபடி விழ வைக்கும்னு அந்தக் கதை சொல்லுது.",
+   "ஆனா மகாபாரதத்துல, சகுனியோட அப்பாவும் சகோதரர்களும் யுதிஷ்டிரரோட ராஜசூய யாகத்துக்கு வந்திருந்தாங்க.",
+   "அவரோட சகோதரர்கள் குருக்ஷேத்திரப் போர்ல சண்டையும் போட்டாங்க."
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "சகுனியின் பகடை பற்றி பிற்காலத்தில் வந்த ஒரு கதை.\nமகாபாரதம் சொல்வது வேறு.",
+  "hashtags": [
+   "சகுனி",
+   "மகாபாரதம்",
+   "Shakuni",
+   "Mahabharata",
+   "தமிழ்"
+  ],
+  "visuals": [
+   "Shakuni Mahabharata",
+   "Duryodhana painting",
+   "Pachisi"
+  ],
+  "claims_en": [
+   "Some versions of the tale depict Shakuni fashioning dice from the bones of his deceased family members.",
+   "Shakuni was the prince of Gandhara and the maternal uncle of the Kauravas.",
+   "In later retellings, Bhishma imprisoned Shakuni's family with severe rationing.",
+   "The captives gave their meager food to Shakuni; the others died and Shakuni survived.",
+   "Shakuni vowed retribution, plotting the demise of Hastinapura, and manipulated Duryodhana into provoking the war.",
+   "In these versions, Shakuni's father's soul allegedly influences the dice to yield the desired outcome.",
+   "In the Mahabharata, Subala (Shakuni's father) and his sons attended Yudhishthira's Rajasuya yajna.",
+   "In the Mahabharata, Shakuni's brothers fought in the Kurukshetra war."
+  ],
+  "scenes": [
+   "Extreme close-up of Shakuni's sharp, scheming face lit by an oil lamp, narrowed eyes fixed on a pair of ivory-coloured dice in his palm, a faint bitter smile, royal palace shadows.",
+   "Shakuni as a young Gandhara prince in ancient Indian royal dress, standing beside his nephews the Kaurava princes in a palace courtyard.",
+   "A dim ancient prison room where a royal family sits on the stone floor sharing a small bowl of rice, faces worn but determined.",
+   "An old king gently pushing his own food toward young Shakuni, the prince's eyes filling with resolve, lamplight.",
+   "Shakuni whispering into Duryodhana's ear in a grand Hastinapura hall, Duryodhana's face hardening with ambition.",
+   "Shakuni rolling dice on a carved wooden board, a faint ghostly glow above the dice, onlookers leaning in, palace night scene.",
+   "A grand ancient royal fire sacrifice at Indraprastha with Shakuni, his father and brothers seated among richly dressed guests, warm daylight.",
+   "Gandhara warriors in ancient armour riding into the Kurukshetra battlefield under dusty banners, wide shot, no gore."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-30T19:50+00:00",
+ "for_slot": "2026-12-31 slot 1"
+}
