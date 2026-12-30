@@ -113,6 +113,11 @@ MIN_PHOTOS = 6          # a Tamil Short without artwork (ArtOut)
 # differs by a constant for keys of the same length, so it would have tied this split to depth_on's.
 # Verdict 2027-01-07 (~28 Shorts an arm): the better median takes every story it can.
 PICS_AB_FROM = dt.date(2026, 12, 23)
+# Called early on 2026-12-31, with 28 Shorts of 12-23..12-29 in the split: asked for photos, median 437 views (15);
+# asked for drawings, 70 (13), p 0.03 on ranks; ordinary days only, as shown, 437 (7) against 61 (13), p 0.02. Of the week's three
+# biggest Shorts (23.7k, 11.3k, 7.0k) the first two were photos. So every Tamil story now tries photos first and is drawn
+# only when it has too few that fit (MIN_PHOTOS, PHOTO_COVER). Set to None to go back to the split.
+PHOTOS_FIRST_FROM = dt.date(2026, 12, 31)
 PHOTO_COVER = 0.5        # share of a story's lines that its photos must really show
 
 
@@ -130,6 +135,8 @@ def pics_arm(key, lang, day=None):
         return v
     if lang != "ta" or (day or dt.date.today()) < PICS_AB_FROM:
         return "drawn"
+    if PHOTOS_FIRST_FROM and (day or dt.date.today()) >= PHOTOS_FIRST_FROM:
+        return "photo"
     import hashlib
     return "photo" if hashlib.md5(f"pics:{key}".encode()).digest()[0] % 2 else "drawn"
 
