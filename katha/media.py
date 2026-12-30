@@ -177,6 +177,18 @@ def hand_picked(files):
     return out
 
 
+# 2026-12-31: the vet turned down the one photo of the real Kal Garuda in procession (score 4: a crowd, a dark hall), and the
+# Short was drawn with a grinning stone figure instead. For a real place an ordinary true photo beats a pretty picture.
+REAL_NOTE = """
+- THIS STORY IS ABOUT A REAL TEMPLE OR A CUSTOM PEOPLE KEEP TODAY. An ordinary true photo beats a beautiful one, so these
+  points overrule the list above: devotees, a festival crowd, bearers, priests and sellers at THIS temple are use=true, and
+  vehicles, lamps or signboards in the background do not matter. Still use=false: a selfie, a posed portrait, a child as the
+  subject, and anything under nudity.
+- A photo of the very thing the story is about (its idol, procession, offering, door, pillar, bell) scores 7 or more, even
+  when it is plain or rather dark. Any other clear photo of THIS temple scores 5 or more. Give 4 or less only when it is too
+  blurred or dark to make out. Another temple is still match=false, even one in the same village or with a similar name."""
+
+
 def own_categories(titles):
     """The Commons categories of the story's own articles, best first, by way of Wikidata: article -> item -> Commons
     category, then that category's subcategories. No guessing at spellings (the article says "Samayapuram Mariamman", the
@@ -394,14 +406,15 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
         if c["file"] not in seen:
             seen.add(c["file"]); c["article"] = True; cands.append(c)
     if archive:                                      # the story's own categories, before any search (2026-12-23)
-        cats = (own_categories(entry["wiki"]) if archive == "ta" else []) + categories([split_title(x)[0].split(" (")[0] for x in entry["wiki"]] + [split_title(x)[0] for x in entry["wiki"]]
+        own = own_categories(entry["wiki"]) if archive == "ta" else []
+        cats = own + categories([split_title(x)[0].split(" (")[0] for x in entry["wiki"]] + [split_title(x)[0] for x in entry["wiki"]]
                           + list(extra_queries or []) + entry["art"])
         cats = list(dict.fromkeys(cats))[:6]
         for ci, name in enumerate(cats):
             fs = [c for c in category(name) if c["file"] not in seen]
             keep = 10 if ci < 2 else 5
             for c in fs[::max(1, len(fs) // keep)][:keep]:
-                seen.add(c["file"]); c["qi"] = -1 - ci; c["cat"] = name; cands.append(c)
+                seen.add(c["file"]); c["qi"] = -1 - ci; c["cat"] = name; c["own"] = name in own; cands.append(c)
         if cats:
             print(f"[img] categories: {', '.join(cats)}")
     for qi, q in enumerate(qs):
@@ -418,7 +431,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
              and not safepic.BAD_NAME.search(c["file"].replace("_", " ") + " " + (c.get("desc") or ""))]     # safepic.py, 2026-12-23
     # A file whose name shares no word with the story is usually a different place ("Mystery Lake,
     # New Zealand" for Roopkund). Keep those only if too few named files exist.
-    named = [c for c in cands if c.get("article") or any(k in c["file"].lower() for k in kws)]
+    named = [c for c in cands if c.get("article") or c.get("own") or any(k in c["file"].lower() for k in kws)]
     others = [c for c in cands if c not in named]
     if archive:                                      # context photos: a few from every search, not all from the first
         others = [c for r in range(6) for q in dict.fromkeys(c["qi"] for c in others)
@@ -444,6 +457,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
         try:
             note = LINES_NOTE.format(lines="\n".join(f"{k}: {x}" for k, x in enumerate(lines))) if lines else ""
             note += (PAINT_NOTE if paint else "") + (TA_NOTE if archive == "ta" else EN_NOTE if archive else "")
+            note += REAL_NOTE if archive == "ta" and entry.get("real") else ""
             v = ai.json_call(VET.format(story=story_en, n=len(group), last=len(group) - 1, lines_note=note,
                                         names="\n".join(f"{j}: {c['file'][5:]}" + (f" | {c['desc']}" if c.get("desc") else "")
                                                         for j, c in enumerate(group))),
@@ -457,7 +471,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
             # 2026-10-26: the Surdas Short used "Soor bei Eupen" (a Belgian stream, scored 8) because
             # the vet judged mood, not subject. Now it must name the place first, and a file whose name
             # shares no word with the story needs a higher bar.
-            bar = 5 if any(k in c["file"].lower() for k in kws) else 6 if archive is True else 7   # articles show related temples too
+            bar = 5 if c.get("own") or any(k in c["file"].lower() for k in kws) else 6 if archive is True else 7   # articles show related temples too
             if r.get("nude"):
                 print(f"[safe] photo dropped (Gemini: nudity): {c['file'][5:70]}")
                 c["nude"] = True; continue
