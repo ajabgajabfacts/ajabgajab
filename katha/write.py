@@ -132,7 +132,8 @@ LANG_RULES = {"English": """ENGLISH (Wait, That's Real?; American adults, mostly
 """,
               # 2026-12-31 (owner: "go ahead with all the changes needed"): the big Tamil Shorts of small channels open on a
               # plain everyday puzzle; ours opened on "according to Puranic tradition" and names nobody uses at home.
-              "Tamil": """TAMIL (families in Tamil Nadu, watching between chores; they know the big gods and temples, not the texts):
+              "Tamil": """TAMIL (families in Tamil Nadu, watching between chores; they know the big gods and temples, not the texts).
+  These rules win over every other rule here, "CHARACTER FIRST" and "start mid-action" included:
   - SENTENCE 1 IS A PLAIN QUESTION ending in "?", the way someone standing in that temple would ask the person next to
     them: at most 12 everyday spoken words, holding the odd fact itself. Model (never reuse it): "எல்லாப் பூவும் சாமிக்கு
     வைக்கிறோம், தாழம்பூ மட்டும் ஏன் வைக்கிறதில்ல?" The question needs no character when the story is about a place or a custom.
