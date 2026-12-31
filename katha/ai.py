@@ -9,14 +9,16 @@ from google.genai import types as gt
 # from spreading calls over several models and two projects, not from retrying one.
 # gemini-4-hydrogen (2026-11-14): the one Gemini 4 model on the free tier (Carbon/Argon have no free quota). Its own
 # 20/day per project adds capacity; second in each chain until a quality comparison says it should lead.
-TEXT_MODELS = ["gemini-3.8-flash", "gemini-4-hydrogen", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3-flash-preview",
-               "gemini-3.5-flash", "gemini-flash-latest"]
+# 2027-01-01: 3.7-flash is now answered by 3.8 and 3.5-flash by 3.6 (Google routes them), so naming both only wasted a timeout.
+# gemini-helium (free since 2026-12-18) replaces Hydrogen; both caught 12 of 12 planted errors in a Tamil + English fact test,
+# as did openai/gpt-oss-120b on Groq: a different company's model, so the checker cannot share the writer's blind spots.
+TEXT_MODELS = ["gemini-3.8-flash", "gemini-helium", "gemini-3.6-flash", "gemini-4-hydrogen", "gemini-3-flash-preview"]
 # The checker starts on a different model family from the writer: more capacity, and a
 # more independent second opinion.
-CHECK_MODELS = ["gemini-3.5-flash", "gemini-4-hydrogen", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.7-flash",
-                "gemini-3.8-flash", "gemini-flash-latest"]
-VISION_MODELS = ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]   # hydrogen reads images (tested 11-14)
-TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview"]
+CHECK_MODELS = ["gemini-4-hydrogen", "groq/openai/gpt-oss-120b", "gemini-3.6-flash", "gemini-helium", "gemini-3-flash-preview",
+                "gemini-3.8-flash"]
+VISION_MODELS = ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-helium", "gemini-3.1-flash-lite"]   # hydrogen reads images (tested 11-14)
+TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]     # 3.1-flash-tts-preview shuts down 2027-01-30
 
 
 def _keys():
@@ -48,7 +50,7 @@ MIN_GAP_S = 4.0                                  # stay under the per-minute lim
 
 def _client(ki, kind):
     if (ki, kind) not in _clients:
-        _clients[(ki, kind)] = genai.Client(api_key=KEYS[ki], http_options=gt.HttpOptions(timeout=TIMEOUT_MS[kind]))
+        _clients[(ki, kind)] = genai.Client(api_key=KEYS[ki], http_options=gt.HttpOptions(timeout=TIMEOUT_MS[kind], api_version="v1beta"))
     return _clients[(ki, kind)]
 
 
@@ -69,6 +71,11 @@ def _call(models, contents, config, kind="text"):
     # A model that has already timed out twice goes to the back of the queue: on 12-21 and 12-22 the 10:00 prewrite
     # paid 90 s per call on a stuck model until the job was killed at 45 min, holding up the Shorts queue.
     for m in sorted(models, key=lambda m: _slow.get(m, 0) >= 2):
+        if m.startswith("groq/"):
+            r = _groq(m[5:], contents)
+            if r:
+                return r
+            continue
         for ki in range(len(KEYS)):
             if (ki, m) in _spent:
                 continue
@@ -92,6 +99,30 @@ def _call(models, contents, config, kind="text"):
     if last is None:
         raise RuntimeError("all Gemini models/keys exhausted for today")
     raise last
+
+
+class _Text:
+    def __init__(self, text):
+        self.text = text
+
+
+def _groq(model, contents):
+    """One JSON answer from an open model on Groq's free tier (100 requests a day, 8,000 tokens a minute), or None. Text only."""
+    import requests
+    key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not key or any(not isinstance(c, str) for c in contents):
+        return None
+    try:
+        r = requests.post("https://api.groq.com/openai/v1/chat/completions", headers={"Authorization": "Bearer " + key}, timeout=90,
+                          json=dict(model=model, temperature=0.1, reasoning_effort="medium", response_format={"type": "json_object"},
+                                    max_completion_tokens=3000, messages=[{"role": "user", "content": "\n\n".join(contents)}]))
+        r.raise_for_status()
+        t = r.json()["choices"][0]["message"]["content"]
+        json.loads(t)
+        return _Text(t)
+    except Exception as e:
+        print(f"[ai] {model}: {str(e)[:100]}")
+        return None
 
 
 def json_call(prompt, models=TEXT_MODELS, parts=None, temperature=0.9):

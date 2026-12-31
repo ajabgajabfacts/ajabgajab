@@ -1,17 +1,17 @@
 # Katha story Shorts. Pinned to the versions the 2026-10-19 local renders ran on
 # (same set Quizora runs in CI on Python 3.12).
-google-genai==2.33.0
+google-genai==3.12.0
 google-api-python-client==2.204.1
-google-auth==2.62.2
-google-auth-oauthlib==1.5.0
+google-auth==2.63.7
+google-auth-oauthlib==1.6.0
 google-auth-httplib2==0.4.4
 requests==2.34.2
 pillow==13.0.0
-numpy==2.5.4
-opencv-python-headless==5.0.0.93
+numpy==2.6.0
+opencv-python-headless==5.1.0.95
 # Fallback narration when Gemini TTS's free daily quota is spent (7.2.8 now gets 403 from Microsoft)
 # 7.4.2 taken 2026-12-12 after a stream test of en/te/ta voices (deps_check)
-edge-tts==7.4.2
+edge-tts==7.4.3
 # 2.5D depth parallax (depth.py, A/B from 2026-12-21): Depth Anything V2 Small ONNX on CPU
 onnxruntime==1.32.0
 

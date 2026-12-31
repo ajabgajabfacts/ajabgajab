@@ -19,7 +19,7 @@ from pathlib import Path
 
 BAR = 0.30
 EXPOSED = {2: "buttocks", 3: "breast", 4: "genitals", 6: "anus", 14: "genitals"}      # NudeNet 3.4 class numbers
-MODELS = ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]
+MODELS = ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-3.1-flash-lite", "gemini-helium"]
 BAD_NAME = re.compile(
     r"\b(nudes?|nudity|naked|erotic\w*|sexual\w*|sex|porn\w*|topless|breasts?|bare[- ]breast\w*|genital\w*|phall\w*|penis|vulva|"
     r"yoni|maithuna|mithuna|apsaras?|yakshis?|yakshini|surasundari|salabhanjika|shalabhanjika|lajja ?gauri|khajuraho|"
@@ -130,7 +130,7 @@ def _gemini(images, prompt=ASK, side=640):
     for m in MODELS:
         for k in keys:
             try:
-                client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=25000))    # named: a temporary one is closed mid-call
+                client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=25000, api_version="v1beta"))    # named: a temporary one is closed mid-call
                 r = client.models.generate_content(
                     model=m, contents=parts + [prompt.format(n=len(images), last=len(images) - 1)], config=cfg)
                 return _verdict(r.text, len(images))
