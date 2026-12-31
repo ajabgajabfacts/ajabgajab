@@ -1678,7 +1678,7 @@ real("sivalaya_ottam_12", ["Sivalaya Ottam"],
      "why thousands run from temple to temple on Shivaratri in Kanyakumari district: twelve Shiva temples in one day, a palm-leaf fan "
      "in hand, chanting Vishnu's names, Govinda, Gopala, all the way", "folk")
 real("sorimuthu_new_moon", ["Sorimuthu Ayyanar Temple"],
-     ["Sorimuthu Ayyanar temple", "Karaiyar dam Papanasam", "Papanasam Tirunelveli forest", "Aiyanar statue"],
+     ["Sorimuthu Aiyyanar Temple", "Karaiyar Dam", "Papanasam Tirunelveli forest", "Aiyanar statue"],
      "why two lakh people camp in a jungle on the new-moon day of Thai: they come to the Sorimuthu Ayyanar temple in the forest "
      "above Papanasam, some pitching their tents a month early", "folk")
 
@@ -1700,11 +1700,11 @@ REAL = [k for k in """
     vontimitta mahanandi kotappakonda murudeshwar annavaram ahobilam bengaluru_karaga hampi tr_tulasi_kalyanam ramappa
     belur_temple thousand_pillar srisailam_karthika guruvayurappan halebidu somanathapura
     tiruttani_365 swamimalai_teacher five_element_temples vedaranyam_door sivalaya_ottam_12 sorimuthu_new_moon""".split()]
-# Real places with hardly any usable photo (counted 2026-12-31 in their articles and Commons categories: fewer than 6; for
+# Real places with hardly any usable photo (counted 2026-12-31 in their articles and Commons categories: 6 or fewer; for
 # kal_garuda_weight the safety check turned down the procession photo). They would be drawn, and photos had a middle of 1,128
 # views against 96 drawn, so make.pick tells them last. Their finished scripts cover a day Gemini is down.
-PHOTO_POOR = {"kal_garuda_weight", "pillaiyar_suzhi", "sathuragiri_siddhars", "sivalaya_ottam_12", "sorimuthu_new_moon",
-              "koothanur_saraswathi", "ayiram_kali_five_years", "thirukoshtiyur_secret", "mannarasala_snakes", "madapuram_cut_coin"}
+PHOTO_POOR = {"kal_garuda_weight", "pillaiyar_suzhi", "sivalaya_ottam_12", "koothanur_saraswathi", "ayiram_kali_five_years",
+              "mannarasala_snakes", "madapuram_cut_coin"}
 REAL = [k for k in REAL if k not in PHOTO_POOR] + [k for k in REAL if k in PHOTO_POOR]
 for _s in S:
     _s["real"] = _s["key"] in REAL or bool(_s.get("real"))

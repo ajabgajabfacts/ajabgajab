@@ -81,7 +81,7 @@ EVENTS = [
                # Rameswaram 163k median, temple secrets 40k, Sathuragiri 50k against 1.8k for Alvar stories. From
                # 12-25 Margazhi keeps only the 08:05 IST slot (slots_for), 17 free mornings, so the Alvars run last.
                "rameswaram_two_lingams", "kapaleeshwarar_peahen", "srivanchiyam_yama_first", "thazhambu_banned",
-               "suchindram_musical_pillars", "vaitheeswaran_doctor", "srirangam_faces_south",
+               "suchindram_musical_pillars", "sathuragiri_siddhars", "vaitheeswaran_doctor", "srirangam_faces_south",
                "darasuram_singing_steps", "oppiliappan_salt", "tirumalisai_bed", "andal_cloud_messenger",
                "tirumangai_toe_ring", "kulasekhara_lanka", "tiruvasagam_signed", "nammalvar_nine_garudas",
                "thondaradippodi_wakeup", "nathamuni_12000", "araiyar_sevai", "periyalvar_pallandu"],

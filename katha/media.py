@@ -148,8 +148,11 @@ def photos_by_line(rows):
 
 
 def categories(names):
-    """Which of these names are Commons categories with photos in them (one call for up to 50 names), in order."""
-    names = list(dict.fromkeys(n.strip() for n in names if n and len(n) < 90))[:50]
+    """Which of these names are Commons categories with photos in them (one call for up to 50 names), in order. Names there
+    are case-sensitive, so each is also tried with capitals: "Sathuragiri hills" missed the 130 photos in "Sathuragiri Hills"."""
+    names = [n.strip() for n in names if n and len(n) < 90]
+    names += [" ".join(w[:1].upper() + w[1:] for w in n.split()) for n in names]
+    names = list(dict.fromkeys(names))[:50]
     if not names:
         return []
     try:
