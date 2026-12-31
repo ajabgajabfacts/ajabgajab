@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "செவ்வாய் கிரகத்தை குணப்படுத்திய சிவன் கோவில் எது தெரியுமா 🙏",
+  "hook_text": "சிவன் பார்த்த மருத்துவம்",
+  "kicker": "தல வரலாறு",
+  "sentences": [
+   "வைத்தீஸ்வரன் கோவில்ல சிவனை ஏன் மருத்துவர்னு கும்பிடுறாங்க தெரியுமா?",
+   "இங்க சிவபெருமான் வைத்தியநாதரா மேற்கு நோக்கி அமர்ந்து அருள் பாலிக்கிறார்.",
+   "நவகிரகங்கள்ல ஒருவரான அங்காரகனுக்கு குஷ்டரோகம் வந்ததா சொல்லப்படுது.",
+   "அப்போ மருத்துவராக வந்த சிவன், அவரோட நோயை முழுசா குணப்படுத்தினார்.",
+   "அதனாலதான் இந்த கோவில் செவ்வாய் கிரகத்துக்கான நவகிரக ஸ்தலமா மாறுச்சு.",
+   "இந்த ஊர்ல பழங்கால முனிவர்கள் எழுதின நாடி ஜோதிட ஓலைச்சுவடிகள் இருக்கு.",
+   "மனுஷங்களோட கடந்த காலம், எதிர்காலம் எல்லாமே அந்த ஏடுகள்ல குறிக்கப்பட்டிருக்காம்.",
+   "நோயை தீர்க்கிற இந்த வைத்தியநாதரை நீங்க பார்த்திருக்கீங்களா?"
+  ],
+  "cta": "கருத்தை பகிருங்கள்",
+  "description": "வைத்தீஸ்வரன் கோவில் தல வரலாறு மற்றும் நாடி ஜோதிடம் பற்றிய சுவாரஸ்யமான தகவல்கள்.",
+  "hashtags": [
+   "VaitheeswaranKoil",
+   "வைத்தீஸ்வரன்கோவில்",
+   "Navagraha",
+   "LordShiva",
+   "TamilTemples"
+  ],
+  "visuals": [
+   "Vaitheeswaran Koil temple tank",
+   "Vaitheeswaran Koil gopuram",
+   "Angaraka shrine Vaitheeswaran Koil",
+   "Naadi astrology palm leaves Tamil Nadu"
+  ],
+  "claims_en": [
+   "Shiva is worshipped as a doctor or healer at Vaitheeswaran Koil.",
+   "The presiding deity Sri Vaidyanathan faces toward the west.",
+   "Angaraka (Mars) is believed to have suffered from leprosy.",
+   "Shiva appeared as a doctor and cured Angaraka of leprosy.",
+   "Vaitheeswaran Koil is a Navagraha temple associated with the planet Mars.",
+   "Vaitheeswarankoil is known for Naadi astrology written on palm leaves by ancient sages.",
+   "Naadi palm leaves are believed to contain the past and future lives of humans.",
+   "Prayers to Vaidyanathar are believed to cure ailments and diseases."
+  ],
+  "scenes": [
+   "Extreme close-up of a traditional bronze idol of Shiva as Vaidyanathar, calm divine face, warm oil lamp glow in a stone temple sanctum.",
+   "Sacred Shiva lingam inside the stone sanctum sanctorum facing west, illuminated by warm brass oil lamps and camphor light.",
+   "Stone sculpture of Angaraka representing the planet Mars, depicted with a distressed expression in classic Dravidian temple style.",
+   "Lord Shiva depicted as a compassionate divine doctor in ascetic attire, granting healing grace to the planet deity Angaraka.",
+   "Sculpture of Angaraka draped in traditional red cloth inside the historic stone-pillared temple corridor.",
+   "Close-up of ancient dried palm leaf manuscripts inscribed with script and tied with sacred thread on a wooden board.",
+   "An Indian traditional reader in veshti carefully examining ancient palm leaves beside an oil lamp in a traditional courtyard.",
+   "Atmospheric wide view of the Siddhamirtham temple tank and towering stone gopuram of Vaitheeswaran Koil at twilight."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-31T10:50+00:00",
+ "for_slot": "2027-01-01 slot 0"
+}

@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "திருநாகேஸ்வரம் ராகுவுக்கு ஊத்துற பால் நீலமா மாறுவது ஏன் 🙏",
+  "hook_text": "ராகுவுக்கு ஊற்றும் பால் நீலமாகுதா?",
+  "kicker": "அதிசயம்",
+  "sentences": [
+   "திருநாகேஸ்வரத்துல ராகு பகவானுக்கு ஊத்துற பால் ஏன் நீல நிறமா மாறுது?",
+   "கும்பகோணம் பக்கத்துல இருக்கிற இந்த நாகநாதர் கோயிலுக்குத் தினமும் ஏராளமான பக்தர்கள் வர்றாங்க.",
+   "குறிப்பா ராகுகால நேரத்துல ராகு பகவானுக்கு நடக்கிற பாலாபிஷேகத்தைப் பார்க்கத்தான் இவ்வளவு கூட்டம்.",
+   "அர்ச்சகர் ஊத்துற பால் வெள்ளையாத்தான் இருக்கும்.",
+   "ஆனா ராகுவின் சிலை மேல பட்டதும் அது நீல நிறமா மாறுதுன்னு பக்தர்கள் நம்புறாங்க.",
+   "இதை ஒரு பெரிய அதிசயமா நினைச்சு மக்கள் பல ஊர்ல இருந்து வர்றாங்க.",
+   "சர்ப்ப தோஷம் தீரவும் மக்கள் இங்க வந்து வேண்டிக்கிறாங்க.",
+   "ராகுகாலத்துல மட்டும்தான் பால் இப்படி நீல நிறமா மாறுமா?"
+  ],
+  "cta": "கமெண்ட் பண்ணுங்க",
+  "description": "திருநாகேஸ்வரம் நாகநாதர் கோயிலில் ராகு பகவானுக்கு பாலாபிஷேகம் செய்யும்போது நடக்கும் விநோதம் பற்றிய பதிவு.",
+  "hashtags": [
+   "Tirunageswaram",
+   "RahuTemple",
+   "Kumbakonam",
+   "திருநாகேஸ்வரம்",
+   "தமிழ்நாடு"
+  ],
+  "visuals": [
+   "Tirunageswaram Naganathar Temple Rahu shrine",
+   "Tirunageswaram Temple gopuram Kumbakonam",
+   "Kumbakonam Nageswarar Temple"
+  ],
+  "claims_en": [
+   "Tirunageswaram Naganathar Temple is located near Kumbakonam.",
+   "Crowds gather to witness the milk abhishekam of Rahu, particularly during Rahukalam.",
+   "The milk poured by the priest is white.",
+   "Devotees believe that upon touching the idol of Rahu, the milk turns blue.",
+   "Devotees consider this a miracle and travel from distant places.",
+   "People troubled by Sarpa-dosha offer prayers here for relief."
+  ],
+  "scenes": [
+   "Extreme close-up of a dark stone idol of Rahu, white milk being poured onto the crown, beginning to show a subtle faint blue tint, captured with dramatic temple lamp lighting.",
+   "Wide shot of Tirunageswaram Naganathar temple towering gopuram and courtyard near Kumbakonam, devotees arriving under morning sunlight.",
+   "Medium shot of a large gathering of Tamil devotees packed closely inside the stone corridor, gazing eagerly toward the inner sanctum during Rahukalam.",
+   "Close-up of a Hindu priest's hands holding a traditional brass vessel, pouring pure white milk steadily.",
+   "Close-up of the milk streaming down the carved stone serpent contours of Rahu's idol, glistening with a distinct bluish sheen as devotees watch in awe.",
+   "Medium shot of pilgrims from various towns standing with folded hands, expressions of profound reverence and wonder in the lamp-lit stone hall.",
+   "Medium shot of a family offering quiet prayers before the shrine, seeking relief from Sarpa-dosha.",
+   "Close-up of the sanctum image of Rahu enveloped in glowing oil lamps, sacred smoke, and the blue-tinted ablution milk trickling down the altar base."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-31T11:01+00:00",
+ "for_slot": "2027-01-01 slot 3"
+}

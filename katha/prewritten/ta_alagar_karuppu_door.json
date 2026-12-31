@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "அழகர் கோவில் கருப்பர் கதவு பூட்டியிருப்பது ஏன் தெரியுமா 🙏",
+  "hook_text": "எப்பவுமே பூட்டியிருக்கிற கருப்பர் கோபுர வாசல்",
+  "kicker": "ஆலய நம்பிக்கை",
+  "sentences": [
+   "அழகர் கோவில்ல இந்தப் பெரிய கோபுர வாசல் மட்டும் ஏன் எப்பவுமே பூட்டியிருக்கு?",
+   "கதவு முழுக்க சந்தனம் பூசி, பூட்டியே வச்சிருக்காங்க.",
+   "திருவிழாவுல அழகர் சாமி கூட இந்த வாசல் வழியா போகக் கூடாதாம்.",
+   "வருஷத்துக்கு ஒரு தடவை, ஆடி மாசத்துல மட்டும் கதவு திறக்கும்.",
+   "அப்பவும் சக்கரத்தாழ்வார் மட்டும்தான் அந்த வாசலைக் கடந்து போவாரு.",
+   "ஏன்னா, கதவுக்குப் பின்னாடி இருக்கிற பதினெட்டு கருங்கல் படிகளையே பதினெட்டாம்படி கருப்பசாமியா மக்கள் கும்பிடுறாங்க.",
+   "பல நூறு வருஷமா காவல் காக்குற கருப்பருக்காக இந்த வாசல் மூடியே இருக்குன்னு சொல்றாங்க."
+  ],
+  "cta": "கீழே கமெண்ட் பண்ணுங்க",
+  "description": "அழகர் கோவில் கருப்பசாமி வாசல் ஏன் எப்பவுமே பூட்டியிருக்கு தெரியுமா?\nஆடி மாசத்துல மட்டும் நடக்குற அந்தப் பழக்கத்தைத் தெரிஞ்சுக்கோங்க.",
+  "hashtags": [
+   "அழகர்கோவில்",
+   "கருப்பசாமி",
+   "AlagarKoyil",
+   "Karuppuswamy",
+   "TamilTempleHistory"
+  ],
+  "visuals": [
+   "Kallalagar temple Rajagopuram closed door Karuppuswamy",
+   "Alagar Koyil Padhinettam Padi Karuppan shrine",
+   "Kallalagar temple festival Chakrathalvar",
+   "Kallalagar temple Alagar Koyil gopuram"
+  ],
+  "claims_en": [
+   "The main tower entrance (Raja Gopuram) at Alagar Koyil always remains closed.",
+   "The closed door is covered in sandalwood paste.",
+   "Even the festive deity of Kallalagar is not allowed to pass through this door during festivals.",
+   "The door is opened only once a year during the Tamil month of Aadi.",
+   "When it opens, only Chakrathalvar (Sudarshana Chakra) passes through the open door.",
+   "People worship the 18 granite steps behind the closed door as Padhinettaam Padi Karuppuswami.",
+   "Keeping this door closed is a centuries-old practice associated with the guardian deity Karuppuswami."
+  ],
+  "scenes": [
+   "Extreme close-up of a towering ancient South Indian temple wooden main door beneath a grand seven-tiered granite Rajagopuram at Alagar Koyil, heavily closed with ornate brass locks, warm golden morning sunlight illuminating the carved door panels, dramatic low-angle framing, rich traditional illustration style, no text or people.",
+   "Close-up of the massive closed wooden Rajagopuram door covered thickly in fragrant yellow sandalwood paste and traditional sacred markings, brass studs gleaming softly in warm temple lamp light, atmospheric devotional mood, shallow depth of field, traditional South Indian temple painting illustration style, no text.",
+   "Wide cinematic shot of a grand temple festival procession in the courtyard of Alagar Koyil, brightly decorated palanquin carrying the dignified fully clothed festive deity of Kallalagar moving along a side pathway while keeping distance from the tall closed Rajagopuram door in the background, warm sunset light, celebratory yet reverent mood, no text.",
+   "Medium shot of the tall ancient wooden Rajagopuram door slowly swinging open in bright daylight during the Aadi season, shafts of golden light spilling across the stone threshold into the mysterious shadowed interior, sense of awe and rare occasion, cinematic framing, traditional illustration style, no text.",
+   "Reverent eye-level shot of the sacred gilded Chakrathalvar Sudarshana Chakra idol adorned with flower garlands being carried gracefully through the open sandalwood-smeared Rajagopuram doorway, glowing oil lamps flanking the entrance, warm dramatic lighting, dignified iconography, traditional illustration style, no text.",
+   "Atmospheric medium close-up looking just beyond the doorway at eighteen dark carved granite steps softly lit by flickering brass oil lamps and decorated with fresh flower garlands and sandalwood, symbolizing the sacred presence of Padhinettaam Padi Karuppuswami, warm chiaroscuro temple lighting, no text.",
+   "Majestic wide architectural shot of the closed Rajagopuram entrance of Alagar Koyil flanked by tall stone pillars and ancient granite fort walls under a calm twilight sky, glowing oil lamps lining the closed threshold, timeless and protective aura, traditional South Indian illustrated style, no text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2026-12-31T10:54+00:00",
+ "for_slot": "2027-01-01 slot 1"
+}
