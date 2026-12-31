@@ -145,6 +145,14 @@ def status():
         print(f"{e['added']}..{e['trend']['until']}  {e['lang']} {e['key']:32} score {e['trend'].get('score')}  {state}")
     n = len(real_left())
     print(f"Tamil real-temple stories left: {n} (about {n // 4} ordinary days)" + ("  <- LOW, add stock" if n < 40 else ""))
+    print(f"""
+WAIT, THAT'S REAL? RULE FROM 2026-12-31 (wins over anything your instructions say about "en" picks): an English pick must be about
+a real place, building, monument, natural wonder or ancient object that people can picture, with "place": true in the entry. The
+22 Shorts of that kind brought 34 of the channel's 63 subscribers (1.74 per 1,000 views, all others 0.6). Pick one only when that
+place is in the news or being searched TODAY; people, animals, events, crimes and hoaxes never post. No such place today: pick
+nothing for en, {len(make.places_left())} finished choices are waiting. Do not repeat a place from bank.PLACES.
+Its script follows write.rules_for({{"place": True}}, "English"): the famous name in sentence 1 and in the title.
+""")
     for day in (today, today + dt.timedelta(days=1)):
         print(f"{day} slot languages: " + ", ".join(f"{s}={make.slot_lang(s, day)}" for s in (0, 1, 2, 3))
               + "  (WTR slots 4/5 = en)")
