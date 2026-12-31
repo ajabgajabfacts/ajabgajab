@@ -2430,5 +2430,39 @@
   "angle": "Astatine is so radioactive that any solid sample would immediately vaporize from its own heat.",
   "score": 8,
   "added": "2026-12-30"
+ },
+ {
+  "key": "kunoshima",
+  "lang": "en",
+  "kind": "animal",
+  "wiki": [
+   "Ōkunoshima"
+  ],
+  "art": [
+   "Okunoshima rabbits",
+   "Okunoshima rabbit island",
+   "Ōkunoshima"
+  ],
+  "angle": "A Japanese island that once secretly manufactured chemical weapons is now completely overrun by hundreds of friendly feral rabbits.",
+  "score": 8.5,
+  "place": true,
+  "added": "2026-12-31"
+ },
+ {
+  "key": "slab_city_california",
+  "lang": "en",
+  "kind": "folk",
+  "wiki": [
+   "Slab City, California"
+  ],
+  "art": [
+   "Slab City California",
+   "Salvation Mountain Slab City",
+   "Slab City, California"
+  ],
+  "angle": "An off-grid squatter community in the California desert operates completely unregulated with no running water, electricity, or municipal laws.",
+  "score": 8.0,
+  "place": true,
+  "added": "2026-12-31"
  }
 ]
