@@ -1,0 +1,68 @@
+{
+ "script": {
+  "title": "The Easter Island Heads Have Bodies Buried Underground",
+  "hook_text": "The heads have bodies",
+  "kicker": "STRANGE PLACE",
+  "sentences": [
+   "The famous heads on Easter Island have bodies.",
+   "Many of them stand on the slope of the old quarry, buried up to their shoulders.",
+   "When some were dug out, there was a whole torso underneath.",
+   "The soil had even protected the markings carved into it.",
+   "The arms rest against the body, with long, slender fingers.",
+   "What almost none of these statues have is legs.",
+   "There are more than 900 of them, and one usually weighs almost 14 tons.",
+   "The tallest one ever raised was nearly 33 feet high.",
+   "One that was never finished would have been about 69 feet."
+  ],
+  "cta": "Comment below",
+  "description": "Many of the Easter Island heads are buried up to the shoulders.\nUnder the soil there is a whole torso.",
+  "hashtags": [
+   "EasterIsland",
+   "Moai",
+   "Archaeology",
+   "TrueStory",
+   "Shorts"
+  ],
+  "visuals": [
+   "Moai Rano Raraku",
+   "Rano Raraku quarry Easter Island",
+   "Moai excavation Easter Island",
+   "Ahu Tongariki",
+   "Moai hands carving",
+   "Moai back petroglyphs",
+   "Moai kneeling Tukuturi",
+   "Easter Island aerial",
+   "Unfinished moai El Gigante"
+  ],
+  "claims_en": [
+   "Many moai on the slopes of Rano Raraku, the main quarry, are buried to their shoulders.",
+   "Some of the heads have been excavated and their bodies seen, with markings that had been protected from erosion by their burial.",
+   "The arms are carved in bas relief and rest against the body, with long slender fingers.",
+   "Except for one kneeling moai, the statues do not have clearly visible legs.",
+   "There are more than 900 statues.",
+   "They usually weigh around 13.8 tons each.",
+   "The tallest moai erected was almost 33 feet high.",
+   "One unfinished sculpture, if completed, would be approximately 69 feet tall."
+  ],
+  "scenes": [
+   "A realistic documentary view: The famous heads on Easter Island have bodies.",
+   "A realistic documentary view: Many of them stand on the slope of the old quarry, buried up to their shoulders.",
+   "A realistic documentary view: When some were dug out, there was a whole torso underneath.",
+   "A realistic documentary view: The soil had even protected the markings carved into it.",
+   "A realistic documentary view: The arms rest against the body, with long, slender fingers.",
+   "A realistic documentary view: What almost none of these statues have is legs.",
+   "A realistic documentary view: There are more than 900 of them, and one usually weighs almost 14 tons.",
+   "A realistic documentary view: The tallest one ever raised was nearly 33 feet high.",
+   "A realistic documentary view: One that was never finished would have been about 69 feet."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-31T01:20",
+ "for_slot": "places"
+}

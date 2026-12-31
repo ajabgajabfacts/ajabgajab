@@ -380,7 +380,7 @@ add2("eiffel_temporary", "en", "engineering", ["Eiffel Tower"], ["Eiffel Tower c
 add2("eiffel_sold", "en", "history", ["Victor Lustig"], ["Eiffel Tower 1920s", "Victor Lustig"], "the con man who sold the Eiffel Tower for scrap")
 add2("london_bridge_arizona", "en", "history", ["London Bridge (Lake Havasu City)"], ["London Bridge Lake Havasu", "London Bridge Arizona"], "London Bridge was sold, shipped and rebuilt in the Arizona desert")
 add2("tower_bridge_bus", "en", "history", ["Tower Bridge"], ["Tower Bridge raised", "Tower Bridge London"], "a double-decker bus jumped the gap as the bridge began to open")
-add2("alcatraz_escape", "en", "history", ["June 1962 Alcatraz escape attempt"], ["Alcatraz Island", "Alcatraz cell"], "three men left fake heads in their beds and vanished from Alcatraz")
+add2("alcatraz_escape", "en", "history", ["June 1962 Alcatraz escape attempt", "Alcatraz Island"], ["Alcatraz Island", "Alcatraz cell"], "three men left fake heads in their beds and vanished from Alcatraz")
 add2("molasses_flood", "en", "history", ["Great Molasses Flood"], ["Great Molasses Flood", "Boston North End 1919"], "a wave of molasses rolled through the streets of Boston")
 add2("empire_state_crash", "en", "history", ["1945 Empire State Building B-25 crash"], ["Empire State Building 1945 crash", "Empire State Building"], "a bomber flew into the Empire State Building in fog, and a lift operator survived a 75-storey fall")
 add2("mona_lisa_theft", "en", "history", ["Mona Lisa"], ["Mona Lisa Louvre empty wall 1911", "Mona Lisa"], "the day the Mona Lisa vanished from the Louvre and nobody noticed for a day")
@@ -474,6 +474,7 @@ for _f in _json.loads((_pl.Path(__file__).with_name("bank_feed.json")).read_text
         if _pl.Path(__file__).with_name("bank_feed.json").exists() else []:
     if _f["key"] not in {_s["key"] for _s in S}:
         add2(_f["key"], "en", _f["kind"], _f["wiki"], _f["art"], _f["angle"])
+        S[-1]["place"] = bool(_f.get("place"))    # a famous place or relic (feed.py, 2026-12-31; see PLACES)
 
 # Trend scout stories (trends.py, 2026-11-14): new stories only (tr_ keys); a pick that reuses a bank story
 # needs nothing added here. Any language, so lang comes from the entry.
@@ -483,6 +484,7 @@ for _f in _json.loads((_pl.Path(__file__).with_name("bank_trend.json")).read_tex
         add2(_f["key"], _f["lang"], _f["kind"], _f["wiki"], _f["art"],
              _f["angle"] + (_REAL if _f["lang"] == "ta" and _f.get("real") else ""))
         S[-1]["real"] = bool(_f.get("real"))      # a real temple or living custom (Tamil needs it, see REAL)
+        S[-1]["place"] = bool(_f.get("place"))    # a famous place or relic (English needs it, see PLACES)
 
 # ── Festival calendar stories (festivals.py, owner 2026-11-01) ───────────────
 # Told in the festival's region while it happens. Wikipedia-grounded like the rest; one line spine each.
@@ -1706,10 +1708,105 @@ REAL = [k for k in """
 PHOTO_POOR = {"kal_garuda_weight", "pillaiyar_suzhi", "sivalaya_ottam_12", "koothanur_saraswathi", "ayiram_kali_five_years",
               "mannarasala_snakes", "madapuram_cut_coin"}
 REAL = [k for k in REAL if k not in PHOTO_POOR] + [k for k in REAL if k in PHOTO_POOR]
+
+# ── Wait, That's Real?: famous places and relics first (owner 2026-12-31: "not gaining any followers ... we need to sort these
+# things out") ──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+# Its followers came from these: 22 Shorts on famous places and ancient relics brought 34 of its 63 subscribers, 1.74 per 1,000
+# views (Hashima 5, Chichen Itza 4, Stonehenge 4, Hoover Dam 3, the burning crater 3), against 0.6 for the 59 others. From
+# mid-November to 12-30 it told ONE, and new subscribers fell from 1.57 per 1,000 views to none. An unknown person has few
+# photos, so those Shorts filled up with a stock cat, a random street and a cartoon caveman; a famous place has hundreds.
+# Every fact below was read in the article on 12-31; "#phrase" is where it sits, so the writer and the checker both see it.
+add2("niagara_turned_off", "en", "wonder", ["Niagara Falls#In June 1969"], ["American Falls 1969 dewatered", "American Falls Niagara"],
+     "in 1969 engineers dammed the river and switched off the American side of Niagara Falls for months")
+add2("lake_drained_into_mine", "en", "wonder", ["Lake Peigneur"], ["Lake Peigneur", "Jefferson Island Louisiana", "salt mine interior"],
+     "an oil rig drilled into a salt mine under a Louisiana lake, and the whole lake drained down the hole, barges and all; the canal ran backward to refill it")
+add2("boeing_fake_town", "en", "wonder", ["Boeing Plant 2", "Boeing B-17 Flying Fortress"], ["Boeing Plant 2 camouflage", "Boeing Plant 2 roof", "Boeing Plant 2 B-17 assembly"],
+     "in World War II the US Army built a fake town of plywood houses and streets on the roof of a bomber factory to hide it from the air")
+add2("easter_island_bodies", "en", "wonder", ["Moai"], ["Moai Rano Raraku", "Ahu Tongariki", "Moai excavated body"],
+     "the famous Easter Island heads have whole bodies, buried up to the shoulders, with carvings the soil protected")
+add2("house_wall_hidden_city", "en", "wonder", ["Derinkuyu underground city"], ["Derinkuyu underground city", "Derinkuyu tunnel", "Cappadocia"],
+     "in 1963 someone renovating a house in Turkey knocked through a wall and found an underground city that could hold 20,000 people")
+add2("titanic_secret_mission", "en", "wonder", ["Wreck of the Titanic#In 1984 the Navy sent Ballard", "Titanic"], ["Titanic wreck bow", "RMS Titanic 1912", "USS Scorpion submarine", "Robert Ballard"],
+     "the man who found the Titanic was really there for the US Navy, mapping two sunken nuclear submarines, and had twelve days left over to look for the ship")
+add2("nessie_toy_submarine", "en", "folk", ["Loch Ness Monster#Spurling", "Loch Ness"], ["Loch Ness", "Urquhart Castle Loch Ness", "Loch Ness Monster model"],
+     "the most famous photo of the Loch Ness Monster was a toy submarine, made to get revenge on a newspaper")
+add2("sailing_stones", "en", "wonder", ["Sailing stones"], ["Racetrack Playa sailing stone", "Racetrack Playa Death Valley"],
+     "rocks in Death Valley slide across the desert floor by themselves and leave long tracks; the answer was only filmed in the winter of 2013")
+add2("sphinx_nose", "en", "wonder", ["Great Sphinx of Giza#Examination of the Sphinx's face"], ["Great Sphinx of Giza face", "Great Sphinx of Giza", "Sphinx Giza 1850s photograph"],
+     "Napoleon's cannons did not break the Sphinx's nose: chisel marks show someone pried it off, and drawings printed in 1755, long before his army came, already show it gone")
+add2("white_house_gutted", "en", "wonder", ["White House Reconstruction"], ["White House reconstruction 1950", "White House interior 1950 steel", "Harry Truman White House balcony"],
+     "a piano leg went through the White House floor in 1948, and engineers found the building was about to collapse, so its whole inside was torn out")
+add2("empire_state_airships", "en", "engineering", ["Empire State Building#The spire of the Empire State Building was originally"], ["Empire State Building spire", "Empire State Building 1931", "airship over New York"],
+     "the spire of the Empire State Building was meant to be a docking mast where airship passengers would step off above the street")
+add2("berlin_wall_wrong_answer", "en", "history", ["Günter Schabowski#Accordingly, he read the note", "Berlin Wall"], ["Fall of the Berlin Wall 1989", "Berlin Wall Brandenburg Gate 1989", "Günter Schabowski press conference"],
+     "the Berlin Wall opened that night because an official at a live press conference had not been told when the new rule began, and guessed 'immediately'")
+add2("washington_monument_two_colors", "en", "engineering", ["Washington Monument#Construction continued until 1854"], ["Washington Monument", "Washington Monument unfinished 1860", "Washington Monument marble color"],
+     "the Washington Monument changes colour partway up because it stood as an unfinished stump for more than twenty years")
+add2("hollywood_sign_ad", "en", "wonder", ["Hollywood Sign"], ["Hollywoodland sign", "Hollywood Sign", "Hollywood Sign 1978"],
+     "the Hollywood Sign was an advert for houses that read HOLLYWOODLAND and was meant to stand for a year and a half")
+add2("log_floating_upright", "en", "wonder", ["Old Man of the Lake", "Crater Lake"], ["Old Man of the Lake Crater Lake", "Crater Lake Oregon", "Wizard Island Crater Lake"],
+     "a 30-foot tree trunk has floated standing straight up in Oregon's Crater Lake since at least 1896")
+add2("taj_mahal_disguised", "en", "wonder", ["Taj Mahal#In 1942, the government erected scaffolding"], ["Taj Mahal", "Taj Mahal scaffolding 1942", "Taj Mahal dome"],
+     "in 1942 the Taj Mahal was hidden under scaffolding to fool enemy bombers, and it was done again in 1965 and 1971")
+add2("golden_gate_flattened", "en", "wonder", ["Golden Gate Bridge#As part of the fiftieth anniversary"], ["Golden Gate Bridge", "Golden Gate Bridge 1987 anniversary", "Golden Gate Bridge crowd"],
+     "on its 50th birthday about 300,000 people crowded onto the Golden Gate Bridge at once and its curved middle went flat")
+add2("abu_simbel_moved", "en", "engineering", ["Abu Simbel"], ["Abu Simbel temple", "Abu Simbel relocation 1967", "Abu Simbel colossi"],
+     "a 3,000-year-old Egyptian temple with giant statues was moved whole to higher ground in the 1960s so a new lake would not drown it")
+add2("liberty_bell_hidden", "en", "history", ["Liberty Bell#On September 11, 1777"], ["Liberty Bell", "Zion Reformed Church Allentown", "Independence Hall Philadelphia"],
+     "in 1777 the Liberty Bell was rushed out of Philadelphia in a guarded wagon train and hidden under a church floor for nine months")
+add2("devils_tower_stranded", "en", "wonder", ["Devils Tower#In 1941, George Hopkins"], ["Devils Tower Wyoming", "Devils Tower summit", "Devils Tower climbers"],
+     "in 1941 a man parachuted onto the top of Devils Tower on a bet, his rope was no use, and he was stuck up there for six days")
+add2("parthenon_gunpowder", "en", "wonder", ["Parthenon#The Ottomans fortified the Acropolis"], ["Parthenon", "Parthenon 1687 explosion engraving", "Acropolis of Athens"],
+     "the Parthenon is a ruin because it was being used to store gunpowder in 1687 when a mortar round hit it")
+add2("fly_geyser_accident", "en", "wonder", ["Fly Geyser"], ["Fly Geyser Nevada", "Fly Geyser"],
+     "Nevada's rainbow-coloured geyser is not natural: a company drilled a well there in 1964 and the seal failed")
+add2("bulb_burning_since_1901", "en", "wonder", ["Centennial Light"], ["Centennial Light Livermore", "Livermore fire station light bulb"],
+     "a light bulb in a California fire station has been burning since 1901 and has only been off a few brief times")
+add2("great_pyramid_was_white", "en", "wonder", ["Great Pyramid of Giza"], ["Great Pyramid of Giza", "Great Pyramid casing stones", "Giza pyramids"],
+     "the Great Pyramid was once smooth and white and about 26 feet taller, and nothing people built was taller for more than 3,700 years")
+add2("meteora_nets", "en", "wonder", ["Meteora#Access to the monasteries was originally"], ["Meteora monastery", "Meteora Greece net winch", "Holy Trinity Monastery Meteora"],
+     "monks lived on top of rock towers in Greece and were hauled up in nets, and the story goes the ropes were changed only when the Lord let them break")
+add2("salt_mine_chapels", "en", "wonder", ["Wieliczka Salt Mine"], ["Wieliczka Salt Mine chapel", "St. Kinga's Chapel Wieliczka", "Wieliczka salt sculpture"],
+     "deep in a Polish salt mine the miners carved whole chapels, statues and all, out of the salt")
+add2("tower_of_london_polar_bear", "en", "wonder", ["Tower of London#In 1252, the sheriffs"], ["Tower of London", "Tower of London menagerie", "Matthew Paris elephant"],
+     "the Tower of London once kept a polar bear that went fishing in the Thames, and later visitors could pay with a cat or dog for the lions")
+add2("panama_canal_swimmer", "en", "wonder", ["Panama Canal#The lowest toll ever paid", "Richard Halliburton"], ["Panama Canal locks", "Richard Halliburton", "Panama Canal 1928"],
+     "a man swam the whole Panama Canal in 1928 and had to pay the toll like a ship: 36 cents")
+add2("blood_falls", "en", "wonder", ["Blood Falls"], ["Blood Falls Antarctica", "Taylor Glacier Blood Falls"],
+     "a glacier in Antarctica pours out what looks like blood; it is ancient salt water full of iron")
+add2("salt_flat_mirror", "en", "wonder", ["Salar de Uyuni"], ["Salar de Uyuni reflection", "Salar de Uyuni"],
+     "after rain the world's biggest salt flat turns into a mirror 80 miles across, so flat that satellites are checked against it")
+add2("hanging_temple", "en", "wonder", ["Hanging Temple"], ["Hanging Temple Hengshan", "Xuankong Temple"],
+     "a temple in China has clung to a cliff face 246 feet up for more than 1,500 years, on beams pushed into holes in the rock")
+add2("trevi_fountain_coins", "en", "wonder", ["Trevi Fountain"], ["Trevi Fountain", "Trevi Fountain coins"],
+     "tourists throw about 3,000 euros a day into the Trevi Fountain, and it goes to charity")
+add2("leshan_giant_buddha", "en", "wonder", ["Leshan Giant Buddha"], ["Leshan Giant Buddha", "Leshan Giant Buddha feet"],
+     "a monk had a 233-foot Buddha carved into a cliff to calm a dangerous river, and it took about ninety years")
+add2("brooklyn_bridge_elephants", "en", "history", ["Brooklyn Bridge#Barnum's most famous attractions"], ["Brooklyn Bridge", "Brooklyn Bridge 1883", "Jumbo elephant Barnum"],
+     "people were afraid the new Brooklyn Bridge would fall, so P. T. Barnum marched 21 elephants across it")
+
+# The order make.pick tells them in (both daily slots; dated anniversaries in festivals.py still take their own day). The
+# strongest and best photographed first, and no two alike in a row. All counted on 12-31: 14 or more photos in the place's own
+# Commons category. lake_drained_into_mine (2) and bulb_burning_since_1901 (6) have too few, so they are not in it.
+PLACES = """
+    niagara_turned_off alcatraz_escape easter_island_bodies boeing_fake_town house_wall_hidden_city sphinx_nose
+    hollywood_sign_ad colosseum_flood white_house_gutted sailing_stones pisa_tower titanic_secret_mission
+    kowloon_city empire_state_airships devils_tower_stranded taj_mahal_disguised winchester_house golden_gate_flattened
+    abu_simbel_moved berlin_wall_wrong_answer log_floating_upright neuschwanstein washington_monument_two_colors sedlec_ossuary
+    nessie_toy_submarine great_pyramid_was_white crazy_horse_memorial fly_geyser_accident tower_of_london_polar_bear
+    bridge_insurance_never_sent dead_sea_scrolls meteora_nets the_greenbrier parthenon_gunpowder coral_castle liberty_bell_hidden
+    seed_vault salt_mine_chapels mona_lisa_theft buzludzha_monument xin_zhui sagrada_familia blood_falls
+    chicago_river hanging_temple tower_bridge_bus whittier_alaska panama_canal_swimmer bunkers_in_albania brooklyn_bridge_elephants
+    ferdinand_cheval vinicunca trevi_fountain_coins kola_borehole salt_flat_mirror baarle_nassau leshan_giant_buddha tower_ravens
+    spite_house gare_montparnasse rai_stones cuyahoga_river""".split()
+
 for _s in S:
     _s["real"] = _s["key"] in REAL or bool(_s.get("real"))
+    _s["place"] = _s["key"] in PLACES or bool(_s.get("place"))
 _missing = set(REAL) - {s["key"] for s in S}
 assert not _missing, f"bank.REAL names stories that do not exist: {_missing}"
+_missing = set(PLACES) - {s["key"] for s in S if s["lang"] == "en"}
+assert not _missing, f"bank.PLACES names stories that do not exist: {_missing}"
 
 # Same-plot families (2026-12-04). Tamil got the tiger's-milk plot 3 times in 5 days under three keys
 # (ayyappa_tiger_milk 11-28: 1,248 views, ayyappan 11-29: 330, ayyappa_found_baby 12-02: 24), and Mahishi twice

@@ -14,7 +14,8 @@ Filters, in order (cheap first):
   already in the bank / already seen -> not a standard article -> under 12k bytes (too little to source a
   script from) -> Living people (bank rule) -> fewer than 4 Commons images for its title (WTR is all
   archival images) -> one Gemini call scores the survivors for "wait, that's real?" and family safety.
-Only score >= 8, safe, non-sensitive candidates are added; at most MAX_ADD a day.
+Only score >= 8, safe, non-sensitive candidates about a PLACE or relic are added (2026-12-31, bank.PLACES: those are the
+stories that won the channel its followers); at most MAX_ADD a day.
 
     python katha/feed.py             # run (writes bank_feed.json, feed_seen.json)
     python katha/feed.py --dry       # print what it would add
@@ -47,6 +48,9 @@ Also mark:
 - safe: false if the core story is gore, sexual content, suicide, abuse of children, or cruelty played for shock.
 - sensitive: true if it is a live political, ethnic or religious dispute, or mainly about a recent tragedy
   (last 30 years) with victims.
+- place: true ONLY when the story is about a real place, building, monument, natural wonder or ancient object that can be
+  photographed, and is either known to most Americans or so striking that one photo makes people stop. A person, an event, a
+  law, an animal, a hoax or a company is false, even when it happened somewhere famous.
 - kind: one of {kinds}
 - angle: ONE plain sentence, under 20 words, the surprising spine of the story, stated as fact from the
   extract (no "did you know", no hype words).
@@ -55,7 +59,7 @@ Also mark:
 Candidates:
 {items}
 
-Return JSON: {{"results": [{{"id": 0, "score": 0, "safe": true, "sensitive": false, "kind": "...",
+Return JSON: {{"results": [{{"id": 0, "score": 0, "safe": true, "sensitive": false, "place": false, "kind": "...",
 "angle": "...", "art": ["...", "..."]}}]}} with one result per candidate, "id" being the number in [brackets]."""
 
 
@@ -72,16 +76,20 @@ def wiki_api(**params):
 
 # ── Sources ─────────────────────────────────────────────────────────────────
 def unusual(rng):
-    titles = []
+    titles, places = [], set()
     for page in ["Wikipedia:Unusual articles"] + [f"Wikipedia:Unusual articles/{s}" for s in (
             "Places and infrastructure", "Biology", "History", "Science and technology", "Society and culture")]:
         try:
             r = wiki_api(action="parse", page=page, prop="links", redirects=1)
-            titles += [l["*"] for l in r.get("parse", {}).get("links", []) if l.get("ns") == 0 and l.get("exists") is not None]
+            new = [l["*"] for l in r.get("parse", {}).get("links", []) if l.get("ns") == 0 and l.get("exists") is not None]
+            titles += new
+            if "Places" in page:
+                places |= set(new)
         except Exception as e:
             print(f"[feed] {page}: {str(e)[:80]}")
     titles = sorted(set(titles))
     rng.shuffle(titles)
+    titles.sort(key=lambda t: t not in places)      # places first (2026-12-31): only they are told now
     print(f"[feed] unusual articles: {len(titles)} listed")
     return titles
 
@@ -176,7 +184,7 @@ def main():
         if r.get("kind") not in KINDS:
             r["kind"] = "history"
     good = sorted([r for r in res if r.get("title") in by and r.get("score", 0) >= 8 and r.get("safe") is not False
-                   and not r.get("sensitive") and r.get("angle")],
+                   and not r.get("sensitive") and r.get("angle") and r.get("place") is True],    # 2026-12-31: bank.PLACES
                   key=lambda r: -r["score"])
     added = []
     for r in good[:MAX_ADD]:
@@ -185,7 +193,7 @@ def main():
             key = (key + "_wtr")[:44]
         art = [x for x in (r.get("art") or []) if isinstance(x, str)][:2] or [r["title"]]
         added.append(dict(key=key, lang="en", kind=r["kind"], wiki=[r["title"]], art=art + [r["title"]],
-                          angle=r["angle"].strip(), score=r["score"], added=str(today)))
+                          angle=r["angle"].strip(), score=r["score"], place=True, added=str(today)))
     for r in res:
         print(f"  {r.get('score', '?'):>2} {'+' if any(x['wiki'][0] == r.get('title') for x in added) else ' '} "
               f"{r.get('title', '')[:50]:<50} {r.get('angle', '')[:70]}")

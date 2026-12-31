@@ -1,0 +1,67 @@
+{
+ "script": {
+  "title": "Boeing Hid a Bomber Factory Under a Fake Neighborhood",
+  "hook_text": "A fake town on the roof",
+  "kicker": "BUILT ANYWAY",
+  "sentences": [
+   "During World War II, Boeing's bomber factory in Seattle had a neighborhood on its roof.",
+   "The whole thing was fake.",
+   "The houses were plywood and fabric, and the streets were fake too.",
+   "The US Army put it there to hide the plant from an attack by air.",
+   "It was meant to blend in with the real houses across the river.",
+   "Underneath, the plant built 6,981 B-17 bombers.",
+   "A Seattle newspaper called the little town the Boeing Wonderland.",
+   "In the 1960s the first three 737s were put together there.",
+   "Today there are big lots for cars and airplanes where it stood."
+  ],
+  "cta": "Comment below",
+  "description": "In World War II the Army built a pretend town on the roof of a bomber factory in Seattle.\nUnderneath, Boeing was building B-17s.",
+  "hashtags": [
+   "Boeing",
+   "WWII",
+   "Seattle",
+   "TrueStory",
+   "Shorts"
+  ],
+  "visuals": [
+   "Boeing Plant 2 camouflage roof",
+   "Boeing Plant 2 Seattle",
+   "Boeing Plant 2 aerial 1945",
+   "B-17 assembly line Boeing Seattle",
+   "Boeing Plant 2 workers B-17",
+   "B-17 Flying Fortress 1943",
+   "Duwamish River Boeing",
+   "Boeing 737 prototype 1967",
+   "Boeing Plant 2 demolition"
+  ],
+  "claims_en": [
+   "Boeing Plant 2 was a factory in Seattle, Washington.",
+   "The US Army Corps of Engineers built houses of plywood and fabric and installed fake streets to camouflage the roof, to hide the factory from possible aerial attack.",
+   "The idea was to blend the facility into the surrounding neighborhood across the river.",
+   "In total 6,981 B-17s were produced in Plant 2.",
+   "The pretend town was nicknamed the Boeing Wonderland by the Seattle Daily Times.",
+   "In the 1960s the first three Boeing 737s were assembled in Plant 2.",
+   "On the footprint of the old plant are large tarmac lots for automobiles and airplanes."
+  ],
+  "scenes": [
+   "A realistic documentary view: During World War II, Boeing's bomber factory in Seattle had a neighborhood on its roof.",
+   "A realistic documentary view: The whole thing was fake.",
+   "A realistic documentary view: The houses were plywood and fabric, and the streets were fake too.",
+   "A realistic documentary view: The US Army put it there to hide the plant from an attack by air.",
+   "A realistic documentary view: It was meant to blend in with the real houses across the river.",
+   "A realistic documentary view: Underneath, the plant built 6,981 B-17 bombers.",
+   "A realistic documentary view: A Seattle newspaper called the little town the Boeing Wonderland.",
+   "A realistic documentary view: In the 1960s the first three 737s were put together there.",
+   "A realistic documentary view: Today there are big lots for cars and airplanes where it stood."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-31T01:20",
+ "for_slot": "places"
+}

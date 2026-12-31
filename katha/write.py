@@ -146,6 +146,23 @@ LANG_RULES = {"English": """ENGLISH (Wait, That's Real?; American adults, mostly
 """}
 
 
+# 2026-12-31 (bank.PLACES): the Shorts that won Wait, That's Real? its followers were about a place everybody can picture.
+PLACE_RULES = """THIS STORY IS ABOUT A FAMOUS PLACE OR OBJECT, and it is the star. These rules win over the ones above and over "CHARACTER FIRST":
+  - Say its famous name in sentence 1 AND in the title, with the odd fact in the same breath. Models (never reuse them): "The
+    Eiffel Tower was only supposed to stand for twenty years." "Hoover Dam was finished two years early." A place most
+    Americans have not heard of is called what it is ("a lake in Louisiana"), and its name comes in sentence 2.
+  - At least five lines describe something you would SEE there: how big, what shape, what is on it, under it or beside it.
+    People only move the story along, called by their role.
+  - "visuals": every search names the place, the most famous view of it first, then the parts and the moments the lines describe.
+  - End on what is still there to see today, if the source says so.
+"""
+
+
+def rules_for(entry, lang_name):
+    """The channel's own rules for one story: LANG_RULES, and PLACE_RULES for a famous place on Wait, That's Real?."""
+    return LANG_RULES.get(lang_name, "") + (PLACE_RULES if lang_name == "English" and entry.get("place") else "")
+
+
 def question_first(sentences):
     """Tamil Shorts open on a question (LANG_RULES). One checker-style problem when they do not."""
     first = (sentences or [""])[0].strip().rstrip('"\u201d\u2019\'')
@@ -234,7 +251,7 @@ def write(entry, lang, L, source, max_rounds=4, chapter=False):
         s = ai.json_call(WRITE.format(audience=L["audience"], lang_name=L["name"], title_rule=title_rule(L["name"]), source=source[:14000], voice=voice,
                                       hook_who=("A temple or custom story may open without a character (see TAMIL below)." if lang == "ta" and not chapter else
                                                 HOOK_WHO.get(L["name"], "Name that character in the hook and keep the camera on them.")),
-                                      lang_rules="" if chapter and lang == "ta" else LANG_RULES.get(L["name"], ""), kicker_rule=kicker_rule(L["name"]),
+                                      lang_rules="" if chapter and lang == "ta" else rules_for(entry, L["name"]), kicker_rule=kicker_rule(L["name"]),
                                       topic_hint=hint, w0=w0, w1=w1, feedback=feedback, **mode,
                                       angle_line=(f"ANGLE (this IS the spine; tell this moment, not the source's better-known episodes): "
                                                   f"{entry['angle']}") if entry.get("angle") else "",

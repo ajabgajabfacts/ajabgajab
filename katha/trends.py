@@ -118,6 +118,9 @@ def validate():
                 and k not in bank.REAL:
             bad.append(f"{where}: Tamil needs \"real\": true (a temple you can visit or a custom people keep) or "
                        "\"festival\": \"<name>\"; a retold legend is not posted on an ordinary day")
+        if e.get("lang") == "en" and e.get("added", "") >= "2027-01-01" and not e.get("place") and k not in bank.PLACES:
+            bad.append(f"{where}: English needs \"place\": true (a famous or striking place, building, monument or relic); "
+                       "anything else is not posted on Wait, That's Real? (bank.PLACES)")
         if not tr.get("why") or not tr.get("signals") or not isinstance(tr.get("score"), (int, float)):
             bad.append(f"{where}: trend needs why, signals and a numeric score")
     for b in bad:

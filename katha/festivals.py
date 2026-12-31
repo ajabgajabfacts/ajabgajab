@@ -172,7 +172,7 @@ EVENTS = [
     # Wednesday (one WTR slot), so the six cover 12-23..12-26 with NORAD on Christmas Eve, when the Santa tracker runs.
     ("Christmas (WTR)", D(2026, 12, 23), D(2026, 12, 26), {"en": [
         "gavle_goat", "norad_tracks_santa", "eggnog_riot", "jingle_bells_space", "rockefeller_tree", "trafalgar_tree"]}),
-    ("New Year (WTR)", D(2027, 1, 1), D(2027, 1, 1), {"en": ["rose_parade", "mammoth_cheese_jefferson"]}),
+    ("New Year (WTR)", D(2027, 1, 1), D(2027, 1, 1), {"en": ["rose_parade"]}),
     # The four stories pictured on the channel banner that it had never told (2026-12-23), in both slots.
     ("Banner stories (WTR)", D(2026, 12, 26), D(2026, 12, 31), {"en": [
         "signalman_jack", "blondin_omelette", "barrel_niagara", "dazzle_ships"]}),
@@ -191,8 +191,9 @@ EVENTS = [
     ("Meat shower anniversary (WTR)", D(2027, 3, 3), D(2027, 3, 3), {"en": ["meat_fell_from_the_sky"]}),
     ("April Fools (WTR)", D(2027, 4, 1), D(2027, 4, 1), {"en": ["spaghetti_trees_bbc"]}),
     ("Titanic anniversary (WTR)", D(2027, 4, 14), D(2027, 4, 15), {"en": ["violet_jessop", "titanic_1943_film"]}),
-    # Best first: animals and one person doing the impossible lead our own top Shorts. Evening slot only.
-    ("WTR best bets", D(2026, 12, 27), D(2027, 3, 31), {"en": [
+    # Best first: animals and one person doing the impossible lead our own top Shorts. Evening slot only. ENDED 2026-12-30 (was
+    # to 03-31): those views brought no subscribers; famous places take both slots instead (bank.PLACES, make.PLACES_FROM).
+    ("WTR best bets", D(2026, 12, 27), D(2026, 12, 30), {"en": [
         "bear_became_corporal", "gta_was_a_police_game", "dog_walked_home_oregon", "magician_hacked_marconi",
         "homework_was_unsolvable", "bat_bomb_burned_base", "blind_boy_whistled_calls", "jack_won_an_elephant",
         "emperor_of_the_united_states", "tv_pirate_never_caught", "lawn_chair_balloons", "machine_signed_its_maker",

@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "Engineers Once Turned Off Niagara Falls for Months",
+  "hook_text": "Niagara Falls, switched off",
+  "kicker": "BUILT ANYWAY",
+  "sentences": [
+   "Engineers once turned off Niagara Falls.",
+   "It was June 1969, on the American side of the river.",
+   "They built a dam of rock and earth, and Horseshoe Falls next door took the extra water.",
+   "For several months, American Falls was a dry cliff.",
+   "Army engineers went over the bare riverbed, found the weak spots in the rock and bolted them.",
+   "They also wanted to haul away the giant pile of fallen rock at the bottom.",
+   "That turned out to cost too much.",
+   "So in November they blew up the dam with dynamite, and Niagara came back on."
+  ],
+  "cta": "Comment below",
+  "description": "In 1969 a dam of rock and earth sent the river away from American Falls.\nFor several months the falls were dry.",
+  "hashtags": [
+   "NiagaraFalls",
+   "History",
+   "Engineering",
+   "TrueStory",
+   "Shorts"
+  ],
+  "visuals": [
+   "American Falls Niagara",
+   "American Falls 1969",
+   "Niagara Falls aerial",
+   "Horseshoe Falls Niagara",
+   "American Falls rocks talus",
+   "Niagara River rapids Goat Island",
+   "Luna Island Niagara",
+   "Bridal Veil Falls Niagara",
+   "Niagara Falls 1969 dewatered"
+  ],
+  "claims_en": [
+   "In June 1969 a temporary rock and earth dam completely diverted the Niagara River from American Falls for several months.",
+   "Horseshoe Falls absorbed the extra flow.",
+   "The US Army Corps of Engineers studied the riverbed and bolted and strengthened faults.",
+   "A plan to remove the huge mound of talus was abandoned owing to cost.",
+   "In November 1969 the temporary dam was dynamited, restoring flow to American Falls."
+  ],
+  "scenes": [
+   "A realistic documentary view: Engineers once turned off Niagara Falls.",
+   "A realistic documentary view: It was June 1969, on the American side of the river.",
+   "A realistic documentary view: They built a dam of rock and earth, and Horseshoe Falls next door took the extra water.",
+   "A realistic documentary view: For several months, American Falls was a dry cliff.",
+   "A realistic documentary view: Army engineers went over the bare riverbed, found the weak spots in the rock and bolted them.",
+   "A realistic documentary view: They also wanted to haul away the giant pile of fallen rock at the bottom.",
+   "A realistic documentary view: That turned out to cost too much.",
+   "A realistic documentary view: So in November they blew up the dam with dynamite, and Niagara came back on."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2026-12-31T01:20",
+ "for_slot": "places"
+}

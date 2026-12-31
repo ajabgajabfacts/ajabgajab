@@ -213,13 +213,35 @@ REAL_ONLY_FROM = dt.date(2026, 12, 31)
 REAL_LOW = 16            # untold real stories (4 days) at which the run starts warning
 
 
+def places_left(done=()):
+    """Untold famous places for Wait, That's Real?, in the order to tell them: bank.PLACES, then the feed's and the scout's."""
+    told = {r["key"] for r in ledger() if r.get("lang") == "en" and r.get("status") in ("posted", "failed_check")}
+    told |= {k for k, l in done if l == "en"}
+    return [k for k in bank.PLACES if k not in told] + [s["key"] for s in bank.S if s["place"] and s["lang"] == "en"
+                                                      and s["key"] not in bank.PLACES and s["key"] not in told]
+
+
 def may_tell(lang, key, day=None):
-    """False for a Tamil legend outside its festival day."""
+    """False for a Tamil legend outside its festival day, and for a WTR story that is not about a place (PLACES_FROM)."""
     day = day or dt.date.today()
+    if places_only(lang, day):
+        return any(s["key"] == key and s["place"] for s in bank.S) or key in festivals.keys_for(lang, day) \
+            or not places_left()
     if lang != "ta" or not REAL_ONLY_FROM or day < REAL_ONLY_FROM:
         return True
     return key in bank.REAL or any(s["key"] == key and s["real"] for s in bank.S) \
         or key in festivals.day_keys(lang, day) or trends.allowed_ta(key, day)
+
+
+# Wait, That's Real? on an ordinary day = a famous place or an ancient relic (owner 2026-12-31: "not gaining any followers"; the
+# numbers are at bank.PLACES). A dated anniversary (festivals.py) keeps its own day, and those few are what the places are
+# compared with. None = off. Verdict 2027-01-14 (analyst): subscribers per 1,000 views of the places against 0.39 (12-11..12-22).
+PLACES_FROM = dt.date(2026, 12, 31)
+PLACES_LOW = 12          # untold places (a week) at which the run starts warning
+
+
+def places_only(lang, day=None):
+    return lang == "en" and bool(PLACES_FROM) and (day or dt.date.today()) >= PLACES_FROM
 
 
 def photo_poor(lang, key):
@@ -228,9 +250,10 @@ def photo_poor(lang, key):
 
 def ready_scripts(lang):
     """Finished scripts in the order to post them. Tamil follows bank.REAL (2026-12-31: file-name order put the one story
-    without photos first); every other language keeps the file-name order."""
+    without photos first) and English bank.PLACES; every other language keeps the file-name order."""
     ps = sorted(PREWRITTEN.glob(f"{lang}_*.json"))
-    rank = {k: i for i, k in enumerate(bank.REAL)} if lang == "ta" else {}
+    order = bank.REAL if lang == "ta" else bank.PLACES if places_only(lang) else []
+    rank = {k: i for i, k in enumerate(order)}
     return sorted(ps, key=lambda p: rank.get(p.stem[len(lang) + 1:], len(rank)))
 
 
@@ -316,6 +339,13 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
             print(f"[real] ta: {left[0]} ({len(left)} left)")
             return next(s for s in bank.S if s["key"] == left[0])
         print("::warning::no real-temple story left for Tamil: telling a legend instead")
+    if places_only(lang, day):
+        left = places_left(done)
+        if len(left) < PLACES_LOW:
+            print(f"::warning::{len(left)} famous-place stories left for Wait, That's Real?: add some to bank.py (PLACES)")
+        if left:
+            print(f"[places] en: {left[0]} ({len(left)} left)")
+            return next(s for s in bank.S if s["key"] == left[0])
     regional = [s for s in bank.S if s["lang"] == lang and (s["key"], lang) not in done]
     if not regional and lang in NEIGHBOUR_STORIES and (day or dt.date.today()) >= festivals.TAMIL_ONLY:
         # Tamil's own stories first (the channel's identity); then the neighbours' (see NEIGHBOUR_STORIES)

@@ -350,7 +350,15 @@ This channel tells true stories with archive photos. For it, these replace the r
 - A CONTEXT photo is match=true, use=true when it honestly shows the object, the kind of place or the period that one of
   the narration lines talks about (a radar room of the 1950s for a line about one). Name what it is in "where". A wrong
   period, a wrong country or a mere mood picture is match=false.
-- A modern photo with visitors in it is fine if the place itself is the subject and nobody poses for the camera."""
+- A modern photo with visitors in it is fine if the place itself is the subject and nobody poses for the camera.
+- Never a stand-in: a random cat, street, office, food or person that only resembles the thing in the line is match=false,
+  and so is a cartoon, clip art, a book or magazine cover and a modern souvenir (unless the story is about that very item)."""
+# 2026-12-31, for bank.PLACES: the famous-place Shorts that won the followers looked like the place from first frame to last.
+PLACE_NOTE = """
+- THIS STORY IS ABOUT A FAMOUS PLACE OR OBJECT, and the viewer must recognise it. A clear, striking photo of the very place or
+  object scores 8 or more: seen whole, from the air, close up, inside, in an old photograph, or while the story happened.
+  A plain but clear one scores 6. Another place, however similar, is match=false. A CONTEXT photo is use=true only when it
+  shows the exact thing one line names (that ship, that aircraft, that person), never just the mood or the period."""
 
 TA_NOTE = """
 - The temple, tower, idol, tank or palace must be THE one this story names. Another temple is match=false, however alike.
@@ -409,7 +417,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
         if c["file"] not in seen:
             seen.add(c["file"]); c["article"] = True; cands.append(c)
     if archive:                                      # the story's own categories, before any search (2026-12-23)
-        own = own_categories(entry["wiki"]) if archive == "ta" else []
+        own = own_categories(entry["wiki"]) if archive == "ta" or entry.get("place") else []
         cats = own + categories([split_title(x)[0].split(" (")[0] for x in entry["wiki"]] + [split_title(x)[0] for x in entry["wiki"]]
                           + list(extra_queries or []) + entry["art"])
         cats = list(dict.fromkeys(cats))[:6]
@@ -461,6 +469,7 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
             note = LINES_NOTE.format(lines="\n".join(f"{k}: {x}" for k, x in enumerate(lines))) if lines else ""
             note += (PAINT_NOTE if paint else "") + (TA_NOTE if archive == "ta" else EN_NOTE if archive else "")
             note += REAL_NOTE if archive == "ta" and entry.get("real") else ""
+            note += PLACE_NOTE if archive is True and entry.get("place") else ""
             v = ai.json_call(VET.format(story=story_en, n=len(group), last=len(group) - 1, lines_note=note,
                                         names="\n".join(f"{j}: {c['file'][5:]}" + (f" | {c['desc']}" if c.get("desc") else "")
                                                         for j, c in enumerate(group))),

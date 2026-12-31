@@ -208,7 +208,7 @@ def main():
                                    sentences=(write.LONG if t["entry"].get("long") else write.SHORT)["nsent"],
                                    lang_name=LANGS[t["lang"]]["name"], audience=LANGS[t["lang"]].get("audience"),
                                    **({"must_follow": "These rules OVERRIDE anything else you were told (such as naming the "
-                                       "character in the hook):\n" + write.LANG_RULES["English"] + "\nkicker: "
+                                       "character in the hook):\n" + write.rules_for(t["entry"], "English") + "\nkicker: "
                                        + write.kicker_rule("English")} if t["lang"] == "en" else
                                       {"must_follow": "These rules OVERRIDE anything else you were told (such as naming the "
                                        "character in the hook):\n" + write.LANG_RULES["Tamil"]} if t["lang"] == "ta" else {}))
