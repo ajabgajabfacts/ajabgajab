@@ -1722,7 +1722,7 @@ add2("lake_drained_into_mine", "en", "wonder", ["Lake Peigneur"], ["Lake Peigneu
      "an oil rig drilled into a salt mine under a Louisiana lake, and the whole lake drained down the hole, barges and all; the canal ran backward to refill it")
 add2("boeing_fake_town", "en", "wonder", ["Boeing Plant 2", "Boeing B-17 Flying Fortress"], ["Boeing Plant 2 camouflage", "Boeing Plant 2 roof", "Boeing Plant 2 B-17 assembly"],
      "in World War II the US Army built a fake town of plywood houses and streets on the roof of a bomber factory to hide it from the air")
-add2("easter_island_bodies", "en", "wonder", ["Moai"], ["Moai Rano Raraku", "Ahu Tongariki", "Moai excavated body"],
+add2("easter_island_bodies", "en", "wonder", ["Moai", "Rano Raraku"], ["Moai Rano Raraku", "Ahu Tongariki", "Moai excavated body"],
      "the famous Easter Island heads have whole bodies, buried up to the shoulders, with carvings the soil protected")
 add2("house_wall_hidden_city", "en", "wonder", ["Derinkuyu underground city"], ["Derinkuyu underground city", "Derinkuyu tunnel", "Cappadocia"],
      "in 1963 someone renovating a house in Turkey knocked through a wall and found an underground city that could hold 20,000 people")
@@ -1788,8 +1788,9 @@ add2("brooklyn_bridge_elephants", "en", "history", ["Brooklyn Bridge#Barnum's mo
 # The order make.pick tells them in (both daily slots; dated anniversaries in festivals.py still take their own day). The
 # strongest and best photographed first, and no two alike in a row. All counted on 12-31: 14 or more photos in the place's own
 # Commons category. lake_drained_into_mine (2) and bulb_burning_since_1901 (6) have too few, so they are not in it.
+# boeing_fake_town is last: no free photo of the rooftop town exists, and its test Short talked about it over bombers.
 PLACES = """
-    niagara_turned_off alcatraz_escape easter_island_bodies boeing_fake_town house_wall_hidden_city sphinx_nose
+    niagara_turned_off alcatraz_escape easter_island_bodies house_wall_hidden_city sphinx_nose
     hollywood_sign_ad colosseum_flood white_house_gutted sailing_stones pisa_tower titanic_secret_mission
     kowloon_city empire_state_airships devils_tower_stranded taj_mahal_disguised winchester_house golden_gate_flattened
     abu_simbel_moved berlin_wall_wrong_answer log_floating_upright neuschwanstein washington_monument_two_colors sedlec_ossuary
@@ -1798,11 +1799,33 @@ PLACES = """
     seed_vault salt_mine_chapels mona_lisa_theft buzludzha_monument xin_zhui sagrada_familia blood_falls
     chicago_river hanging_temple tower_bridge_bus whittier_alaska panama_canal_swimmer bunkers_in_albania brooklyn_bridge_elephants
     ferdinand_cheval vinicunca trevi_fountain_coins kola_borehole salt_flat_mirror baarle_nassau leshan_giant_buddha tower_ravens
-    spite_house gare_montparnasse rai_stones cuyahoga_river""".split()
+    spite_house gare_montparnasse rai_stones cuyahoga_river boeing_fake_town""".split()
 
 for _s in S:
     _s["real"] = _s["key"] in REAL or bool(_s.get("real"))
     _s["place"] = _s["key"] in PLACES or bool(_s.get("place"))
+# The photos a story cannot be told without, looked at by eye (media.hand_picked). The search left out the dry falls on 12-31.
+MUST_SHOW = {
+    "niagara_turned_off": [
+        "1969 Drained American Falls of Niagara River During Preservation Work (PICT0302).jpg",
+        "Dewatered American Falls (1969) (Niagara Falls, northwest of Buffalo, New York State, USA) (19936707609).jpg",
+        "American Falls, November 2009 - panoramio.jpg"],
+    "alcatraz_escape": [
+        "Dummy head made by Frank Morris to facilitate his escape from Alcatraz in 1962.jpg",
+        "Escape Alcatraz Cell.jpg", "Alcatraz cell vent.JPG", "Escape Passage.jpg", "Alcatraz Island (6870486514).jpg",
+        "Alcatraz, Wikiexp 62.jpg"],
+    "easter_island_bodies": [                            # the 1914 dig itself, bodies and back carvings included
+        "Ahu Tongariki.jpg", "Rano Raraku Moai body.jpg", "Unfertiger Moai.jpg",
+        "View of the back of a moai, excavated, standing upright in the ground, with design markings; Rano Raraku, Oc,G.T.1479"
+        ", Mana Expedition to Easter Island, British Museum.jpg",
+        "Close up view of the back of a moai excavated but still standing upright in the ground; a man is standing in the "
+        "excavated gap beside the scultpure for scale; Rano Raraku, Oc,G.T.1476, Mana Expedition to Easter Island, British Museum.jpg",
+        "View of a moai being excavated by five Polynesian and South American men, Rano Raraku, Oc,G.T.1645, Mana Expedition to "
+        "Easter Island, British Museum.jpg"],
+}
+for _s in S:
+    if _s["key"] in MUST_SHOW:
+        _s["photos"] = MUST_SHOW[_s["key"]]
 _missing = set(REAL) - {s["key"] for s in S}
 assert not _missing, f"bank.REAL names stories that do not exist: {_missing}"
 _missing = set(PLACES) - {s["key"] for s in S if s["lang"] == "en"}

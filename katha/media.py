@@ -1,5 +1,5 @@
 """Source text, images, narration and word timings."""
-import io, json, os, re, subprocess, sys, time, wave
+import io, json, math, os, re, subprocess, sys, time, wave
 from pathlib import Path
 import numpy as np
 import requests
@@ -99,6 +99,51 @@ def category(name, limit=50):
             action="query", format="json", generator="categorymembers", gcmtitle="Category:" + name, gcmtype="file",
             gcmlimit=limit, prop="imageinfo", iiprop="url|size|extmetadata|mime", iiurlwidth=1600))
         return _files(r)
+    except Exception as e:
+        print("[img] category failed", name, str(e)[:80])
+        return []
+
+
+COMMON = set("""about above after again also another around away back been before being below built came each even ever every found from
+gave goes have here into just know last later left like line made make many meant might more most much near never next once only other
+over part people place real same shows side since some still take than that their them then there these they thing this those through
+took under until used very want wanted went were what when where which while whole will with would your view photo image from""".split())
+
+
+def story_words(texts):
+    """The words a photo's file name can share with this story. A year is worth more than a word."""
+    ws = re.findall(r"[a-z]{4,}|\b1\d{3}\b|\b20\d\d\b", " ".join(texts).lower())
+    return {w for w in ws if w not in COMMON}
+
+
+def category_for(name, words, keep):
+    """The photos of one Commons category that this story needs: first the files whose names share its words, the rarest
+    words in the category counting most, then an even spread of the others. (2026-12-31: a plain sample of the first 50 in
+    alphabetical order told "the year Niagara Falls was turned off" without "1969 Drained American Falls".)"""
+    try:
+        r = _get_json("https://commons.wikimedia.org/w/api.php", dict(
+            action="query", format="json", list="categorymembers", cmtitle="Category:" + name, cmtype="file", cmlimit=500))
+        fs = [m["title"] for m in r.get("query", {}).get("categorymembers", []) if re.search(r"\.(jpe?g|png)$", m["title"], re.I)]
+        toks = {f: set(re.findall(r"[a-z]{4,}|(?<!\d)\d{4}(?!\d)", f[5:].lower())) for f in fs}
+        def hits(f):
+            return {w for w in words if w in toks[f] or (len(w) > 5 and any(t.startswith(w[:6]) for t in toks[f]))}
+        df = {}
+        for f in fs:
+            for w in hits(f):
+                df[w] = df.get(w, 0) + 1
+        def score(f):                                    # a word most of the category carries (its own name) says nothing
+            return sum((3 if w.isdigit() else 1) * math.log(len(fs) / df[w]) for w in hits(f) if df[w] <= max(2, len(fs) * 0.25))
+        best = [f for f in sorted(fs, key=lambda f: -score(f)) if score(f) > 0][:max(3, keep * 6 // 10)]
+        rest = [f for f in fs if f not in best]
+        n = max(1, keep - len(best))
+        files = best + rest[::max(1, len(rest) // n)][:n]
+        if not files:
+            return []
+        r = _get_json("https://commons.wikimedia.org/w/api.php", dict(
+            action="query", format="json", titles="|".join(files), prop="imageinfo",
+            iiprop="url|size|extmetadata|mime", iiurlwidth=1600))
+        by = {c["file"].replace("_", " "): c for c in _files(r)}
+        return [dict(by[f.replace("_", " ")], hit=round(score(f), 1) if f in best else 0) for f in files if f.replace("_", " ") in by]
     except Exception as e:
         print("[img] category failed", name, str(e)[:80])
         return []
@@ -421,10 +466,15 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
         cats = own + categories([split_title(x)[0].split(" (")[0] for x in entry["wiki"]] + [split_title(x)[0] for x in entry["wiki"]]
                           + list(extra_queries or []) + entry["art"])
         cats = list(dict.fromkeys(cats))[:6]
+        words = story_words(list(lines or []) + list(extra_queries or []))
         for ci, name in enumerate(cats):
-            fs = [c for c in category(name) if c["file"] not in seen]
             keep = 10 if ci < 2 else 5
-            for c in fs[::max(1, len(fs) // keep)][:keep]:
+            if archive is True:                      # Wait, That's Real?: the photos of what happened there come first
+                fs = [c for c in category_for(name, words, keep) if c["file"] not in seen]
+            else:
+                fs = [c for c in category(name) if c["file"] not in seen]
+                fs = fs[::max(1, len(fs) // keep)][:keep]
+            for c in fs:
                 seen.add(c["file"]); c["qi"] = -1 - ci; c["cat"] = name; c["own"] = name in own; cands.append(c)
         if cats:
             print(f"[img] categories: {', '.join(cats)}")
@@ -447,6 +497,8 @@ def images(entry, extra_queries, story_en, need=6, cache=None, lines=None, archi
     if archive:                                      # context photos: a few from every search, not all from the first
         others = [c for r in range(6) for q in dict.fromkeys(c["qi"] for c in others)
                   for c in [x for x in others if x["qi"] == q][r:r + 1]]
+        if archive is True:                          # looked at first: chosen by eye, then the best name matches
+            named.sort(key=lambda c: (not c.get("hand"), -min(c.get("hit", 0), 6)))
         named = named[:20]
     cands = named + (others if len(named) < need or archive else [])
     picked = []
