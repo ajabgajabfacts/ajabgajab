@@ -1,0 +1,70 @@
+{
+ "script": {
+  "title": "A Bride Chose Prison Over Her Husband, and Changed a Law",
+  "hook_text": "She chose prison over marriage",
+  "kicker": "HER CHOICE",
+  "sentences": [
+   "A bride chose prison over living with her husband.",
+   "This was Bombay in 1887, and she had been married at eleven.",
+   "Her husband owed debts and sued to make her move in.",
+   "Her stepfather, a doctor, backed her refusal.",
+   "Then a judge ordered her to live with him or spend six months in prison.",
+   "She said she would rather face prison.",
+   "The fight filled newspapers in India and England.",
+   "It helped lead to the Age of Consent Act of 1891.",
+   "In 1888 he took two thousand rupees to give up his claim, and she went on to study medicine."
+  ],
+  "cta": "Comment below",
+  "description": "In 1887 a Bombay woman married at eleven told a court she would rather go to prison.\nHer case helped lead to a new law.",
+  "hashtags": [
+   "rukhmabai",
+   "truestory",
+   "indiahistory",
+   "womenshistory",
+   "history"
+  ],
+  "visuals": [
+   "Rukhmabai",
+   "Rukhmabai doctor",
+   "Bombay 1880s",
+   "Bombay high court",
+   "Victorian courtroom",
+   "Times of India 1880s",
+   "Queen Victoria",
+   "London School of Medicine for Women",
+   "Royal Free Hospital",
+   "Edinburgh 1890s"
+  ],
+  "claims_en": [
+   "Rukhmabai was married at age 11 to 19-year-old Dadaji Bhikaji.",
+   "Bhikaji accumulated debts, and Rukhmabai refused to move into the household of his uncle to live with him.",
+   "Her stepfather Sakharam Arjun, an eminent physician, supported her decision.",
+   "On 4 March 1887, Justice Farran ordered Rukhmabai to go live with her husband or face six months of imprisonment.",
+   "Rukhmabai responded that she would rather face imprisonment than obey the verdict.",
+   "The case generated a great deal of debate both within India and England.",
+   "The publicity and debate helped influence the Age of Consent Act in 1891.",
+   "In July 1888 Bhikaji relinquished his claim on Rukhmabai for a payment of two thousand rupees.",
+   "In 1889 Rukhmabai travelled to England to study medicine."
+  ],
+  "scenes": [
+   "Extreme close-up of a young Indian woman in a 1880s sari, chin raised, steady eyes, soft courtroom window light.",
+   "A busy 1880s Bombay street with horse carriages and stone colonial buildings under a hazy morning sun, sepia tone.",
+   "An 1880s Indian man in a turban at a lawyer's desk signing a legal notice, papers and ink, dim lamplight.",
+   "A kindly Indian doctor in 1880s clothes standing protectively beside a young woman in a family courtyard.",
+   "A stern British judge in a wig and robe at a high wooden bench in a colonial Bombay courtroom, wide shot.",
+   "A young Indian woman standing alone before the judge's bench, head held high, dramatic side light.",
+   "A stack of 1880s newspapers on a wooden desk with an oil lamp, readers leaning over them in a Bombay street.",
+   "A Victorian-era government hall in British India with officials seated at long tables, papers and quill pens.",
+   "A young Indian woman in a long coat and bonnet-era dress studying at a desk with an anatomy book in a Victorian London medical school, warm lamp."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2026-12-31T00:24",
+ "for_slot": "trend 2026-12-31"
+}

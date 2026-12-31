@@ -1894,5 +1894,30 @@
    "score": 8
   },
   "added": "2026-12-22"
+ },
+ {
+  "key": "tr_rukhmabai_prison",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "Rukhmabai",
+   "Dadaji Bhikaji v. Rukhmabai"
+  ],
+  "art": [
+   "Rukhmabai",
+   "Bombay 1880s street",
+   "Victorian court India"
+  ],
+  "angle": "A woman married at 11 refused to live with her husband and chose jail over going back; her case changed India's marriage-age law",
+  "trend": {
+   "why": "a Shorts about Rukhmabai is pulled 131k views in 26 h on the English true-story feed",
+   "signals": [
+    "competitor: Déjà vu Stories 131,906 in 26 h, x503 ('Husband or Prison? She Chose PRISON')",
+    "not yet told on WTR (bank, ledger)"
+   ],
+   "until": "2027-01-03",
+   "score": 7
+  },
+  "added": "2026-12-31"
  }
 ]
