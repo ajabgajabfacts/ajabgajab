@@ -66,7 +66,7 @@ def plan():
     """The slots no prewritten script covers yet, each with the story make.py would pick for it."""
     have = stock()
     # A script counts as cover only if it may post: a Tamil legend waits for its festival (make.may_tell, 2026-12-31).
-    left = {l: sum(make.may_tell(l, k) for k in ks) for l, ks in have.items()}
+    left = {l: sum(make.may_tell(l, k) and not make.photo_poor(l, k) for k in ks) for l, ks in have.items()}
     taken = {l: list(k) for l, k in have.items()}
     out = []
     for day, slot, lang in upcoming():

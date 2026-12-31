@@ -222,6 +222,18 @@ def may_tell(lang, key, day=None):
         or key in festivals.day_keys(lang, day) or trends.allowed_ta(key, day)
 
 
+def photo_poor(lang, key):
+    return lang == "ta" and bool(REAL_ONLY_FROM) and dt.date.today() >= REAL_ONLY_FROM and key in bank.PHOTO_POOR
+
+
+def ready_scripts(lang):
+    """Finished scripts in the order to post them. Tamil follows bank.REAL (2026-12-31: file-name order put the one story
+    without photos first); every other language keeps the file-name order."""
+    ps = sorted(PREWRITTEN.glob(f"{lang}_*.json"))
+    rank = {k: i for i, k in enumerate(bank.REAL)} if lang == "ta" else {}
+    return sorted(ps, key=lambda p: rank.get(p.stem[len(lang) + 1:], len(rank)))
+
+
 def corrections(lang):
     """Keys to post again before anything else: a Short taken down for a mistake (ledger row status "redo", first true,
     replaces = the old video). Open until the ledger holds a later post of the same story (2026-12-23, Meenakshi)."""
@@ -280,13 +292,14 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
             return next(s for s in bank.S if s["key"] == k)
     # A script written ahead (prewrite.py) goes next: it costs this run no text quota. One the Claude
     # routine wrote waits for Gemini's double-check ("verified"), unless Gemini is down (main()).
-    for p in sorted(PREWRITTEN.glob(f"{lang}_*.json")):
+    for p in ready_scripts(lang):
         k = p.stem[len(lang) + 1:]
         s = next((s for s in bank.S if s["key"] == k), None)
-        if s and (k, lang) not in done and (ALLOW_UNVERIFIED or _verified(p)) and may_tell(lang, k, day):
+        if s and (k, lang) not in done and (ALLOW_UNVERIFIED or _verified(p)) and may_tell(lang, k, day) \
+                and (ALLOW_UNVERIFIED or not photo_poor(lang, k)):
             return s
     if ALLOW_UNVERIFIED:                         # Gemini down: any finished script beats an empty slot
-        for p in sorted(PREWRITTEN.glob(f"{lang}_*.json")):
+        for p in ready_scripts(lang):
             s = next((s for s in bank.S if s["key"] == p.stem[len(lang) + 1:]), None)
             if s and (s["key"], lang) not in done:
                 return s
@@ -296,6 +309,7 @@ def pick(lang, force_key=None, exclude=(), day=None, slot=-1):
         left = [k for k in bank.REAL if (k, lang) not in done]
         left += [s["key"] for s in bank.S if s["real"] and s["lang"] == "ta" and s["key"] not in bank.REAL
                  and (s["key"], lang) not in done]           # the trend scout's own, once their window has passed
+        left.sort(key=lambda k: k in bank.PHOTO_POOR)        # stable: the scout's own go before the ones we must draw
         if len(left) < REAL_LOW:
             print(f"::warning::{len(left)} real-temple stories left for Tamil: add some to bank.py (REAL)")
         if left:
