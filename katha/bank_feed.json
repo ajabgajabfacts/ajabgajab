@@ -2398,5 +2398,37 @@
   "angle": "A long-term university experiment proves that solid-looking pitch is actually a liquid that drips once per decade.",
   "score": 8,
   "added": "2026-12-29"
+ },
+ {
+  "key": "david_hahn",
+  "lang": "en",
+  "kind": "people",
+  "wiki": [
+   "David Hahn"
+  ],
+  "art": [
+   "David Hahn Radioactive Boy Scout",
+   "Nuclear breeder reactor diagram",
+   "David Hahn"
+  ],
+  "angle": "At age seventeen, David Hahn tried to build a homemade nuclear reactor in his mother's backyard shed.",
+  "score": 9,
+  "added": "2026-12-30"
+ },
+ {
+  "key": "astatine",
+  "lang": "en",
+  "kind": "science",
+  "wiki": [
+   "Astatine"
+  ],
+  "art": [
+   "Astatine periodic table",
+   "Radiation hazard symbol",
+   "Astatine"
+  ],
+  "angle": "Astatine is so radioactive that any solid sample would immediately vaporize from its own heat.",
+  "score": 8,
+  "added": "2026-12-30"
  }
 ]
