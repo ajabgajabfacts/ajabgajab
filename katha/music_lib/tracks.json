@@ -118,5 +118,15 @@
   "space": "victor/ace-step-jam",
   "made": "2026-12-29",
   "approved": false
+ },
+ "tanpura_meditation_bed": {
+  "mood": "devotional",
+  "prompt": "Instrumental ambient meditation bed, tanpura drone with soft swells and faint temple bells, very sparse, calm and still, no drums, no vocals",
+  "seconds": 120,
+  "lufs": -13.3,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2026-12-31",
+  "approved": false
  }
 }
