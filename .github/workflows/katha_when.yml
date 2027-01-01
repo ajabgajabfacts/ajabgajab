@@ -1,0 +1,76 @@
+name: Ajab Gajab — "when is it?" date card (festival days)
+
+# katha/when.py: a 10-second card with a festival's date, weekday and star time, 10:05 IST, on the days listed in
+# katha/when_events.py (why: see the top of when.py). One a day at most, each card once: it checks its own ledger, so a
+# repeated trigger does nothing, and most days there is nothing to post. GitHub may drop or delay a cron, so there are three.
+on:
+  schedule:
+    - cron: "35 4 * * *"
+    - cron: "20 5 * * *"
+    - cron: "40 7 * * *"
+  workflow_dispatch:
+    inputs:
+      test_event:
+        description: "An event key from when_events.py = render only, never posts. Blank = post today's card"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajabgajab-katha
+  cancel-in-progress: false
+
+jobs:
+  when:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: katha/requirements.txt
+      - name: ffmpeg
+        run: |
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq ffmpeg
+      - run: pip install --quiet -r katha/requirements.txt
+      - name: Check every date again
+        run: python katha/when.py --check
+      - name: Test render (never posts)
+        if: github.event_name == 'workflow_dispatch' && inputs.test_event != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_TEST }}     # Level 3's key: tests never use this channel's own quota (owner, 2027-01-01)
+          TEST_EVENT: ${{ inputs.test_event }}
+          PYTHONUNBUFFERED: "1"
+        run: python katha/when.py --no-upload --event "$TEST_EVENT"
+      - uses: actions/upload-artifact@v7
+        if: github.event_name == 'workflow_dispatch' && inputs.test_event != ''
+        with:
+          name: when-test
+          path: katha/out/when_*.mp4
+          retention-days: 3
+      - name: Post today's card
+        if: github.event_name != 'workflow_dispatch' || inputs.test_event == ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CHANNEL_CONFIG: ${{ secrets.CHANNEL_CONFIG }}
+          PYTHONUNBUFFERED: "1"
+        run: python katha/when.py
+      - name: Commit the date-card ledger
+        if: always() && (github.event_name != 'workflow_dispatch' || inputs.test_event == '')
+        run: |
+          [ -f katha/when_ledger.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f katha/when_ledger.json
+          git diff --staged --quiet && exit 0
+          git commit -m "katha: date-card ledger [skip ci]"
+          for i in 1 2 3; do git pull --rebase --autostash origin "${{ github.ref_name }}" && git push origin "${{ github.ref_name }}" && exit 0; sleep 5; done
+          echo "::error::could not push the date-card ledger"; exit 1
