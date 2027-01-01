@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "மடப்புரம் காளி கோயில்ல காசை வெட்டுறது ஏன் தெரியுமா 🙏",
+  "hook_text": "ஈர உடையில காசை ஏன் வெட்டுறாங்க?",
+  "kicker": "கோயில் நம்பிக்கை",
+  "sentences": [
+   "மடப்புரம் காளி கோயிலுக்கு ஏன் ஈரத் துணியோட வந்து காசை வெட்டுறாங்க?",
+   "வைகை கரையில, மதுரை பக்கத்துல இருக்கு இந்தக் கோயில்.",
+   "இங்க காளிக்குக் கூரையே இல்ல.",
+   "அம்மன் மேல முப்பது அடி உயரக் குதிரை ஒண்ணு கால தூக்கி நிக்குது.",
+   "மக்கள் இந்தக் கோயிலை ஒரு நீதிமன்றமாவே நினைக்கிறாங்க.",
+   "கோயிலுக்கு வெளிய ஒரு சின்ன மேடையில, ஈரத் துணியோட நின்னு, குறையை அம்மன்கிட்ட சொல்றாங்க.",
+   "அப்புறம் ஒரு காசை வெட்டி பட்டியக்கல் மேல வச்சா நியாயம் கிடைக்கும், தப்பு செஞ்சவங்களை அம்மனே தண்டிப்பான்னு நம்பிக்கை.",
+   "இங்க கூரையும் இல்ல, வக்கீலும் இல்ல."
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "மடப்புரம் பத்திரகாளி அம்மன் கோயிலில் ஈரத் துணியோடு காசை வெட்டி நியாயம் கேட்கும் நம்பிக்கை.\nகூரை இல்லாத கோயிலும் முப்பது அடி குதிரையும்.",
+  "hashtags": [
+   "மடப்புரம்காளி",
+   "பத்திரகாளி",
+   "மதுரை",
+   "MadapuramKali",
+   "TamilTemple"
+  ],
+  "visuals": [
+   "Madapuram Bhadrakali Amman temple",
+   "Madapuram Kali horse statue",
+   "Madapuram temple Sivaganga",
+   "Tamil Nadu temple coin offering",
+   "Vaigai river Madurai"
+  ],
+  "claims_en": [
+   "At Madapuram Kali temple people come in wet clothes and cut a coin.",
+   "Madapuram lies on the banks of the Vaigai River and is near Madurai.",
+   "The Kali temple has no roof.",
+   "A horse statue 30 feet high stands raising its legs over the goddess's idol.",
+   "People consider the temple to be a court of justice.",
+   "At a small platform outside the temple people come in wet clothes and state their complaint to the goddess.",
+   "They cut a coin and put it on a sacred place called Pattyakkal, believing they receive justice and the person complained against will be punished by the goddess.",
+   "(Closing aside) The temple has no roof."
+  ],
+  "scenes": [
+   "Extreme close-up of a devotee's wet hands, water dripping from the cotton sleeve, cutting a small coin on a dark stone slab outside a South Indian temple, face unseen, grey morning light, no text.",
+   "Wide view of a small Tamil village temple beside the broad sandy Vaigai river, palm trees, a five-tiered gopuram in the distance, soft morning light, no text.",
+   "Low-angle view of a tall goddess Kali image standing under the open sky with no roof above, fully clothed in red silk and garlands, holding a trident, crown of flames, clouds behind, no text.",
+   "Dramatic wide shot of a huge 30-foot painted horse statue rearing with its front legs raised above the goddess's shrine, devotees tiny below, bright daylight, no text.",
+   "Devotees with joined palms standing quietly before the roofless shrine of the goddess, serious hopeful faces, warm light, medium shot, no text.",
+   "A man and woman in soaked traditional clothes standing at a small stone platform outside the temple, speaking earnestly to the goddess with folded hands, water dripping, medium shot, no text.",
+   "Close-up of a cut coin placed on a sacred stone, marigold petals and kumkum around it, shallow depth of field, warm light, no text.",
+   "Wide serene shot of the roofless shrine and the rearing horse statue against a clear evening sky, quiet and dignified, no text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2027-01-01T20:25+00:00",
+ "for_slot": "backup"
+}

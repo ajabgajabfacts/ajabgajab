@@ -1,0 +1,62 @@
+{
+ "script": {
+  "title": "ஒரு லட்சம் பாம்பு சிலை இருக்கிற கோயில், ஏன் தெரியுமா 🙏",
+  "hook_text": "ஒரு லட்சம் பாம்பு சிலை ஏன்?",
+  "kicker": "கோயில் அதிசயம்",
+  "sentences": [
+   "ஒரு கோயில் காட்டுல ஒரு லட்சத்துக்கு மேல பாம்பு சிலை ஏன் இருக்கு?",
+   "அது கேரளாவுல காட்டுக்கு நடுவுல இருக்கிற மண்ணாறசாலை நாகராஜா கோயில்.",
+   "நடைபாதை ஓரமும் மரத்தடியிலும், எங்க பார்த்தாலும் பாம்பு உருவங்கள்.",
+   "கேரளாவிலேயே இப்படிப்பட்ட பெரிய கோயில் இதுதான்.",
+   "குழந்தை வேணும்னு தம்பதிகள் இங்க வந்து வேண்டிக்கிறாங்க.",
+   "முன்னொரு காலத்துல பிள்ளை இல்லாத ஒரு தம்பதி காட்டுத் தீயில சிக்கின பாம்புகளைக் காப்பாத்த, நாகராஜாவே அவங்க பிள்ளையா பொறந்தார்னு சொல்றாங்க.",
+   "இன்னிக்கும் குழந்தை பிறந்ததும் நன்றி சொல்ல வர்ற பலர், கையோட ஒரு புது பாம்பு உருவத்தையும் கொண்டு வர்றாங்க.",
+   "அந்தக் குடும்பம் இன்னிக்கும் நாகராஜாவை அப்பூப்பன்னு, அதாவது தாத்தான்னு கூப்பிடுது."
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "கேரளாவின் மண்ணாறசாலை நாகராஜா கோயிலில் ஒரு லட்சத்துக்கும் மேல் பாம்பு உருவங்கள் இருப்பது ஏன்?\nகுழந்தை வரம் வேண்டும் தம்பதிகளின் நம்பிக்கை.",
+  "hashtags": [
+   "நாகராஜா",
+   "மண்ணாறசாலை",
+   "பாம்புகோயில்",
+   "Mannarasala",
+   "KeralaTemple"
+  ],
+  "visuals": [
+   "Mannarasala Temple",
+   "Mannarasala snake idols",
+   "Mannarasala Temple Haripad",
+   "Nagaraja serpent idol Kerala",
+   "Sarpa kavu Kerala"
+  ],
+  "claims_en": [
+   "A temple has over 100,000 images of snakes.",
+   "It is Mannarasala Sree Nagaraja Temple in Kerala, surrounded by forest; the main deity is Nagaraja.",
+   "The snake images stand along the paths and among the trees.",
+   "It is the largest such temple in Kerala.",
+   "Couples seeking fertility come to worship at the temple.",
+   "Legend: a childless couple (Vasudeva and Sreedevi) looked after serpents caught in a jungle fire, and Nagaraja blessed them and was born as their son.",
+   "Upon the birth of their child, couples return for thanksgiving ceremonies, often bringing new snake images as offerings.",
+   "Members of the household refer to Nagaraja as Appoppan (Grandfather)."
+  ],
+  "scenes": [
+   "Extreme close-up of hundreds of weathered stone serpent images with raised hoods crowded together under trees, moss and turmeric on them, dappled green forest light, no text.",
+   "Wide view of a traditional Kerala temple with sloping tiled roofs surrounded by dense green forest, soft morning mist, no text.",
+   "A shaded forest path lined on both sides with countless small serpent images under tall trees, a lone visitor in white mundu walking, dappled light, no text.",
+   "High wide shot of the temple grove with serpent images spreading among the trees as far as the eye can see, golden light, no text.",
+   "A young Kerala couple in traditional white and gold clothes praying with joined palms before serpent images, hopeful faces, oil lamps glowing, no text.",
+   "Legend scene in ancient Kerala: a kind couple in traditional dress gently fanning and tending tired serpents beneath a banyan tree after a forest fire, smoke in the distance, compassion in their faces, no wounds shown, painterly, no text.",
+   "A smiling couple holding a newborn baby wrapped in white cloth, the mother placing a small new serpent image among others in the grove, warm light, no text.",
+   "An elderly Kerala matriarch in white bowing before a five-hooded Nagaraja image in a dim lamplit shrine, reverent and tender, no text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-routine",
+ "written": "2027-01-01T20:25+00:00",
+ "for_slot": "backup"
+}
