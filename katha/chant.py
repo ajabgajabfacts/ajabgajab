@@ -267,7 +267,7 @@ def main():
     G = GODS[god]; S = G["sets"][n % len(G["sets"])]
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True); mp4 = out / f"chant_{god}_{n}.mp4"
     with tempfile.TemporaryDirectory() as td:
-        lead = (WOMEN if god == "amman" else MEN)[0]
+        lead = (WOMEN if god in ("amman", "murugan") else MEN)[0]     # the man's voice garbles வெற்றிவேல் முருகனுக்கு (speech check 2027-01-01)
         wav, secs, marks = sound(S["pairs"], lead, Path(td), seed=3 + n)
         files, man = photos(god, n)
         video(god, S["pairs"], wav, secs, marks, files, mp4)
