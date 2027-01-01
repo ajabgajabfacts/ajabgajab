@@ -1466,6 +1466,20 @@ real("samayapuram_no_bath", ["Mariamman Temple, Samayapuram"],
      ["Samayapuram Mariamman Temple", "Mariamman temple Tamil Nadu", "Mariamman idol", "neem leaves offering temple"],
      "why the main idol of Samayapuram Mariamman is never bathed like other gods: it is made of sand, clay and herbs, so the "
      "holy bath is given to a small stone statue in front of it", "folk")
+# 2027-01-01: Amman is what Tamil Shorts viewers watch most (Amman uploads beat the same channel's others on 17 of 18 small
+# channels), and we had one Amman story left.
+real("vekkali_no_roof", ["Vekkali Amman Temple"],
+     ["Vekkali Amman Temple", "Vekkali Amman Woraiyur", "Woraiyur temple", "Amman temple Tiruchirappalli"],
+     "why Vekkali Amman of Woraiyur, Tiruchirappalli, has no roof over the sanctum: a roof was built at different times, and "
+     "people believe the goddess's power burnt it each time; the Cholas are said to have worshipped the goddess before going to war", "folk")
+real("masani_chilli_justice", ["Masani Amman"],
+     ["Masani Amman Temple", "Masani Amman Anaimalai", "Anaimalai temple", "red chillies offering temple"],
+     "why devotees at Masani Amman temple, Anaimalai, grind red chillies and put them on a stone: it is the Neethi Kall, the "
+     "stone of justice, and the goddess there lies down in the sanctum instead of sitting or standing", "folk")
+real("bannari_drum_ban", ["Bannari Mariamman Temple"],
+     ["Bannari Amman Temple", "Bannari Mariamman Temple", "Mariamman festival Tamil Nadu", "Kundam fire walking festival"],
+     "the story told at Bannari Amman temple near Sathyamangalam about a British officer who tried to stop the drums and dancing at "
+     "the festival, saw two maidens with snakes around their necks in a vision, and took the order back", "folk")
 real("alagar_karuppu_door", ["Kallalagar Temple#18 granite steps", "Kallalagar Temple"],
      ["Kallalagar temple Alagar Koyil", "Alagar Koyil gopuram", "Karuppasamy statue", "Alagar hills Madurai"],
      "why one door at Alagar Koyil stays shut all year: the guardian Karuppuswamy is worshipped as the 18 steps behind it, it "
@@ -1690,7 +1704,7 @@ real("sorimuthu_new_moon", ["Sorimuthu Ayyanar Temple"],
 # custom people see; saints, epic characters and little-known temples lost. This month's searches say the same (middle views:
 # Tiruvannamalai 22k, Srirangam 13k; a 461-subscriber channel got 53k with "365 steps of Tiruttani, why").
 REAL = [k for k in """
-    samayapuram_no_bath punnainallur_oil tiruttani_365 tirupati_hair srirangam_never_out rameswaram_22_wells
+    samayapuram_no_bath vekkali_no_roof masani_chilli_justice punnainallur_oil bannari_drum_ban tiruttani_365 tirupati_hair srirangam_never_out rameswaram_22_wells
     meenakshi_first kanchi_gate_of_death temple_bell_why tirupati_laddu_1715 navagraha_look_away srirangam_faces_south
     swamimalai_teacher alagar_karuppu_door chennimalai_bulls five_element_temples srirangam_tower_400
     kumkum_from_turmeric akhilandeshwari_earrings vadapalani_hut vaitheeswaran_doctor ucchi_pillaiyar_why_hill

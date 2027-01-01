@@ -112,17 +112,25 @@ def _groq(model, contents):
     key = os.environ.get("GROQ_API_KEY", "").strip()
     if not key or any(not isinstance(c, str) for c in contents):
         return None
-    try:
-        r = requests.post("https://api.groq.com/openai/v1/chat/completions", headers={"Authorization": "Bearer " + key}, timeout=90,
-                          json=dict(model=model, temperature=0.1, reasoning_effort="medium", response_format={"type": "json_object"},
-                                    max_completion_tokens=3000, messages=[{"role": "user", "content": "\n\n".join(contents)}]))
-        r.raise_for_status()
-        t = r.json()["choices"][0]["message"]["content"]
-        json.loads(t)
-        return _Text(t)
-    except Exception as e:
-        print(f"[ai] {model}: {str(e)[:100]}")
-        return None
+    for strict in (True, False):               # strict JSON mode answers 400 when its own JSON breaks: then ask once more without it
+        body = dict(model=model, temperature=0.1, reasoning_effort="low", max_completion_tokens=3000,
+                    messages=[{"role": "user", "content": "\n\n".join(contents) + "\n\nAnswer with one JSON object and nothing else."}])
+        if strict:
+            body["response_format"] = {"type": "json_object"}
+        try:
+            r = requests.post("https://api.groq.com/openai/v1/chat/completions", headers={"Authorization": "Bearer " + key}, timeout=60, json=body)
+            if not r.ok:
+                print(f"[ai] {model}: {r.status_code} {r.text[:160]}")
+                if r.status_code == 400 and strict:
+                    continue
+                return None
+            t = r.json()["choices"][0]["message"]["content"] or ""
+            t = t[t.find("{"):t.rfind("}") + 1]
+            json.loads(t)
+            return _Text(t)
+        except Exception as e:
+            print(f"[ai] {model}: {str(e)[:100]}")
+    return None
 
 
 def json_call(prompt, models=TEXT_MODELS, parts=None, temperature=0.9):

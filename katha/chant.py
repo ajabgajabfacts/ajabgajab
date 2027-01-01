@@ -202,7 +202,7 @@ def video(god, pairs, wav, secs, marks, files, out):
     def words(t, answer):
         ws = t.replace("!", "").split()
         f = big
-        for size in range(150, 80, -8):                       # long words shrink until the widest line fits
+        for size in range(150, 54, -8):                       # long words shrink until the widest line fits
             f = render.font(L, size)
             if max(f.getlength(w) for w in ws) <= 900:
                 break
