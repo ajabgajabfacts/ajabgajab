@@ -1,4 +1,4 @@
-"""Gemini access: key rotation across projects, model fallback, JSON calls."""
+"""Gemini access: the channel's own key, model fallback, JSON calls."""
 import json, os, time
 from pathlib import Path
 from google import genai
@@ -6,7 +6,7 @@ from google.genai import types as gt
 
 # Free tier = ~20 requests/day PER MODEL PER PROJECT for the flash models (found 2026-10-19:
 # "GenerateRequestsPerDayPerProjectPerModel-FreeTier, limit 20"). Capacity therefore comes
-# from spreading calls over several models and two projects, not from retrying one.
+# from spreading calls over several models, not from retrying one.
 # gemini-4-hydrogen (2026-11-14): the one Gemini 4 model on the free tier (Carbon/Argon have no free quota). Its own
 # 20/day per project adds capacity; second in each chain until a quality comparison says it should lead.
 # 2027-01-01: 3.7-flash is now answered by 3.8 and 3.5-flash by 3.6 (Google routes them), so naming both only wasted a timeout.
@@ -22,36 +22,41 @@ TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]     # 3.1-fla
 
 
 def _keys():
-    """Ajab Gajab's key, then Money Sorted's (that channel is paused; its quota is idle).
-    Never Quizora's: its quota funds Quizora's daily narration."""
-    ks = [os.environ.get("GEMINI_API_KEY", ""), os.environ.get("GEMINI_API_KEY_2", "")]
-    root = Path(__file__).resolve().parents[2]          # YT_project, when run locally
-    p = root / "ajabgajab/gemini_api.txt"
-    if p.exists():
-        ks.append(p.read_text().strip())
-    env = root / "week_test/files/.env"
-    if env.exists():
-        for ln in env.read_text(encoding="utf-8", errors="ignore").splitlines():
-            if ln.startswith("GEMINI_API_KEY="):
-                ks.append(ln.split("=", 1)[1].strip().strip('"'))
-    return list(dict.fromkeys(k for k in ks if k))
+    """One key: the channel's own (owner, 2027-01-01: every channel uses only its own Gemini key, tests use Level 3's).
+    The workflow decides whose it is: GEMINI_API_KEY holds the Tamil key in Tamil jobs, WTR's in WTR jobs, Level 3's in tests.
+    On the Mac nothing posts, so a run there is a test: Level 3's key file."""
+    k = os.environ.get("GEMINI_API_KEY", "").strip()
+    p = Path(__file__).resolve().parents[2] / "level3challenge/gemini_api_key.txt"
+    if not k and p.exists():
+        k = p.read_text().strip()
+    return [k] if k else []
 
 
 KEYS = _keys()
+
+
+def use(lang):
+    """For prewrite.py, the one job that serves both channels: English = Wait, That's Real? = its own key, the rest = Tamil's.
+    Never falls back to the other channel's key. Without GEMINI_API_KEY_WTR set (any other job) nothing changes."""
+    if "GEMINI_API_KEY_WTR" in os.environ:
+        k = os.environ["GEMINI_API_KEY_WTR" if lang == "en" else "GEMINI_API_KEY"].strip()
+        KEYS[:] = [k] if k else []
+
+
 # The SDK has NO default timeout: an overloaded model (3.8-flash took 37 s to say "OK"
 # on 2026-10-19) hung a long-form run for 25 min. Every call is bounded.
 TIMEOUT_MS = {"text": 90_000, "vision": 45_000, "tts": 180_000}
 _clients = {}
-_spent = set()                                   # (key index, model) whose daily quota is gone
+_spent = set()                                   # (key, model) whose daily quota is gone
 _last_call = [0.0]
 _slow = {}                                       # model -> timeouts so far in this process
 MIN_GAP_S = 4.0                                  # stay under the per-minute limits too
 
 
 def _client(ki, kind):
-    if (ki, kind) not in _clients:
-        _clients[(ki, kind)] = genai.Client(api_key=KEYS[ki], http_options=gt.HttpOptions(timeout=TIMEOUT_MS[kind], api_version="v1beta"))
-    return _clients[(ki, kind)]
+    if (KEYS[ki], kind) not in _clients:
+        _clients[(KEYS[ki], kind)] = genai.Client(api_key=KEYS[ki], http_options=gt.HttpOptions(timeout=TIMEOUT_MS[kind], api_version="v1beta"))
+    return _clients[(KEYS[ki], kind)]
 
 
 def _pace():
@@ -77,7 +82,7 @@ def _call(models, contents, config, kind="text"):
                 return r
             continue
         for ki in range(len(KEYS)):
-            if (ki, m) in _spent:
+            if (KEYS[ki], m) in _spent:
                 continue
             for attempt in range(1, 5):
                 _pace()
@@ -87,8 +92,8 @@ def _call(models, contents, config, kind="text"):
                     last = e; s = str(e)
                     if "RESOURCE_EXHAUSTED" in s or "429" in s:
                         if "PerDay" in s:
-                            _spent.add((ki, m)); print(f"[ai] {m} key{ki + 1}: daily quota spent"); break
-                        print(f"[ai] {m} key{ki + 1}: per-minute limit, waiting 35s"); time.sleep(35); continue
+                            _spent.add((KEYS[ki], m)); print(f"[ai] {m}: daily quota spent"); break
+                        print(f"[ai] {m}: per-minute limit, waiting 35s"); time.sleep(35); continue
                     if "imeout" in s or "timed out" in s:
                         _slow[m] = _slow.get(m, 0) + 1; print(f"[ai] {m}: timeout"); break
                     if "503" in s or "500" in s:
@@ -97,7 +102,7 @@ def _call(models, contents, config, kind="text"):
             else:
                 continue
     if last is None:
-        raise RuntimeError("all Gemini models/keys exhausted for today")
+        raise RuntimeError("all Gemini models exhausted for today")
     raise last
 
 

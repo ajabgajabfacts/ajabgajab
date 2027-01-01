@@ -108,14 +108,19 @@ def source_text(e):
 
 
 def verify():
-    """Gemini CHECK on every script the Claude routine wrote (prewritten and backup). False if Gemini is down."""
+    """Gemini CHECK on every script the Claude routine wrote (prewritten and backup). Returns the languages whose Gemini is
+    down (each channel has its own key, so one running out never stops the other), or None when the job is out of time."""
+    down = set()
     for p in sorted(DIR.glob("*.json")) + sorted(make.BACKUP.glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
         if d.get("verified", True):
             continue
-        if out_of_time("verify"):
-            return False
         lang, key = p.stem.split("_", 1)
+        if lang in down:
+            continue
+        if out_of_time("verify"):
+            return None
+        ai.use(lang)
         e = next((x for x in make.bank.S if x["key"] == key), None)
         src = source_text(e) if e else ""
         if not src:
@@ -129,7 +134,7 @@ def verify():
                 claims="\n".join("- " + x for x in s.get("claims_en", [])), **(write.LONG if long_ else write.SHORT)),
                 models=ai.CHECK_MODELS, temperature=0.1)
         except Exception as err:
-            print(f"[verify] stopping, Gemini unavailable: {str(err)[:120]}"); return False
+            print(f"[verify] {lang}: stopping, Gemini unavailable: {str(err)[:120]}"); down.add(lang); continue
         if c.get("ok"):
             d.update(verified=True, gemini_check=c)
             p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -137,13 +142,13 @@ def verify():
         else:
             # Deleted, not retired: the 03:15 run (or tomorrow's routine) writes the story afresh.
             p.unlink(); print(f"[verify] {p.name}: REJECTED, removed: {c.get('problems', [])[:3]}")
-    return True
+    return down
 
 
 def verify_long(days=3, now=None):
     """Gemini's chapter CHECK on every Claude-written film due in the next few days, saved in the film as each
     chapter's "gemini_check" {ok, sha, date}. On the day longform.py does not ask again (longform.check_sha ties a
-    verdict to the exact text). 2026-12-21: the 11-25, 11-29 and 12-03 films ran every text model on both keys dry on
+    verdict to the exact text). 2026-12-21: the 11-25, 11-29 and 12-03 films ran every text model dry on
     their own day, and a second opinion at temperature 0.1 can fail a chapter that already passed.
     Only before the film's quota day starts (Gemini resets at midnight Pacific, 07:00-08:00 UTC): that day is the film's.
     A chapter that fails keeps no verdict, so the film's run checks it again (and rewrites it if it still fails)."""
@@ -157,7 +162,7 @@ def verify_long(days=3, now=None):
             continue
         if not now < start <= now + dt.timedelta(days=days):
             continue
-        L = LANGS[d["lang"]]
+        L = LANGS[d["lang"]]; ai.use(d["lang"])
         w0, w1 = (int(x * 1.8) for x in L.get("words", (85, 110)))
         changed = 0
         for c in d.get("chapters", []):
@@ -217,10 +222,10 @@ def main():
             print(f"[prewrite] in stock: { {l: len(k) for l, k in stock().items()} }  "
                   f"to write: {[(t['day'], t['slot'], t['lang'], t['entry']['key']) for t in todo]}")
         return
-    ok = verify()
-    if ok:
+    down = verify()
+    if down is not None and "ta" not in down:
         verify_long()                 # films first: they are the watch-hours route to the Partner Program
-    if not ok or a.verify_only:
+    if down is None or a.verify_only:
         return
 
     written = 0
@@ -228,6 +233,9 @@ def main():
         if written >= MAX_WRITES or out_of_time("prewrite"):
             break
         lang, e = t["lang"], t["entry"]
+        if lang in down:
+            continue
+        ai.use(lang)
         src = source_text(e)
         if not src:
             print(f"[prewrite] {lang}/{e['key']}: no source text, skipped"); continue
@@ -241,7 +249,7 @@ def main():
                                 why=str(err)[:200], by="prewrite"))
                 make.LEDGER.write_text(json.dumps(led, ensure_ascii=False, indent=1), encoding="utf-8")
                 print(f"[prewrite] {lang}/{e['key']}: failed the check, retired"); continue
-            print(f"[prewrite] stopping, Gemini unavailable: {str(err)[:120]}"); break
+            print(f"[prewrite] {lang}: stopping, Gemini unavailable: {str(err)[:120]}"); down.add(lang); continue
         (DIR / f"{lang}_{e['key']}.json").write_text(json.dumps(dict(
             script=s, check=chk, verified=True, by="gemini",
             written=dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),

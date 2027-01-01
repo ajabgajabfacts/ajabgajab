@@ -46,8 +46,8 @@ jobs:
         run: pip install --quiet -r katha/requirements.txt
       - name: Write and check scripts
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}           # Tamil scripts
+          GEMINI_API_KEY_WTR: ${{ secrets.GEMINI_API_KEY_2 }}     # English scripts: Wait, That's Real?'s own key (ai.use)
           PYTHONUNBUFFERED: "1"   # a killed run still shows how far it got
         run: |
           if [ "${{ github.event.schedule }}" = "30 21 * * *" ] || [ "${{ github.event.schedule }}" = "50 1 * * *" ] || [ "${{ github.event_name }}" = "push" ]; then

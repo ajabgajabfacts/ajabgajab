@@ -117,7 +117,7 @@ def _jpeg(im, side):
 
 
 def _gemini(images, prompt=ASK, side=640):
-    keys = [k for k in (os.environ.get("GEMINI_API_KEY", "").strip(), os.environ.get("GEMINI_API_KEY_2", "").strip()) if k]
+    keys = [k for k in (os.environ.get("GEMINI_API_KEY", "").strip(),) if k]          # the channel's own key only (owner, 2027-01-01)
     if not keys:
         return None
     try:

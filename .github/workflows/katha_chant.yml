@@ -47,7 +47,7 @@ jobs:
       - name: Test render (never posts)
         if: github.event_name == 'workflow_dispatch' && inputs.test_god != ''
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_2 }}     # the spare key: tests never use the channel's own quota
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_TEST }}     # Level 3's key: tests never use this channel's own quota (owner, 2027-01-01)
           TEST_GOD: ${{ inputs.test_god }}
           TEST_SET: ${{ inputs.test_set }}
           PYTHONUNBUFFERED: "1"
