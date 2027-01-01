@@ -1,0 +1,76 @@
+name: "Wait, That's Real? — sky dates"
+
+# katha/skycards.py: "five nights to look up this month", with real NASA photos (why: see the top of that file). It posts only when
+# started with post = true (not on a timer yet), one a day at most, each card once: it checks its own ledger, and works every
+# date out again from the orbits first.
+on:
+  workflow_dispatch:
+    inputs:
+      test_card:
+        description: "january, year, three_nights or february = render only, never posts"
+        type: string
+        default: ""
+      post:
+        description: "Post the card that is due today"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajabgajab-katha
+  cancel-in-progress: false
+
+jobs:
+  sky:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: katha/requirements.txt
+      - name: ffmpeg
+        run: |
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq ffmpeg
+      - run: pip install --quiet -r katha/requirements.txt ephem==4.2.1
+      - name: Work every date out again
+        run: python katha/skycards.py --check
+      - name: Test render (never posts)
+        if: inputs.test_card != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_TEST }}     # Level 3's key: tests never use this channel's own quota (owner, 2027-01-01)
+          TEST_CARD: ${{ inputs.test_card }}
+          PYTHONUNBUFFERED: "1"
+        run: python katha/skycards.py --no-upload --card "$TEST_CARD"
+      - uses: actions/upload-artifact@v7
+        if: inputs.test_card != ''
+        with:
+          name: sky-test
+          path: katha/out/sky_*.mp4
+          retention-days: 3
+      - name: Post today's card
+        if: inputs.test_card == '' && inputs.post
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_2 }}     # this channel's own key
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CHANNEL_CONFIG: ${{ secrets.CHANNEL_CONFIG_EN }}
+          PYTHONUNBUFFERED: "1"
+        run: python katha/skycards.py
+      - name: Commit the sky-card ledger
+        if: always() && inputs.test_card == '' && inputs.post
+        run: |
+          [ -f katha/sky_ledger.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f katha/sky_ledger.json
+          git diff --staged --quiet && exit 0
+          git commit -m "katha: sky-card ledger [skip ci]"
+          for i in 1 2 3; do git pull --rebase --autostash origin "${{ github.ref_name }}" && git push origin "${{ github.ref_name }}" && exit 0; sleep 5; done
+          echo "::error::could not push the sky-card ledger"; exit 1
