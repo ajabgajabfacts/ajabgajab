@@ -25,6 +25,16 @@ PAGES = {
     "prok_jan": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=january&sb=1",
     "prok_feb": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=february&sb=1",
     "namma_jan": "https://nammacalendar.com/en/tamil-calendar/2027/january/", "namma_feb": "https://nammacalendar.com/en/tamil-calendar/2027/february/",
+    "prok_mar": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=march&sb=1", "namma_mar": "https://nammacalendar.com/en/tamil-calendar/2027/march/",
+    "prok_apr": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=april&sb=1", "namma_apr": "https://nammacalendar.com/en/tamil-calendar/2027/april/",
+    "prok_may": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=may&sb=1", "namma_may": "https://nammacalendar.com/en/tamil-calendar/2027/may/",
+    "prok_aug": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=august&sb=1", "namma_aug": "https://nammacalendar.com/en/tamil-calendar/2027/august/",
+    "prok_sep": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=september&sb=1", "namma_sep": "https://nammacalendar.com/en/tamil-calendar/2027/september/",
+    "prok_oct": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=october&sb=1", "namma_oct": "https://nammacalendar.com/en/tamil-calendar/2027/october/",
+    "prok_nov": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=november&sb=1", "namma_nov": "https://nammacalendar.com/en/tamil-calendar/2027/november/",
+    "prok_dec": "https://www.prokerala.com/general/calendar/tamilcalendar.php?year=2027&mon=december&sb=1", "namma_dec": "https://nammacalendar.com/en/tamil-calendar/2027/december/",
+    "livech": "https://www.livechennai.com/hindu_festival_2027.asp",
+    "tn_list": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-announces-2027-public-holidays-7-long-weekend-opportunities-on-the-calendar",
 }
 
 
@@ -45,6 +55,22 @@ MAKARA = F(J + "14", makara="", makara2="", **JAN)
 POOSAM_ON = F(J + "22T10:24", ("star", 7), deva="", guide="", prok_jan=J + "22T10:25")
 POOSAM_OFF = F(J + "23T07:31", ("star", 8), deva="", guide="", prok_jan="")
 
+# The year's twelve big festivals, collected 2027-01-01: two almanacs and a Chennai calendar print every date, the Tamil Nadu holiday
+# list prints the six that are holidays, and "on" makes our own sky.py agree: at that hour of that day the star (0 = Aswini), tithi
+# (14 = pournami, 29 = amavasai) or Sun's sign (0 = Mesha) must be the one that makes the day.
+# Kerala's calendar has Panguni Uthiram a day earlier; Tamil Nadu's is the 22nd, when the star is up from sunrise to evening.
+def Y(date, m, *on, tn=False):
+    return F("2027-" + date, ("on", on), **{f"prok_{m}": "", f"namma_{m}": "", "livech": ""}, **({"tn_list": ""} if tn else {}))
+
+
+YEAR = dict(
+    pongal=Y("01-15", "jan", ("sun", 9, "07:00"), tn=True), poosam=Y("01-22", "jan", ("star", 7, "18:00"), ("sun", 9, "18:00"), tn=True),
+    shivaratri=Y("03-06", "mar", ("tithi", 28, "23:59")), uthiram=Y("03-22", "mar", ("star", 11, "06:30"), ("star", 11, "18:00"), ("sun", 11, "12:00")),
+    puthandu=Y("04-14", "apr", ("sun", 0, "18:00"), ("sun", 11, "06:00"), tn=True), visakam=Y("05-20", "may", ("star", 15, "12:00"), ("sun", 1, "12:00")),
+    perukku=Y("08-03", "aug", ("sun", 3, "12:00")), vinayagar=Y("09-04", "sep", ("tithi", 3, "12:00"), ("sun", 4, "12:00"), tn=True),
+    ayudha=Y("10-08", "oct", ("tithi", 8, "12:00"), ("tithi", 8, "18:00"), tn=True), deepavali=Y("10-28", "oct", ("tithi", 28, "05:30"), ("sun", 6, "05:30"), tn=True),
+    soora=Y("11-04", "nov", ("tithi", 5, "17:30"), ("sun", 6, "17:30")), deepam=Y("12-11", "dec", ("star", 2, "18:15"), ("sun", 7, "18:15")))
+
 # picture name -> (file, how far down the face or subject sits: 0 top, 1 bottom)
 PICS = {
     "murugan": ("chant_photos/murugan_0.jpg", .36), "murugan2": ("chant_photos/murugan_1.jpg", .40), "kavadi": ("chant_photos/murugan_6.jpg", .50),
@@ -54,7 +80,7 @@ PICS = {
     "hanuman": ("when_photos/hanuman_paint.jpg", .34), "pot": ("when_photos/pot_leaf.jpg", .50), "overflow": ("when_photos/pot_over.jpg", .50),
     "stove": ("when_photos/pot_stove.jpg", .58), "bhogi": ("when_photos/bhogi.jpg", .56),
     "kolam": ("when_photos/pongal_kolam2.jpg", .45), "rames": ("when_photos/rames_night.jpg", .46),
-    "sea": ("when_photos/rames_sea.jpg", .50),
+    "sea": ("when_photos/rames_sea.jpg", .50), "gopuram": ("chant_photos/shiva_5.jpg", .40), "deepam": ("chant_photos/shiva_6.jpg", .45),
 }
 M, P, SH = ["முருகன்", "தைப்பூசம் 2027", "thaipusam 2027", "Murugan", "பழனி"], ["பொங்கல் 2027", "pongal 2027", "தைப்பொங்கல்", "Thai Pongal"], ["சிவன்", "திருவண்ணாமலை"]
 
@@ -127,4 +153,15 @@ EVENTS = [
                ("முடிவு", F(B + "06T21:25", ("tithi", 30), amav_drik="", amav_dharma=B + "06T21:26", amav_temples=""))],
          say2="அமாவாசை திதி, {0} தொடங்குது", times=True,
          title="தை அமாவாசை 2027 எப்போது? 🙏 திதி நேரம் #amavasai", tags=["தை அமாவாசை 2027", "ராமேஸ்வரம்", "thai amavasai 2027", "தர்ப்பணம்"]),
+    # The whole year on one card (owner's yes 2027-01-01, posts once). Last in the list, so a dated card always goes first on its own day.
+    # quick = the voice says two lines and the rows light up by themselves: of 2027 lists on other Tamil channels the 6-9 s ones did best.
+    dict(key="year_2027", post=J + "01", last=J + "10", card="list", quick=True, ph=640, name="2027 பண்டிகைகள்", ask="எந்த நாள்? எந்த கிழமை?",
+         say="இரண்டாயிரத்து இருபத்தேழு, முக்கிய பண்டிகை நாட்கள்!", say2="சேமித்து வைங்க, குடும்பத்துக்கு அனுப்புங்க!", pic="murugan",
+         rows=[("தைப்பொங்கல்", YEAR["pongal"], "overflow"), ("தைப்பூசம்", YEAR["poosam"], "kavadi"), ("மகா சிவராத்திரி", YEAR["shivaratri"], "nataraja"),
+               ("பங்குனி உத்திரம்", YEAR["uthiram"], "palani"), ("தமிழ் புத்தாண்டு", YEAR["puthandu"], "kolam"), ("வைகாசி விசாகம்", YEAR["visakam"], "tiruchendur"),
+               ("ஆடிப்பெருக்கு", YEAR["perukku"], None), ("விநாயகர் சதுர்த்தி", YEAR["vinayagar"], "gopuram"), ("ஆயுத பூஜை", YEAR["ayudha"], None),
+               ("தீபாவளி", YEAR["deepavali"], None), ("சூரசம்ஹாரம்", YEAR["soora"], "murugan2"), ("கார்த்திகை தீபம்", YEAR["deepam"], "deepam")],
+         note="சில கோயில்களில் தேதி மாறலாம்",
+         title="2027 முக்கிய பண்டிகை நாட்கள் 🙏 தைப்பூசம், தீபாவளி, கார்த்திகை தீபம் எப்போது?",
+         tags=["2027 பண்டிகை நாட்கள்", "tamil festival calendar 2027", "தீபாவளி 2027", "பொங்கல் 2027", "தைப்பூசம் 2027", "கார்த்திகை தீபம் 2027", "tamil calendar 2027"]),
 ]

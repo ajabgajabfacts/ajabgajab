@@ -14,6 +14,10 @@ on:
         description: "An event key from when_events.py = render only, never posts. Blank = post today's card"
         type: string
         default: ""
+      post_event:
+        description: "Post this one card now, even if another went up today (each card still posts once only)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -62,7 +66,8 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           CHANNEL_CONFIG: ${{ secrets.CHANNEL_CONFIG }}
           PYTHONUNBUFFERED: "1"
-        run: python katha/when.py
+          POST_EVENT: ${{ inputs.post_event }}
+        run: python katha/when.py ${POST_EVENT:+--post "$POST_EVENT"}
       - name: Commit the date-card ledger
         if: always() && (github.event_name != 'workflow_dispatch' || inputs.test_event == '')
         run: |

@@ -27,13 +27,15 @@ from when_events import EVENTS, PAGES, PICS
 
 LEDGER = HERE / "when_ledger.json"
 W, H = 1080, 1920
-MONTH = {1: ("ஜனவரி", "ஜன"), 2: ("பிப்ரவரி", "பிப்"), 3: ("மார்ச்", "மார்"), 4: ("ஏப்ரல்", "ஏப்")}
+MONTH = {1: ("ஜனவரி", "ஜன"), 2: ("பிப்ரவரி", "பிப்"), 3: ("மார்ச்", "மார்"), 4: ("ஏப்ரல்", "ஏப்"), 5: ("மே", "மே"), 6: ("ஜூன்", "ஜூன்"),
+         7: ("ஜூலை", "ஜூலை"), 8: ("ஆகஸ்ட்", "ஆக"), 9: ("செப்டம்பர்", "செப்"), 10: ("அக்டோபர்", "அக்"), 11: ("நவம்பர்", "நவ"), 12: ("டிசம்பர்", "டிச")}
 DAY = ["திங்கள்", "செவ்வாய்", "புதன்", "வியாழன்", "வெள்ளி", "சனி", "ஞாயிறு"]
 SAY_DAY = ["திங்கட்", "செவ்வாய்க்", "புதன்", "வியாழக்", "வெள்ளிக்", "சனிக்", "ஞாயிற்றுக்"]
 ONES = ["", "ஒன்று", "இரண்டு", "மூன்று", "நான்கு", "ஐந்து", "ஆறு", "ஏழு", "எட்டு", "ஒன்பது", "பத்து", "பதினொன்று", "பன்னிரண்டு", "பதிமூன்று",
         "பதினான்கு", "பதினைந்து", "பதினாறு", "பதினேழு", "பதினெட்டு", "பத்தொன்பது"]
 TENS = {2: ("இருபது", "இருபத்"), 3: ("முப்பது", "முப்பத்"), 4: ("நாற்பது", "நாற்பத்"), 5: ("ஐம்பது", "ஐம்பத்")}
 JOIN = ["", "தொன்று", "திரண்டு", "து மூன்று", "து நான்கு", "தைந்து", "தாறு", "தேழு", "தெட்டு", "தொன்பது"]
+QUICK = .46                                      # seconds a row stays lit on a "quick" card
 NOTE = "திருக்கணித பஞ்சாங்கம் · கோயில் நேரம் மாறலாம்"
 
 
@@ -63,7 +65,12 @@ def check(ev):
         for p, v in f["printed"].items():
             if ("T" in v) != ("T" in f["show"]) or abs((_at(v) - show).total_seconds()) > 300:
                 bad.append(f"{f['show']}: {p} prints {v}")
-        if f["sky"]:
+        if f["sky"] and f["sky"][0] == "on":                     # a day, not a clock time: is the right star, tithi or sign up at that hour?
+            for kind, value, hour in f["sky"][1]:
+                got = sky.KINDS[kind][0](dt.datetime.fromisoformat(f"{f['show']}T{hour}").replace(tzinfo=sky.IST))
+                if int(got) != value:
+                    bad.append(f"{f['show']}: our own sky has {kind} {got:.2f} at {hour}, not {value}")
+        elif f["sky"]:
             kind, value = f["sky"]
             off = abs((sky.sunrise(show.date()) - show).total_seconds()) / 60 if kind == "sunrise" else sky.off_by(kind, value, show)
             if off > 6:
@@ -72,7 +79,7 @@ def check(ev):
             bad.append(f"{f['show']}: a tithi or star time with no sky check")
     if not ev["post"] <= ev["last"] <= max(f["show"] for f in facts(ev))[:10]:
         bad.append("posting days are out of order")
-    missing = [p for p in {ev["pic"], ev.get("pic2", ev["pic"])} | {r[2] for r in ev["rows"] if len(r) > 2} if not (HERE / PICS[p][0]).exists()]
+    missing = [p for p in {ev["pic"], ev.get("pic2", ev["pic"])} | {r[2] for r in ev["rows"] if len(r) > 2 and r[2]} if not (HERE / PICS[p][0]).exists()]
     return bad + [f"no picture {p}" for p in missing]
 
 
@@ -106,7 +113,9 @@ def say_day(t):
 def script(ev):
     """[(words, cue)]. cue: 'open', 'leaf', 'rows', a row number, or 'end'."""
     out = [(ev["say"], "open")]
-    if ev["card"] == "list":
+    if ev.get("quick"):
+        out.append((ev["say2"], "end"))
+    elif ev["card"] == "list":
         month = None
         for i, (_, f, _, called) in enumerate(ev["rows"]):
             t = _at(f["show"])
@@ -130,6 +139,9 @@ def sound(ev, work, seed):
     for i, (t, cue) in enumerate(lines):
         x = _pcm(work / f"s{i}.mp3"); marks.append((round(at, 2), cue)); parts.append((at, x))
         at += len(x) / SR + (.30 if cue in ("open", "leaf") else .05)
+    if ev.get("quick"):                                      # the rows light up by themselves, and the last line is said as they end
+        n = len(ev["rows"]); last = .9 + QUICK * (n - 1); parts[1] = (max(at - len(parts[1][1]) / SR, last - 1.), parts[1][1])
+        marks = [marks[0]] + [(round(.9 + QUICK * i, 2), i) for i in range(n)]; at = max(parts[1][0] + len(parts[1][1]) / SR, last + .3) - .6
     secs = at + (1.6 if ev["card"] == "list" else 2.2); n = int(secs * SR); mix = np.zeros((n, 2))
 
     def put(x, t, g=1.):
@@ -202,7 +214,7 @@ def _garland():
 def video(ev, wav, secs, marks, out):
     import render
     from langs import LANGS
-    L = LANGS["ta"]; lst = ev["card"] == "list"; PH = 900 if lst else 1010
+    L = LANGS["ta"]; lst = ev["card"] == "list"; PH = ev.get("ph", 900) if lst else 1010
     used = {}
 
     def pic(name):
@@ -219,7 +231,7 @@ def video(ev, wav, secs, marks, out):
     base = ground(ev["pic"])
     cuts = [(0., ev["pic"])]
     for t, cue in marks:
-        if lst and isinstance(cue, int):
+        if lst and isinstance(cue, int) and ev["rows"][cue][2]:
             cuts.append((t - .08, ev["rows"][cue][2]))
         elif cue == "rows":
             cuts.append((t - .08, ev["pic2"]))
@@ -348,6 +360,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--event", choices=[e["key"] for e in EVENTS]); ap.add_argument("--check", action="store_true")
     ap.add_argument("--no-upload", action="store_true"); ap.add_argument("--out", default=str(HERE / "out"))
+    ap.add_argument("--post", choices=[e["key"] for e in EVENTS], help="post this card now, even if another went up today (once only)")
     a = ap.parse_args()
     now = dt.datetime.now(dt.timezone.utc); ist = str(now.astimezone(sky.IST).date()); led = ledger()
     if a.check:
@@ -356,7 +369,13 @@ def main():
             print(f"[when] {e['post']} {e['key']}: {bad[e['key']] or 'ok'} ({len(facts(e))} facts)")
         sys.exit(any(bad.values()))
     if a.event:
-        ev = next(e for e in EVENTS if e["key"] == a.event)
+        ev = next(e for e in EVENTS if e["key"] == a.event); a.no_upload = True          # --event only ever renders
+    elif a.post:
+        ev = next(e for e in EVENTS if e["key"] == a.post)
+        if any(r["key"] == ev["key"] for r in led) or not ev["post"] <= ist <= ev["last"]:
+            print(f"[when] {ev['key']}: already up, or not its days ({ist})"); return
+        if not a.no_upload and not room(now):
+            print("[when] no YouTube quota left today"); return
     else:
         done = {r["key"] for r in led}
         ev = next((e for e in EVENTS if e["post"] <= ist <= e["last"] and e["key"] not in done), None)
