@@ -141,5 +141,15 @@
   "made": "2026-12-31",
   "approved": true,
   "approved_by": "owner 2027-01-01"
+ },
+ "reflective_piano_raga": {
+  "mood": "wonder",
+  "prompt": "Instrumental gentle piano with Indian raga phrases and soft strings, reflective storytelling background, 76 BPM, no vocals",
+  "seconds": 120,
+  "lufs": -10.8,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2027-01-01",
+  "approved": false
  }
 }
