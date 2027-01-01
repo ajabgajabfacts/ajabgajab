@@ -145,6 +145,9 @@ def status():
         print(f"{e['added']}..{e['trend']['until']}  {e['lang']} {e['key']:32} score {e['trend'].get('score')}  {state}")
     n = len(real_left())
     print(f"Tamil real-temple stories left: {n} (about {n // 4} ordinary days)" + ("  <- LOW, add stock" if n < 40 else ""))
+    print("Tamil hits so far (57k, 39k, 23.7k, 11.3k) share one shape: a god most families worship (Amman, Murugan, Ayyappan, Shiva) and the WHY of "
+          "something anyone can see there. For picks and stock take those first; a quiet fact about a little-known temple comes last. "
+          "Leave out the Thiruparankundram hilltop and any miracle that only other channels tell.")
     print(f"""
 WAIT, THAT'S REAL? RULE FROM 2026-12-31 (wins over anything your instructions say about "en" picks): an English pick must be about
 a real place, building, monument, natural wonder or ancient object that people can picture, with "place": true in the entry. The
