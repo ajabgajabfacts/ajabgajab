@@ -53,16 +53,16 @@
   "nasa_id": "NHQ201708210100",
   "licence": "public domain (NASA)"
  },
- "partial.jpg": {
-  "title": "Solar eclipse over the US Capitol, 2021",
-  "by": "NASA/Bill Ingalls",
-  "nasa_id": "NHQ202106100009",
-  "licence": "public domain (NASA)"
- },
  "mercury.jpg": {
   "title": "Mercury globe, MESSENGER",
   "by": "NASA/JHUAPL/Carnegie Institution of Washington",
   "nasa_id": "PIA15162",
   "licence": "public domain (NASA)"
+ },
+ "ring.jpg": {
+  "title": "Annular eclipse over Albuquerque, 2023",
+  "by": "PatrykTBrown, Wikimedia Commons (CC0)",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Annularity_of_solar_eclipse_of_October_14,_2023_in_Albuquerque,_New_Mexico.jpg"
  }
 }

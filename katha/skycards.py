@@ -3,7 +3,7 @@
 Why (2027-01-01): this channel's stories all stop at about 1,000 views and bring no subscribers. Of 507 English sky Shorts with a
 date in them, posted 2026-12-08..29 and counted with their flops, a LIST of dates beat the same channel's usual Short on 65 of
 81 channels (x2.2); on channels under 2,000 subscribers 21% of them passed 10,000 views. One event alone did less (x1.4), and
-eclipse-only ones nothing. 16-30 seconds did best. The look and the words are ours, the photos are NASA's own.
+eclipse-only ones nothing. 16-30 seconds did best. The look and the words are ours, the photos are NASA's own (the ring eclipse is a CC0 one).
 
 What keeps them honest: every event names the sites that print it, and check() works each one out again from the orbits (ephem):
 a full moon, how close the Moon passes, an opposition, an eclipse. A card with one doubtful event is refused. No AI writes here.
@@ -39,7 +39,7 @@ PAGES = {
 # photo: (subject's place across and down, 0-1; its zoom)
 PICS = {"meteor": (.60, .42, 1.0), "redmoon": (.445, .42, 1.0), "supermoon": (.50, .47, 1.0), "moon": (.49, .43, 1.25), "jupiter": (.40, .5, 1.0),
         "mars": (.5, .5, 1.1), "venus": (.5, .5, .92), "saturn": (.5, .5, 1.12), "total": (.5, .5, 1.05),
-        "partial": (.42, .5, 1.0), "mercury": (.5, .5, .95)}
+        "ring": (.612, .368, 2.6), "mercury": (.5, .5, .95)}
 
 
 def E(day, name, when, line, say, pic, sky, *printed):
@@ -51,10 +51,10 @@ MOON22 = E("2027-01-22", "SUPERMOON", "ALL NIGHT", "the closest full Moon of 202
 JUP23 = E("2027-01-23", "MOON MEETS JUPITER", "AFTER DARK", "the bright dot beside the Moon", "January twenty-third. See a bright dot beside the Moon? That's Jupiter.",
           "jupiter", ("near", "Jupiter", 1.6), "earthsky", "+ephem")
 RING = E("2027-02-06", "RING OF FIRE", "CHILE & ARGENTINA", "the Sun becomes a ring", "February sixth. A ring of fire eclipse, over Chile and Argentina.",
-         "partial", ("eclipse",), "nasa_eclipse", "tad_eclipse", "seasky")
+         "ring", ("eclipse",), "nasa_eclipse", "tad_eclipse", "seasky")
 JUPOP = E("2027-02-10", "JUPITER AT ITS BRIGHTEST", "ALL NIGHT", "binoculars show its moons", "February tenth. Jupiter at its brightest. Binoculars will show you its moons.",
           "jupiter", ("opposition", "Jupiter"), "seasky", "+ephem")
-MARSOP = E("2027-02-19", "MARS AT ITS BRIGHTEST", "ALL NIGHT", "its closest approach of 2027", "February nineteenth. Mars, as close and bright as it gets this year.",
+MARSOP = E("2027-02-19", "MARS AT ITS BRIGHTEST", "ALL NIGHT", "at its best for 2027", "February nineteenth. Mars, as close and bright as it gets this year.",
            "mars", ("opposition", "Mars"), "seasky", "+ephem")
 CARDS = [
     dict(key="january", post="2027-01-01", last="2027-01-02", kicker="JANUARY 2027", head=("5 NIGHTS", "TO LOOK UP"), say="Five nights to look up this January.", pic="redmoon",
@@ -69,13 +69,13 @@ CARDS = [
     dict(key="year", post="2027-01-06", last="2027-01-09", kicker="THE SKY IN 2027", head=("5 DATES", "TO SAVE"), say="Five dates to save for the sky in twenty twenty-seven.", pic="total",
          title="5 Sky Dates to Save in 2027 🌑 The Last One Is Huge #space #eclipse #shorts",
          events=[MOON22, RING, JUPOP, MARSOP,
-                 E("2027-08-02", "TOTAL SOLAR ECLIPSE", "SPAIN TO EGYPT", "the longest left this century", "And August second. Over six minutes of darkness at midday, from Spain to Egypt. The longest total eclipse left this century.",
+                 E("2027-08-02", "TOTAL SOLAR ECLIPSE", "SPAIN TO EGYPT", "the longest left this century", "And August second. Day turns to night from Spain to Egypt. The longest total eclipse left this century.",
                    "total", ("eclipse",), "nasa_eclipse", "tad_eclipse")]),
     dict(key="three_nights", post="2027-01-19", last="2027-01-21", kicker="THIS WEEK", head=("3 NIGHTS", "IN A ROW"), say="Look up three nights in a row this week.", pic="redmoon",
          title="Look Up 3 Nights in a Row This Week 🌕 January 22, 23, 24 #moon #space #shorts",
          events=[MOON22, JUP23, E("2027-01-24", "MOON AND MARS", "LATE EVENING", "the orange dot near the Moon", "And January twenty-fourth. The orange dot near the Moon is Mars.",
                                   "mars", ("near", "Mars", 6.5), "earthsky", "+ephem")]),
-    dict(key="february", post="2027-01-31", last="2027-02-02", kicker="FEBRUARY 2027", head=("5 DATES", "TO LOOK UP"), say="Five dates to look up this February.", pic="partial",
+    dict(key="february", post="2027-01-31", last="2027-02-02", kicker="FEBRUARY 2027", head=("5 DATES", "TO LOOK UP"), say="Five dates to look up this February.", pic="ring",
          title="5 Dates to Look Up in February 2027 🔴 Mars, Jupiter and a Ring of Fire #space #shorts",
          events=[E("2027-02-03", "SPOT MERCURY", "AFTER SUNSET", "low in the west", "February third. Right after sunset, low in the west, try to catch Mercury.",
                    "mercury", ("elongation", "Mercury"), "seasky", "+ephem"),
@@ -154,7 +154,12 @@ def sound(c, work, seed):
     lines = [(c["say"], "open")] + [(e["say"], i) for i, e in enumerate(c["events"])] + [("Screenshot this list, so you don't miss them.", "list")]
 
     async def go():
-        await asyncio.gather(*[_say(t, VOICE, "+14%", 0, work / f"s{i}.mp3") for i, (t, _) in enumerate(lines)])
+        gate = asyncio.Semaphore(3)                              # the free voice refuses too many at once
+
+        async def one(i, t):
+            async with gate:
+                await _say(t, VOICE, "+14%", 0, work / f"s{i}.mp3")
+        await asyncio.gather(*[one(i, t) for i, (t, _) in enumerate(lines)])
     asyncio.run(go())
     at, marks, parts = .15, [], []
     for i, (t, cue) in enumerate(lines):
@@ -199,7 +204,7 @@ def video(c, wav, secs, marks, out):
     def pic(name):
         if name not in pics:
             im = np.array(Image.open(PHOTOS / f"{name}.jpg").convert("RGB")); fx, fy, z = PICS[name]; h, w = im.shape[:2]
-            s = max(W / w, H / h) * 1.02 if name in ("meteor", "redmoon", "partial") else W / w * 1.02 * z     # a globe on black sits whole in the frame
+            s = max(W / w, H / h) * 1.02 if name in ("meteor", "redmoon") else W / w * 1.02 * z     # a globe on black sits whole in the frame
             pics[name] = (im, fx * w, fy * h, s)
         return pics[name]
     cuts = [(0., c["pic"])] + [(t - .12, evs[q]["pic"]) for t, q in marks if isinstance(q, int)] + [(marks[-1][0] - .12, c["pic"])]
@@ -271,7 +276,7 @@ def describe(c, used):
     return ("\n".join(f"{_day(e).strftime('%A, %B ')}{_day(e).day}: {e['name'].title()} ({e['when'].lower()}), {e['line']}" for e in c["events"])
             + "\n\nDates are for North America; in Europe and Asia some fall a few hours later. Never look at the Sun without eclipse glasses."
             + "\n\nSave this, and subscribe for next month's list.\n\n"
-            + "Checked against: " + ", ".join(sites) + ", and our own calculation.\nThe voice is computer-made. The photos are real, from earlier years, by NASA:\n"
+            + "Checked against: " + ", ".join(sites) + ", and our own calculation.\nThe voice is computer-made. The photos are real, from earlier years:\n"
             + "\n".join(f"{cred[f + '.jpg']['title']}: {cred[f + '.jpg']['by']}" for f in used)
             + "\n\n#space #moon #nightsky #astronomy #shorts")
 
