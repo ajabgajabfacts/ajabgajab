@@ -5075,5 +5075,28 @@
   "pics": "drawn",
   "pics_arm": "photo",
   "real": true
+ },
+ {
+  "key": "rose_parade",
+  "lang": "en",
+  "date": "2027-01-01",
+  "utc": "15:43",
+  "status": "posted",
+  "video_id": "GzrCUH62QOc",
+  "title": "Why a Professor Started a Winter Parade in 1890",
+  "seconds": 32.7,
+  "slot": 5,
+  "edit": "v3",
+  "depth": true,
+  "captions": true,
+  "cover": true,
+  "title_style": "plain",
+  "festival": null,
+  "long": null,
+  "show": "ODD TRADITION",
+  "photos": 11,
+  "pics": "photo",
+  "pics_arm": null,
+  "real": null
  }
 ]
