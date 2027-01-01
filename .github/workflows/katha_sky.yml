@@ -1,9 +1,12 @@
 name: "Wait, That's Real? — sky dates"
 
-# katha/skycards.py: "five nights to look up this month", with real NASA photos (why: see the top of that file). It posts only when
-# started with post = true (not on a timer yet), one a day at most, each card once: it checks its own ledger, and works every
-# date out again from the orbits first.
+# katha/skycards.py: "five nights to look up this month", with real NASA photos (why: see the top of that file). On since 2027-01-01
+# (owner). cron-job.org starts it at 18:18 UTC with post = true on the days a card may go up; the timer below is the backup. Each card
+# goes up once (it checks its own ledger), and every date is worked out again from the orbits first. Last card: February.
 on:
+  schedule:
+    - cron: "32 19 1,2,6-9,19-21,31 1 *"
+    - cron: "32 19 1,2 2 *"
   workflow_dispatch:
     inputs:
       test_card:
@@ -56,7 +59,7 @@ jobs:
           path: katha/out/sky_*.mp4
           retention-days: 3
       - name: Post today's card
-        if: inputs.test_card == '' && inputs.post
+        if: github.event_name == 'schedule' || (inputs.test_card == '' && inputs.post)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_2 }}     # this channel's own key
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -64,7 +67,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python katha/skycards.py
       - name: Commit the sky-card ledger
-        if: always() && inputs.test_card == '' && inputs.post
+        if: always() && (github.event_name == 'schedule' || (inputs.test_card == '' && inputs.post))
         run: |
           [ -f katha/sky_ledger.json ] || exit 0
           git config user.name "github-actions[bot]"
