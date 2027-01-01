@@ -1,0 +1,57 @@
+{
+ "script": {
+  "title": "ஒப்பிலியப்பன் கோவில் நைவேத்தியத்துல ஏன் உப்பே இல்ல தெரியுமா 🙏",
+  "hook_text": "கோவில் நைவேத்தியத்துல உப்பே இல்லையா",
+  "kicker": "ஐதீகம்",
+  "sentences": [
+   "ஒப்பிலியப்பன் கோவில்ல சாமிக்கு வைக்குற சாப்பாட்டுல ஏன் உப்பே சேர்க்குறதில்ல தெரியுமா?",
+   "புராணக் கதைப்படி, மார்க்கண்டேய முனிவர் துளசி செடி அடியில லட்சுமியை குழந்தையா எடுத்து வளர்த்தாராம்.",
+   "அந்த பொண்ணு பெருசானதும், ஒரு வயசானவர் வந்து அவளைக் கல்யாணம் பண்ணிக்கக் கேட்குறாரு.",
+   "முனிவரோ, \"என் பொண்ணுக்கு சரியா உப்பு போட்டுக்கூட சமைக்கத் தெரியாதே\"ன்னு தயங்கினாரு.",
+   "அதுக்கு அந்த பெரியவர், \"உப்பில்லாம இருந்தாலும் அதுதான் எனக்கு மிகச் சிறந்த உணவு\"ன்னு சொன்னாரு.",
+   "அப்புறம்தான் வந்தவர் பெருமாளேன்னு தெரிஞ்சு, தன் மகளை அவருக்கு கல்யாணம் பண்ணிக் கொடுத்தாரு.",
+   "இந்த ஐதீகத்தினாலதான் இன்னைக்கும் இந்த கோவில் நைவேத்தியத்துல உப்பே சேர்க்குறதில்ல."
+  ],
+  "cta": "கருத்தை பகிருங்கள்",
+  "description": "ஒப்பிலியப்பன் கோவிலில் நைவேத்தியத்தில் உப்பு சேர்க்கப்படாததன் சுவாரசியமான காரணம்.\nமார்க்கண்டேய முனிவர் மற்றும் பெருமாளின் திருமண ஐதீகம்.",
+  "hashtags": [
+   "OppiliappanTemple",
+   "DivyaDesam",
+   "Kumbakonam",
+   "TamilShorts",
+   "PerumalTemples"
+  ],
+  "visuals": [
+   "Oppiliappan Temple gopuram Kumbakonam",
+   "Markandeya Bhoomidevi Oppiliappan shrine",
+   "Tirunageswaram Oppiliappan temple tank"
+  ],
+  "claims_en": [
+   "At Oppiliappan Temple, food offering to the deity is prepared without salt.",
+   "According to legend, sage Markandeya found Lakshmi as an infant under a tulasi plant and raised her.",
+   "When she reached adolescence, Vishnu appeared as an old man and proposed marriage to her.",
+   "Markandeya hesitated, saying his daughter did not even know how to cook with the proper amount of salt.",
+   "The old man replied that even if she cooked without salt, he would take it as his best food.",
+   "Markandeya realized the old man was Vishnu and gave his daughter in marriage to him.",
+   "Per this legend, food offering (neyvethiyam) at the temple is always prepared without salt."
+  ],
+  "scenes": [
+   "Extreme close-up of a steaming pot of traditional temple rice offering prepared without salt, glowing in warm temple lamplight.",
+   "Sage Markandeya kneeling beside a lush green tulasi plant, gazing with gentle wonder at infant baby Lakshmi lying on leaves.",
+   "An elderly ascetic with a walking stick standing before sage Markandeya in an ancient hermitage, proposing marriage.",
+   "Sage Markandeya with a troubled, hesitant expression, gesturing politely to convey his young daughter's inability to cook properly with salt.",
+   "The elderly visitor smiling warmly and speaking with firm grace, insisting that saltless food cooked by her will be his finest meal.",
+   "Lord Vishnu revealed in his celestial form, as Markandeya joyfully gives his daughter Lakshmi in marriage during a sacred ceremony.",
+   "The inner sanctum of Oppiliappan Temple where the unsalted sacred food offering is reverently presented before the standing deity."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2027-01-01T11:08+00:00",
+ "for_slot": "2027-01-02 slot 0"
+}

@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "உறையூர் வெக்காளி அம்மனுக்கு கூரை இல்லாதது ஏன் தெரியுமா 🙏",
+  "hook_text": "வெக்காளி அம்மனுக்கு கூரை இல்லாதது ஏன்?",
+  "kicker": "கோயில் நம்பிக்கை",
+  "sentences": [
+   "உறையூர் வெக்காளி அம்மன் கோயில் கருவறைக்கு மேல மட்டும் ஏன் கூரை இல்ல?",
+   "இன்னைக்கும் உள்ள போய் அண்ணாந்து பார்த்தா, சிலைக்கு மேல வெறும் வானம்தான்.",
+   "யாரும் கூரை கட்டாம விட்டுடல.",
+   "பல காலத்துல வெவ்வேறு தடவை கூரை கட்டிப் பார்த்திருக்காங்க.",
+   "வடக்குப் பக்கம் பார்த்திருக்கிற கோயில்கள்ல கும்பிட்டா வெற்றி கிடைக்கும்னு நம்பிக்கை.",
+   "போருக்குப் போறதுக்கு முன்னாடி சோழர்கள் இங்க வந்து கும்பிட்டுட்டுப் போனாங்கன்னு சொல்றாங்க.",
+   "அப்படிப்பட்ட அம்மனோட சக்திதான் கட்டின கூரையை ஒவ்வொரு முறையும் எரிச்சிருச்சுன்னு மக்கள் நம்புறாங்க.",
+   "உறையூர் மக்கள் இன்னைக்கும் திறந்த வானத்துல இருக்கிற இந்த அம்மனைக் காவல் தெய்வமாத்தான் பார்க்கிறாங்க."
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "திருச்சி உறையூர் வெக்காளி அம்மன் கோயில் கருவறைக்கு மேல கூரை இல்லாமல் திறந்த வானம்தான் இருக்கு.\nசோழர்கள் போருக்குப் போறதுக்கு முன்னாடி கும்பிட்டதா சொல்லப்படுற இந்த அம்மனைப் பத்தின நம்பிக்கைதான் இந்த வீடியோவுல இருக்கு.",
+  "hashtags": [
+   "வெக்காளிஅம்மன்",
+   "உறையூர்",
+   "VekkaliAmman",
+   "Tiruchirappalli",
+   "TamilTemples"
+  ],
+  "visuals": [
+   "Vekkali Amman Temple Woraiyur",
+   "Vekkali Amman Temple sanctum roofless Woraiyur",
+   "Vekkali Amman deity idol Woraiyur Tiruchirappalli",
+   "Woraiyur Tiruchirappalli Chola temple",
+   "Vekkali Amman Temple gopuram Woraiyur"
+  ],
+  "claims_en": [
+   "Vekkali Amman Temple is located in Woraiyur, Tiruchirappalli.",
+   "The sanctum of Vekkali Amman Temple has no roof over it, leaving the idol open to the sky.",
+   "A roof over the sanctum was constructed at different times in the past.",
+   "Historically, temples facing north are considered to provide victories.",
+   "The Cholas are said to have worshipped Vekkali Amman before going on military campaigns.",
+   "People believe that the power of Vekkali Amman burnt the roof each time it was built.",
+   "The people of Woraiyur regard Vekkali Amman as their guardian deity."
+  ],
+  "scenes": [
+   "Close-up low-angle illustrated still looking straight up inside the ancient stone sanctum walls of Vekkali Amman Temple in Woraiyur, sharply highlighting the completely missing roof and open bright sky right above the dark granite chamber, warm golden sunlight pouring down, traditional Dravidian stonework, dignified devotional atmosphere, cinematic framing, no text.",
+   "Illustrated still from a devotee's perspective standing barefoot inside the stone corridor of Vekkali Amman Temple, head tilted up in quiet wonder toward the sunlit open sky directly above the shrine housing the traditionally dressed, dignified stone statue of Vekkali Amman adorned with yellow turmeric and flower garlands, soft midday shafts of light, serene framing, no text.",
+   "Illustrated still of ancient temple stone masons in traditional Tamil dhotis standing thoughtfully beside carved granite pillars and wooden scaffolding near the roofless stone sanctum of the Woraiyur temple, gesturing toward the top rim of the chamber walls where roof beams were clearly meant to rest, warm late-afternoon light, medium-wide shot, no text.",
+   "Illustrated still showing traditional Chola-era artisans and builders carefully fitting heavy wooden beams and granite slabs across the top edge of an open stone temple sanctum under a bright tropical sky, dust motes glowing in golden sunlight, rich period-accurate Tamil clothing and tools, wide dynamic composition, no text.",
+   "Illustrated still showing the north-facing entrance of the ancient Woraiyur temple framed by glowing brass oil lamps and garlands at dawn, a calm Tamil devotee in crisp traditional attire standing with palms joined looking respectfully northward into the illuminated shrine, cool blue morning light meeting warm lamp glow, medium shot, no text.",
+   "Illustrated still of ancient Chola warriors and their commander wearing traditional Chola-era silk dhotis, ornate gold armlets, bronze shields, and forehead marks kneeling respectfully in prayer outside the stone sanctum of Vekkali Amman Temple before marching out, horses and banners faintly visible in the sunlit courtyard behind, dignified heroic lighting, wide cinematic shot, no text.",
+   "Illustrated still showing a newly built wooden roof above the open granite sanctum dissolving into dramatic glowing embers and swirling sacred flames rising toward the night sky, while the dignified, traditionally dressed deity Vekkali Amman below remains serene and radiant in a soft golden aura, warm firelight reflecting on carved stone walls, vertical dramatic framing, no text.",
+   "Illustrated still of peaceful Tamil families of Woraiyur dressed in traditional sarees and dhotis gathering together in the temple courtyard at golden sunset, looking calmly with folded hands toward the roofless sanctum glowing beneath a wide open evening sky tinted saffron and deep blue, warm reverent lighting, wide shot, no text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2027-01-01T11:12+00:00",
+ "for_slot": "2027-01-02 slot 2"
+}

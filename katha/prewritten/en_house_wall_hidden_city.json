@@ -1,0 +1,63 @@
+{
+ "script": {
+  "title": "How a Basement Wall in Turkey Led to an Entire City",
+  "hook_text": "Hidden Room Behind a Basement Wall",
+  "kicker": "STRANGE PLACE",
+  "sentences": [
+   "A resident renovating his home knocked through a basement wall and found a hidden room.",
+   "Beneath Cappadocia sat Derinkuyu, carved about 280 feet into soft volcanic rock.",
+   "Massive rolling stone doors sealed off each floor from the inside.",
+   "Tunnels linked subterranean stables, chapels, and kitchens with tandoor ovens.",
+   "Vertical shafts circulated air, while a 180-foot shaft likely served as a well.",
+   "It could house up to 20,000 people, livestock, and food stores.",
+   "Abandoned in 1923, knowledge of it faded until 1963.",
+   "Over 600 entrances have been found, some under private house basements."
+  ],
+  "cta": "Comment below",
+  "description": "In 1963, a resident in Turkey knocked through a basement wall and found a hidden room leading to Derinkuyu.\nThe underground city extends about 280 feet down and could hold up to 20,000 people.",
+  "hashtags": [
+   "Derinkuyu",
+   "Cappadocia",
+   "Turkey",
+   "UndergroundCity",
+   "History"
+  ],
+  "visuals": [
+   "Derinkuyu underground city",
+   "Derinkuyu Cappadocia rock tunnels",
+   "Derinkuyu rolling stone door",
+   "Derinkuyu underground chapel",
+   "Derinkuyu ventilation shaft",
+   "Derinkuyu town basement entrance"
+  ],
+  "claims_en": [
+   "In 1963, a resident renovating his home knocked through a basement wall and found a mysterious room behind it, which led to the tunnel network.",
+   "Derinkuyu underground city is located in Cappadocia and extends approximately 85 metres (280 ft) deep into soft volcanic tuff rock.",
+   "Derinkuyu could be closed from the inside with large rolling stone doors, sealing each floor separately.",
+   "Tunnels connected underground stables, chapels, and kitchens equipped with tandoor ovens.",
+   "The complex has vertical ventilation shafts to maximize airflow and a 55-metre (180 ft) shaft that appears to have been used as a well.",
+   "Derinkuyu is large enough to have housed as many as 20,000 people together with their livestock and food stores.",
+   "The city was abandoned in 1923 and knowledge of it faded until its rediscovery in 1963.",
+   "More than 600 separate tunnel entrances to the complex have been discovered, some concealed under the basements of private houses."
+  ],
+  "scenes": [
+   "Extreme close-up of a 1960s Turkish man's astonished face dusted with plaster, wide eyes staring forward into darkness, holding a hammer below frame near a freshly broken basement stone wall, warm tungsten work-lamp light casting sharp shadows across his face, tight cinematic framing, no text.",
+   "Wide cutaway architectural illustration of a vast multi-level ancient underground city descending deep beneath rugged Cappadocia volcanic rock formations under a clear dusk sky, glowing faintly with warm torchlight inside the deep carved chambers, dramatic vertical framing, no text.",
+   "Medium shot of a weathered massive circular rolling stone door wedged inside a narrow curved volcanic-tuff tunnel, ancient hands gripping its rough edge to seal off a passage, warm flickering oil-lamp light glowing from one side, moody low-angle framing, no text.",
+   "Atmospheric wide interior shot of interconnected rough-hewn underground tunnels leading to carved stone stables, a simple vaulted stone chapel with arched alcoves, and an earthen kitchen alcove with round sunken tandoor ovens, soft amber lantern light, sweeping perspective framing, no text.",
+   "Looking straight up inside a tall, narrow vertical rock-cut ventilation shaft soaring toward a tiny bright square of daylight far above, beside an intersecting deeper dark stone well shaft, cool natural beam of sunlight piercing warm dim dust-filled air, dramatic vertical framing, no text.",
+   "Wide panoramic illustration of crowded multi-level ancient underground rock chambers filled with historical families in modest medieval tunics resting peacefully alongside penned sheep, donkeys, and clay grain jars, warm oil-lamp and brazier glow illuminating the soaring carved ceilings, eye-level wide framing, no text.",
+   "Quiet melancholic medium shot of an empty, dust-covered ancient underground stone room left completely abandoned, stray cobwebs across a dry stone archway and a forgotten earthen vessel on the floor, faint shaft of cool pale daylight fading across the rough rock wall, still symmetrical framing, no text.",
+   "Split-view cross-section illustration of a present-day modest Anatolian stone village house above ground with sunlight on its courtyard, revealing a hidden trapdoor inside the basement opening straight down into dark carved tunnel stairs beneath the floor, soft golden afternoon light meeting cool deep underground shadows, balanced wide framing, no text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2027-01-01T11:28+00:00",
+ "for_slot": "2027-01-02 slot 5"
+}
