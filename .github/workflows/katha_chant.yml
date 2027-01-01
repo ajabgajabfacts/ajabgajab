@@ -1,0 +1,79 @@
+name: Ajab Gajab — temple chant Short (Mon, Tue, Wed, Fri, Sat)
+
+# katha/chant.py: an 18-second "I say it, you answer" chant for the day's god, 05:50 IST, until 2027-01-17 (a two-week
+# test; why: see the top of chant.py). One a day at most: it checks its own ledger, so a repeated trigger does nothing.
+# GitHub may drop or delay a cron, so there are three.
+on:
+  schedule:
+    - cron: "20 0 * * 1,2,3,5,6"
+    - cron: "5 1 * * 1,2,3,5,6"
+    - cron: "5 2 * * 1,2,3,5,6"
+  workflow_dispatch:
+    inputs:
+      test_god:
+        description: "amman, ayyappan, murugan or shiva = render only, never posts. Blank = post today's chant"
+        type: string
+        default: ""
+      test_set:
+        description: "Which set of words to test (0, 1, 2)"
+        type: string
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ajabgajab-katha
+  cancel-in-progress: false
+
+jobs:
+  chant:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: katha/requirements.txt
+      - name: ffmpeg
+        run: |
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq ffmpeg
+      - run: pip install --quiet -r katha/requirements.txt
+      - name: Test render (never posts)
+        if: github.event_name == 'workflow_dispatch' && inputs.test_god != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_2 }}     # the spare key: tests never use the channel's own quota
+          TEST_GOD: ${{ inputs.test_god }}
+          TEST_SET: ${{ inputs.test_set }}
+          PYTHONUNBUFFERED: "1"
+        run: python katha/chant.py --no-upload --god "$TEST_GOD" --set "$TEST_SET"
+      - uses: actions/upload-artifact@v7
+        if: github.event_name == 'workflow_dispatch' && inputs.test_god != ''
+        with:
+          name: chant-test
+          path: katha/out/chant_*.mp4
+          retention-days: 3
+      - name: Post today's chant
+        if: github.event_name != 'workflow_dispatch' || inputs.test_god == ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CHANNEL_CONFIG: ${{ secrets.CHANNEL_CONFIG }}
+          PYTHONUNBUFFERED: "1"
+        run: python katha/chant.py
+      - name: Commit the chant ledger
+        if: always() && (github.event_name != 'workflow_dispatch' || inputs.test_god == '')
+        run: |
+          [ -f katha/chant_ledger.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add katha/chant_ledger.json
+          git diff --staged --quiet && exit 0
+          git commit -m "katha: chant ledger [skip ci]"
+          for i in 1 2 3; do git pull --rebase --autostash origin "${{ github.ref_name }}" && git push origin "${{ github.ref_name }}" && exit 0; sleep 5; done
+          echo "::error::could not push the chant ledger"; exit 1

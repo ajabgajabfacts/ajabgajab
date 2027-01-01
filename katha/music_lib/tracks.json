@@ -7,7 +7,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-21",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "margazhi_flute_hindolam": {
   "mood": "devotional",
@@ -17,7 +18,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-21",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "pilgrimage_epic_strings": {
   "mood": "epic",
@@ -27,7 +29,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-21",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "temple_festival_nadaswaram": {
   "mood": "epic",
@@ -37,7 +40,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-21",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "night_lullaby_madhyamavati": {
   "mood": "devotional",
@@ -47,7 +51,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-21",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "ancient_temple_mystery": {
   "mood": "mystery",
@@ -57,7 +62,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-20",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "shiva_damaru_rising": {
   "mood": "epic",
@@ -67,7 +73,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-22",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "murugan_heroic_devotion": {
   "mood": "epic",
@@ -77,7 +84,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-23",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "andal_longing_bhairavi": {
   "mood": "devotional",
@@ -87,7 +95,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-24",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "chola_empire_grandeur": {
   "mood": "epic",
@@ -97,7 +106,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-27",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "wonder_discovery_plucks": {
   "mood": "wonder",
@@ -107,7 +117,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-28",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "village_folk_parai": {
   "mood": "wonder",
@@ -117,7 +128,8 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-29",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  },
  "tanpura_meditation_bed": {
   "mood": "devotional",
@@ -127,6 +139,7 @@
   "model": "ACE-Step 1.5 XL turbo",
   "space": "victor/ace-step-jam",
   "made": "2026-12-31",
-  "approved": false
+  "approved": true,
+  "approved_by": "owner 2027-01-01"
  }
 }

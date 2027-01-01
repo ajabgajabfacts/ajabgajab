@@ -1686,22 +1686,26 @@ real("sorimuthu_new_moon", ["Sorimuthu Ayyanar Temple"],
 
 # What make.pick may use for Tamil on an ordinary day, best guess of the strongest first (own famous temples and everyday
 # customs, then the neighbours' temples Tamil families travel to). Festival-day stories keep their day.
+# Reordered 2027-01-01: our hits (Samayapuram 39k in 16 h, the 18 steps 57k) are the gods everyone worships plus the "why" of a
+# custom people see; saints, epic characters and little-known temples lost. This month's searches say the same (middle views:
+# Tiruvannamalai 22k, Srirangam 13k; a 461-subscriber channel got 53k with "365 steps of Tiruttani, why").
 REAL = [k for k in """
-    kal_garuda_weight samayapuram_no_bath kanchi_gate_of_death pillaiyar_suzhi alagar_karuppu_door tirunageswaram_blue_milk
-    full_circle_shiva madapuram_cut_coin srirangam_never_out chennimalai_bulls oppiliappan_salt tiruvarur_feet
-    nithya_kalyanam butterball_seven_elephants rameswaram_22_wells nagercoil_thatched meenakshi_first suchindram_musical_pillars
-    temple_bell_why sathuragiri_siddhars tirupati_laddu_1715 koothanur_saraswathi toe_ring_silver kanchi_two_lizards
-    sarangapani_two_doors srirangam_tower_400 vaitheeswaran_doctor thayumanavar_mother tiruvottiyur_armour navagraha_look_away
-    tirupati_hair thirukalukundram_birds rudraksha_blue_fruit nageswaran_sun_rays thirukoshtiyur_secret vadapalani_hut
-    srirangam_faces_south ayiram_kali_five_years kumkum_from_turmeric tiruvarur_chariot akhilandeshwari_earrings
-    simhachalam_chandanam ucchi_pillaiyar_why_hill thirucherai_five punnainallur_oil nellaiappar_96_notes attukal_pongala
-    shaligram_sea_stone nammalvar_nine_garudas mannargudi_butter ramaswamy_three_rounds venkateswara_loan tiruchengode_snake
-    padmanabha_three_doors yathothkari_left valampuri_conch hasanamba_once marundeeswarar_milk lepakshi thondaradippodi_wakeup
-    kolli_hills_fish ettumanoor_elephants darasuram_singing_steps srikalahasti_eclipse mannarasala_snakes araiyar_sevai
-    tulabhara_scales kottiyoor_across_river yaganti tr_chembai_guruvayur manu_needhi_cholan padmanabhaswamy tr_kanakana_kindi
-    vontimitta mahanandi kotappakonda murudeshwar annavaram ahobilam bengaluru_karaga hampi tr_tulasi_kalyanam ramappa
-    belur_temple thousand_pillar srisailam_karthika guruvayurappan halebidu somanathapura
-    tiruttani_365 swamimalai_teacher five_element_temples vedaranyam_door sivalaya_ottam_12 sorimuthu_new_moon""".split()]
+    samayapuram_no_bath punnainallur_oil tiruttani_365 tirupati_hair srirangam_never_out rameswaram_22_wells
+    meenakshi_first kanchi_gate_of_death temple_bell_why tirupati_laddu_1715 navagraha_look_away srirangam_faces_south
+    swamimalai_teacher alagar_karuppu_door chennimalai_bulls five_element_temples srirangam_tower_400
+    kumkum_from_turmeric akhilandeshwari_earrings vadapalani_hut vaitheeswaran_doctor ucchi_pillaiyar_why_hill
+    kanchi_two_lizards toe_ring_silver thayumanavar_mother kal_garuda_weight pillaiyar_suzhi tirunageswaram_blue_milk
+    full_circle_shiva madapuram_cut_coin oppiliappan_salt tiruvarur_feet nithya_kalyanam butterball_seven_elephants
+    nagercoil_thatched suchindram_musical_pillars sathuragiri_siddhars koothanur_saraswathi sarangapani_two_doors
+    tiruvottiyur_armour thirukalukundram_birds rudraksha_blue_fruit nageswaran_sun_rays thirukoshtiyur_secret
+    ayiram_kali_five_years tiruvarur_chariot simhachalam_chandanam thirucherai_five nellaiappar_96_notes
+    attukal_pongala shaligram_sea_stone nammalvar_nine_garudas mannargudi_butter ramaswamy_three_rounds
+    venkateswara_loan tiruchengode_snake padmanabha_three_doors yathothkari_left valampuri_conch hasanamba_once
+    marundeeswarar_milk lepakshi thondaradippodi_wakeup kolli_hills_fish ettumanoor_elephants darasuram_singing_steps
+    srikalahasti_eclipse mannarasala_snakes araiyar_sevai tulabhara_scales kottiyoor_across_river yaganti
+    tr_chembai_guruvayur manu_needhi_cholan padmanabhaswamy tr_kanakana_kindi vontimitta mahanandi kotappakonda
+    murudeshwar annavaram ahobilam bengaluru_karaga hampi tr_tulasi_kalyanam ramappa belur_temple thousand_pillar
+    srisailam_karthika guruvayurappan halebidu somanathapura vedaranyam_door sivalaya_ottam_12 sorimuthu_new_moon""".split()]
 # Real places with hardly any usable photo (counted 2026-12-31 in their articles and Commons categories: 6 or fewer; for
 # kal_garuda_weight the safety check turned down the procession photo). They would be drawn, and photos had a middle of 1,128
 # views against 96 drawn, so make.pick tells them last. Their finished scripts cover a day Gemini is down.

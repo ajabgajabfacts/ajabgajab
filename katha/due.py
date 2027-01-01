@@ -28,12 +28,16 @@ LATEST_CATCHUP_H = 24
 # this, a slot that came due once the day's units were spent rendered in full and then failed at upload, at every
 # trigger until the reset; and one late morning slot pushed the next quota day over too, so the morning slots posted
 # 2-6 h late through December. Now a trigger with no room left stands down until the reset (stderr says so).
+# CORRECTED 2027-01-01: an upload no longer costs 1,600. Since June 2026 YouTube counts uploads in their own bucket (100 a day)
+# and the 10,000 units cover only the other calls (developers.google.com/youtube/v3/determine_quota_cost). Every failed run
+# we have a log for was Gemini's quota, never YouTube's. So a Short costs its playlist entry + first comment, every Short can
+# have its caption track, and the guard below now only trips if something goes badly wrong.
 QUOTA = 10_000
-PER_SHORT = 1_750
+PER_SHORT = 200                      # 100 for playlist + comment, 100 spare
 PER_CAPTION = 400
 PER_COVER = 60                       # our own cover picture (shortcover.py, 2026-12-23): 50 + a few status looks
-PER_FILM = 2_150
-CAPTIONED_PER_DAY = 2
+PER_FILM = 750
+CAPTIONED_PER_DAY = 8                # was 2 while an upload was thought to cost 1,600
 MARGIN = 200                         # was 300 until the covers (4 x 60) were counted on their own
 
 
