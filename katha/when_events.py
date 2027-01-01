@@ -50,7 +50,7 @@ PICS = {
     "murugan": ("chant_photos/murugan_0.jpg", .36), "murugan2": ("chant_photos/murugan_1.jpg", .40), "kavadi": ("chant_photos/murugan_6.jpg", .50),
     "palani": ("chant_photos/murugan_3.jpg", .50), "tiruchendur": ("chant_photos/murugan_5.jpg", .56), "ayyappan": ("chant_photos/ayyappan_0.jpg", .32),
     "steps": ("chant_photos/ayyappan_1.jpg", .58), "nataraja": ("chant_photos/shiva_0.jpg", .36), "annamalai": ("chant_photos/shiva_2.jpg", .45),
-    "chariot": ("chant_photos/shiva_3.jpg", .46), "vishnu": ("when_photos/vishnu.jpg", .36), "anjaneyar": ("when_photos/hanuman_idol.jpg", .20),
+    "chariot": ("chant_photos/shiva_3.jpg", .46), "vishnu": ("when_photos/vishnu.jpg", .22), "anjaneyar": ("when_photos/hanuman_idol.jpg", .20),
     "hanuman": ("when_photos/hanuman_paint.jpg", .34), "pot": ("when_photos/pot_leaf.jpg", .50), "overflow": ("when_photos/pot_over.jpg", .50),
     "stove": ("when_photos/pot_stove.jpg", .58), "bhogi": ("when_photos/bhogi.jpg", .56),
     "kolam": ("when_photos/pongal_kolam2.jpg", .45), "rames": ("when_photos/rames_night.jpg", .46),

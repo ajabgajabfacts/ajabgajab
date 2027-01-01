@@ -242,11 +242,12 @@ def video(ev, wav, secs, marks, out):
     if lst:
         rows, y0, n = [], PH + 62, len(ev["rows"]); hh = min(132, (1580 - y0 - (46 if note is not None else 0)) // n)
         def one_size(txts, mx):                                  # the same size in every row, or it looks like a ransom note
-            size = int(hh * .50)
+            size = int(hh * .54)
             while max(render.font(L, size).getlength(x) for x in txts) > mx:
                 size -= 1
             return render.font(L, size)
-        days = [short_day(_at(r[1]["show"])) for r in ev["rows"]]; fl, fd = one_size([r[0] for r in ev["rows"]], 430), one_size(days, 385)
+        days = [short_day(_at(r[1]["show"])).rsplit(" ", 1) for r in ev["rows"]]; fl = one_size([r[0] for r in ev["rows"]], 430)
+        fd, fw = one_size([d for d, _ in days], 178), one_size([w for _, w in days], 192)
         for (label, *_), day in zip(ev["rows"], days):
             two = []
             for on in (False, True):
@@ -254,7 +255,9 @@ def video(ev, wav, secs, marks, out):
                 d.rounded_rectangle((0, 0, 879, hh - 11), 22, fill=(255, 176, 0, 255) if on else (255, 249, 232, 245))
                 d.rounded_rectangle((470, 0, 879, hh - 11), 22, fill=(150, 12, 22, 255))
                 d.text((24, (hh - 10) / 2), label, font=fl, fill=(40, 16, 8), anchor="lm")
-                d.text((675, (hh - 10) / 2), day, font=fd, fill=(255, 240, 200), anchor="mm"); two.append(np.array(im))
+                x = 675 - (fd.getlength(day[0]) + 16 + fw.getlength(day[1])) / 2     # the day is the answer: bigger than its weekday
+                d.text((x, (hh - 10) / 2), day[0], font=fd, fill=(255, 224, 0), anchor="lm")
+                d.text((x + fd.getlength(day[0]) + 16, (hh - 10) / 2 + 2), day[1], font=fw, fill=(255, 240, 200), anchor="lm"); two.append(np.array(im))
             rows.append(two)
     else:
         when = _at(ev["leaf"]["show"]); ask_leaf, day_leaf = _leaf(L, None), _leaf(L, when); tl = next(t for t, c in marks if c == "leaf"); tr = next(t for t, c in marks if c == "rows")
@@ -285,7 +288,7 @@ def video(ev, wav, secs, marks, out):
                 on = mk[i] <= t < mk.get(i + 1, mk[i] + 1.1); y = y0 + hh * i + hh / 2
                 render.blit(fr, two[on], 520, y, scale=1.03 if on else 1 + pop)
             if note is not None:
-                render.blit(fr, note, 520, y0 + hh * n + 24)
+                render.blit(fr, note, 520, y0 + hh * n + 28)
         else:
             go = ease((t - tr + .25) / .45); cx, cy, sc = 540 - 300 * go, 1315 + 15 * go, 1 - .22 * go; f = (t - tl + .1) / .4
             if f <= 0:                                       # the question mark trembles until the sheet turns
