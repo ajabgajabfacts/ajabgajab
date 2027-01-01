@@ -32,7 +32,7 @@ MOOD_BY_KIND = {"myth": "devotional", "saint": "devotional", "history": "epic", 
 
 def story_music(e, seconds, work):
     try:
-        import genmusic, zlib
+        import genmusic, subprocess, zlib
         # A festival-day story always gets the devotional bed, whatever its kind (2026-12-22: kali, Pongal, Thanka Anki
         # would otherwise get "wonder", the irumudi "mystery").
         mood = "devotional" if e.get("festival") else MOOD_BY_KIND.get(e.get("kind"), "wonder")
@@ -41,8 +41,13 @@ def story_music(e, seconds, work):
             lib = musiclib.approved(mood)
             if lib:
                 m = lib[zlib.crc32(e["key"].encode()) % len(lib)]
-                print(f"[music] library {m.stem} ({mood})")
-                return m
+                # The tracks run from -8.6 to -15.1 LUFS; genmusic's beds sit at about -15, which is what the mix is tuned for.
+                gain = min(0.0, -15.0 - (musiclib.manifest()[m.stem].get("lufs") or -10.0))
+                out = Path(work) / "music.wav"
+                subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(m), "-t", f"{min(seconds + 1, 119):.1f}",
+                                "-af", f"volume={gain:.1f}dB", "-ar", "48000", "-ac", "2", str(out)], check=True)
+                print(f"[music] library {m.stem} ({mood}, {gain:+.1f} dB)")
+                return out
         except Exception as ex:
             print(f"[music] library skipped ({str(ex)[:80]})")
         p = genmusic.generate(Path(work) / "music.wav", seconds + 1, seed=zlib.crc32(e["key"].encode()), mood=mood)
@@ -635,12 +640,9 @@ from films import FILM_ALSO, FILM_CALL, film_for   # Shorts -> film funnel (film
 
 
 def captions_fit(meta):
-    """Exact-script caption track (ytcaptions.py, 2026-11-01): 400 quota units on top of a 1600 upload.
-    WTR (en) has its own Cloud project with room to spare. Ajab's project carries 4 Shorts a day, and on
-    long-form days (longplan: Sunday hi, Wednesday te, plus EXTRA dates) the long-form too: 4 x 2,100 for
-    captioned Shorts + 2,150 for the long-form would cross the 10,000 daily quota, and an over-quota caption
-    call could make that day's LAST upload fail. So on those days only the long-form gets captions. The
-    quota day is Pacific time."""
+    """Exact-script caption track (ytcaptions.py, 2026-11-01): 400 quota units. Until 2027-01-01 only 2 Ajab Shorts a day got
+    one, and none on film days, because an upload was counted at 1,600 units; uploads have had their own limit since June
+    2026 (see due.py), so now every Short gets it. The quota day is Pacific time."""
     if meta["lang"] == "en" or meta.get("long"):
         return True
     try:                                     # 2026-12-21: only the first due.CAPTIONED_PER_DAY Shorts of the quota day
@@ -651,16 +653,6 @@ def captions_fit(meta):
             return False
     except Exception as e:
         print(f"[captions] quota count failed ({e}); captioning")
-    if festivals.extra_slot_on(dt.date.today(), _done_before(dt.date.today())):
-        print("[captions] skipped: extra festival Short today on the Ajab quota")
-        return False
-    from zoneinfo import ZoneInfo
-    import longplan
-    day = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date()
-    # A one-off film date in longplan.EXTRA counts even while the weekly long-forms are off (2026-12-21).
-    if (LONGFORM_ON and longplan.LONG_DAYS.get(day.weekday())) or str(day) in dict(longplan.EXTRA):
-        print("[captions] skipped: long-form day on the Ajab quota")
-        return False
     return True
 
 
