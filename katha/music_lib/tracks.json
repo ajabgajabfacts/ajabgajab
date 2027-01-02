@@ -151,5 +151,15 @@
   "space": "victor/ace-step-jam",
   "made": "2027-01-01",
   "approved": false
+ },
+ "sunrise_conch_bells": {
+  "mood": "devotional",
+  "prompt": "Instrumental sunrise at a South Indian temple, conch shell call, bells, distant nadaswaram, birdsong, slowly swelling strings and tanpura, hopeful, no vocals",
+  "seconds": 120,
+  "lufs": -13.5,
+  "model": "ACE-Step 1.5 XL turbo",
+  "space": "victor/ace-step-jam",
+  "made": "2027-01-02",
+  "approved": false
  }
 }
