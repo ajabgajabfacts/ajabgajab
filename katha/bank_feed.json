@@ -2464,5 +2464,22 @@
   "score": 8.0,
   "place": true,
   "added": "2026-12-31"
+ },
+ {
+  "key": "sweden_solar_system",
+  "lang": "en",
+  "kind": "space",
+  "wiki": [
+   "Sweden Solar System"
+  ],
+  "art": [
+   "Avicii Arena Sweden Solar System",
+   "Sweden Solar System model",
+   "Sweden Solar System"
+  ],
+  "angle": "The Sweden Solar System is a permanent scale model of the Solar System built across Sweden.",
+  "score": 9,
+  "place": true,
+  "added": "2027-01-02"
  }
 ]
