@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "ஒன்பது பெருமாள் கருட வாகனத்துல ஒரே ஊருக்கு ஏன் போறாங்க 🙏",
+  "hook_text": "ஒன்பது பெருமாள் ஒரே ஊருக்கு ஏன்?",
+  "kicker": "திருவிழா ஐதீகம்",
+  "sentences": [
+   "ஒன்பது பெருமாள் கருட வாகனத்துல வயல் வழியா ஒரே ஊருக்கு ஏன் போறாங்க?",
+   "வைகாசி மாசம் நவதிருப்பதி பெருமாள்களும் ஆழ்வார்திருநகரிக்கு கிளம்பி வர்றாங்க.",
+   "அன்ன வாகனத்துல நம்மாழ்வார் வர, அந்தந்தப் பெருமாள்கள் முன்னாடி அவர் பாசுரங்களை பாடி ஆடுறாங்க.",
+   "அப்புறம் ஒன்பது பெருமாள்களும் ஆழ்வாரோட சேர்ந்து மாட வீதியில வலம் வர்றாங்க.",
+   "கிளம்பும்போது, ரொம்ப பிடிச்ச இரட்டை திருப்பதி பெருமாள்கள் வழியில திரும்புற வரைக்கும் ஆழ்வார் சோகமா காத்திருப்பாராம்.",
+   "அந்த ஆழ்வாரை பொலிந்து நின்ற பிரான் தன் அழகைக் காட்டி உள்ள கூட்டிட்டுப் போவாராம்.",
+   "புளிய மரத்தை விட்டு நகராம நம்மாழ்வார் பாடினதால, பெருமாள்களே அவரைத் தேடி வர்றதா சொல்றாங்க."
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "ஆழ்வார்திருநகரியில வைகாசி மாசம் நடக்குற நவதிருப்பதி கருட சேவை பத்தி தெரியுமா?\nநம்மாழ்வாருக்காக ஒன்பது பெருமாள்களும் வர்ற அழகான ஐதீகத்தைப் பாருங்க.",
+  "hashtags": [
+   "ஆழ்வார்திருநகரி",
+   "நம்மாழ்வார்",
+   "கருடசேவை",
+   "NavaTirupathi",
+   "TamilTemple"
+  ],
+  "visuals": [
+   "Alwarthirunagari Adinathar temple",
+   "Nammalvar statue Alwarthirunagari",
+   "Garuda Sevai Alwarthirunagari festival",
+   "Nava Tirupathi paddy fields",
+   "Alwarthirunagari sacred tamarind tree"
+  ],
+  "claims_en": [
+   "Every Vaikasi, the festival deities of the nine Nava Tirupathi temples travel on Garuda mounts through the paddy fields to Alwarthirunagari.",
+   "Nammalvar's festival image arrives in an Anna Vahanam palanquin and his verses are sung and danced in front of each respective Perumal deity.",
+   "After the recital, the nine Perumal deities on Garuda mounts and Nammalvar go in procession around the maada veethi temple street of Alwarthirunagari.",
+   "According to festival tradition, when Nammalvar's favourite deities of Irattai Tirupathi depart, Nammalvar waits saddened until they turn off toward their temples.",
+   "According to festival tradition, Alwarthirunagari's deity Polindhu Nindra Piran consoles the saddened Nammalvar by showing his beauty and takes him back inside the temple.",
+   "According to tradition, the nine Perumal deities come to visit Nammalvar because he sang hymns on all nine without moving from his sacred tamarind tree."
+  ],
+  "scenes": [
+   "Extreme close-up of an ornate traditional South Indian bronze Perumal festival deity seated on a gleaming golden Garuda vahana, fully adorned with silk garments and garlands of jasmine and marigold, carried through lush green paddy fields at dawn, warm golden sunrise light illuminating the serene divine face, shallow depth of field, cinematic traditional illustration, no text, no logos.",
+   "Wide scenic shot of a procession of nine decorated palanquins carrying Perumal festival deities on golden Garuda mounts moving along narrow bunds across misty green paddy fields toward the distant gopuram of Alwarthirunagari temple, early morning Vaikasi light, traditionally dressed devotees holding ceremonial umbrellas, rich South Indian illustrated style, no text, no logos.",
+   "Medium shot inside a bustling traditional South Indian temple courtyard where the bronze festival image of saint Nammalvar sits peacefully on a gilded swan-shaped Anna Vahanam palanquin, while traditional musicians and classical dancers sing and dance reverently in front of each garlanded Perumal utsavar deity, warm oil lamp light and festive marigold decor, dignified clothing, no text, no logos.",
+   "High-angle golden-hour illustration of the wide maada veethi temple street of Alwarthirunagari glowing with oil lamps, as the nine towering golden Garuda vahana Perumal deities and Nammalvar's swan palanquin move together in a grand procession surrounded by crowds of traditionally dressed devotees, vibrant festive atmosphere, no text, no logos.",
+   "Emotional medium close-up of the garlanded bronze image of saint Nammalvar on his palanquin at a temple street corner at dusk, positioned wistfully as two ornate golden Garuda vahana deities representing Irattai Tirupathi recede down the path toward the fields in the soft background, glowing ceremonial torchlight and poignant serene atmosphere, traditional attire, no text, no logos.",
+   "Warm intimate shot beneath the stone temple entrance arch at night, where the richly adorned bronze festival deity Polindhu Nindra Piran radiates gentle grace in golden oil-lamp light as traditionally dressed priests gently carry the saddened image of saint Nammalvar back inside toward the sanctuary, respectful traditional iconography, serene atmosphere, no text, no logos.",
+   "Serene sunlit wide illustration of the ancient sacred tamarind tree Thirupuliyazhwar standing inside Alwarthirunagari temple, with saint Nammalvar seated peacefully in quiet devotion beneath its spreading shade while the nine golden Garuda-mounted Perumal deities stand gracefully gathered before him, soft divine morning light filtering through leaves, traditional South Indian illustrated style, no text, no logos."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2027-01-02T10:17+00:00",
+ "for_slot": "2027-01-03 slot 0"
+}

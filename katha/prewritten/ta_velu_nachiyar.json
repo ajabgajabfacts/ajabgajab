@@ -1,0 +1,64 @@
+{
+ "script": {
+  "title": "வேலு நாச்சியார் எட்டு வருஷம் ஏன் காத்திருந்தாங்க ⚔️",
+  "hook_text": "எட்டு வருஷம் காத்திருந்த வேலு நாச்சியார்",
+  "kicker": "உண்மை வரலாறு",
+  "sentences": [
+   "கணவரையும் நாட்டையும் இழந்த வேலு நாச்சியார் எட்டு வருஷம் ஏன் காத்திருந்தாங்க?",
+   "கிழக்கிந்திய கம்பெனிப் படை தாக்குதல்ல அவங்க கணவர் முத்துவடுகநாதர் கொல்லப்பட்டார்.",
+   "சிவகங்கையும் கைய விட்டுப் போச்சு.",
+   "சிலம்பமும் வில்வித்தையும் கத்துக்கிட்டிருந்த ராணிதான் அவங்க.",
+   "ஆனாலும் அவங்க உடனே சண்டைக்குப் போகல.",
+   "தப்பிச்சு விருப்பாச்சி கோட்டையில தங்கி, அமைச்சர் தாண்டவராயன் பிள்ளை வழியா ஹைதர் அலிகிட்ட ஐயாயிரம் வீரர்கள் கேட்டாங்க.",
+   "மருது சகோதரர்களோட சேர்ந்து, எட்டு வருஷம் திட்டம் போட்டாங்க.",
+   "1780-ல திப்பு சுல்தான் உதவியோட போர் தொடுத்து, சிவகங்கையை மீட்டாங்க.",
+   "கம்பெனி மேல போர் தொடுத்த முதல் இந்திய ராணி, அவசரப்படாமதான் ஜெயிச்சாங்க."
+  ],
+  "cta": "கமெண்டில் சொல்லுங்க",
+  "description": "கணவரையும் நாட்டையும் இழந்த ராணி வேலு நாச்சியார் உடனே சண்டைக்குப் போகாமல் எட்டு வருஷம் காத்திருந்தார்.\nமருது சகோதரர்கள், திப்பு சுல்தான் உதவியுடன் 1780-ல் சிவகங்கையை எப்படி மீட்டார்னு பாருங்க.",
+  "hashtags": [
+   "வேலுநாச்சியார்",
+   "சிவகங்கை",
+   "VeluNachiyar",
+   "TamilHistory",
+   "Veeramangai"
+  ],
+  "visuals": [
+   "Velu Nachiyar statue Sivaganga",
+   "Marudhu Pandiyar brothers statue Tamil Nadu",
+   "Hyder Ali portrait painting",
+   "Tipu Sultan portrait painting",
+   "Sivaganga Palace Tamil Nadu"
+  ],
+  "claims_en": [
+   "Velu Nachiyar lost her husband and her kingdom of Sivaganga.",
+   "Her husband Muthu Vaduganatha Periyavudaya Thevar was killed in an attack by East India Company soldiers.",
+   "She was trained in Silambam and archery.",
+   "She escaped and stayed at the Virupaachi fortress.",
+   "Through minister Thandavarayan Pillai, she asked Hyder Ali for five thousand soldiers.",
+   "She planned for eight years along with the Marudhu brothers.",
+   "In 1780, with wartime support from Tipu Sultan, she waged war and reclaimed Sivaganga.",
+   "She was the first Indian queen to wage war against the East India Company."
+  ],
+  "scenes": [
+   "Extreme close-up of Queen Velu Nachiyar's face, an 18th-century Tamil queen in a traditional silk sari and modest antique gold jewelry, eyes glistening with grief and steely determination, warm flickering oil lamp light on one side and deep shadow on the other, dramatic shallow depth of field.",
+   "Wide 18th-century historical illustration of the battlefield near KalaiyarKoil at dusk, British East India Company soldiers in period red coats advancing with muskets against Tamil royal defenders, smoke drifting across dry South Indian plains, dignified somber framing, no blood or gore.",
+   "Medium-wide shot of the ornate entrance gates of Sivaganga palace at sunset, empty stone courtyard, long shadows falling across traditional Dravidian pillars, muted orange and indigo sky conveying loss.",
+   "Dynamic medium shot of a young Queen Velu Nachiyar in traditional modest Tamil attire practicing Silambam staff fighting with a wooden bow nearby inside a sunlit stone palace courtyard, focused determined expression, warm afternoon light.",
+   "Medium shot of Queen Velu Nachiyar standing quietly inside a dimly lit stone chamber, looking thoughtfully out a window toward distant hills, calm restrained posture, soft shaft of moonlight.",
+   "Medium shot inside the stone Virupaachi fortress, Queen Velu Nachiyar watching solemnly as minister Thandavarayan Pillai seals a rolled palm-leaf letter to send a plea for soldiers to Hyder Ali, warm oil-lamp lighting, period-accurate Tamil clothing.",
+   "Medium shot around a carved wooden table in a torchlit fortress hall, Queen Velu Nachiyar intently planning strategy alongside the Marudhu brothers over unrolled blank parchment sheets, serious determined faces, deep chiaroscuro light.",
+   "Wide sweeping historical illustration at dawn in 1780, Queen Velu Nachiyar leading mounted Tamil cavalry and allied soldiers charging toward the distant fort walls of Sivaganga against red-coated Company troops, golden morning dust clouds, heroic low-angle framing, no blood or gore.",
+   "Regal low-angle medium portrait of Queen Velu Nachiyar standing tall on the stone ramparts of Sivaganga palace at sunrise, silk sari flowing in the wind, calm triumphant expression, warm golden sunlight illuminating her face and the fortress behind her."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2027-01-02T10:26+00:00",
+ "for_slot": "2027-01-03 slot 2"
+}

@@ -1,0 +1,61 @@
+{
+ "script": {
+  "title": "How the Great Sphinx of Giza Lost Its Nose Before 1737",
+  "hook_text": "Napoleon Never Shot the Sphinx's Nose",
+  "kicker": "TRUE STORY",
+  "sentences": [
+   "Napoleon never shot the nose off the Great Sphinx of Giza.",
+   "A popular legend claims his army destroyed it with cannonballs.",
+   "Yet sketches made by Frederic Louis Norden in 1737 show it missing.",
+   "It had been documented as damaged since at least the 10th century.",
+   "Marks on the Sphinx's face tell a different story.",
+   "Long rods or chisels were hammered at the bridge of the nose and below the nostril.",
+   "The nose was apparently pried off, and the stonework crumbled as it fell or was subsequently destroyed.",
+   "Rods or chisels broke what popular legend blames on cannonballs."
+  ],
+  "cta": "Tell us below",
+  "description": "A popular legend blames Napoleon's cannons for the Great Sphinx of Giza's missing nose.\nCenturies-old drawings and tool marks on the stone tell a very different story.",
+  "hashtags": [
+   "GreatSphinxOfGiza",
+   "AncientEgypt",
+   "HistoryFacts",
+   "SphinxNose",
+   "TrueHistory"
+  ],
+  "visuals": [
+   "Great Sphinx of Giza",
+   "Napoleon Great Sphinx",
+   "Norden Great Sphinx 1737",
+   "Great Sphinx face marks",
+   "Great Sphinx missing nose",
+   "Great Sphinx limestone profile"
+  ],
+  "claims_en": [
+   "Napoleon never shot the nose off the Great Sphinx of Giza.",
+   "A popular legend claims Napoleon's army destroyed the Sphinx's nose with cannonballs.",
+   "Drawings made by Frederic Louis Norden in 1737 show the Sphinx's nose missing.",
+   "The Sphinx's nose was documented as damaged since at least the 10th century.",
+   "Marks on the Sphinx's face show long rods or chisels were hammered at the bridge of the nose and below the nostril.",
+   "The nose was apparently pried off, and the stonework crumbled as it fell or was subsequently destroyed."
+  ],
+  "scenes": [
+   "Extreme close-up of the weathered limestone face of the Great Sphinx of Giza focusing on the broken missing nose under stark golden desert sunlight, dramatic shadows, photorealistic historical illustration, no text.",
+   "Wide dramatic scene of late eighteenth-century French soldiers standing near cannons in the Egyptian desert facing the Great Sphinx of Giza, dusty golden light, historical painting style, no text.",
+   "Close-up of an eighteenth-century explorer in period coat sketching the Great Sphinx of Giza on paper with its nose visibly missing, warm afternoon desert light, medium shot, no text.",
+   "Historical illustration of tenth-century Arab scholars examining dusty parchment scrolls near the sand-covered Great Sphinx of Giza, warm lantern and daylight mix, medium shot, no text.",
+   "Tight angled shot of the Great Sphinx of Giza's stone face showing distinct tool marks along the broken nose area in crisp raking sunlight, detailed texture, no text.",
+   "Close-up historical recreation of hands holding iron rods and chisels against the limestone bridge of the Great Sphinx's nose and beneath the nostril, dramatic side lighting, no text.",
+   "Dynamic medium shot of the carved stone nose of the Great Sphinx separating from the face and crumbling into limestone fragments as it falls onto the sand below, harsh daylight, no text.",
+   "Low-angle wide view of the Great Sphinx of Giza standing proudly in the desert with its broken nose clearly visible against a clear sky at dusk, calm reverent framing, no text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ },
+ "verified": true,
+ "by": "gemini",
+ "written": "2027-01-02T10:36+00:00",
+ "for_slot": "2027-01-03 slot 4"
+}
