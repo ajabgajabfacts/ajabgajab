@@ -1,0 +1,58 @@
+{
+ "script": {
+  "title": "தஞ்சாவூர் மாரியம்மனுக்கு 5 வருஷத்துக்கு ஒருமுறை எண்ணெய் ஏன் 🙏",
+  "hook_text": "மணல் அம்மனுக்கு எண்ணெய் 5 வருஷத்துக்கு ஒருமுறை",
+  "kicker": "கோயில் வழக்கம்",
+  "sentences": [
+   "தஞ்சாவூர்ல எந்த அம்மனுக்கு அஞ்சு வருஷத்துக்கு ஒரு தடவைதான் எண்ணெய் பூசுவாங்க?",
+   "புன்னைநல்லூர் மாரியம்மன் கோயில்ல.",
+   "இங்க அம்மன் கல் சிலை இல்ல, புற்றுக்கு மேல மணலால செஞ்ச உருவம், மேல வெள்ளிக் கவசம்.",
+   "தினமும் மூணு தடவை அபிஷேகம் நடக்குது, ஆனா பக்கத்துல இருக்கிற துர்க்கைக்கு.",
+   "மாரியம்மனுக்கு எண்ணெய் அபிஷேகம் அஞ்சு வருஷத்துக்கு ஒரு தடவை மட்டும்தான்.",
+   "சமயபுரம் கோயில்ல தங்கின மன்னன் கனவுல, ஒரு சின்னப் பொண்ணா வந்து அம்மன் கோயில் கட்டச் சொன்னதா சொல்றாங்க.",
+   "இங்க ஞாயிற்றுக்கிழமைதான் விசேஷம், நீங்க சமயபுரமா புன்னைநல்லூரா, எந்த அம்மன் கோயிலுக்குப் போவீங்க?"
+  ],
+  "cta": "கமெண்ட்ல சொல்லுங்க",
+  "description": "தஞ்சாவூர் புன்னைநல்லூர் மாரியம்மன் கோயிலில் புற்றின் மேல் மணலால் ஆன அம்மனுக்கு ஐந்து வருடத்துக்கு ஒருமுறை மட்டுமே எண்ணெய் அபிஷேகம்.\nசமயபுரம் மாரியம்மன் கதையின் தொடர்ச்சி.",
+  "hashtags": [
+   "புன்னைநல்லூர்",
+   "மாரியம்மன்",
+   "தஞ்சாவூர்",
+   "Samayapuram",
+   "TamilTemple"
+  ],
+  "visuals": [
+   "Punnainallur Mariamman temple Thanjavur",
+   "Mariamman temple Tamil Nadu",
+   "ant hill temple",
+   "Mariamman idol"
+  ],
+  "claims_en": [
+   "A Tamil-Nadu Mariamman temple near Thanjavur has its oil anointment only once in five years.",
+   "This is the Punnainallur Mariamman Temple.",
+   "The presiding deity is an idol made of sand over an ant-hill, covered with a silver kavacham.",
+   "Abhishegam is performed daily three times to Durgai, whose sanctum is to the right of the presiding deity.",
+   "Anointment with Thailam (oil) is performed once in five years.",
+   "The King stayed at Samayapuram Mariamman Kovil, and a young girl styling herself as Mariamman appeared in his dream and asked him to build a pucca temple for her; it is said.",
+   "Sundays are considered the most auspicious days for worshipping the Goddess here."
+  ],
+  "scenes": [
+   "Extreme close-up of a dignified sand-coloured Mariamman idol shaped over an ant-hill, with a silver kavacham gleaming in oil-lamp light, South Indian temple sanctum, jasmine garlands, warm golden glow, painterly realism, no text.",
+   "Wide illustrated still of the entrance and 90 feet high rajagopuram of a Tamil Nadu Mariamman temple near Thanjavur at dawn, devotees with flowers walking in, warm morning light, painterly realism, no text.",
+   "Close view of a goddess image made of sand over a termite mound in a lamp-lit sanctum, silver armour covering it, red kumkum and neem leaves at its base, reverent mood, painterly realism, no text.",
+   "Illustrated still of a priest in veshti performing abhishekam with water and milk on a small Durga shrine beside the main sanctum, brass vessels and lamps, warm light, painterly realism, no text.",
+   "Close-up of hands offering a small brass pot of sesame oil beside a Mariamman idol with lamps, reverent calm mood, warm golden light, painterly realism, no text.",
+   "Period-accurate illustrated still of an ancient Tamil king sleeping in a tented camp at night, a luminous young girl in a red saree appearing in his dream as a soft glow, dignified, moonlight, painterly cinematic, no text.",
+   "Illustrated still of women and children in bright sarees carrying neem leaves and flowers into a Mariamman temple on a Sunday morning, a large crowd, warm sunlight, painterly realism, no text."
+  ]
+ },
+ "check": {
+  "ok": true,
+  "problems": [],
+  "by": "claude self-check"
+ },
+ "verified": false,
+ "by": "claude-trend-scout",
+ "written": "2027-01-02T00:23",
+ "for_slot": "trend 2027-01-02"
+}

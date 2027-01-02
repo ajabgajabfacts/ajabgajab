@@ -1919,5 +1919,21 @@
    "score": 7
   },
   "added": "2026-12-31"
+ },
+ {
+  "key": "punnainallur_oil",
+  "lang": "ta",
+  "real": true,
+  "trend": {
+   "why": "follow-up to breakout dowrBT5MDDM",
+   "signals": [
+    "breakout dowrBT5MDDM samayapuram_no_bath 86,533 views",
+    "viewers' next question: another sand-and-ant-hill Mariamman with an odd rule"
+   ],
+   "until": "2027-01-05",
+   "score": 7,
+   "followup_of": "dowrBT5MDDM"
+  },
+  "added": "2027-01-02"
  }
 ]
