@@ -51,8 +51,13 @@
   "problems": [],
   "by": "claude self-check"
  },
- "verified": false,
+ "verified": true,
  "by": "claude-trend-scout",
  "written": "2027-01-02T00:23",
- "for_slot": "trend 2027-01-02"
+ "for_slot": "trend 2027-01-02",
+ "gemini_check": {
+  "ok": true,
+  "problems": [],
+  "fixed_sentences": []
+ }
 }
